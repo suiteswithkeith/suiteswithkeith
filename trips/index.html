@@ -62,12 +62,13 @@ h1 em,h2 em,h3 em{font-style:italic}
 .signin{flex:1;display:flex;flex-direction:column;background:var(--shadow);color:var(--on-dark);padding:calc(48px + env(safe-area-inset-top)) 28px 32px}
 .signin{position:relative;min-height:100%}
 .signin-photo{position:relative;flex:none;height:min(42vh,400px);margin:calc(-48px - env(safe-area-inset-top)) -28px 28px;overflow:hidden;border-bottom:1px solid var(--line-dark)}
-.signin > div.wordmark{position:absolute;margin:0;top:calc(48px + env(safe-area-inset-top));left:28px}
+.signin-photo + div.wordmark{position:absolute;margin:0;top:calc(48px + env(safe-area-inset-top));left:28px}
 .signin-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 35%;display:block}
 .signin > *:not(.signin-photo){position:relative}
 .signin .wordmark{background:var(--shadow);align-self:flex-start;padding:6px 10px;margin:-6px 0 0 -10px}
 .signin .wordmark{font-size:22px}
 .signin h1{font-size:46px;margin:0 0 14px}
+.signin div.wordmark + h1{margin-top:48px}
 .signin p{color:var(--on-dark-muted);margin-bottom:28px}
 .field{display:block;width:100%;padding:15px 14px;background:transparent;border:1px solid var(--line-dark);color:var(--on-dark);font-family:var(--body);font-size:17px;outline:none}
 .field:focus{border-color:var(--on-dark-muted)}
