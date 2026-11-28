@@ -1,0 +1,76 @@
+{
+  "a": {"short": "Four Seasons", "href": "/hotels/four-seasons-hotel-firenze.html"},
+  "b": {"short": "Collegio", "href": "/hotels/collegio-alla-querce-florence.html"},
+  "title": "Four Seasons Firenze vs Collegio alla Querce: City or Hills? (2026) | Suites With Keith",
+  "description": "Four Seasons Firenze vs Collegio alla Querce, compared by a travel advisor who stayed at Collegio and toured Four Seasons in October 2026: location, views, design, rooms, dining, families, and who each one suits.",
+  "place": "Florence",
+  "date": "2026-09-26",
+  "hero": [
+    {"src": "/images/hotels/fs-firenze-garden.jpg", "alt": "The Giardino della Gherardesca at Four Seasons Hotel Firenze, from above", "pos": "50% 50%"},
+    {"src": "/images/florence/collegio-gardens.jpg", "alt": "The gardens at Collegio alla Querce, Florence", "pos": "50% 50%"}
+  ],
+  "h1_a": "Four Seasons Firenze or",
+  "h1_b": "Collegio alla Querce?",
+  "sub": "A historic palazzo in the center of the city, or a bright retreat in the hills above it. One puts Florence on your doorstep; the other gives you quiet, light and a view, with the city a scenic 30-minute walk away. The choice is really about how you want Florence to feel.",
+  "stamp": "Stayed at Collegio &middot; Toured Four Seasons &middot; October 2026",
+  "choose": [
+    {"h3": "If you want Florence on the doorstep", "lead": "Two Renaissance palazzos bordering one of the city&rsquo;s largest private gardens, with a real pool, Michelin-starred dining and refined, formal service. My pick for families and longer stays.", "img": "/images/hotels/fs-firenze-courtyard.jpg", "alt": "The courtyard at Four Seasons Hotel Firenze"},
+    {"h3": "If you want quiet, light and a view", "lead": "A brighter, more modern take on Florence, with an impressive art collection and sweeping views from almost every room. I stayed here, and it is my pick for return visitors, couples and families who want space to breathe.", "img": "/images/florence/collegio-bath-view.jpg", "alt": "Soaking tub with a view over Florence at Collegio alla Querce"}
+  ],
+  "rows": [
+    ["Where", "City center, about a ten-minute walk to the Duomo", "In the hills, about a 30-minute walk into Florence"],
+    ["The feel", "Grand and polished: two frescoed, restored Renaissance palazzos", "Calm and a little more romantic, with a slightly younger crowd"],
+    ["Design", "Classic and old-world", "Modern and bright, with an impressive art collection"],
+    ["The view", "One of the city&rsquo;s largest private gardens", "Sweeping views from almost every room, the city laid out below"],
+    ["Room to ask for", "Frescoes or garden view; I request the right one", "The view you want; they differ, and I request the right room"],
+    ["Pool and fitness", "A garden pool, a spa and a two-floor gym", "A beautiful pool"],
+    ["Dining", "Michelin-starred restaurant on site, plus garden dining", "Three fantastic venues, and a bar in the old headmaster&rsquo;s office"],
+    ["Service", "Refined and formal", "Warm and relaxed"],
+    ["Families", "The city&rsquo;s easiest luxury stay with kids", "Very family friendly, with room to breathe"],
+    ["Best for", "First visits, families, longer stays", "Return visitors, couples, families who want space"]
+  ],
+  "pitch": "Work with me and you get Fora perks, plus someone who knows these hotels personally and personalizes your stay: I request the right palazzo room at Four Seasons, match you to the right view at Collegio, where I have stayed, and arrange your transfers from the airport or Santa Maria Novella and drivers into Tuscany. Same rate as booking direct.",
+  "band": {
+    "h2": "Do you want to be in Florence, or just above it?",
+    "paras": [
+      "<a href=\"/hotels/four-seasons-hotel-firenze.html\">Four Seasons Firenze</a> solves Florence&rsquo;s usual trade-off: acres of green, a real pool and space for kids to run, all a ten-minute walk from the Duomo. It is a hotel you can actually live in, which is why I send families and longer stays here.",
+      "<a href=\"/hotels/collegio-alla-querce-florence.html\">Collegio alla Querce</a> is about light, space and the view: the city laid out below you, and a scenic walk when you want to be in it. I have slept here, so I know which rooms and views to ask for.",
+      "You can&rsquo;t go wrong with either one. If you want to walk out the door into Florence, pick Four Seasons. If you have seen the city before, or want a countryside feel without giving it up, pick Collegio."
+    ]
+  },
+  "guide": [
+    {"img": "/images/florence/collegio-olive-grove-view.jpg", "alt": "Olive groves and Fiesole villas seen between the wings of Collegio alla Querce", "h3": "Location and the view", "paras": [
+      "<a href=\"/hotels/four-seasons-hotel-firenze.html\">Four Seasons Firenze</a> is in the center, about ten minutes on foot to the Duomo. The view here is the Giardino della Gherardesca, and in a city of narrow streets and stone that garden is close to a miracle.",
+      "<a href=\"/hotels/collegio-alla-querce-florence.html\">Collegio alla Querce</a> sits in the hills, quiet and green, about a 30-minute walk into Florence, and a scenic one. Almost every room has a view, and they differ, so tell me what matters and I will request the right room."
+    ]},
+    {"img": "/images/florence/collegio-room.jpg", "alt": "Sunlit guest room with a painted landscape wall at Collegio alla Querce", "h3": "Design and rooms", "paras": [
+      "<a href=\"/hotels/four-seasons-hotel-firenze.html\">Four Seasons Firenze</a> is two Renaissance palazzos, frescoed, restored and museum-grade, and the rooms are a classic take on Italian style. They vary wonderfully: frescoes here, garden views there. A new, more modern wing of around 90 rooms is set to open in spring 2027.",
+      "<a href=\"/hotels/collegio-alla-querce-florence.html\">Collegio alla Querce</a> is a brighter, more modern take on Florence, with an impressive art collection set against light-filled interiors. It is a beautifully designed property."
+    ]},
+    {"img": "/images/hotels/fs-firenze-pool.jpg", "alt": "The garden pool with cabanas at Four Seasons Hotel Firenze", "h3": "Pools, gardens and families", "paras": [
+      "At <a href=\"/hotels/four-seasons-hotel-firenze.html\">Four Seasons Firenze</a>, the garden and pool make it the city&rsquo;s easiest luxury stay with kids. Add a spa and an expansive gym over two full floors, which is almost unheard of in a historic city hotel. Families, this is your Florence hotel.",
+      "<a href=\"/hotels/collegio-alla-querce-florence.html\">Collegio alla Querce</a> has a beautiful pool and plenty to keep you on the property. The mood is a little more romantic and it draws a slightly younger crowd, while still being wonderful for families."
+    ]},
+    {"img": "/images/florence/collegio-terrace-dining.jpg", "alt": "The lantern-hung dining terrace at Collegio alla Querce", "h3": "Dining and service", "paras": [
+      "<a href=\"/hotels/four-seasons-hotel-firenze.html\">Four Seasons Firenze</a> has a Michelin-starred restaurant on site, with refined, formal service: every detail is handled before you think to ask. The domed chapel can be set up for an intimate dinner for two, or a proposal.",
+      "<a href=\"/hotels/collegio-alla-querce-florence.html\">Collegio alla Querce</a> has three fantastic dining venues, so you never have to go into town for dinner. The bar sits in the old headmaster&rsquo;s office from the building&rsquo;s days as a school, which is super cool. Service is warm and relaxed."
+    ]}
+  ],
+  "faq": [
+    {"q": "Which is better, Four Seasons Firenze or Collegio alla Querce?", "a": "It depends on the trip. <a href=\"/hotels/four-seasons-hotel-firenze.html\">Four Seasons Firenze</a> is my pick for families, longer stays and anyone who wants Florence on the doorstep. <a href=\"/hotels/collegio-alla-querce-florence.html\">Collegio alla Querce</a> is my pick for return visitors, couples and families who want a countryside feel without giving up the city."},
+    {"q": "Which is better for families?", "a": "Both are very family friendly. <a href=\"/hotels/four-seasons-hotel-firenze.html\">Four Seasons Firenze</a> is my Florence family pick: the garden and pool make it the city&rsquo;s easiest luxury stay with kids, right in the center. <a href=\"/hotels/collegio-alla-querce-florence.html\">Collegio alla Querce</a> suits families who want more room to breathe."},
+    {"q": "How far is Collegio alla Querce from the center of Florence?", "a": "<a href=\"/hotels/collegio-alla-querce-florence.html\">Collegio alla Querce</a> is about a 30-minute walk into Florence, and a scenic one. If you would rather step straight out into the streets, <a href=\"/hotels/four-seasons-hotel-firenze.html\">Four Seasons Firenze</a> is about ten minutes on foot from the Duomo."},
+    {"q": "Which is better for a couple?", "a": "<a href=\"/hotels/collegio-alla-querce-florence.html\">Collegio alla Querce</a>. The mood is a little more romantic, with quiet, light and a view from almost every room. For the most romantic stay above the city, also look at <a href=\"/hotels/belmond-villa-san-michele-florence.html\">Villa San Michele</a>."},
+    {"q": "Which room should I book at each?", "a": "At <a href=\"/hotels/four-seasons-hotel-firenze.html\">Four Seasons Firenze</a>, the palazzo rooms vary: frescoes in some, garden views in others. At <a href=\"/hotels/collegio-alla-querce-florence.html\">Collegio alla Querce</a>, almost every room has a view, and they differ. Tell me what matters and I request the right room at either."},
+    {"q": "Does it cost more to book through you?", "a": "No. You pay the same rate as booking direct, with no planning fee. I am a preferred partner of both Four Seasons and Auberge Resorts Collection, so you get a space-available upgrade, daily breakfast and a hotel credit, and if you need a night to talk it over I can ask the hotel to hold the room while you decide."}
+  ],
+  "inquire_deck": "Tell me your dates and who is coming, and I will tell you which one fits and which room to ask for.",
+  "dates_placeholder": "May 2027 &middot; 3 nights",
+  "related": [
+    {"href": "/hotels/four-seasons-hotel-firenze.html", "label": "Four Seasons Firenze review"},
+    {"href": "/hotels/collegio-alla-querce-florence.html", "label": "Collegio alla Querce review"},
+    {"href": "/four-seasons-firenze-vs-villa-san-michele.html", "label": "Four Seasons or Villa San Michele"},
+    {"href": "/collegio-alla-querce-vs-villa-san-michele.html", "label": "Collegio or Villa San Michele"},
+    {"href": "/florence.html", "label": "My Florence guide"}
+  ]
+}
