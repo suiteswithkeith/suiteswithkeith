@@ -1,0 +1,76 @@
+{
+  "a": {"short": "Collegio", "href": "/hotels/collegio-alla-querce-florence.html"},
+  "b": {"short": "Villa San Michele", "href": "/hotels/belmond-villa-san-michele-florence.html"},
+  "title": "Collegio alla Querce vs Villa San Michele: Florence Hills (2026) | Suites With Keith",
+  "description": "Collegio alla Querce vs Belmond Villa San Michele, compared by a travel advisor who stayed at Collegio and toured Villa San Michele in October 2026: getting into town, views, design, rooms, pools, dining, and who each one suits.",
+  "place": "Florence",
+  "date": "2026-09-27",
+  "hero": [
+    {"src": "/images/florence/collegio-gardens.jpg", "alt": "The gardens at Collegio alla Querce, Florence", "pos": "50% 50%"},
+    {"src": "/images/hotels/villa-san-michele/loggia-florence-view.jpg", "alt": "Florence and the Arno valley through an arch of the loggia at Belmond Villa San Michele", "pos": "50% 50%"}
+  ],
+  "h1_a": "Collegio alla Querce or",
+  "h1_b": "Villa San Michele?",
+  "sub": "Two retreats in the hills above Florence. One is a bright, modern villa a scenic 30-minute walk from the center; the other is a 15th-century former monastery in Fiesole with the best views in the city. The choice is really about the kind of hillside stay you want.",
+  "stamp": "Stayed at Collegio &middot; Toured Villa San Michele &middot; October 2026",
+  "choose": [
+    {"h3": "If you want light, art and a walk into town", "lead": "A brighter, more modern take on Florence, with an impressive art collection, a beautiful pool, three fantastic dining venues and the city a scenic walk away. I stayed here.", "img": "/images/florence/collegio-facade-golden-hour.jpg", "alt": "The shuttered facade of Collegio alla Querce in evening light"},
+    {"h3": "If you want the view and the history", "lead": "The best views in Florence, from a renovated 15th-century monastery built into the Fiesole hillside, with a private shuttle into town. Deeply romantic.", "img": "/images/hotels/villa-san-michele/lawn-duomo-view.jpg", "alt": "The lawn terrace at Belmond Villa San Michele, with the Duomo and Florence below"}
+  ],
+  "rows": [
+    ["Where", "The hills above Florence", "The Fiesole hills above Florence"],
+    ["Getting into town", "About a 30-minute walk, and a scenic one", "A private shuttle into the center on a loop"],
+    ["The feel", "Calm and a little romantic, with a slightly younger crowd", "Deeply romantic and historic"],
+    ["Design", "Modern and bright, with an impressive art collection", "A renovated 15th-century monastery, its facade attributed to Michelangelo&rsquo;s school"],
+    ["The view", "Sweeping views from almost every room", "The best views in Florence, the city laid out below"],
+    ["Room to ask for", "The view you want; they differ, and I request the right room", "A Garden Junior Suite above the main lawn"],
+    ["Pool", "A beautiful pool", "A highlight, on the hillside, but a real climb from the rooms"],
+    ["Dining", "Three fantastic venues, and a bar in the old headmaster&rsquo;s office", "Belmond service in a historic setting"],
+    ["Families", "Wonderful for families, with room to breathe", "Lots of stairs up to the pool"],
+    ["Best for", "Return visitors, couples, families who want space", "Couples, view seekers, second-time Florence visitors"]
+  ],
+  "pitch": "Work with me and you get Fora perks, plus someone who knows these hotels personally and personalizes your stay: I match you to the right view at Collegio, where I have stayed, make sure you are in a private room at Villa San Michele, and arrange your transfers from the airport or Santa Maria Novella and drivers into Tuscany. Same rate as booking direct.",
+  "band": {
+    "h2": "Bright and modern, or historic and romantic?",
+    "paras": [
+      "<a href=\"/hotels/collegio-alla-querce-florence.html\">Collegio alla Querce</a> is about light, space and the view, with the city laid out below you and a scenic walk when you want to be in it. It is beautifully designed, and I have slept here, so I know which rooms and views to ask for.",
+      "<a href=\"/hotels/belmond-villa-san-michele-florence.html\">Villa San Michele</a> has the best views in Florence, from a 15th-century monastery built into the Fiesole hillside. It leads the Florence section of my Italy collection, and the private shuttle takes care of being up the hill.",
+      "You can&rsquo;t go wrong with either one. If you want modern rooms, art and the option to walk into town, or you are bringing the kids, pick Collegio. If the view and the history are the point, pick Villa San Michele."
+    ]
+  },
+  "guide": [
+    {"img": "/images/hotels/villa-san-michele/hillside-terraces.jpg", "alt": "A villa above terraced gardens on the hillside at Belmond Villa San Michele", "h3": "Setting and getting into town", "paras": [
+      "<a href=\"/hotels/collegio-alla-querce-florence.html\">Collegio alla Querce</a> is quiet and green, with olive groves between the wings and a countryside feel. Florence is about a 30-minute walk away, and a scenic one.",
+      "<a href=\"/hotels/belmond-villa-san-michele-florence.html\">Villa San Michele</a> is built right into the Fiesole hillside, with the villa, gardens and terraces stepping down the slope. A private shuttle runs into the city center on a loop, which takes care of the hilltop logistics."
+    ]},
+    {"img": "/images/florence/collegio-room.jpg", "alt": "Sunlit guest room with a painted landscape wall at Collegio alla Querce", "h3": "Rooms and which to book", "paras": [
+      "At <a href=\"/hotels/collegio-alla-querce-florence.html\">Collegio alla Querce</a>, the rooms are bright and modern, and almost every one has a sweeping view. They differ, so tell me what matters and I will request the right room.",
+      "At <a href=\"/hotels/belmond-villa-san-michele-florence.html\">Villa San Michele</a>, room choice really matters. I walked through a Garden Junior Suite, and there is less privacy than you would expect at this level. I would book a Garden Junior Suite above the main lawn; the ones below it can be looked down on. Main-building rooms are smaller with incredible views, and the chapel room is the most private on the property."
+    ]},
+    {"img": "/images/hotels/villa-san-michele/covered-courtyard.jpg", "alt": "A covered courtyard with trees, arches and velvet curtains at Belmond Villa San Michele", "h3": "Design and history", "paras": [
+      "<a href=\"/hotels/collegio-alla-querce-florence.html\">Collegio alla Querce</a> is a brighter, more modern take on Florence, with an impressive art collection throughout. The building was once a school, and the bar now sits in the old headmaster&rsquo;s office, which is super cool.",
+      "<a href=\"/hotels/belmond-villa-san-michele-florence.html\">Villa San Michele</a> is a 15th-century former monastery, with a facade attributed to Michelangelo&rsquo;s school. The recent renovation brought the rooms fully current without disturbing the monastery bones, and the marble in the bathrooms is insanely beautiful."
+    ]},
+    {"img": "/images/florence/collegio-terrace-dining.jpg", "alt": "The lantern-hung dining terrace at Collegio alla Querce", "h3": "Pools, dining and families", "paras": [
+      "<a href=\"/hotels/collegio-alla-querce-florence.html\">Collegio alla Querce</a> has a beautiful pool and three fantastic dining venues, so there is plenty to keep you on the property. It draws a slightly younger crowd while still being wonderful for families.",
+      "The pool at <a href=\"/hotels/belmond-villa-san-michele-florence.html\">Villa San Michele</a> is a highlight, on the hillside with the city below, but there are lots of stairs up to it from the rooms. Worth knowing if anyone in your group has mobility concerns. Spring through fall is when this property sings."
+    ]}
+  ],
+  "faq": [
+    {"q": "Which is better, Collegio alla Querce or Villa San Michele?", "a": "It depends on the trip. <a href=\"/hotels/collegio-alla-querce-florence.html\">Collegio alla Querce</a> is my pick for return visitors, couples and families who want space to breathe. <a href=\"/hotels/belmond-villa-san-michele-florence.html\">Villa San Michele</a> is the one for the view and the romance, for couples, view seekers and second-time visitors."},
+    {"q": "Which has the better view?", "a": "<a href=\"/hotels/belmond-villa-san-michele-florence.html\">Villa San Michele</a>. It has the best views in Florence, and it is the reason it leads my Florence list. <a href=\"/hotels/collegio-alla-querce-florence.html\">Collegio alla Querce</a> has sweeping views from almost every room too."},
+    {"q": "Which is easier for getting into Florence?", "a": "You can walk from <a href=\"/hotels/collegio-alla-querce-florence.html\">Collegio alla Querce</a>: about 30 minutes, and a scenic one. <a href=\"/hotels/belmond-villa-san-michele-florence.html\">Villa San Michele</a> runs a private shuttle into the center on a loop. If you want to step straight out into the streets, look at <a href=\"/hotels/four-seasons-hotel-firenze.html\">Four Seasons Firenze</a>."},
+    {"q": "Which is better for families?", "a": "<a href=\"/hotels/collegio-alla-querce-florence.html\">Collegio alla Querce</a>. It is wonderful for families, with room to breathe. At <a href=\"/hotels/belmond-villa-san-michele-florence.html\">Villa San Michele</a>, there are lots of stairs up to the pool."},
+    {"q": "Which room should I book at each?", "a": "At <a href=\"/hotels/collegio-alla-querce-florence.html\">Collegio alla Querce</a>, the view you want: almost every room has one, and they differ. At <a href=\"/hotels/belmond-villa-san-michele-florence.html\">Villa San Michele</a>, a Garden Junior Suite above the main lawn. The most secluded garden suite overlooks the parking lot, and only the chapel room is more private."},
+    {"q": "Does it cost more to book through you?", "a": "No. You pay the same rate as booking direct, with no planning fee. I am a preferred partner of both Auberge Resorts Collection and Belmond, so you get a space-available upgrade, daily breakfast and a hotel credit, and if you need a night to talk it over I can ask the hotel to hold the room while you decide."}
+  ],
+  "inquire_deck": "Tell me your dates and who is coming, and I will tell you which one fits and which room to ask for.",
+  "dates_placeholder": "May 2027 &middot; 3 nights",
+  "related": [
+    {"href": "/hotels/collegio-alla-querce-florence.html", "label": "Collegio alla Querce review"},
+    {"href": "/hotels/belmond-villa-san-michele-florence.html", "label": "Villa San Michele review"},
+    {"href": "/four-seasons-firenze-vs-collegio-alla-querce.html", "label": "Four Seasons or Collegio"},
+    {"href": "/four-seasons-firenze-vs-villa-san-michele.html", "label": "Four Seasons or Villa San Michele"},
+    {"href": "/florence.html", "label": "My Florence guide"}
+  ]
+}
