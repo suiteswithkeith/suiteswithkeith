@@ -19,9 +19,10 @@
 --ink:light-dark(#1F201A,#F2EFE6);--ash:light-dark(#65665C,#9A9B90);--ash2:light-dark(#8C8D82,#9A9B90);
 --brass:light-dark(#836229,#BE975A);--olive:#4A5040;--olive-d:#3B4033;
 --line:light-dark(rgba(22,23,18,.15),rgba(242,239,230,.18));
+--hill:light-dark(#EDE8DA,#2A2B23);--contour:light-dark(rgba(74,80,64,.28),rgba(159,168,144,.28));--river:light-dark(#B9C2C4,#4C5A5E);--region:light-dark(rgba(74,80,64,.55),rgba(159,168,144,.6));
 --shadow:#161712;--on:#F2EFE6;--onmuted:#9A9B90}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0;border-radius:0}
+*{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Newsreader",Georgia,serif;overflow-x:clip}
 .wrap{max-width:1180px;margin:0 auto}
 .band{padding:clamp(32px,5vw,72px) max(5vw,16px)}
@@ -39,12 +40,12 @@ p{margin:.6em 0;max-width:68ch}
 .facts li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
 .facts b{font-weight:400;color:var(--ash)}
 .mapband{background:var(--deep);padding:clamp(20px,3vw,40px) max(5vw,16px)}
-.fig{position:relative;aspect-ratio:1000/640;min-height:300px;border:1px solid var(--line);background:var(--card)}
+.fig{position:relative;aspect-ratio:1000/640;min-height:300px;background:var(--card)}
 .fig svg{position:absolute;inset:0;width:100%;height:100%}
 .legend{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:14px;font-size:15px;color:var(--ash)}
 .legend span{display:inline-flex;align-items:center;gap:8px}
-.dot{width:10px;height:10px;background:var(--ash2);display:inline-block;border-radius:50%}
-.pin{width:18px;height:18px;background:var(--brass);display:inline-block}
+.dot{width:10px;height:10px;border:1.5px solid var(--ink);display:inline-block;border-radius:50%}
+.pin{width:18px;height:18px;background:var(--brass);display:inline-block;border-radius:50%}
 .grid{display:grid;gap:clamp(16px,2vw,28px);grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));margin-top:28px}
 .opt{background:var(--card);border:1px solid var(--line);padding:26px;display:flex;flex-direction:column;gap:12px;scroll-margin-top:24px}
 .opt.on{outline:2px solid var(--brass);outline-offset:-2px}
@@ -63,7 +64,8 @@ p{margin:.6em 0;max-width:68ch}
 .note{font-size:14px;color:var(--ash);margin-top:18px}
 .dark .facts li{border-color:rgba(242,239,230,.18)}.dark .facts{border-color:rgba(242,239,230,.18)}.dark .facts b{color:#9A9B90}
 @media(max-width:760px){.intro,.two{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.fig{aspect-ratio:auto;height:420px}.opt{padding:20px}}
+.mapscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}.swipe{display:none;font-size:14px;color:var(--ash);margin-top:8px}
+@media(max-width:600px){.fig{min-width:760px}.swipe{display:block}.opt{padding:20px}}
 @media(prefers-reduced-motion:no-preference){.opt{transition:outline-color .2s}}
 </style>
 </head>
@@ -87,7 +89,8 @@ p{margin:.6em 0;max-width:68ch}
 
 <section class="mapband">
   <div class="wrap">
-    <div class="fig" id="fig"><svg id="map" viewBox="0 0 1000 640" role="img" aria-label="Map of southern Tuscany showing five hotel options and nearby villages"></svg></div>
+    <div class="mapscroll"><div class="fig" id="fig"><svg id="map" viewBox="0 0 1000 640" role="img" aria-label="Map of southern Tuscany showing five hotel options and nearby villages"></svg></div></div>
+    <div class="swipe">Swipe to explore the map</div>
     <div class="legend">
       <span><i class="pin"></i>Hotel option (tap to jump)</span>
       <span><i class="dot"></i>Village or town</span>
@@ -140,12 +143,12 @@ p{margin:.6em 0;max-width:68ch}
 <script>
 {
 const H=[
- {n:1,id:"sanfelice",name:"Borgo San Felice",area:"Chianti Classico, near Siena",lat:43.392,lon:11.457,
+ {n:1,id:"sanfelice",name:"Borgo San Felice",area:"Chianti Classico, near Siena",lat:43.405,lon:11.435,
   tag:"A whole medieval hamlet, restored, with its own chapel, lanes and vineyards. Two Michelin Keys.",
   why:"Big gardens and a calm pool for Andy, vineyard walks straight from the door, and two lovely restaurants. It looks isolated on a map, but it's a village in its own right.",
   room:"Premium Deluxe Room",total:2172,up:[["Prestige Room, 45 sqm with living area",3028.80],["Suite, 70 sqm",3671.40]],until:"Aug 8, 2027",stresa:"about 4 hrs",
   near:[["Castelnuovo Berardenga","10 min",43.346,11.503],["Gaiole in Chianti","20 min",43.467,11.434],["Siena","25 min",43.318,11.331],["Radda in Chianti","30 min",43.486,11.373]]},
- {n:2,id:"monastero",name:"Castel Monastero",area:"Chianti Classico, near Siena",lat:43.371,lon:11.488,
+ {n:2,id:"monastero",name:"Castel Monastero",area:"Chianti Classico, near Siena",lat:43.360,lon:11.508,
   tag:"An 11th century monastery hamlet a few minutes from San Felice. One Michelin Key.",
   why:"Same easy Siena and Chianti access at a gentler price, with stone lanes, a big pool and a spa included with your stay.",
   room:"Deluxe Room, court or countryside view",total:1731,until:"Aug 22, 2027",stresa:"about 4 hrs",
@@ -171,27 +174,58 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"
 const X=lon=>(lon-10.78)/1.28*1000, Y=lat=>(43.56-lat)/0.62*640;
 const fmt=n=>"€"+n.toLocaleString("en-US");
 const svg=document.getElementById("map");
+// hills: soft topographic rings, deterministic
+const hill=(lon,lat,rx,ry,seed,rings)=>{let o='';const cx=X(lon),cy=Y(lat);
+  for(let k=0;k<rings;k++){const f=1-k/(rings+0.6);let d='';
+    for(let i=0;i<=72;i++){const t=i/72*Math.PI*2;const w=1+0.13*Math.sin(3*t+seed)+0.07*Math.sin(5*t+seed*2.3)+0.04*Math.sin(7*t+seed*0.7);
+      const x=cx+Math.cos(t)*rx*f*w,y=cy+Math.sin(t)*ry*f*w;d+=(i?'L':'M')+x.toFixed(1)+' '+y.toFixed(1)}
+    o+=`<path d="${d}Z" fill="${k===rings-1?'var(--hill)':'none'}" stroke="var(--contour)" stroke-width="1"/>`}
+  return o};
 let g='';
-for(let i=1;i<10;i++)g+=`<line x1="${i*100}" y1="0" x2="${i*100}" y2="640" stroke="currentColor" stroke-opacity=".06"/>`;
-for(let i=1;i<7;i++)g+=`<line x1="0" y1="${i*100}" x2="1000" y2="${i*100}" stroke="currentColor" stroke-opacity=".06"/>`;
+g+=hill(11.40,43.47,170,95,1.2,6);   // Chianti
+g+=hill(11.50,43.05,120,80,2.1,5);   // Montalcino
+g+=hill(11.74,43.11,105,75,0.4,5);   // Montepulciano / Pienza
+g+=hill(10.88,43.41,110,80,3.3,5);   // Volterra
+g+=hill(11.05,43.47,80,55,4.1,4);    // San Gimignano
+g+=hill(11.98,43.29,95,70,5.2,4);    // Cortona
+g+=hill(11.60,42.90,150,90,2.7,6);   // Monte Amiata
+// river Ombrone and Orcia, hand-drawn feel
+const river=pts2=>{let d='M'+pts2.map(q=>X(q[1]).toFixed(1)+' '+Y(q[0]).toFixed(1)).join(' L');return `<path d="${d}" fill="none" stroke="var(--river)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>`};
+g+=river([[43.43,11.47],[43.35,11.44],[43.26,11.47],[43.18,11.45],[43.11,11.40],[43.02,11.33],[42.95,11.22]]);
+g+=river([[43.05,11.80],[43.04,11.70],[43.02,11.60],[42.99,11.50],[42.97,11.40]]);
+const regions=[["Chianti",43.50,11.58],["Crete Senesi",43.20,11.38],["Val d'Orcia",42.99,11.66],["Val d'Elsa",43.19,11.02],["Valdichiana",43.21,11.88]];
+g+=regions.map(r=>`<text x="${X(r[2])}" y="${Y(r[1])}" text-anchor="middle" font-family="Instrument Serif,serif" font-style="italic" font-size="26" fill="var(--region)" letter-spacing="1">${esc(r[0])}</text>`).join('');
 const towns={};
 H.forEach(h=>h.near.forEach(t=>towns[t[0]]=[t[2],t[3]]));
 extra.forEach(t=>towns[t[0]]=[t[1],t[2]]);
 let lines='',pts='',labels='',pins='';
-H.forEach(h=>h.near.forEach(t=>{lines+=`<line x1="${X(h.lon)}" y1="${Y(h.lat)}" x2="${X(t[3])}" y2="${Y(t[2])}" stroke="var(--brass)" stroke-opacity=".55" stroke-dasharray="4 5" stroke-width="1.4"/>`}));
-const left={"Castelnuovo Berardenga":1,"Volterra":0,"Buonconvento":1,"Montalcino":1,"Asciano":0,"Sant'Antimo Abbey":1,"Bagno Vignoni":0,"Montefollonico":1,"Pienza":1,"San Quirico d'Orcia":0};
+H.forEach(h=>h.near.forEach(t=>{const x1=X(h.lon),y1=Y(h.lat),x2=X(t[3]),y2=Y(t[2]);const mx=(x1+x2)/2-(y2-y1)*.12,my=(y1+y2)/2+(x2-x1)*.12;
+  lines+=`<path d="M${x1} ${y1} Q${mx} ${my} ${x2} ${y2}" fill="none" stroke="var(--brass)" stroke-opacity=".6" stroke-dasharray="2 5" stroke-linecap="round" stroke-width="1.8"/>`}));
+const left={"Castelnuovo Berardenga":1,"Volterra":0,"Buonconvento":1,"Montalcino":1,"Asciano":0,"Sant'Antimo Abbey":1,"Bagno Vignoni":0,"San Quirico d'Orcia":0,"Montefollonico":1,"Pienza":1};
 Object.entries(towns).forEach(([n,[la,lo]])=>{
   const x=X(lo),y=Y(la),big=n==="Siena";
-  pts+=`<circle cx="${x}" cy="${y}" r="${big?7:4.5}" fill="var(--ash2)"/>`;
+  pts+=big?`<rect x="${x-6}" y="${y-6}" width="12" height="12" fill="var(--ink)" transform="rotate(45 ${x} ${y})"/>`:`<circle cx="${x}" cy="${y}" r="4" fill="var(--card)" stroke="var(--ink)" stroke-width="1.5"/>`;
   const L=left[n]===1;
-  labels+=`<text x="${L?x-10:x+10}" y="${y+5}" text-anchor="${L?"end":"start"}" font-family="Newsreader,serif" font-size="${big?20:15}" fill="var(--ash)" paint-order="stroke" stroke="var(--card)" stroke-width="4">${esc(n)}</text>`;
+  const cb=n==="Castelnuovo Berardenga";
+  labels+=`<text x="${cb?x-6:(L?x-10:x+10)}" y="${cb?y+24:y+5}" text-anchor="${cb?"middle":(L?"end":"start")}" font-family="Newsreader,serif" font-size="${big?21:15}" ${big?'font-weight="500"':''} fill="var(--ink)" fill-opacity="${big?1:.75}" paint-order="stroke" stroke="var(--card)" stroke-width="5" stroke-linejoin="round">${esc(n)}</text>`;
 });
-H.forEach(h=>{const x=X(h.lon),y=Y(h.lat);
-  pins+=`<a href="#${h.id}" data-id="${h.id}" aria-label="${esc(h.name)}"><rect x="${x-17}" y="${y-17}" width="34" height="34" fill="var(--brass)"/><text x="${x}" y="${y+8}" text-anchor="middle" font-family="Instrument Serif,serif" font-size="24" fill="#FBFAF6">${h.n}</text></a>`;});
-const arrow=`<g font-family="Instrument Serif,serif" font-size="17" fill="var(--ash)"><text x="${X(11.255)}" y="28" text-anchor="middle">FLORENCE, 1 HR+ NORTH, SKIPPED</text><text x="${X(11.255)}" y="50" text-anchor="middle">LAKE MAGGIORE, 4 TO 5 HRS</text><path d="M${X(11.255)-8} 70 L${X(11.255)} 60 L${X(11.255)+8} 70" fill="none" stroke="var(--ash)" stroke-width="1.5"/></g>`;
-const scale=`<g font-family="Newsreader,serif" font-size="14" fill="var(--ash)"><line x1="40" y1="610" x2="133" y2="610" stroke="var(--ash)" stroke-width="2"/><text x="40" y="598">about 10 km</text></g>`;
+const tag={sanfelice:[-1,-1],monastero:[1,-1],lupaia:[1,-1],rosewood:[-1,1],casole:[1,-1]};
+const short={sanfelice:"Borgo San Felice",monastero:"Castel Monastero",lupaia:"Lupaia",rosewood:"Castiglion del Bosco",casole:"Castello di Casole"};
+H.forEach(h=>{const x=X(h.lon),y=Y(h.lat),[dx,dy]=tag[h.id];
+  let tx=x+dx*28,ty=y+dy*30+(dy<0?0:10),anc=dx<0?'end':'start';
+  if(h.id==='casole'){tx=x;ty=y+62;anc='middle'}
+  pins+=`<a href="#${h.id}" data-id="${h.id}" aria-label="${esc(h.name)}" style="cursor:pointer">
+   <circle cx="${x}" cy="${y}" r="25" fill="var(--card)" stroke="var(--brass)" stroke-width="1.2"/>
+   <circle cx="${x}" cy="${y}" r="19" fill="var(--brass)"/>
+   <text x="${x}" y="${y+8}" text-anchor="middle" font-family="Instrument Serif,serif" font-size="25" fill="#FBFAF6">${h.n}</text>
+   <text x="${tx}" y="${ty}" text-anchor="${anc}" font-family="Instrument Serif,serif" font-size="20" letter-spacing="1.5" fill="var(--brass)" paint-order="stroke" stroke="var(--card)" stroke-width="6" stroke-linejoin="round">${esc(short[h.id].toUpperCase())}</text></a>`;});
+const ax=X(10.98);
+const arrow=`<g font-family="Instrument Serif,serif" font-size="16" letter-spacing="1.5" fill="var(--ash)"><path d="M${ax} 62 L${ax} 26 M${ax-7} 34 L${ax} 26 L${ax+7} 34" fill="none" stroke="var(--ash)" stroke-width="1.4"/><text x="${ax+16}" y="38">FLORENCE, 1 HR+ · SKIPPED</text><text x="${ax+16}" y="60">LAKE MAGGIORE, 4 TO 5 HRS</text></g>`;
+const compass=`<g transform="translate(940 70)" font-family="Instrument Serif,serif" fill="var(--ink)"><circle r="26" fill="none" stroke="var(--ink)" stroke-opacity=".35"/><path d="M0 -22 L6 0 L0 22 L-6 0 Z" fill="var(--ink)" fill-opacity=".15"/><path d="M0 -22 L6 0 L-6 0 Z" fill="var(--brass)"/><text y="-32" text-anchor="middle" font-size="18">N</text></g>`;
+const scale=`<g font-family="Instrument Serif,serif" font-size="15" letter-spacing="1.5" fill="var(--ash)"><rect x="40" y="606" width="46" height="5" fill="var(--ink)"/><rect x="86" y="606" width="47" height="5" fill="none" stroke="var(--ink)" stroke-width="1"/><text x="40" y="596">10 KM</text></g>`;
+const frame=`<rect x="12" y="12" width="976" height="616" fill="none" stroke="var(--ink)" stroke-opacity=".25"/><text x="976" y="618" text-anchor="end" font-family="Instrument Serif,serif" font-style="italic" font-size="17" fill="var(--ash)">Southern Tuscany · Suites with Keith</text>`;
 svg.style.color="var(--ink)";
-svg.innerHTML=g+lines+pts+labels+arrow+scale+pins;
+svg.innerHTML=g+lines+pts+labels+frame+arrow+compass+scale+pins;
 
 document.getElementById("cards").innerHTML=H.map(h=>`
 <article class="opt" id="${h.id}">
@@ -208,6 +242,7 @@ const mark=id=>{document.querySelectorAll('.opt').forEach(c=>c.classList.toggle(
 svg.addEventListener('click',e=>{const a=e.target.closest('a[data-id]');if(a)mark(a.dataset.id)});
 const onHash=()=>{const id=location.hash.slice(1);if(H.some(h=>h.id===id))mark(id)};
 window.addEventListener('hashchange',onHash);onHash();
+const ms=document.querySelector('.mapscroll');if(ms&&ms.scrollWidth>ms.clientWidth)ms.scrollLeft=(ms.scrollWidth-ms.clientWidth)*0.4;
 }
 </script>
 </body>
