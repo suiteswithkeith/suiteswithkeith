@@ -11255,9 +11255,9 @@
   "name": "Rosewood London",
   "plain_name": "Rosewood London",
   "short_name": "Rosewood London",
-  "img_dir": "worlds-50-best",
-  "hero_img": "rosewood-london.jpeg",
-  "img2": "rosewood-london.jpeg",
+  "img_dir": "hotels/rosewood-london",
+  "hero_img": "exterior-christmas.jpg",
+  "img2": "exterior-christmas.jpg",
   "hide_hero_in_gallery": true,
   "tagline": "Classic, old-luxury London with big rooms, a World&rsquo;s 50 Best bar and a lovely high tea. My pick for a first trip.",
   "meta_desc": "Keith's Rosewood London review from a July 2026 site visit: classic old-luxury London in Holborn, large rooms and a massive one-bedroom suite, a World's 50 Best bar and high tea, and who it suits.",
@@ -11337,9 +11337,9 @@
   "name": "Broadwick Soho",
   "plain_name": "Broadwick Soho",
   "short_name": "Broadwick Soho",
-  "img_dir": "hotels",
-  "hero_img": "",
-  "img2": "",
+  "img_dir": "hotels/broadwick-soho",
+  "hero_img": "exterior.jpg",
+  "img2": "exterior.jpg",
   "tagline": "Unique, maximalist and young, in the heart of Soho, with Warhol pieces on the walls.",
   "meta_desc": "Keith's Broadwick Soho review from a July 2026 site visit: a maximalist, art-filled hotel in the heart of Soho with Warhol pieces and a story behind it, and who it suits.",
   "style_label": "Maximalist boutique",
@@ -11397,7 +11397,8 @@
    "Priority early check-in, late check-out and upgrade, subject to availability",
    "A personalized welcome amenity",
    "On refundable rates: daily breakfast for two and a &pound;20 credit per day"
-  ]
+  ],
+  "hide_hero_in_gallery": true
  },
  {
   "island": "London",
