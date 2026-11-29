@@ -11409,6 +11409,108 @@
   "cta_island_text": "My London Guide",
   "cta2_text": "All My Rankings",
   "cta2_href": "rankings.html",
+  "slug": "the-newman-london",
+  "name": "The Newman",
+  "plain_name": "The Newman",
+  "short_name": "The Newman",
+  "img_dir": "hotels",
+  "hero_img": "",
+  "img2": "",
+  "tagline": "A great modern hotel in Fitzrovia, right on the edge of Soho without the craziness of Soho.",
+  "meta_desc": "Keith's review of The Newman, London, from a November 2026 stay: a design-led 81-room hotel in Fitzrovia, which rooms to book and skip, the spa and gym, and why it suits families with teens.",
+  "style_label": "Modern, design-led (Fora Reserve)",
+  "perfect_for": "Couples, families with teens, return visitors who want a real neighborhood over formal Mayfair",
+  "region_html": "Newman Street, Fitzrovia, London",
+  "rank_text": "My pick for a cool, local neighborhood &middot; London guide",
+  "stat1_num": "81",
+  "stat1_label": "Rooms, Suites And Apartments",
+  "stat2_num": "2026",
+  "stat2_label": "Opened This Year",
+  "cta_line": "Couple, family or a longer stay? Tell me your dates and I&rsquo;ll pick the right room, and the right side of the building.",
+  "intro": [
+   "The Newman is a great modern hotel in a super cool neighborhood. It sits in Fitzrovia, right on the edge of Soho, so you&rsquo;re a few minutes from the action without living in the craziness of it. Step outside and it&rsquo;s real London: real pubs, real British apartments, and fantastic dining all around.",
+   "It opened this year with 81 rooms across eight categories, including 16 one-bedroom suites, five one-bedroom apartments and a penthouse. It&rsquo;s independently owned, and it feels like a passion project for the neighborhood rather than a brand.",
+   "I love the design, particularly the bathrooms, and the materials are clearly high quality and built to last. I&rsquo;ve stayed in new builds where corners were obviously cut, and I didn&rsquo;t notice any of that here."
+  ],
+  "stood_out": [
+   {
+    "b": "The design.",
+    "t": "Contemporary Art Deco, with nods to Fitzrovia&rsquo;s bohemian past. The bathrooms are the highlight."
+   },
+   {
+    "b": "A window seat for coffee.",
+    "t": "My room, the third category, had a cutout in the window with a chair. It&rsquo;s the perfect spot for a morning coffee."
+   },
+   {
+    "b": "The neighborhood.",
+    "t": "Real pubs, residential streets and fantastic restaurants nearby, with Soho a short walk away. The team is opening a restaurant on Charlotte Street and a pizzeria down the road."
+   },
+   {
+    "b": "Personal touches.",
+    "t": "Fruit plates are out; tailored amenities are in. One first-time guest from Los Angeles got a neighborhood walk and a proper pub visit."
+   },
+   {
+    "b": "Spa and gym.",
+    "t": "A solid gym and fitness offering and a nice spa, though not as expansive as others on my London list."
+   }
+  ],
+  "know": [
+   {
+    "b": "Don&rsquo;t go smaller than the third category.",
+    "t": "That&rsquo;s the room I stayed in, and I wouldn&rsquo;t book below it, especially as a couple. For the Deluxe rooms, ask for the Newman Street side at the front."
+   },
+   {
+    "b": "Skip the Studio.",
+    "t": "There are only four, and they&rsquo;re only slightly larger. Pay a little more for a one-bedroom suite: about 500 square feet with a half bathroom and good space to gather."
+   },
+   {
+    "b": "Families with teens.",
+    "t": "Connecting and twin rooms are available, and it&rsquo;s a hip, fun hotel in a great area rather than stuffy, formal Mayfair. The five one-bedroom apartments suit longer stays and business trips better than families."
+   },
+   {
+    "b": "The penthouse.",
+    "t": "Published at &pound;10,000 a night, and it can expand to the whole four-bedroom top floor. Ask me about it."
+   },
+   {
+    "b": "Service is warm, not formal.",
+    "t": "Friendly and genuine across the hotel and spa, rather than polished Mayfair formality."
+   },
+   {
+    "b": "The minibar is charged.",
+    "t": "Book a suite through me and you get an expanded minibar choice."
+   },
+   {
+    "b": "Compare the rest of London.",
+    "t": "My <a href=\"/london.html\">London guide</a> puts every hotel I&rsquo;ve seen side by side."
+   }
+  ],
+  "verdict": "A great modern hotel in a cool, local neighborhood, and my pick for families with teens who&rsquo;d rather skip formal Mayfair.",
+  "perks_html": "Book through me and you get daily breakfast for two, a $100 hotel credit per stay, a welcome amenity, and an upgrade and flexible check-in and check-out, subject to availability. In suites, add a welcome bottle of sparkling wine with flowers and treats, a one-way airport transfer and an expanded minibar. I&rsquo;m also your direct line to the team while you&rsquo;re there. Rates are identical to booking direct.",
+  "seo_title": "The Newman Review, London: A Design Hotel in Fitzrovia (2026)",
+  "review": {
+   "stamp": "Stayed November 2026",
+   "date": "2026-11-29",
+   "city": "London",
+   "country": "GB"
+  },
+  "perks_list": [
+   "Daily breakfast for two",
+   "A $100 hotel credit per stay",
+   "A welcome amenity",
+   "An upgrade and flexible check-in and check-out, subject to availability",
+   "In suites: sparkling wine, flowers and treats on arrival, a one-way airport transfer and an expanded minibar"
+  ]
+ },
+ {
+  "island": "London",
+  "island_page": "london.html",
+  "locale": "London, England",
+  "region_label": "Neighborhood",
+  "rank_href": "london.html",
+  "know_heading": "The Fine Print, From Your Advisor",
+  "cta_island_text": "My London Guide",
+  "cta2_text": "All My Rankings",
+  "cta2_href": "rankings.html",
   "slug": "the-peninsula-london",
   "name": "The Peninsula London",
   "plain_name": "The Peninsula London",
@@ -13006,6 +13108,10 @@
    {
     "b": "Choose your floor.",
     "t": "Floors one to three for classic Art Deco; floors seven to nine for contemporary. I&rsquo;ll request the right one."
+   },
+   {
+    "b": "Butlers, minibar and wine.",
+    "t": "Butler service comes with the suites, not every room. Soft drinks in the minibar are complimentary, and most rooms are welcomed with a complimentary bottle of wine or champagne."
    },
    {
     "b": "The spa is expanding.",
