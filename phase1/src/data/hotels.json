@@ -11429,7 +11429,7 @@
   "cta_line": "Couple, family or a longer stay? Tell me your dates and I&rsquo;ll pick the right room, and the right side of the building.",
   "intro": [
    "The Newman is a great modern hotel in a super cool neighborhood. It sits in Fitzrovia, right on the edge of Soho, so you&rsquo;re a few minutes from the action without living in the craziness of it. Step outside and it&rsquo;s real London: real pubs, real British apartments, and fantastic dining all around.",
-   "It opened this year with 81 rooms across eight categories, including 16 one-bedroom suites, five one-bedroom apartments and a penthouse. It&rsquo;s independently owned, and it feels like a passion project for the neighborhood rather than a brand.",
+   "It opened this year with 81 rooms across eight categories, including 16 one-bedroom suites, five one-bedroom apartments and a penthouse. It&rsquo;s a true new build: a former office building was knocked down, the site was bought in early 2019, ground was broken during COVID, and it took about seven years from idea to opening. It&rsquo;s independently owned, and it feels like a passion project for the neighborhood rather than a brand.",
    "I love the design, particularly the bathrooms, and the finishes and build quality are very high. I&rsquo;ve been in a lot of new builds where the drawer handles are already loose and other corners have clearly been cut. Nothing like that here."
   ],
   "stood_out": [
@@ -11443,7 +11443,7 @@
    },
    {
     "b": "The Penthouse.",
-    "t": "A 110-square-meter suite with a 130-square-meter private rooftop terrace over Fitzrovia, set up for entertaining: a dining table for eight, a private sauna and a cold plunge. Inside, an emperor-size bed, a dressing room, a living room with dining for four, a kitchenette and a powder room, behind floor-to-ceiling windows. It comes with a two-way Mercedes transfer to any London airport, in-room check-in, packing and unpacking, and a Peloton on request."
+    "t": "A 110-square-meter suite with a 130-square-meter private rooftop terrace over Fitzrovia, set up for entertaining: a dining table for eight, a private sauna (properly sized, not a barrel sauna) and a cold plunge. Inside, an emperor-size bed, a dressing room, a living room with dining for four, a kitchenette and a powder room, behind floor-to-ceiling windows. It comes with a two-way Mercedes transfer to any London airport, in-room check-in, packing and unpacking, and a Peloton on request."
    },
    {
     "b": "A window seat for coffee.",
@@ -11458,8 +11458,8 @@
     "t": "Fruit plates are out; tailored amenities are in. One first-time guest from Los Angeles got a neighborhood walk and a proper pub visit."
    },
    {
-    "b": "Spa and gym.",
-    "t": "A solid gym and fitness offering and a nice spa, though not as expansive as others on my London list."
+    "b": "The spa.",
+    "t": "The hotel&rsquo;s biggest selling point, led by a head of spa whose background includes Bulgari Bali and Dubai. It isn&rsquo;t as expansive as the biggest spas on my London list, and there&rsquo;s a solid gym and fitness offering alongside."
    }
   ],
   "know": [
@@ -11481,11 +11481,15 @@
    },
    {
     "b": "Service is warm, not formal.",
-    "t": "Friendly and genuine across the hotel and spa, rather than polished Mayfair formality."
+    "t": "Friendly, genuine and very helpful across the hotel and spa, rather than polished Mayfair formality. My spa arrival felt a little disorganized and could have been calmer; if a seamless spa experience matters to you, tell me and I&rsquo;ll brief the team."
    },
    {
     "b": "The minibar is charged.",
     "t": "Book a suite through me and you get an expanded minibar choice."
+   },
+   {
+    "b": "The Newman or Firmdale?",
+    "t": "It sits in the same tier as Ham Yard and The Soho Hotel. Choose The Newman for a quieter, residential neighborhood and a newer build; Firmdale for being in the thick of Soho."
    },
    {
     "b": "Compare the rest of London.",
