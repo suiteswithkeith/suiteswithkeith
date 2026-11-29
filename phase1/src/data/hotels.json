@@ -11413,9 +11413,9 @@
   "name": "The Newman",
   "plain_name": "The Newman",
   "short_name": "The Newman",
-  "img_dir": "hotels",
-  "hero_img": "",
-  "img2": "",
+  "img_dir": "hotels/the-newman",
+  "hero_img": "entrance.jpg",
+  "img2": "entrance.jpg",
   "tagline": "A great modern hotel in Fitzrovia, right on the edge of Soho without the craziness of Soho.",
   "meta_desc": "Keith's review of The Newman, London, from a November 2026 stay: a design-led 81-room hotel in Fitzrovia, which rooms to book and skip, the spa and gym, and why it suits families with teens.",
   "style_label": "Modern, design-led (Fora Reserve)",
@@ -11511,6 +11511,107 @@
    "A welcome amenity",
    "An upgrade and flexible check-in and check-out, subject to availability",
    "In suites: sparkling wine, flowers and treats on arrival, a one-way airport transfer and an expanded minibar"
+  ],
+  "hide_hero_in_gallery": true,
+  "gallery": [
+   {
+    "src": "/images/hotels/the-newman/penthouse-living-tree.jpg",
+    "alt": "The Penthouse living room at The Newman, with a Christmas tree and doors to the terrace",
+    "w": 1400,
+    "h": 934,
+    "caption": "The Penthouse at Christmas"
+   },
+   {
+    "src": "/images/hotels/the-newman/penthouse-bedroom.jpg",
+    "alt": "A four-poster emperor-size bed with gold drapes in The Newman Penthouse",
+    "w": 1400,
+    "h": 934,
+    "caption": "The Penthouse bedroom"
+   },
+   {
+    "src": "/images/hotels/the-newman/penthouse-dining.jpg",
+    "alt": "The Penthouse dining table and living room at The Newman",
+    "w": 1400,
+    "h": 934,
+    "caption": "Dining for four, inside"
+   },
+   {
+    "src": "/images/hotels/the-newman/penthouse-living-desk.jpg",
+    "alt": "Burl-wood walls, a desk and the bedroom beyond in The Newman Penthouse",
+    "w": 934,
+    "h": 1400,
+    "caption": "Burl wood and Art Deco curves"
+   },
+   {
+    "src": "/images/hotels/the-newman/penthouse-terrace.jpg",
+    "alt": "The Penthouse rooftop terrace at The Newman with a living wall and dining table",
+    "w": 1400,
+    "h": 934,
+    "caption": "The 130 sqm private terrace"
+   },
+   {
+    "src": "/images/hotels/the-newman/penthouse-sauna.jpg",
+    "alt": "The private rooftop sauna on The Newman Penthouse terrace",
+    "w": 1400,
+    "h": 934,
+    "caption": "A private sauna on the roof"
+   },
+   {
+    "src": "/images/hotels/the-newman/window-seat.jpg",
+    "alt": "A curved armchair in a floor-to-ceiling window over Newman Street",
+    "w": 934,
+    "h": 1400,
+    "caption": "My window seat for morning coffee"
+   },
+   {
+    "src": "/images/hotels/the-newman/bedroom.jpg",
+    "alt": "A bedroom at The Newman with portrait sketches above the bed",
+    "w": 1400,
+    "h": 933,
+    "caption": "The bedroom"
+   },
+   {
+    "src": "/images/hotels/the-newman/window-seat-wide.jpg",
+    "alt": "An armchair and side table by a tall window over the red-brick street at The Newman",
+    "w": 1400,
+    "h": 934,
+    "caption": "Real London out the window"
+   },
+   {
+    "src": "/images/hotels/the-newman/shower.jpg",
+    "alt": "A curved shower in black and cream checkered tile at The Newman",
+    "w": 934,
+    "h": 1400,
+    "caption": "The bathrooms are the highlight"
+   },
+   {
+    "src": "/images/hotels/the-newman/shower-niche.jpg",
+    "alt": "Anatom&#275; bath products in a marble niche at The Newman",
+    "w": 1400,
+    "h": 934,
+    "caption": "Anatom&#275; in the shower"
+   },
+   {
+    "src": "/images/hotels/the-newman/bathtub.jpg",
+    "alt": "A deep tub with gold fittings in a stone-walled bathroom at The Newman",
+    "w": 1400,
+    "h": 933,
+    "caption": "The tub"
+   },
+   {
+    "src": "/images/hotels/the-newman/gym.jpg",
+    "alt": "The gym at The Newman with Technogym equipment and warm lighting",
+    "w": 1400,
+    "h": 933,
+    "caption": "A solid gym"
+   },
+   {
+    "src": "/images/hotels/the-newman/facade.jpg",
+    "alt": "The Newman on Newman Street, with awnings over the brasserie",
+    "w": 1400,
+    "h": 933,
+    "caption": "Newman Street, Fitzrovia"
+   }
   ]
  },
  {
