@@ -276,7 +276,7 @@ const schema = {
       <li>A personalized welcome and pre-registration</li>
       <li>Extra property-specific amenities, to be announced before opening</li>
     </ul>
-    <p class="reveal" style="margin-top:26px; display:flex; flex-wrap:wrap; gap:12px;"><a class="btn" href="#inquire" data-gtag-label="start_planning" data-gtag-location="how_to_book">Plan your Crete stay &rarr;</a><a class="btn btn-ghost" href="https://trips.foratravel.com/suites-with-keith/book" data-swk-book data-gtag-label="booking_desk" data-gtag-location="how_to_book">Book in my client portal</a></p>
+    <p class="reveal cta-row"><a class="btn" href="#inquire" data-gtag-label="start_planning" data-gtag-location="how_to_book">Plan your Crete stay &rarr;</a><a class="btn btn-ghost" href="https://trips.foratravel.com/suites-with-keith/book" data-swk-book data-gtag-label="booking_desk" data-gtag-location="how_to_book">Book in my client portal</a></p>
   </div>
 </section>
 
@@ -366,6 +366,9 @@ const schema = {
   .prose { max-width: 760px; }
   .prose h2 { margin-top: 56px; }
   .prose h2:first-child { margin-top: 0; }
+  .prose .eyebrow + h2 { margin-top: 0; }
+  .cta-row { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 12px; }
+  .cta-row .btn { flex: 1 1 240px; justify-content: center; text-align: center; }
   .prose > p.body-2 { margin-top: 18px; max-width: 62ch; }
   .why { margin-top: 24px; padding-left: 1.1em; max-width: 62ch; }
   .why li { margin-bottom: 10px; line-height: 1.55; }
