@@ -23,7 +23,7 @@ const faq = [
 
 const kv = [
   ['Where', 'Plaka, near Elounda, northeast Crete, facing Spinalonga'],
-  ['Reservations', 'Open now, for stays from July 15, 2027'],
+  ['Reservations', 'Open now, for stays from July 15, 2027, and live in my client booking portal'],
   ['Opening date', 'To be announced after the New Year'],
   ['Brand', 'Rosewood Hotels &amp; Resorts, its first hotel in Greece'],
   ['My visit', 'On Crete this spring; this page is a preview until then'],
@@ -255,7 +255,15 @@ const schema = {
   <div class="container prose">
     <h2 class="display-l reveal">How to book Rosewood Blue Palace</h2>
     <p class="body-2 reveal">I&rsquo;ve been working with Rosewood&rsquo;s team on this opening since October, so my clients will hear about new dates as soon as they&rsquo;re released and will have someone on the ground looking out for them. If you&rsquo;re planning summer 2027 in Greece, reach out and I&rsquo;ll add your dates to my list.</p>
-    <p class="reveal" style="margin-top:26px;"><a class="btn" href="#inquire" data-gtag-label="start_planning" data-gtag-location="how_to_book">Plan your Crete stay &rarr;</a></p>
+    <p class="body-2 reveal">Rosewood Blue Palace is already live in my client booking portal for stays from July 15, 2027. Book through me and Rosewood Elite benefits come with it, at the same rate as booking direct:</p>
+    <ul class="why reveal">
+      <li>Daily breakfast for up to two people per bedroom</li>
+      <li>A one-category upgrade, at booking or on arrival, when available</li>
+      <li>A personalized welcome</li>
+      <li>Pre-registration before you arrive</li>
+      <li>Additional property-specific amenities</li>
+    </ul>
+    <p class="reveal" style="margin-top:26px; display:flex; flex-wrap:wrap; gap:12px;"><a class="btn" href="#inquire" data-gtag-label="start_planning" data-gtag-location="how_to_book">Plan your Crete stay &rarr;</a><a class="btn btn-ghost" href="https://trips.foratravel.com/suites-with-keith/book" data-swk-book data-gtag-label="booking_desk" data-gtag-location="how_to_book">Book in my client portal</a></p>
     <dl class="kv reveal" style="margin-top:36px;">
       <div class="kv-row"><dt>The rest of Greece</dt><dd><a href="/greece-collection.html">The Greece Collection</a>, my hotels across the islands</dd></div>
       <div class="kv-row"><dt>Getting between islands</dt><dd><a href="/private-boat-transfers.html">Private boat transfers</a></dd></div>
@@ -277,6 +285,21 @@ const schema = {
           <p class="body-2" set:html={a.replace(/'/g, '&rsquo;')} />
         </details>
       ))}
+    </div>
+  </div>
+</section>
+
+<section class="section swkx">
+  <div class="container">
+    <div class="swkx-card">
+      <p class="swkx-eyebrow">The Client Portal &middot; Bookings live from July 15, 2027</p>
+      <h2 class="swkx-h"><em>Rosewood Blue Palace</em> is in my private booking&nbsp;portal.</h2>
+      <p class="swkx-p">My clients can book it now for stays from July 15, 2027 onward: the same rate you&rsquo;d pay Rosewood, Elite benefits attached, and the reservation looked after from my desk. Earlier summer dates will appear there as soon as the hotel releases them. The portal is password-protected, and access is something I grant personally.</p>
+      <div class="swkx-actions">
+        <a class="swkx-go" href="https://trips.foratravel.com/suites-with-keith/book" data-swk-book data-gtag-label="booking_desk" data-gtag-location="hotel_exclusive">Enter the client portal</a>
+        <a class="swkx-alt" href="#inquire" data-gtag-label="request_portal_access" data-gtag-location="hotel_exclusive">Request access</a>
+      </div>
+      <p class="swkx-note">Already a client? Your login works above. If not, reach out below and I&rsquo;ll get you set up.</p>
     </div>
   </div>
 </section>
