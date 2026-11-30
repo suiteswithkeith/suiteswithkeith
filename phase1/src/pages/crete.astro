@@ -101,8 +101,7 @@ const apos = (t) => t.replace(/'/g, '&rsquo;');
 <header class="hero" style="min-height:min(80svh,760px);">
   <img class="hero-img" src={HERO} alt="The Gulf of Elounda and the islet of Spinalonga, northeast Crete" width="1600" height="899" fetchpriority="high" />
   <div class="container">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="/index.html">Home</a> <span>/</span> <a href="/greece-collection.html">Greece</a> <span>/</span> <span aria-current="page">Crete</span></nav>
-    <p class="eyebrow" style="margin-top:14px;">Greece &middot; Crete guide</p>
+    <p class="eyebrow">Greece &middot; Crete guide</p>
     <h1 class="display-xl" style="margin-top:18px;">{H1}</h1>
     <p class="updated">Last updated: <time datetime={LAST_UPDATED_ISO}>{LAST_UPDATED}</time></p>
     <div class="hero-ctas">
@@ -275,10 +274,7 @@ const apos = (t) => t.replace(/'/g, '&rsquo;');
 </Layout>
 
 <style>
-  .crumbs { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--band-ash); }
-  .crumbs a { color: inherit; text-decoration: none; }
-  .crumbs span { opacity: .7; margin: 0 4px; }
-  .updated { margin-top: 14px; font-size: .9rem; font-style: italic; color: var(--band-ink); opacity: .85; }
+  .updated { margin: -6px 0 28px; font-size: .9rem; font-style: italic; color: rgba(242,239,230,.88); text-shadow: 0 1px 24px rgba(22,23,18,.5); }
   .intro-grid { display: grid; gap: 44px; grid-template-columns: 1fr; align-items: start; }
   @media (min-width: 900px) { .intro-grid { grid-template-columns: 1.4fr 1fr; gap: 80px; } }
   .intro-grid > * { min-width: 0; }
