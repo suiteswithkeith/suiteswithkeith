@@ -26,6 +26,12 @@ const hotels = [
   { href: '/hotels/acro-suites-crete.html', img: '/images/hotels/acro-suites-1.jpg', kicker: 'Agia Pelagia &middot; Adults only', title: 'Acro Suites', text: 'Santorini drama at Crete value: a cliffside resort half an hour from Heraklion airport, with a private pool in all 49 suites and villas.' },
 ];
 
+const privateArrivals = [
+  { id: 'helicopter', kicker: 'Fastest', title: 'Private helicopter', time: 'About 45 minutes from Santorini', text: 'The cleanest way onto Crete. You lift off after a late check-out, cross the open water a ferry would take two hours on, and land with a car waiting for the last stretch to Elounda. From Athens it&rsquo;s a longer flight, roughly an hour and a half, and I&rsquo;ll tell you when a jet makes more sense.', link: ['/hoper.html', 'How my helicopter transfers work'] },
+  { id: 'yacht', kicker: 'The memorable one', title: 'Crewed private yacht', time: 'Three to four hours from Santorini, weather permitting', text: 'Santorini to Crete is open water, so this isn&rsquo;t a small transfer boat. It&rsquo;s a crewed motor yacht, a lunch on board, and an arrival into the Gulf of Elounda past Spinalonga. Or charter it for the week, sail the Cyclades, and finish on Crete. I always hold a helicopter as the backup in case the meltemi has other plans.', link: ['/private-boat-transfers.html', 'How my private boat transfers work'] },
+  { id: 'jet', kicker: 'From Athens or abroad', title: 'Private jet into Heraklion', time: 'Under an hour from Athens', text: 'Heraklion takes private aviation, so you can fly in from Athens or straight from elsewhere in Europe and skip the connection entirely. For a simple point-to-point flight, you see my charter partner&rsquo;s quote as-is, with nothing added by me.', link: ['/private-jet-charter.html', 'How I arrange private jets'] },
+];
+
 const rules = [
   ['Pick one side of the island.', 'Crete is more of a small country than an island, and the drive from east to west takes most of a day. Choose a base, usually the northeast around Elounda for a luxury trip, and explore from there rather than trying to see all of it.'],
   ['Don&rsquo;t backtrack through Athens if a ferry works.', 'In season, the fast boat from Heraklion to Santorini, and on to Paros and Mykonos, saves you a flight and a connection. Fly any leg where the ferry doesn&rsquo;t fit.'],
@@ -38,6 +44,7 @@ const faq = [
   ['What islands pair well with Crete?', 'Santorini is the easiest, since high-speed ferries connect Heraklion and Santorini in under two hours in season. Paros and Mykonos can be added on the same summer ferry line.'],
   ['How do you get from Santorini to Crete?', 'By ferry from Santorini\'s Athinios port to Heraklion. High-speed crossings take roughly 1 hour 35 minutes to 2 hours and mostly run from spring through October. Private boats and helicopters are also an option.'],
   ['How many nights do you need in Crete?', 'At least four nights, and ideally five or more, because the island is so big.'],
+  ['Can you get to Crete by helicopter or private yacht?', 'Yes. A private helicopter from Santorini takes about 45 minutes, and a crewed motor yacht takes three to four hours in good weather, arriving into the Gulf of Elounda. From Athens, a private jet into Heraklion is under an hour. I arrange all three, with cars waiting on both ends.'],
   ['Where should you stay in Crete for a luxury trip?', 'The northeast coast around Elounda is the classic luxury base. It\'s home to Rosewood Blue Palace, opening in summer 2027. See the hotel pages above for my other picks.'],
 ];
 
@@ -116,6 +123,7 @@ const apos = (t) => t.replace(/'/g, '&rsquo;');
         <div class="kv-row"><dt>Airports</dt><dd>Heraklion (HER) in the center, Chania (CHQ) in the west</dd></div>
         <div class="kv-row"><dt>From Santorini</dt><dd>About 1 hour 35 minutes to 2 hours by high-speed ferry, in season</dd></div>
         <div class="kv-row"><dt>Nights</dt><dd>At least four, ideally five or more</dd></div>
+        <div class="kv-row"><dt>Arriving privately</dt><dd><a href="#private">Helicopter, crewed yacht or private jet</a></dd></div>
         <div class="kv-row"><dt>Luxury base</dt><dd>The northeast coast, around Elounda and Agios Nikolaos</dd></div>
         <div class="kv-row"><dt>New for 2027</dt><dd><a href="/hotels/rosewood-blue-palace-crete.html">Rosewood Blue Palace</a>, Greece&rsquo;s first Rosewood</dd></div>
       </dl>
@@ -149,8 +157,30 @@ const apos = (t) => t.replace(/'/g, '&rsquo;');
     <dl class="kv reveal" style="margin-top:28px;">
       <div class="kv-row"><dt>Flying</dt><dd>Crete has two main airports: Heraklion (HER) in the center and Chania (CHQ) in the west. Both have short flights from Athens. Elounda and Rosewood Blue Palace are about an hour&rsquo;s drive east of Heraklion.</dd></div>
       <div class="kv-row"><dt>Ferry from Santorini</dt><dd>The route runs between Heraklion and Santorini&rsquo;s Athinios port, about 63 nautical miles. High-speed ferries take roughly 1 hour 35 minutes to 2 hours, while conventional ferries take closer to 3 to 4.5 hours. High-speed service is seasonal, mostly spring through October. The crossing can be rough when the meltemi winds are up, which is why I build in a buffer day. Read <a href="/greek-ferry-rules.html">my ferry rules</a> before you book.</dd></div>
-      <div class="kv-row"><dt>Private options</dt><dd>For clients who&rsquo;d rather skip the ferry, I arrange <a href="/private-boat-transfers.html">private boat transfers</a> and <a href="/hoper.html">helicopters</a>.</dd></div>
+      <div class="kv-row"><dt>Private options</dt><dd>For clients who&rsquo;d rather skip the ferry, I arrange helicopters, crewed yachts and private jets. <a href="#private">See below</a>.</dd></div>
     </dl>
+  </div>
+</section>
+
+<section class="section" id="private" style="padding-top:0; scroll-margin-top:70px;">
+  <div class="container">
+    <div class="private-head">
+      <span class="eyebrow reveal" style="display:block; margin-bottom:16px;">Arriving privately</span>
+      <h2 class="display-l reveal">Skip the port entirely</h2>
+      <p class="body-2 reveal" style="margin-top:16px; max-width:60ch;">For a lot of my clients, the ferry was never really the plan. Crete is the one island in this part of Greece far enough from everything else that how you arrive matters, so this is where I&rsquo;d spend on the travel day. My rule still holds: fly the long legs, sail when the sea and the schedule allow.</p>
+    </div>
+    <div class="arrivals">
+      {privateArrivals.map((a) => (
+        <article class="arrival reveal" id={a.id}>
+          <span class="kicker" set:html={a.kicker} />
+          <h3 set:html={a.title} />
+          <p class="time" set:html={a.time} />
+          <p class="body-2" set:html={a.text} />
+          <a class="brass-link" href={a.link[0]}><span set:html={a.link[1]} /> &rarr;</a>
+        </article>
+      ))}
+    </div>
+    <p class="body-2 reveal" style="margin-top:28px; max-width:62ch;">Each one is quoted for your dates and group, and timed to your hotel check-out and check-in, with cars and luggage handled on both ends. <a href="#inquire">Ask me about a private arrival</a>.</p>
   </div>
 </section>
 
@@ -271,6 +301,15 @@ const apos = (t) => t.replace(/'/g, '&rsquo;');
   .hcard p { margin: 0 0 14px; color: var(--band-ash); line-height: 1.55; }
   .hcard .go { font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--brass-lit); }
   @media (hover: hover) { .hcard:hover { border-color: var(--brass-lit); } }
+  .private-head { max-width: 760px; }
+  .arrivals { display: grid; gap: 20px; grid-template-columns: 1fr; margin-top: 36px; }
+  @media (min-width: 900px) { .arrivals { grid-template-columns: repeat(3, 1fr); gap: 24px; } }
+  .arrival { background: var(--lime); border: 1px solid var(--hairline); padding: 26px 24px 28px; display: flex; flex-direction: column; }
+  .arrival .kicker { font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--brass); }
+  .arrival h3 { margin: 10px 0 4px; font-family: 'Instrument Serif', Didot, Georgia, serif; font-weight: 400; font-size: 1.6rem; }
+  .arrival .time { margin: 0 0 14px; font-style: italic; color: var(--ash); }
+  .arrival .body-2 { flex: 1; margin: 0 0 18px; }
+  .arrival .brass-link { color: var(--brass); }
   .rules { margin-top: 28px; padding-left: 1.3em; }
   .rules li { margin-bottom: 18px; line-height: 1.6; max-width: 62ch; }
   .rules b { font-weight: 600; }
