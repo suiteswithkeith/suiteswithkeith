@@ -2,8 +2,8 @@
 import Layout from '../layouts/Layout.astro';
 
 const houses = [
-  { name: 'Elizabeth House', size: '347 m&sup2; &middot; 3,735 sq ft', plan: 'elizabeth-house', tag: 'Rooftop &middot; Two bedrooms', text: 'The largest House, on the roof, wrapped in a planted terrace with loungers, two outdoor lounges and an outdoor table for eight. Inside: a main bedroom with a freestanding tub, a second twin bedroom, a study, and dining for ten.' },
-  { name: 'Charles House', size: '315 m&sup2; &middot; 3,390 sq ft', plan: 'charles-house', tag: 'Rooftop &middot; One bedroom', text: 'The other rooftop House, with a wraparound terrace, outdoor dining for eight, a grand piano in the living room, dining for eight inside, a kitchen with an island, a study, and a main bathroom built around a freestanding tub.' },
+  { name: 'Elizabeth House', size: '347 to 391 m&sup2; &middot; 3,735 to 4,208 sq ft &middot; up to 7 guests', plan: 'elizabeth-house', tag: 'Rooftop &middot; Two bedrooms', text: 'On the seventh floor with panoramic views of the London skyline, wrapped in a planted terrace with loungers, two outdoor lounges and an outdoor table for eight. Inside: a main bedroom with an emperor bed and a freestanding tub, a second twin bedroom, a study, and dining for ten. It expands with connecting rooms for up to seven guests.' },
+  { name: 'Charles House', size: '315 to 403 m&sup2; &middot; 3,390 to 4,337 sq ft &middot; up to 8 guests', plan: 'charles-house', tag: 'Rooftop &middot; One bedroom, expandable', text: 'The other rooftop House, with panoramic skyline views, a wraparound terrace, outdoor dining for eight, a grand piano in the living room, a library office, dining for eight inside and a kitchen with an island. The main bedroom has an emperor bed and a bathroom built around a freestanding tub. It expands with connecting rooms for up to eight guests, the most of any House.' },
   { name: 'Chancery House', size: '237 m&sup2; &middot; 2,551 sq ft', plan: 'chancery-house', tag: 'One bedroom', text: 'Living and dining for six along the front of the building, a den, a full kitchen, a walk-through dressing room and bathroom, plus a second full bathroom.' },
   { name: 'Kennedy House', size: '207 m&sup2; &middot; 2,228 sq ft', plan: 'kennedy-house', tag: 'One bedroom &middot; Balcony', text: 'The Chancery House layout with a balcony running the full length of the front, opened by five pairs of French doors.' },
   { name: 'Saarinen House', size: '189 m&sup2; &middot; 2,034 sq ft', plan: 'saarinen-house', tag: 'One bedroom', text: 'Living and dining for six, a separate den with a desk, a kitchen, a dressing room, a guest powder room, and a main bathroom with a tub and double vanity.' },
@@ -22,8 +22,9 @@ const photos = [
 ];
 
 const faq = [
-  ['What are the Houses at The Chancery Rosewood?', 'They&rsquo;re the hotel&rsquo;s private residences: six apartment-style Houses from 183 to 347 square meters (1,970 to 3,735 square feet), each with a living room, dining room, kitchen and dressing room. Two of them, Elizabeth House and Charles House, sit on the roof with wraparound terraces.'],
-  ['Which House is best for a family?', 'Elizabeth House is the only one with two bedrooms, plus a rooftop terrace and dining for ten. For a bigger family, tell me who&rsquo;s coming and I&rsquo;ll ask the hotel what can be added alongside a House.'],
+  ['What are the Houses at The Chancery Rosewood?', 'They&rsquo;re the hotel&rsquo;s private residences: six apartment-style Houses from 183 square meters (1,970 square feet) up to 403 square meters (4,337 square feet) with connecting rooms, each with a living room, dining room, kitchen and dressing room. Two of them, Elizabeth House and Charles House, sit on the roof with wraparound terraces and panoramic views.'],
+  ['Which House is best for a family?', 'The two rooftop Houses. Elizabeth House has two bedrooms and sleeps up to seven with connecting rooms, with dining for ten. Charles House sleeps up to eight with connecting rooms, the most of any House. Tell me who&rsquo;s coming and I&rsquo;ll match the layout.'],
+  ['What&rsquo;s included with a House?', 'Rosewood includes flexible check-in and check-out, two-way airport transfers, use of the House Car (subject to availability), access to the Windsor Suite at Heathrow, complimentary soft drinks and snacks from your bar, 24-hour in-room dining and laundry service. Book through me and my Rosewood Elite perks come on top.'],
   ['Which Houses have outdoor space?', 'Elizabeth House and Charles House have wraparound rooftop terraces with outdoor dining for eight. Kennedy House has a balcony along the front of the building.'],
   ['How much does a House cost?', 'Rates depend on your dates and the House. Send me your dates and I&rsquo;ll check availability and pricing.'],
   ['What do I get booking through you?', 'The Chancery Rosewood is part of Rosewood Elite and Fora Reserve, so booking a House through me includes daily breakfast for two per bedroom, a one-category upgrade, a &pound;100 food and drink credit every day, a note and amenity from the Managing Director, and pre-registration. Rates are identical to booking direct.'],
@@ -31,7 +32,8 @@ const faq = [
 
 const kv = [
   ['Where', 'Grosvenor Square, Mayfair, in the former US Embassy'],
-  ['The Houses', 'Six, from 183 to 347 m&sup2; (1,970 to 3,735 sq ft)'],
+  ['The Houses', 'Six, from 183 m&sup2; (1,970 sq ft) to 403 m&sup2; (4,337 sq ft) with connecting rooms'],
+  ['Included', 'Airport transfers both ways, the House Car and the Windsor Suite at Heathrow'],
   ['Best for', 'Families, longer stays, anyone who wants a Mayfair apartment with a hotel behind it'],
   ['Through me', 'Breakfast for two per bedroom, an upgrade and &pound;100 a day in credit'],
   ['My visit', 'Toured a House in November 2026'],
@@ -69,7 +71,7 @@ const kv = [
     <div class="reveal">
       <p class="deck" style="max-width:44ch;">The House I toured felt like a Mayfair apartment, not a hotel suite.</p>
       <p class="body-2" style="margin-top:20px; max-width:58ch;">A living room over Grosvenor Square, dining for six, a wood-paneled study, a walk-in dressing room, marble bathrooms and a full kitchen. You get the space and privacy of your own home in London, with Rosewood service, the restaurants and the spa a lift ride away.</p>
-      <p class="body-2" style="margin-top:14px; max-width:58ch;">The Chancery Rosewood calls them Houses, and there are six, from just under 2,000 to over 3,700 square feet. Four sit within the building; the two largest are on the roof with planted, wraparound terraces. Every room at the hotel starts at a junior suite, so even the standard is high, but the Houses are a different category: this is where I&rsquo;d put a family, or anyone staying a week or more.</p>
+      <p class="body-2" style="margin-top:14px; max-width:58ch;">The Chancery Rosewood calls them Houses, and there are six, from just under 2,000 to over 3,700 square feet. Four sit within the building; the two largest are on the roof with planted, wraparound terraces and panoramic views, and both expand with connecting rooms to over 4,000 square feet. Every room at the hotel starts at a junior suite, so even the standard is high, but the Houses are a different category: this is where I&rsquo;d put a family, or anyone staying a week or more.</p>
     </div>
     <div class="reveal">
       <dl class="kv">
@@ -113,8 +115,9 @@ const kv = [
   <div class="container" style="max-width:860px;">
     <div class="sec-head reveal">
       <span class="eyebrow">Booking through me</span>
-      <h2 class="display-l">Rosewood Elite perks, every day of your stay</h2>
+      <h2 class="display-l">What&rsquo;s included, and what I add</h2>
     </div>
+    <p class="body-2 reveal" style="max-width:62ch;"><b>Every House already includes</b> flexible check-in and check-out, two-way airport transfers, use of the House Car (subject to availability), access to the Windsor Suite at Heathrow, complimentary soft drinks and snacks from your bar, 24-hour in-room dining and laundry service. <b>Through me, you also get:</b></p>
     <ul class="why reveal">
       <li>Daily breakfast for two per bedroom</li>
       <li>A one-category upgrade, confirmed at booking or on arrival</li>
