@@ -139,7 +139,7 @@
     if (item) { item.classList.add('on'); if (!pan) item.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }
     card.href = h.href;
     card.innerHTML = (h.img ? '<img src="' + h.img + '" alt="" decoding="async">' : '') + '<div class="p">'
-      + '<span class="g">' + (h.rank ? 'No. ' + h.rank + ' &middot; ' : '') + (h.group || '') + '</span>'
+      + '<span class="g">' + [h.rank ? 'No. ' + h.rank : '', h.group || ''].filter(Boolean).join(' &middot; ') + '</span>'
       + '<b>' + h.name + '</b><small>' + h.sub + '</small><span class="go">' + (h.cta || 'Read the review') + ' &rarr;</span></div>'
       + '<button type="button" class="x" aria-label="Close">&times;</button>';
     card.classList.toggle('noimg', !h.img);
