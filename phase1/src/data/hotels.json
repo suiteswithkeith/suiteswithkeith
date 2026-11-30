@@ -12245,7 +12245,7 @@
   "stood_out": [
    {
     "b": "The private residence.",
-    "t": "The one I toured feels like a Mayfair apartment: a living room over Grosvenor Square, dining for six, a wood-paneled study, a walk-in dressing room, marble bathrooms and a full kitchen."
+    "t": "Chancery House, the one I toured, feels like a Mayfair apartment: a living room over Grosvenor Square, dining for six, a wood-paneled study, a walk-in dressing room, marble bathrooms and a full kitchen."
    },
    {
     "b": "Every room is a suite.",
@@ -12264,6 +12264,10 @@
     "t": "Polished and attentive, to the standard you expect from the brand."
    },
    {
+    "b": "The spa and gym.",
+    "t": "A 25-meter pool, five treatment rooms, a sauna, steam room, plunge pool, thermal beds and heated marble loungers, plus a 24-hour Technogym gym with a reformer."
+   },
+   {
     "b": "A modern afternoon tea.",
     "t": "A very modern take on the London tradition, in keeping with the rest of the hotel."
    }
@@ -12271,7 +12275,11 @@
   "know": [
    {
     "b": "The Houses.",
-    "t": "Six private residences from 1,970 to over 4,300 square feet, two of them on the roof with wraparound terraces. See <a href=\"/chancery-rosewood-residences-london.html\">my guide to the Houses</a>, with floor plans."
+    "t": "Six private residences from 1,970 to 4,337 square feet, for up to eight guests, two of them on the roof with wraparound terraces. See <a href=\"/chancery-rosewood-residences-london.html\">my guide to the Houses</a>, with floor plans."
+   },
+   {
+    "b": "Butlers, minibar and transfers.",
+    "t": "Every suite and House has a 24-hour butler. The non-alcoholic minibar is included in every room. Junior suites get a one-way arrival transfer; suites and Houses get transfers both ways and a VIP meet and greet at Heathrow."
    },
    {
     "b": "Compare suite to suite.",
