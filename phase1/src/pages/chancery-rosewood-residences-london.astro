@@ -1,0 +1,193 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const houses = [
+  { name: 'Elizabeth House', size: '347 m&sup2; &middot; 3,735 sq ft', plan: 'elizabeth-house', tag: 'Rooftop &middot; Two bedrooms', text: 'The largest House, on the roof, wrapped in a planted terrace with loungers, two outdoor lounges and an outdoor table for eight. Inside: a main bedroom with a freestanding tub, a second twin bedroom, a study, and dining for ten.' },
+  { name: 'Charles House', size: '315 m&sup2; &middot; 3,390 sq ft', plan: 'charles-house', tag: 'Rooftop &middot; One bedroom', text: 'The other rooftop House, with a wraparound terrace, outdoor dining for eight, a grand piano in the living room, dining for eight inside, a kitchen with an island, a study, and a main bathroom built around a freestanding tub.' },
+  { name: 'Chancery House', size: '237 m&sup2; &middot; 2,551 sq ft', plan: 'chancery-house', tag: 'One bedroom', text: 'Living and dining for six along the front of the building, a den, a full kitchen, a walk-through dressing room and bathroom, plus a second full bathroom.' },
+  { name: 'Kennedy House', size: '207 m&sup2; &middot; 2,228 sq ft', plan: 'kennedy-house', tag: 'One bedroom &middot; Balcony', text: 'The Chancery House layout with a balcony running the full length of the front, opened by five pairs of French doors.' },
+  { name: 'Saarinen House', size: '189 m&sup2; &middot; 2,034 sq ft', plan: 'saarinen-house', tag: 'One bedroom', text: 'Living and dining for six, a separate den with a desk, a kitchen, a dressing room, a guest powder room, and a main bathroom with a tub and double vanity.' },
+  { name: 'John Adams House', size: '183 m&sup2; &middot; 1,970 sq ft', plan: 'john-adams-house', tag: 'One bedroom', text: 'The mirror image of Saarinen House: the same living, dining, den, kitchen and dressing room, flipped.' },
+];
+
+const photos = [
+  ['residence-dining-art', 'A dining table for six beneath artwork in a House at The Chancery Rosewood', 'Dining for six'],
+  ['residence-dining-bar', 'The dining area and bar of a House at The Chancery Rosewood', 'Dining and the bar'],
+  ['residence-study', 'A wood-paneled study in a House at The Chancery Rosewood', 'The wood-paneled study'],
+  ['residence-kitchen', 'The full kitchen in a House at The Chancery Rosewood', 'A full kitchen'],
+  ['residence-bedroom', 'The main bedroom of a House at The Chancery Rosewood', 'The main bedroom'],
+  ['residence-dressing-room', 'The walk-in dressing room of a House at The Chancery Rosewood', 'The dressing room'],
+  ['residence-bathroom', 'A marble bathroom in a House at The Chancery Rosewood', 'Marble bathrooms'],
+  ['residence-bathroom-tub', 'A marble bathtub in a House at The Chancery Rosewood', 'The tub'],
+];
+
+const faq = [
+  ['What are the Houses at The Chancery Rosewood?', 'They&rsquo;re the hotel&rsquo;s private residences: six apartment-style Houses from 183 to 347 square meters (1,970 to 3,735 square feet), each with a living room, dining room, kitchen and dressing room. Two of them, Elizabeth House and Charles House, sit on the roof with wraparound terraces.'],
+  ['Which House is best for a family?', 'Elizabeth House is the only one with two bedrooms, plus a rooftop terrace and dining for ten. For a bigger family, tell me who&rsquo;s coming and I&rsquo;ll ask the hotel what can be added alongside a House.'],
+  ['Which Houses have outdoor space?', 'Elizabeth House and Charles House have wraparound rooftop terraces with outdoor dining for eight. Kennedy House has a balcony along the front of the building.'],
+  ['How much does a House cost?', 'Rates depend on your dates and the House. Send me your dates and I&rsquo;ll check availability and pricing.'],
+  ['What do I get booking through you?', 'The Chancery Rosewood is part of Rosewood Elite and Fora Reserve, so booking a House through me includes daily breakfast for two per bedroom, a one-category upgrade, a &pound;100 food and drink credit every day, a note and amenity from the Managing Director, and pre-registration. Rates are identical to booking direct.'],
+];
+
+const kv = [
+  ['Where', 'Grosvenor Square, Mayfair, in the former US Embassy'],
+  ['The Houses', 'Six, from 183 to 347 m&sup2; (1,970 to 3,735 sq ft)'],
+  ['Best for', 'Families, longer stays, anyone who wants a Mayfair apartment with a hotel behind it'],
+  ['Through me', 'Breakfast for two per bedroom, an upgrade and &pound;100 a day in credit'],
+  ['My visit', 'Toured a House in November 2026'],
+];
+---
+<Layout
+  canonical="chancery-rosewood-residences-london.html"
+  title="The Chancery Rosewood Houses: Private Residences in Mayfair, London | Suites With Keith"
+  description="Keith's guide to the six private Houses at The Chancery Rosewood on Grosvenor Square: sizes, floor plans, the two rooftop Houses with terraces, which suits a family, and the perks of booking through him."
+  preload="/images/hotels/the-chancery-rosewood/residence-living-room.jpg"
+  ctaLabel="Ask about the Houses"
+>
+
+<script type="application/ld+json" slot="head" set:html={JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q.replace(/&rsquo;/g, '’'), acceptedAnswer: { '@type': 'Answer', text: a.replace(/<[^>]+>/g, '').replace(/&rsquo;/g, '’').replace(/&pound;/g, '£') } })),
+})} />
+
+<header class="hero" style="min-height:min(78svh,720px);">
+  <img class="hero-img" src="/images/hotels/the-chancery-rosewood/residence-living-room.jpg" alt="The living room of a House at The Chancery Rosewood, over Grosvenor Square" width="1600" height="1017" fetchpriority="high" />
+  <div class="container">
+    <p class="eyebrow">London &middot; Toured November 2026</p>
+    <h1 class="display-xl" style="margin-top:18px;">The Chancery Rosewood: The Houses</h1>
+    <p class="sub">Six private residences on Grosvenor Square that live like a Mayfair apartment, with a Rosewood hotel downstairs.</p>
+    <div class="hero-ctas">
+      <a class="btn" href="#inquire" data-gtag-label="start_planning" data-gtag-location="hero">Ask about the Houses</a>
+      <a class="btn btn-ghost on-shadow" href="/hotels/the-chancery-rosewood-london.html" style="border-color:rgba(242,239,230,.4); color:var(--band-ink);">Read my Chancery Rosewood review</a>
+    </div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container intro-grid">
+    <div class="reveal">
+      <p class="deck" style="max-width:44ch;">The House I toured felt like a Mayfair apartment, not a hotel suite.</p>
+      <p class="body-2" style="margin-top:20px; max-width:58ch;">A living room over Grosvenor Square, dining for six, a wood-paneled study, a walk-in dressing room, marble bathrooms and a full kitchen. You get the space and privacy of your own home in London, with Rosewood service, the restaurants and the spa a lift ride away.</p>
+      <p class="body-2" style="margin-top:14px; max-width:58ch;">The Chancery Rosewood calls them Houses, and there are six, from just under 2,000 to over 3,700 square feet. Four sit within the building; the two largest are on the roof with planted, wraparound terraces. Every room at the hotel starts at a junior suite, so even the standard is high, but the Houses are a different category: this is where I&rsquo;d put a family, or anyone staying a week or more.</p>
+    </div>
+    <div class="reveal">
+      <dl class="kv">
+        {kv.map(([k, v]) => <div class="kv-row"><dt set:html={k} /><dd set:html={v} /></div>)}
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;">
+  <div class="container">
+    <div class="photos">
+      {photos.map(([f, alt, cap]) => (
+        <figure><img src={`/images/hotels/the-chancery-rosewood/${f}.jpg`} alt={alt} loading="lazy" decoding="async" /><figcaption>{cap}</figcaption></figure>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="section band on-shadow">
+  <div class="container" style="max-width:1100px;">
+    <span class="eyebrow reveal" style="display:block; margin-bottom:16px;">The six Houses</span>
+    <h2 class="display-l reveal">Sizes and floor plans</h2>
+    <p class="body-2 reveal" style="margin-top:16px; max-width:60ch; color:var(--band-ash);">Largest first. Tap a plan to see it full size.</p>
+    <div class="houses">
+      {houses.map((h) => (
+        <article class="house">
+          <a href={`/images/hotels/the-chancery-rosewood/plans/${h.plan}.jpg`} target="_blank" rel="noopener"><img src={`/images/hotels/the-chancery-rosewood/plans/${h.plan}.jpg`} alt={`Floor plan of ${h.name.replace(/&[a-z]+;/g, '')} at The Chancery Rosewood`} loading="lazy" decoding="async" /></a>
+          <span class="kicker" set:html={h.tag} />
+          <h3 set:html={h.name} />
+          <p class="size" set:html={h.size} />
+          <p class="body-2" set:html={h.text} />
+        </article>
+      ))}
+    </div>
+    <p class="body-2" style="margin-top:28px; font-size:.85rem; color:var(--band-ash);">Floor plans courtesy of The Chancery Rosewood.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container" style="max-width:860px;">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Booking through me</span>
+      <h2 class="display-l">Rosewood Elite perks, every day of your stay</h2>
+    </div>
+    <ul class="why reveal">
+      <li>Daily breakfast for two per bedroom</li>
+      <li>A one-category upgrade, confirmed at booking or on arrival</li>
+      <li>A &pound;100 food and drink credit, every day, in the Houses</li>
+      <li>A note and amenity from the Managing Director</li>
+      <li>Pre-registration before you arrive</li>
+    </ul>
+    <p class="body-2 reveal" style="margin-top:18px; max-width:62ch;">Same rate as booking direct. I&rsquo;ve walked the Houses and know the team, so I&rsquo;ll match you to the right one and set up the details before you land.</p>
+    <dl class="kv reveal" style="margin-top:24px;">
+      <div class="kv-row"><dt>The hotel</dt><dd><a href="/hotels/the-chancery-rosewood-london.html">My Chancery Rosewood review</a></dd></div>
+      <div class="kv-row"><dt>Comparing London?</dt><dd><a href="/london.html">My London guide</a>, and more <a href="/luxury-villas.html">villas &amp; penthouses</a></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;">
+  <div class="container" style="max-width:820px;">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Before you ask</span>
+      <h2 class="display-l">The questions I get</h2>
+    </div>
+    <div class="faq reveal">
+      {faq.map(([q, a]) => (
+        <details>
+          <summary set:html={q} />
+          <p class="body-2" set:html={a} />
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="section inquire band on-shadow" id="inquire" style="scroll-margin-top:70px;">
+  <div class="container">
+    <span class="eyebrow reveal" style="display:block; margin-bottom:16px;">The Chancery Rosewood Houses</span>
+    <h2 class="display-l reveal">When are you thinking?</h2>
+    <p class="deck reveal" style="margin:18px auto 0; max-width:44ch;">Tell me your dates, who&rsquo;s coming and how long you&rsquo;re staying. I&rsquo;ll check the Houses and match you to the right one.</p>
+    <form class="inquire-form reveal" action="https://formspree.io/f/mjgnadov" method="POST">
+      <input type="hidden" name="_subject" value="Chancery Rosewood Houses inquiry" />
+      <input type="hidden" name="hotel" value="The Chancery Rosewood Houses, London" />
+      <input type="hidden" name="page" value="chancery-rosewood-residences-london" />
+      <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
+      <div class="step1">
+        <label for="q-when" style="color:var(--band-ash);">When are you thinking?</label>
+        <input id="q-when" type="text" name="travel_dates" placeholder="June 2027 · 7 nights · family of four" required autocomplete="off" />
+      </div>
+      <div class="step2">
+        <label for="q-name" style="color:var(--band-ash);">And where do I send the plan?</label>
+        <input id="q-name" type="text" name="name" placeholder="Name" required autocomplete="name" />
+        <input id="q-email" type="email" name="email" placeholder="Email" required autocomplete="email" />
+        <label for="q-details" style="margin-top:2px; color:var(--band-ash);">Anything else? Kids&rsquo; ages, occasion, a terrace (optional)</label>
+        <input id="q-details" type="text" name="details" placeholder="Two kids, 10 and 13 · want a terrace" autocomplete="off" />
+      </div>
+      <button type="submit" class="btn" data-gtag-label="villa_inquiry_send" data-gtag-location="villa_cta">Send</button>
+      <p class="note" style="color:var(--band-ash);">Traveling within the next 30 days? You&rsquo;ll hear from me today.</p>
+      <p class="status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+</Layout>
+
+<style>
+  .intro-grid { display: grid; gap: 44px; grid-template-columns: 1fr; align-items: start; }
+  @media (min-width: 900px) { .intro-grid { grid-template-columns: 1.4fr 1fr; gap: 80px; } }
+  .intro-grid > * { min-width: 0; }
+  .why { margin-top: 24px; padding-left: 1.1em; max-width: 62ch; }
+  .why li { margin-bottom: 10px; line-height: 1.55; }
+  .houses { display: grid; gap: 36px; grid-template-columns: 1fr; margin-top: 36px; }
+  @media (min-width: 760px) { .houses { grid-template-columns: 1fr 1fr; gap: 44px; } }
+  @media (min-width: 1100px) { .houses { grid-template-columns: 1fr 1fr 1fr; } }
+  .house img { display: block; width: 100%; aspect-ratio: 4/3; object-fit: contain; background: #E0D9D3; }
+  .house .kicker { display: block; margin-top: 18px; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--brass-on-dark, #BE975A); }
+  .house h3 { margin: 8px 0 0; font-family: 'Instrument Serif', Didot, Georgia, serif; font-weight: 400; font-size: 1.6rem; }
+  .house .size { margin: 4px 0 10px; font-style: italic; color: var(--band-ash); }
+</style>
