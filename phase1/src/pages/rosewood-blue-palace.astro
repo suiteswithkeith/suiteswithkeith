@@ -37,12 +37,31 @@ const rooms = [
 ];
 
 const homes = [
-  { name: 'Knossos House', tag: 'House &middot; Three bedrooms', size: '298 m&sup2; &middot; 3,206 sq ft &middot; 2 kings and 1 twin, up to 6 guests', text: 'The largest home at the resort, by the sea, with expansive terraces, a private pool, an outdoor barbecue and dining area, and panoramic views over Spinalonga.' },
-  { name: 'Phaistos Villa', tag: 'Villa &middot; Three bedrooms', size: '264 m&sup2; &middot; 2,842 sq ft &middot; 2 kings and 1 twin room, up to 6 guests', text: 'A spacious three-bedroom villa with a private pool, spa-style ensuite bathrooms, generous living areas and sea views.', img: ['rosewood-blue-palace-phaistos-villa-bedroom', 'An upholstered wooden chair beside sheer curtains and a sea-view window in Phaistos Villa at Rosewood Blue Palace'] },
+  { name: 'Knossos House', tag: 'House &middot; Three bedrooms', size: '298 m&sup2; &middot; 3,206 sq ft &middot; 2 kings and 1 twin, up to 6 guests', text: 'The largest home at the resort: a secluded three-bedroom house with expansive terraces, a private pool, an outdoor barbecue and dining area, and panoramic views over Spinalonga. Bathrooms have both a tub and a shower.' },
+  { name: 'Phaistos Villa', tag: 'Villa &middot; Three bedrooms', size: '264 m&sup2; &middot; 2,842 sq ft &middot; 2 kings and 1 twin room, up to 6 guests', text: 'A spacious three-bedroom villa with a private pool, spa-style ensuite bathrooms, generous living areas and sea views.' },
   { name: 'Three Bedroom House with Private Pools', tag: 'House &middot; Three bedrooms', size: '180 m&sup2; &middot; 1,937 sq ft &middot; 2 kings and 1 twin, up to 6 guests', text: 'Private pools, expansive terraces and panoramic views of Spinalonga, laid out for longer stays and shared living.' },
-  { name: 'Two Bedroom House with Private Pool', tag: 'House &middot; Two bedrooms', size: '147 m&sup2; &middot; 1,583 sq ft &middot; 1 king and 1 twin, up to 4 guests', text: 'A private pool and terraces with infinity views of Spinalonga, and it can connect to a Deluxe Room if you need more space.', img: ['rosewood-blue-palace-spinalonga-pool-view', 'A private infinity pool looking across the bay to Spinalonga at Rosewood Blue Palace'] },
+  { name: 'Two Bedroom House with Private Pool', tag: 'House &middot; Two bedrooms', size: '147 m&sup2; &middot; 1,583 sq ft &middot; 1 king and 1 twin, up to 4 guests', text: 'A private pool and terraces with infinity views of Spinalonga, and it can connect to a Deluxe Room if you need more space.' },
   { name: 'Two Bedroom Beach House', tag: 'House &middot; Two bedrooms', size: '106 m&sup2; &middot; 1,141 sq ft &middot; 1 king and 1 twin, up to 4 guests', text: 'Steps from the beach, with a private pool, a kitchenette, shaded terraces and direct beach access. The twin room can be turned into a spa treatment room.' },
   { name: 'Two Bedroom Villa with Private Pool', tag: 'Villa &middot; Two bedrooms', size: '86 m&sup2; &middot; 926 sq ft &middot; 1 king and 1 twin, up to 4 guests', text: 'Two levels, a kitchenette, and outdoor space with a private pool, a firepit and a barbecue.' },
+];
+
+const homePhotos = [
+  ['rosewood-blue-palace-knossos-house-terrace-dining', 'An outdoor dining table under a reed pergola, looking across the water to Spinalonga, at Knossos House, Rosewood Blue Palace', 'Knossos House: dining on the terrace', 1066, 1600],
+  ['rosewood-blue-palace-knossos-house-bedroom', 'A king bed with navy-trimmed linens and a woven headboard in a Knossos House bedroom at Rosewood Blue Palace', 'Knossos House: a king bedroom', 1600, 1066],
+  ['rosewood-blue-palace-spinalonga-pool-view', 'A private infinity pool looking across the bay to Spinalonga at Rosewood Blue Palace', 'Two Bedroom House with Private Pool', 1600, 1067],
+  ['rosewood-blue-palace-house-bedroom-spinalonga-view', 'A bedroom opening onto a terrace and private pool with Spinalonga across the water, Rosewood Blue Palace', 'A bedroom onto the pool terrace', 1600, 1066],
+  ['rosewood-blue-palace-house-bathroom-bedroom', 'A wooden vanity with brass fixtures opening into a bedroom through navy doors at Rosewood Blue Palace', 'Ensuite bathroom and bedroom', 1600, 1066],
+  ['rosewood-blue-palace-phaistos-villa-bedroom', 'An upholstered wooden chair beside sheer curtains and a sea-view window in Phaistos Villa at Rosewood Blue Palace', 'Phaistos Villa', 1066, 1600],
+];
+
+const houseIncludes = [
+  'Butler service',
+  'Personalized in-house check-in and check-out',
+  'Luggage packing and unpacking',
+  'Twice-daily housekeeping, with evening turndown',
+  'Nespresso machine, tea, minibar, and a Sonos speaker',
+  'Dyson Supersonic hair dryers and art by local Cretan artists',
+  'Access to the 1,440 m&sup2; Asaya spa, indoor pool and 24-hour fitness center',
 ];
 
 const plain = (s) => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&');
@@ -197,9 +216,9 @@ const schema = {
     <span class="eyebrow reveal" style="display:block; margin-bottom:16px;">Houses &amp; villas</span>
     <h2 class="display-l reveal">For families and groups</h2>
     <p class="body-2 reveal" style="margin-top:16px; max-width:60ch;">Four houses and two villas, each with its own pool, sleeping four to six. These are the ones I&rsquo;d hold first for a family or two couples traveling together. Largest first.</p>
-    <div class="photos homes-photos">
-      {homes.filter((h) => h.img).map((h) => (
-        <figure class="reveal"><img src={`${IMG}/${h.img[0]}.jpg`} alt={h.img[1]} loading="lazy" decoding="async" /><figcaption set:html={h.name} /></figure>
+    <div class="homes-photos">
+      {homePhotos.map(([f, alt, cap, w, h]) => (
+        <figure class="reveal"><img src={`${IMG}/${f}.jpg`} alt={alt} width={w} height={h} loading="lazy" decoding="async" /><figcaption set:html={cap} /></figure>
       ))}
     </div>
     <div class="homes">
@@ -211,6 +230,12 @@ const schema = {
           <p class="body-2" set:html={h.text} />
         </article>
       ))}
+    </div>
+    <div class="includes reveal">
+      <h3>What comes with every house</h3>
+      <ul class="why">
+        {houseIncludes.map((i) => <li set:html={i} />)}
+      </ul>
     </div>
     <p class="body-2 reveal" style="margin-top:28px; font-size:.85rem; color:var(--ash);">More of my favorite <a href="/luxury-villas.html">villas at hotels</a>.</p>
   </div>
@@ -312,9 +337,13 @@ const schema = {
   @media (min-width: 760px) { .homes { grid-template-columns: 1fr 1fr; gap: 44px; } }
   @media (min-width: 1100px) { .homes { grid-template-columns: 1fr 1fr 1fr; } }
   .home { border-top: 1px solid var(--hairline); padding-top: 18px; }
-  .homes-photos { margin-top: 32px; }
-  @media (min-width: 760px) { .homes-photos { grid-template-columns: 1.5fr 1fr; } }
-  .homes-photos img { aspect-ratio: 4/3; object-fit: cover; }
+  .homes-photos { display: grid; gap: 14px; grid-template-columns: 1fr 1fr; margin-top: 32px; }
+  @media (min-width: 900px) { .homes-photos { grid-template-columns: repeat(3, 1fr); gap: 20px; } }
+  .homes-photos figure { margin: 0; }
+  .homes-photos img { display: block; width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; }
+  .homes-photos figcaption { margin-top: 8px; font-size: .8rem; color: var(--ash); font-style: italic; }
+  .includes { margin-top: 48px; border-top: 1px solid var(--hairline); padding-top: 24px; }
+  .includes h3 { margin: 0; font-family: 'Instrument Serif', Didot, Georgia, serif; font-weight: 400; font-size: 1.6rem; }
   .faq details { border-top: 1px solid var(--hairline); padding: 18px 0; }
   .faq details:last-child { border-bottom: 1px solid var(--hairline); }
   .faq summary { cursor: pointer; font-family: var(--display); font-size: 1.344rem; list-style: none; position: relative; padding-right: 28px; }
