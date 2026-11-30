@@ -127,6 +127,10 @@ h1 em,h2 em,h3 em{font-style:italic}
 .item .sub{color:var(--ash);font-size:14px}
 .res{margin:18px 22px 0;background:var(--lime);border:1px solid var(--line)}
 .res .top{padding:16px 16px 12px;border-bottom:1px solid var(--line)}
+.res .gal{display:flex;gap:2px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-bottom:1px solid var(--line);background:var(--line)}
+.res .gal::-webkit-scrollbar{display:none}
+.res .gal img{flex:0 0 88%;height:210px;object-fit:cover;scroll-snap-align:start;display:block}
+.res .gal img:only-child{flex-basis:100%}
 .res h3{font-size:25px;margin:4px 0 2px}
 .res .meta{color:var(--ash);font-size:14.5px}
 .kv{display:grid;grid-template-columns:1fr 1fr}
@@ -307,7 +311,7 @@ async function loadData(){
       palette: PALETTES[i % PALETTES.length],
       reservations: (t.reservations||[]).slice().sort((x,y)=>x.sort-y.sort||String(x.check_in||"").localeCompare(String(y.check_in||"")))
         .map(r=>({ type:r.type||"Hotel", name:r.name, place:r.place||"", in:r.check_in, out:r.check_out, room:r.room||"",
-          conf:r.confirmation||"", guests:r.guests||"", perks:r.perks||[], note:r.note||null, phone:r.phone||"" })),
+          conf:r.confirmation||"", guests:r.guests||"", perks:r.perks||[], note:r.note||null, phone:r.phone||"", photos:(r.photos||[]).filter(Boolean) })),
       days: Object.values(days).sort((x,y)=>x.d.localeCompare(y.d)) };
   });
 }
@@ -461,7 +465,7 @@ function vTrip(){
         <div class="label k">${esc(it[1])}</div><div class="what">${esc(it[2])}</div>${it[3]?`<div class="sub">${esc(it[3])}</div>`:""}</div></div>`).join("")}</div>`).join("")
       : `<div class="pad" style="padding-top:24px;color:var(--ash)">This trip's reservations are under the Reservations tab.</div>`;
   } else {
-    body = t.reservations.map((r,i)=>`<div class="res"><div class="top">
+    body = t.reservations.map((r,i)=>`<div class="res">${r.photos.length?`<div class="gal">${r.photos.map(src=>photo(src, displayName(r.name))).join("")}</div>`:""}<div class="top">
       <div class="label eyebrow">${esc(r.type)}${r.place?` &middot; ${esc(r.place)}`:""}</div><h3>${esc(displayName(r.name))}</h3>
       <div class="meta">${!r.in?"":r.out?`${fmt(r.in,{weekday:"short",month:"short",day:"numeric"})} to ${fmt(r.out,{weekday:"short",month:"short",day:"numeric"})} &middot; ${nights(r.in,r.out)} nights`:fmt(r.in,{weekday:"short",month:"short",day:"numeric"})}</div></div>
       <div class="kv"><div><span class="label">Confirmation</span><b>${esc(r.conf||"Pending")}</b></div>
