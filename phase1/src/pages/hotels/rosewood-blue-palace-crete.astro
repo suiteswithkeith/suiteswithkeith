@@ -1,10 +1,11 @@
 ---
-import Layout from '../layouts/Layout.astro';
+import Layout from '../../layouts/Layout.astro';
 
+// Merged page: the Nov 16 first-look page and the Nov 30 opening guide now live here.
 // Opening guide / preview, not a review. Not part of the curated Greece Collection.
 // After Keith's visit: add a "First look" section near the top with his photos and take,
 // drop "What to Expect" from the title, and bump LAST_UPDATED / dateModified.
-const URL = 'https://suiteswithkeith.com/rosewood-blue-palace.html';
+const URL = 'https://suiteswithkeith.com/hotels/rosewood-blue-palace-crete.html';
 const LAST_UPDATED_ISO = '2026-11-30';
 const LAST_UPDATED = 'November 30, 2026';
 const IMG = '/images/hotels/rosewood-blue-palace';
@@ -19,11 +20,17 @@ const faq = [
   ['Is Rosewood Blue Palace the first Rosewood in Greece?', 'Yes. It\'s Rosewood Hotels & Resorts\' first property in Greece.'],
   ['Is Rosewood Blue Palace the old Blue Palace Elounda?', 'Yes. It\'s the reimagined main Blue Palace resort. The former property\'s smaller boutique hotel now operates separately as Phāea Blue.'],
   ['Can I book Rosewood Blue Palace for June 2027?', 'Not yet. Bookings currently start July 15, 2027. Earlier dates will be released as the opening gets closer, so contact an advisor now if you want to be first in line.'],
+  ['How many rooms does Rosewood Blue Palace have?', '154 rooms and suites, 85 of them with private pools, plus four houses and two villas for families and groups.'],
+  ['How do you get to Rosewood Blue Palace?', 'Fly into Heraklion, a short flight from Athens, and it\'s about an hour\'s drive east. In season, high-speed ferries also link Santorini and Heraklion in under two hours. I arrange private transfers from the airport or port.'],
+  ['Does Rosewood Blue Palace have a beach?', 'Yes. There\'s a private beach below the resort and three outdoor pools facing the sea.'],
+  ['What perks do I get booking through a travel advisor?', 'I\'m a Rosewood Elite advisor with Fora. Elite bookings include an upgrade at booking or on arrival when available, a note and welcome amenity from the Managing Director, a personalized welcome and pre-registration, and extra property-specific amenities still to be announced, at the same rate as booking direct.'],
 ];
 
 const kv = [
   ['Where', 'Plaka, near Elounda, northeast Crete, facing Spinalonga'],
-  ['Reservations', 'Open now, for stays from July 15, 2027, and live in my client booking portal'],
+  ['Reservations', 'Opened November 30, 2026, for stays from July 15, 2027, and live in my client booking portal'],
+  ['Rooms', '154 rooms and suites, 85 with private pools, plus houses and villas'],
+  ['Getting there', 'About an hour from Heraklion airport; under two hours by fast ferry from Santorini'],
   ['Opening date', 'To be announced after the New Year'],
   ['Brand', 'Rosewood Hotels &amp; Resorts, its first hotel in Greece'],
   ['My visit', 'On Crete this spring; this page is a preview until then'],
@@ -110,14 +117,15 @@ const schema = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://suiteswithkeith.com/' },
         { '@type': 'ListItem', position: 2, name: 'Greece', item: 'https://suiteswithkeith.com/greece-collection.html' },
-        { '@type': 'ListItem', position: 3, name: 'Rosewood Blue Palace', item: URL },
+        { '@type': 'ListItem', position: 3, name: 'Crete', item: 'https://suiteswithkeith.com/crete.html' },
+        { '@type': 'ListItem', position: 4, name: 'Rosewood Blue Palace', item: URL },
       ],
     },
   ],
 };
 ---
 <Layout
-  canonical="rosewood-blue-palace.html"
+  canonical="hotels/rosewood-blue-palace-crete.html"
   title={TITLE}
   description={DESC}
   preload={HERO}
@@ -143,7 +151,7 @@ const schema = {
 <header class="hero" style="min-height:min(78svh,720px);">
   <img class="hero-img" src={HERO} alt="A private infinity pool and terrace looking out over the Gulf of Elounda at Rosewood Blue Palace, Crete" width="1600" height="1066" fetchpriority="high" />
   <div class="container">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="/index.html">Home</a> <span>/</span> <a href="/greece-collection.html">Greece</a> <span>/</span> <span aria-current="page">Rosewood Blue Palace</span></nav>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/index.html">Home</a> <span>/</span> <a href="/greece-collection.html">Greece</a> <span>/</span> <a href="/crete.html">Crete</a> <span>/</span> <span aria-current="page">Rosewood Blue Palace</span></nav>
     <p class="eyebrow" style="margin-top:14px;">Crete &middot; Opening guide</p>
     <h1 class="display-xl" style="margin-top:18px;" set:html={H1.replace(/'/g, '&rsquo;')} />
     <p class="updated">Last updated: <time datetime={LAST_UPDATED_ISO}>{LAST_UPDATED}</time></p>
@@ -177,10 +185,12 @@ const schema = {
 
     <h2 class="display-l reveal">What&rsquo;s at the resort?</h2>
     <ul class="why reveal">
+      <li>154 rooms and suites, 85 of them with private pools, plus four houses and two villas</li>
       <li>A private beach and three outdoor pools, all with views of the sea</li>
       <li>Rosewood&rsquo;s signature Asaya spa, with a fitness center, a movement studio, a yoga pavilion and hydrotherapy</li>
       <li>Six restaurants and bars, with dining spaces designed by Greek-born designer Afroditi</li>
       <li>Interiors by K-Studio, the Greek studio behind some of the country&rsquo;s best-designed hotels, built around natural textures and Cretan tradition</li>
+      <li>Access to the islet of Spinalonga across the water, Rosewood says, and food experiences built around Cretan cooking: long-table feasts in village courtyards, mountain herbs and lyra music</li>
     </ul>
   </div>
 </section>
@@ -248,31 +258,45 @@ const schema = {
 
     <h2 class="display-l reveal">Why I&rsquo;m excited about it</h2>
     <p class="body-2 reveal">Most of my Greece clients split their time between the Cyclades and Athens. More and more of them are now asking about Crete, and until now, the island hasn&rsquo;t had a true global luxury brand to match the best of Santorini or Mykonos. Rosewood changes that. It also makes a Crete leg an easy add-on to a Cyclades trip. You can fly or take a <a href="/private-boat-transfers.html">private transfer</a> from Santorini instead of going back through Athens.</p>
+
+    <h2 class="display-l reveal">Getting there</h2>
+    <p class="body-2 reveal">Fly into Heraklion, a short flight from Athens, and Elounda is about an hour&rsquo;s drive east. In season, high-speed ferries run between Santorini and Heraklion in roughly 1 hour 35 minutes to 2 hours, and the same summer line usually continues to Paros and Mykonos. I arrange a private car from the airport or port so you&rsquo;re not waiting in a taxi line. Late spring and early autumn are the sweet spot on Crete: warm sea, long days, fewer crowds.</p>
+    <p class="body-2 reveal">For routes and timings, see <a href="/crete.html">my Crete guide</a>, <a href="/greek-island-pairings.html">Greek island pairings</a> and <a href="/greek-ferry-rules.html">my ferry rules</a>.</p>
   </div>
 </section>
 
-<section class="section">
+<section class="section" id="book" style="scroll-margin-top:70px;">
   <div class="container prose">
+    <span class="eyebrow reveal" style="display:block; margin-bottom:16px;">Book with me</span>
     <h2 class="display-l reveal">How to book Rosewood Blue Palace</h2>
     <p class="body-2 reveal">I&rsquo;ve been working with Rosewood&rsquo;s team on this opening since October, so my clients will hear about new dates as soon as they&rsquo;re released and will have someone on the ground looking out for them. If you&rsquo;re planning summer 2027 in Greece, reach out and I&rsquo;ll add your dates to my list.</p>
-    <p class="body-2 reveal">Rosewood Blue Palace is already live in my client booking portal for stays from July 15, 2027. Book through me and Rosewood Elite benefits come with it, at the same rate as booking direct:</p>
+    <p class="body-2 reveal">It&rsquo;s already live in my client booking portal for stays from July 15, 2027. As a Rosewood Elite advisor, my bookings come with these perks, at the same rate as booking direct:</p>
     <ul class="why reveal">
-      <li>Daily breakfast for up to two people per bedroom</li>
-      <li>A one-category upgrade, at booking or on arrival, when available</li>
-      <li>A personalized welcome</li>
-      <li>Pre-registration before you arrive</li>
-      <li>Additional property-specific amenities</li>
+      <li>An upgrade at booking or on arrival, when available</li>
+      <li>A note and welcome amenity from the Managing Director</li>
+      <li>A personalized welcome and pre-registration</li>
+      <li>Extra property-specific amenities, to be announced before opening</li>
     </ul>
     <p class="reveal" style="margin-top:26px; display:flex; flex-wrap:wrap; gap:12px;"><a class="btn" href="#inquire" data-gtag-label="start_planning" data-gtag-location="how_to_book">Plan your Crete stay &rarr;</a><a class="btn btn-ghost" href="https://trips.foratravel.com/suites-with-keith/book" data-swk-book data-gtag-label="booking_desk" data-gtag-location="how_to_book">Book in my client portal</a></p>
-    <dl class="kv reveal" style="margin-top:36px;">
-      <div class="kv-row"><dt>The rest of Greece</dt><dd><a href="/greece-collection.html">The Greece Collection</a>, my hotels across the islands</dd></div>
-      <div class="kv-row"><dt>Getting between islands</dt><dd><a href="/private-boat-transfers.html">Private boat transfers</a></dd></div>
+  </div>
+</section>
+
+<section class="section band on-shadow">
+  <div class="container prose">
+    <span class="eyebrow reveal" style="display:block; margin-bottom:16px;">More Crete</span>
+    <h2 class="display-l reveal">Planning the rest of Crete</h2>
+    <dl class="kv reveal" style="margin-top:28px;">
+      <div class="kv-row"><dt>The island</dt><dd><a href="/crete.html">My Crete guide</a>: what to pair it with, getting there, where to stay</dd></div>
+      <div class="kv-row"><dt>Adults-only</dt><dd><a href="/hotels/acro-suites-crete.html">Acro Suites</a> and <a href="/hotels/minos-palace-crete.html">Minos Palace</a>, compared in <a href="/acro-suites-vs-minos-palace-crete.html">Acro Suites vs. Minos Palace</a></dd></div>
+      <div class="kv-row"><dt>With kids</dt><dd><a href="/hotels/minos-beach-art-hotel-crete.html">Minos Beach Art Hotel</a>, compared in <a href="/minos-beach-vs-minos-palace-crete.html">Minos Beach vs. Minos Palace</a></dd></div>
+      <div class="kv-row"><dt>Island pairings</dt><dd><a href="/greek-island-pairings.html">Greek island pairings</a> and <a href="/private-boat-transfers.html">private boat transfers</a></dd></div>
+      <div class="kv-row"><dt>New in Greece</dt><dd><a href="/greece-new-hotel-openings.html">Seven new Greek hotels I&rsquo;m excited about</a></dd></div>
       <div class="kv-row"><dt>How I work</dt><dd><a href="/planning-with-swk.html">What planning with me looks like</a></dd></div>
     </dl>
   </div>
 </section>
 
-<section class="section" style="padding-top:0;">
+<section class="section">
   <div class="container" style="max-width:820px;">
     <div class="sec-head reveal">
       <span class="eyebrow">Before you ask</span>
