@@ -81,6 +81,9 @@ const schema = {
   ],
 };
 const apos = (t) => t.replace(/'/g, '&rsquo;');
+// Link the first mention of each destination in a block of copy to Keith's guide for it.
+const DEST = { Santorini: '/santorini.html', Athens: '/athens.html', Paros: '/paros.html', Mykonos: '/mykonos.html' };
+const dl = (t) => Object.entries(DEST).reduce((out, [k, href]) => out.replace(new RegExp(`\\b${k}\\b`), `<a href="${href}">${k}</a>`), t);
 ---
 <Layout canonical="crete.html" title={TITLE} description={DESC} preload={HERO} current="guides">
 
@@ -140,7 +143,7 @@ const apos = (t) => t.replace(/'/g, '&rsquo;');
           <span class="num">{String(i + 1).padStart(2, '0')}</span>
           <h3 set:html={p.name} />
           <p class="meta"><b>Nights</b> <span set:html={p.nights} /></p>
-          <p class="meta"><b>Route</b> <span set:html={p.route} /></p>
+          <p class="meta"><b>Route</b> <span set:html={dl(p.route)} /></p>
           <p class="body-2" set:html={p.move} />
         </article>
       ))}
@@ -154,8 +157,8 @@ const apos = (t) => t.replace(/'/g, '&rsquo;');
     <span class="eyebrow reveal" style="display:block; margin-bottom:16px;">Logistics</span>
     <h2 class="display-l reveal">How to get to Crete</h2>
     <dl class="kv reveal" style="margin-top:28px;">
-      <div class="kv-row"><dt>Flying</dt><dd>Crete has two main airports: Heraklion (HER) in the center and Chania (CHQ) in the west. Both have short flights from Athens. Elounda and Rosewood Blue Palace are about an hour&rsquo;s drive east of Heraklion.</dd></div>
-      <div class="kv-row"><dt>Ferry from Santorini</dt><dd>The route runs between Heraklion and Santorini&rsquo;s Athinios port, about 63 nautical miles. High-speed ferries take roughly 1 hour 35 minutes to 2 hours, while conventional ferries take closer to 3 to 4.5 hours. High-speed service is seasonal, mostly spring through October. The crossing can be rough when the meltemi winds are up, which is why I build in a buffer day. Read <a href="/greek-ferry-rules.html">my ferry rules</a> before you book.</dd></div>
+      <div class="kv-row"><dt>Flying</dt><dd>Crete has two main airports: Heraklion (HER) in the center and Chania (CHQ) in the west. Both have short flights from <a href="/athens.html">Athens</a>. Elounda and Rosewood Blue Palace are about an hour&rsquo;s drive east of Heraklion.</dd></div>
+      <div class="kv-row"><dt>Ferry from Santorini</dt><dd>The route runs between Heraklion and <a href="/santorini.html">Santorini</a>&rsquo;s Athinios port, about 63 nautical miles. High-speed ferries take roughly 1 hour 35 minutes to 2 hours, while conventional ferries take closer to 3 to 4.5 hours. High-speed service is seasonal, mostly spring through October. The crossing can be rough when the meltemi winds are up, which is why I build in a buffer day. Read <a href="/greek-ferry-rules.html">my ferry rules</a> before you book.</dd></div>
       <div class="kv-row"><dt>Private options</dt><dd>For clients who&rsquo;d rather skip the ferry, I arrange helicopters, crewed yachts and private jets. <a href="#private">See below</a>.</dd></div>
     </dl>
   </div>
@@ -174,7 +177,7 @@ const apos = (t) => t.replace(/'/g, '&rsquo;');
           <span class="kicker" set:html={a.kicker} />
           <h3 set:html={a.title} />
           <p class="time" set:html={a.time} />
-          <p class="body-2" set:html={a.text} />
+          <p class="body-2" set:html={dl(a.text)} />
           <a class="brass-link" href={a.link[0]}><span set:html={a.link[1]} /> &rarr;</a>
         </article>
       ))}
@@ -211,7 +214,7 @@ const apos = (t) => t.replace(/'/g, '&rsquo;');
     <h2 class="display-l reveal">My Crete logistics rules</h2>
     <ol class="rules">
       {rules.map(([h, p]) => (
-        <li class="reveal"><b set:html={h} /> <span set:html={p} /></li>
+        <li class="reveal"><b set:html={h} /> <span set:html={dl(p)} /></li>
       ))}
     </ol>
     <p class="body-2 reveal" style="margin-top:20px;">More in <a href="/three-mistakes-greek-islands.html">three mistakes couples make between the islands</a>.</p>
@@ -236,7 +239,7 @@ const apos = (t) => t.replace(/'/g, '&rsquo;');
       {faq.map(([q, a]) => (
         <details>
           <summary set:html={apos(q)} />
-          <p class="body-2" set:html={apos(a)} />
+          <p class="body-2" set:html={dl(apos(a))} />
         </details>
       ))}
     </div>
