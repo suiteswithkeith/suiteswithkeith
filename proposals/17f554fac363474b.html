@@ -207,7 +207,7 @@ const css=document.createElement('link');css.rel='stylesheet';css.href='https://
 const ls=document.createElement('script');ls.src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';ls.integrity='sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH';ls.crossOrigin='anonymous';
 ls.onload=()=>{
   const map=L.map('tmap',{scrollWheelZoom:false,zoomSnap:0.25});
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager_nolabels/{z}/{x}/{y}{r}.png',{subdomains:'abcd',maxZoom:16,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'}).addTo(map);
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}',{maxZoom:16,attribution:'Tiles &copy; Esri, HERE, Garmin, &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
   const seen={};const pts=[];
   const dir={"Montefollonico":'left',"Radda in Chianti":'left',"Castelnuovo Berardenga":'bottom',"Montalcino":'right',"Buonconvento":'right',"Pienza":'bottom',"Siena":'left',"Casole d'Elsa":'bottom',"Volterra":'left'};
   const off=d=>d==='left'?[-6,0]:d==='bottom'?[0,6]:d==='top'?[0,-6]:[6,0];
