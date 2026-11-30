@@ -1,0 +1,331 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+// Opening guide / preview, not a review. Not part of the curated Greece Collection.
+// After Keith's visit: add a "First look" section near the top with his photos and take,
+// drop "What to Expect" from the title, and bump LAST_UPDATED / dateModified.
+const URL = 'https://suiteswithkeith.com/rosewood-blue-palace.html';
+const LAST_UPDATED_ISO = '2026-11-30';
+const LAST_UPDATED = 'November 30, 2026';
+const IMG = '/images/hotels/rosewood-blue-palace';
+const HERO = `${IMG}/rosewood-blue-palace-crete-pool-terrace.jpg`;
+const TITLE = 'Rosewood Blue Palace, Crete: Opening Date, Booking & What to Expect (2027) | Suites With Keith';
+const DESC = 'Greece\'s first Rosewood is now taking reservations. Opening date, when you can book, where it is in Elounda, how it differs from Phāea Blue, and how to book.';
+const H1 = 'Rosewood Blue Palace: Greece\'s First Rosewood Opens on Crete in 2027';
+
+const faq = [
+  ['When does Rosewood Blue Palace open?', 'The official opening date will be announced in early 2027. Reservations are open for stays from July 15, 2027, and earlier summer 2027 dates will be released closer to opening.'],
+  ['Where is Rosewood Blue Palace?', 'In Plaka, near Elounda, on the northeast coast of Crete, Greece, overlooking Spinalonga.'],
+  ['Is Rosewood Blue Palace the first Rosewood in Greece?', 'Yes. It\'s Rosewood Hotels & Resorts\' first property in Greece.'],
+  ['Is Rosewood Blue Palace the old Blue Palace Elounda?', 'Yes. It\'s the reimagined main Blue Palace resort. The former property\'s smaller boutique hotel now operates separately as Phāea Blue.'],
+  ['Can I book Rosewood Blue Palace for June 2027?', 'Not yet. Bookings currently start July 15, 2027. Earlier dates will be released as the opening gets closer, so contact an advisor now if you want to be first in line.'],
+];
+
+const kv = [
+  ['Where', 'Plaka, near Elounda, northeast Crete, facing Spinalonga'],
+  ['Reservations', 'Open now, for stays from July 15, 2027'],
+  ['Opening date', 'To be announced after the New Year'],
+  ['Brand', 'Rosewood Hotels &amp; Resorts, its first hotel in Greece'],
+  ['My visit', 'On Crete this spring; this page is a preview until then'],
+];
+
+const rooms = [
+  ['Premier Room', '46 m&sup2; &middot; 495 sq ft &middot; 1 king, up to 2 guests', 'A king bed positioned to look straight out to the sea.'],
+  ['Deluxe Room with Private Pool', '33.4 m&sup2; &middot; 359 sq ft &middot; 1 king or 2 twins, up to 2 guests', 'A private pool and Mediterranean views, with a walk-in shower and a deep soaking tub.'],
+  ['Deluxe Twin Room', '33.4 m&sup2; &middot; 359 sq ft &middot; twin beds, up to 2 guests', 'A private terrace or balcony over the sea, with a walk-in shower and a deep soaking tub.'],
+  ['Deluxe Suite', 'From 52.6 m&sup2; &middot; 1 king, up to 2 guests', 'A separate living room with dining, a private bedroom, and a large terrace over the Aegean. The suites go up from here to private-pool, duplex and two-bedroom suites.'],
+];
+
+const homes = [
+  { name: 'Knossos House', tag: 'House &middot; Three bedrooms', size: '298 m&sup2; &middot; 3,206 sq ft &middot; 2 kings and 1 twin, up to 6 guests', text: 'The largest home at the resort, by the sea, with expansive terraces, a private pool, an outdoor barbecue and dining area, and panoramic views over Spinalonga.' },
+  { name: 'Phaistos Villa', tag: 'Villa &middot; Three bedrooms', size: '264 m&sup2; &middot; 2,842 sq ft &middot; 2 kings and 1 twin room, up to 6 guests', text: 'A spacious three-bedroom villa with a private pool, spa-style ensuite bathrooms, generous living areas and sea views.', img: ['rosewood-blue-palace-phaistos-villa-bedroom', 'An upholstered wooden chair beside sheer curtains and a sea-view window in Phaistos Villa at Rosewood Blue Palace'] },
+  { name: 'Three Bedroom House with Private Pools', tag: 'House &middot; Three bedrooms', size: '180 m&sup2; &middot; 1,937 sq ft &middot; 2 kings and 1 twin, up to 6 guests', text: 'Private pools, expansive terraces and panoramic views of Spinalonga, laid out for longer stays and shared living.' },
+  { name: 'Two Bedroom House with Private Pool', tag: 'House &middot; Two bedrooms', size: '147 m&sup2; &middot; 1,583 sq ft &middot; 1 king and 1 twin, up to 4 guests', text: 'A private pool and terraces with infinity views of Spinalonga, and it can connect to a Deluxe Room if you need more space.', img: ['rosewood-blue-palace-spinalonga-pool-view', 'A private infinity pool looking across the bay to Spinalonga at Rosewood Blue Palace'] },
+  { name: 'Two Bedroom Beach House', tag: 'House &middot; Two bedrooms', size: '106 m&sup2; &middot; 1,141 sq ft &middot; 1 king and 1 twin, up to 4 guests', text: 'Steps from the beach, with a private pool, a kitchenette, shaded terraces and direct beach access. The twin room can be turned into a spa treatment room.' },
+  { name: 'Two Bedroom Villa with Private Pool', tag: 'Villa &middot; Two bedrooms', size: '86 m&sup2; &middot; 926 sq ft &middot; 1 king and 1 twin, up to 4 guests', text: 'Two levels, a kitchenette, and outdoor space with a private pool, a firepit and a barbecue.' },
+];
+
+const plain = (s) => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&');
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': `${URL}#article`,
+      headline: H1,
+      description: DESC,
+      image: [`https://suiteswithkeith.com${HERO}`],
+      author: { '@type': 'Person', name: 'Keith Pence', url: 'https://suiteswithkeith.com/about.html' },
+      publisher: { '@type': 'Organization', name: 'Suites With Keith', url: 'https://suiteswithkeith.com/' },
+      datePublished: '2026-11-30',
+      dateModified: LAST_UPDATED_ISO,
+      mainEntityOfPage: URL,
+      about: { '@id': `${URL}#hotel` },
+      inLanguage: 'en',
+    },
+    {
+      '@type': 'Hotel',
+      '@id': `${URL}#hotel`,
+      name: 'Rosewood Blue Palace',
+      url: 'https://www.rosewoodhotels.com/en/blue-palace',
+      brand: { '@type': 'Brand', name: 'Rosewood Hotels & Resorts' },
+      image: `https://suiteswithkeith.com${HERO}`,
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Plaka, Schisma Elountas',
+        addressLocality: 'Elounda',
+        postalCode: '720 53',
+        addressRegion: 'Crete',
+        addressCountry: 'GR',
+      },
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': `${URL}#faq`,
+      mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': `${URL}#breadcrumb`,
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://suiteswithkeith.com/' },
+        { '@type': 'ListItem', position: 2, name: 'Greece', item: 'https://suiteswithkeith.com/greece-collection.html' },
+        { '@type': 'ListItem', position: 3, name: 'Rosewood Blue Palace', item: URL },
+      ],
+    },
+  ],
+};
+---
+<Layout
+  canonical="rosewood-blue-palace.html"
+  title={TITLE}
+  description={DESC}
+  preload={HERO}
+  ctaLabel="Plan your Crete stay"
+>
+
+<Fragment slot="head">
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Suites With Keith" />
+  <meta property="og:image" content={`https://suiteswithkeith.com${HERO}`} />
+  <meta property="og:image:width" content="1600" />
+  <meta property="og:image:height" content="1066" />
+  <meta property="og:image:alt" content="A private infinity pool and terrace looking out over the Gulf of Elounda at Rosewood Blue Palace, Crete" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={TITLE} />
+  <meta name="twitter:description" content={DESC} />
+  <meta name="twitter:image" content={`https://suiteswithkeith.com${HERO}`} />
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+</Fragment>
+
+<!-- TODO: swap in the official press images from the hotel when they arrive (keep these file names or update alt text to match). -->
+<header class="hero" style="min-height:min(78svh,720px);">
+  <img class="hero-img" src={HERO} alt="A private infinity pool and terrace looking out over the Gulf of Elounda at Rosewood Blue Palace, Crete" width="1600" height="1066" fetchpriority="high" />
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/index.html">Home</a> <span>/</span> <a href="/greece-collection.html">Greece</a> <span>/</span> <span aria-current="page">Rosewood Blue Palace</span></nav>
+    <p class="eyebrow" style="margin-top:14px;">Crete &middot; Opening guide</p>
+    <h1 class="display-xl" style="margin-top:18px;" set:html={H1.replace(/'/g, '&rsquo;')} />
+    <p class="updated">Last updated: <time datetime={LAST_UPDATED_ISO}>{LAST_UPDATED}</time></p>
+    <div class="hero-ctas">
+      <a class="btn" href="#inquire" data-gtag-label="start_planning" data-gtag-location="hero">Plan your Crete stay</a>
+    </div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container intro-grid">
+    <div class="reveal">
+      <p class="deck" style="max-width:44ch;">Rosewood is finally coming to Greece, and it&rsquo;s coming to Crete.</p>
+      <p class="body-2" style="margin-top:20px; max-width:60ch;">Rosewood Blue Palace opened for reservations today. It&rsquo;s a full reimagining of the old Blue Palace in Elounda, on Crete&rsquo;s northeast coast. I&rsquo;ve been in touch with the hotel&rsquo;s sales team since October, and I&rsquo;ll be on Crete this spring to see it in person. Below is everything confirmed so far. I&rsquo;ll keep this page updated as the opening gets closer.</p>
+    </div>
+    <div class="reveal">
+      <dl class="kv">
+        {kv.map(([k, v]) => <div class="kv-row"><dt set:html={k} /><dd set:html={v} /></div>)}
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;">
+  <div class="container prose">
+    <h2 class="display-l reveal">When does Rosewood Blue Palace open?</h2>
+    <p class="body-2 reveal">The official opening date will be announced after the New Year. Reservations are currently open for stays from July 15, 2027 onward, and the hotel will release earlier summer 2027 dates as the opening gets closer. If you&rsquo;re hoping for June, get your dates to an advisor now so you&rsquo;re at the front of the line when those dates open.</p>
+
+    <h2 class="display-l reveal">Where is it?</h2>
+    <p class="body-2 reveal">The resort sits on a hillside between Plaka, a small fishing village, and the port of Elounda, with a private beach below it and views across to Spinalonga. This corner of Crete is calmer and more polished than the Cyclades in high season. It also makes a great base for exploring the eastern part of the island.</p>
+
+    <h2 class="display-l reveal">What&rsquo;s at the resort?</h2>
+    <ul class="why reveal">
+      <li>A private beach and three outdoor pools, all with views of the sea</li>
+      <li>Rosewood&rsquo;s signature Asaya spa, with a fitness center, a movement studio, a yoga pavilion and hydrotherapy</li>
+      <li>Six restaurants and bars, with dining spaces designed by Greek-born designer Afroditi</li>
+      <li>Interiors by K-Studio, the Greek studio behind some of the country&rsquo;s best-designed hotels, built around natural textures and Cretan tradition</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;">
+  <div class="container">
+    <div class="photos">
+      <figure class="reveal"><img src={`${IMG}/rosewood-blue-palace-private-pool-room.jpg`} alt="A private plunge pool under a reed pergola with a cypress and the sea beyond, at a Deluxe Room with Private Pool, Rosewood Blue Palace" width="1146" height="1600" loading="lazy" decoding="async" /><figcaption>A Deluxe Room with Private Pool</figcaption></figure>
+      <figure class="reveal"><img src={`${IMG}/rosewood-blue-palace-suite-living-room.jpg`} alt="A suite living room with a dining area and a terrace over the sea at Rosewood Blue Palace, Crete" width="1600" height="1066" loading="lazy" decoding="async" /><figcaption>Suite living and dining</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section band on-shadow" id="rooms" style="scroll-margin-top:70px;">
+  <div class="container" style="max-width:1100px;">
+    <span class="eyebrow reveal" style="display:block; margin-bottom:16px;">Rooms &amp; suites</span>
+    <h2 class="display-l reveal">Where you&rsquo;ll sleep</h2>
+    <p class="body-2 reveal" style="margin-top:16px; max-width:60ch; color:var(--band-ash);">Room categories and sizes as Rosewood has published them. I&rsquo;ll add my own notes on which to book once I&rsquo;ve walked them.</p>
+    <div class="rooms">
+      {rooms.map(([name, size, text]) => (
+        <article class="room reveal">
+          <h3 set:html={name} />
+          <p class="size" set:html={size} />
+          <p class="body-2" set:html={text} />
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="section" id="houses-villas" style="scroll-margin-top:70px;">
+  <div class="container" style="max-width:1100px;">
+    <span class="eyebrow reveal" style="display:block; margin-bottom:16px;">Houses &amp; villas</span>
+    <h2 class="display-l reveal">For families and groups</h2>
+    <p class="body-2 reveal" style="margin-top:16px; max-width:60ch;">Four houses and two villas, each with its own pool, sleeping four to six. These are the ones I&rsquo;d hold first for a family or two couples traveling together. Largest first.</p>
+    <div class="photos homes-photos">
+      {homes.filter((h) => h.img).map((h) => (
+        <figure class="reveal"><img src={`${IMG}/${h.img[0]}.jpg`} alt={h.img[1]} loading="lazy" decoding="async" /><figcaption set:html={h.name} /></figure>
+      ))}
+    </div>
+    <div class="homes">
+      {homes.map((h) => (
+        <article class="home reveal">
+          <span class="kicker" set:html={h.tag} />
+          <h3 set:html={h.name} />
+          <p class="size" set:html={h.size} />
+          <p class="body-2" set:html={h.text} />
+        </article>
+      ))}
+    </div>
+    <p class="body-2 reveal" style="margin-top:28px; font-size:.85rem; color:var(--ash);">More of my favorite <a href="/luxury-villas.html">villas at hotels</a>.</p>
+  </div>
+</section>
+
+<section class="section band on-shadow">
+  <div class="container prose">
+    <h2 class="display-l reveal">Is Rosewood Blue Palace the same as Blue Palace or Phāea Blue?</h2>
+    <p class="body-2 reveal">Not exactly. The original Blue Palace resort was split into two properties. Phāea Blue opened in 2024 as a smaller boutique hotel. The main resort was reimagined as Rosewood Blue Palace, Rosewood&rsquo;s first hotel in Greece. If you&rsquo;ve been to Blue Palace before, expect it to feel like a new hotel.</p>
+
+    <h2 class="display-l reveal">Why I&rsquo;m excited about it</h2>
+    <p class="body-2 reveal">Most of my Greece clients split their time between the Cyclades and Athens. More and more of them are now asking about Crete, and until now, the island hasn&rsquo;t had a true global luxury brand to match the best of Santorini or Mykonos. Rosewood changes that. It also makes a Crete leg an easy add-on to a Cyclades trip. You can fly or take a <a href="/private-boat-transfers.html">private transfer</a> from Santorini instead of going back through Athens.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container prose">
+    <h2 class="display-l reveal">How to book Rosewood Blue Palace</h2>
+    <p class="body-2 reveal">I&rsquo;ve been working with Rosewood&rsquo;s team on this opening since October, so my clients will hear about new dates as soon as they&rsquo;re released and will have someone on the ground looking out for them. If you&rsquo;re planning summer 2027 in Greece, reach out and I&rsquo;ll add your dates to my list.</p>
+    <p class="reveal" style="margin-top:26px;"><a class="btn" href="#inquire" data-gtag-label="start_planning" data-gtag-location="how_to_book">Plan your Crete stay &rarr;</a></p>
+    <dl class="kv reveal" style="margin-top:36px;">
+      <div class="kv-row"><dt>The rest of Greece</dt><dd><a href="/greece-collection.html">The Greece Collection</a>, my hotels across the islands</dd></div>
+      <div class="kv-row"><dt>Getting between islands</dt><dd><a href="/private-boat-transfers.html">Private boat transfers</a></dd></div>
+      <div class="kv-row"><dt>How I work</dt><dd><a href="/planning-with-swk.html">What planning with me looks like</a></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;">
+  <div class="container" style="max-width:820px;">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Before you ask</span>
+      <h2 class="display-l">FAQ</h2>
+    </div>
+    <div class="faq reveal">
+      {faq.map(([q, a]) => (
+        <details>
+          <summary set:html={q.replace(/'/g, '&rsquo;')} />
+          <p class="body-2" set:html={a.replace(/'/g, '&rsquo;')} />
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="section inquire band on-shadow" id="inquire" style="scroll-margin-top:70px;">
+  <div class="container">
+    <span class="eyebrow reveal" style="display:block; margin-bottom:16px;">Rosewood Blue Palace</span>
+    <h2 class="display-l reveal">When are you thinking?</h2>
+    <p class="deck reveal" style="margin:18px auto 0; max-width:44ch;">Send me your summer 2027 dates and who&rsquo;s coming. I&rsquo;ll add you to my list and let you know as soon as your dates open.</p>
+    <form class="inquire-form reveal" action="https://formspree.io/f/mjgnadov" method="POST">
+      <input type="hidden" name="_subject" value="Rosewood Blue Palace inquiry" />
+      <input type="hidden" name="hotel" value="Rosewood Blue Palace, Crete" />
+      <input type="hidden" name="page" value="rosewood-blue-palace" />
+      <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
+      <div class="step1">
+        <label for="q-when" style="color:var(--band-ash);">When are you thinking?</label>
+        <input id="q-when" type="text" name="travel_dates" placeholder="June 2027 · 5 nights · 2 guests" required autocomplete="off" />
+      </div>
+      <div class="step2">
+        <label for="q-name" style="color:var(--band-ash);">And where do I send the plan?</label>
+        <input id="q-name" type="text" name="name" placeholder="Name" required autocomplete="name" />
+        <input id="q-email" type="email" name="email" placeholder="Email" required autocomplete="email" />
+        <label for="q-details" style="margin-top:2px; color:var(--band-ash);">Anything else? Room type, occasion, other islands (optional)</label>
+        <input id="q-details" type="text" name="details" placeholder="Private pool · honeymoon · Santorini first" autocomplete="off" />
+      </div>
+      <button type="submit" class="btn" data-gtag-label="hotel_inquiry_send" data-gtag-location="rosewood_blue_palace_cta">Send</button>
+      <p class="note" style="color:var(--band-ash);">Traveling within the next 30 days? You&rsquo;ll hear from me today.</p>
+      <p class="status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+</Layout>
+
+<style>
+  .crumbs { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--band-ash, rgba(242,239,230,.75)); }
+  .crumbs a { color: inherit; text-decoration: none; }
+  .crumbs span { opacity: .7; margin: 0 4px; }
+  .updated { margin-top: 14px; font-size: .9rem; font-style: italic; color: var(--band-ink, #F2EFE6); opacity: .85; }
+  .intro-grid { display: grid; gap: 44px; grid-template-columns: 1fr; align-items: start; }
+  @media (min-width: 900px) { .intro-grid { grid-template-columns: 1.4fr 1fr; gap: 80px; } }
+  .intro-grid > * { min-width: 0; }
+  .prose { max-width: 760px; }
+  .prose h2 { margin-top: 56px; }
+  .prose h2:first-child { margin-top: 0; }
+  .prose > p.body-2 { margin-top: 18px; max-width: 62ch; }
+  .why { margin-top: 24px; padding-left: 1.1em; max-width: 62ch; }
+  .why li { margin-bottom: 10px; line-height: 1.55; }
+  .photos { display: grid; gap: 20px; grid-template-columns: 1fr; }
+  @media (min-width: 760px) { .photos { grid-template-columns: 1fr 1.5fr; align-items: end; } }
+  .photos figure { margin: 0; }
+  .photos img { display: block; width: 100%; height: auto; }
+  .photos figcaption { margin-top: 10px; font-size: .85rem; color: var(--ash); font-style: italic; }
+  .rooms { display: grid; gap: 32px; grid-template-columns: 1fr; margin-top: 36px; }
+  @media (min-width: 760px) { .rooms { grid-template-columns: 1fr 1fr; gap: 40px; } }
+  .room { border-top: 1px solid var(--band-hairline, rgba(242,239,230,.2)); padding-top: 18px; }
+  .homes { display: grid; gap: 36px; grid-template-columns: 1fr; margin-top: 36px; }
+  @media (min-width: 760px) { .homes { grid-template-columns: 1fr 1fr; gap: 44px; } }
+  @media (min-width: 1100px) { .homes { grid-template-columns: 1fr 1fr 1fr; } }
+  .home { border-top: 1px solid var(--hairline); padding-top: 18px; }
+  .homes-photos { margin-top: 32px; }
+  @media (min-width: 760px) { .homes-photos { grid-template-columns: 1.5fr 1fr; } }
+  .homes-photos img { aspect-ratio: 4/3; object-fit: cover; }
+  .faq details { border-top: 1px solid var(--hairline); padding: 18px 0; }
+  .faq details:last-child { border-bottom: 1px solid var(--hairline); }
+  .faq summary { cursor: pointer; font-family: var(--display); font-size: 1.344rem; list-style: none; position: relative; padding-right: 28px; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; position: absolute; right: 0; top: 0; color: var(--brass); font-family: var(--body); }
+  .faq details[open] summary::after { content: "\2013"; }
+  .faq details p { margin-top: 12px; max-width: 62ch; }
+  .home .kicker { display: block; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--brass); }
+  .room h3, .home h3 { margin: 8px 0 0; font-family: 'Instrument Serif', Didot, Georgia, serif; font-weight: 400; font-size: 1.6rem; }
+  .room .size { margin: 4px 0 10px; font-style: italic; color: var(--band-ash); }
+  .home .size { margin: 4px 0 10px; font-style: italic; color: var(--ash); }
+  .band .kv { border-top-color: var(--band-hairline); }
+  .band .kv-row { border-bottom-color: var(--band-hairline); }
+</style>
