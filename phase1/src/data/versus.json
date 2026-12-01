@@ -4970,5 +4970,101 @@
     "label": "My London guide"
    }
   ]
+ },
+ "claridges-vs-the-connaught": {
+  "title": "Claridge's or The Connaught | Suites With Keith",
+  "description": "Mayfair's two Maybourne grandes dames compared by Keith after visiting both in November 2026: Claridge's for buzz, the better rooms and the bigger spa; The Connaught for a private members'-club feel, Hélène Darroze and the Connaught Bar.",
+  "eyebrow": "Head-to-head &middot; London",
+  "h1_a": "Claridge&rsquo;s",
+  "h1_b": "The Connaught?",
+  "deck": "Same owners, same neighborhood, three streets apart. One is Mayfair&rsquo;s lively stage; the other feels like a private club you&rsquo;re lucky to be a member of.",
+  "stamp": "Visited both in November 2026 &middot; Maybourne, Fora Reserve",
+  "preload": "/images/hotels/claridges/exterior-christmas.jpg",
+  "choose": [
+   {
+    "eyebrow": "Choose Claridge&rsquo;s",
+    "h3": "If you want the buzz, and the better room",
+    "lead": "Livelier, with Art Deco floors below and contemporary floors above. I prefer its rooms, and the spa, dug six floors down by hand, is bigger and more impressive.",
+    "img": "/images/hotels/claridges/exterior-christmas.jpg",
+    "alt": "Claridge&rsquo;s on Brook Street at Christmas",
+    "w": 1400,
+    "h": 934
+   },
+   {
+    "eyebrow": "Choose The Connaught",
+    "h3": "If you want a private club",
+    "lead": "Hidden little corners, an exclusive, discreet feel and a few famous faces. Hélène Darroze&rsquo;s three-star dining room and the Connaught Bar&rsquo;s martini trolley are downstairs.",
+    "img": "/images/hotels/the-connaught/exterior-christmas.jpg",
+    "alt": "The Connaught on Carlos Place at Christmas",
+    "w": 1400,
+    "h": 934
+   }
+  ],
+  "rows": [
+   [
+    "Where",
+    "Brook Street, Mayfair",
+    "Carlos Place, Mayfair, by Mount Street"
+   ],
+   [
+    "The feel",
+    "Lively, a grand stage",
+    "A private members&rsquo; club, discreet and exclusive"
+   ],
+   [
+    "Rooms",
+    "Classic Art Deco (floors 1&ndash;3) or contemporary (7&ndash;9); my pick of the two",
+    "Freshly refurbished in light blue or sage; a butler for every suite"
+   ],
+   [
+    "Top suite",
+    "Eleven Signature Suites by different designers",
+    "The Apartment: 286 m&sup2; with two terraces"
+   ],
+   [
+    "Spa",
+    "Bigger and more impressive, expanding in 2027",
+    "The Aman Spa, smaller"
+   ],
+   [
+    "Dining and bars",
+    "Dante, the Fumoir, the Painter&rsquo;s Room",
+    "Hélène Darroze (three stars), the Connaught Bar, the Red Room, the Grill"
+   ],
+   [
+    "Booking perks",
+    "Maybourne Illustrated, Fora Reserve",
+    "Maybourne Illustrated, Fora Reserve"
+   ]
+  ],
+  "footnote": "Both are Maybourne and Fora Reserve, so the same perks apply either way: daily breakfast for two, a hotel credit of &pound;100 to &pound;250 per stay, a welcome amenity, and an upgrade when available.",
+  "verdict": {
+   "h2": "A stage, or a club?",
+   "paras": [
+    "Claridge&rsquo;s is the livelier of the two, and if I&rsquo;m choosing purely on the room, I prefer Claridge&rsquo;s. Decide between its classic Art Deco floors and the newer contemporary ones up top. Its spa is also bigger and more impressive, and getting bigger in 2027.",
+    "The Connaught feels like a private members&rsquo; club. So many hidden little areas, a private, exclusive atmosphere, and the kind of guest list where I spotted two famous faces in one visit. Choose it if discretion matters more than buzz, or if dinner at Hélène Darroze and a martini from the trolley are the point of the trip."
+   ]
+  },
+  "subject": "Claridge's vs Connaught Inquiry",
+  "hotel": "Claridge's / The Connaught",
+  "placeholder": "March, 4 nights, anniversary",
+  "related": [
+   {
+    "href": "/hotels/claridges-london.html",
+    "label": "Claridge&rsquo;s review"
+   },
+   {
+    "href": "/hotels/connaught-london.html",
+    "label": "The Connaught review"
+   },
+   {
+    "href": "/the-soho-hotel-vs-ham-yard-hotel.html",
+    "label": "The Soho Hotel or Ham Yard"
+   },
+   {
+    "href": "/london.html",
+    "label": "My London guide"
+   }
+  ]
  }
 }
