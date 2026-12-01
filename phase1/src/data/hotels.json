@@ -13033,7 +13033,7 @@
     "src": "/images/hotels/raffles-london-owo/corridor.jpg",
     "alt": "A wood-paneled corridor with arched ceilings and bell lanterns at Raffles London at The OWO",
     "w": 1400,
-    "h": 934,
+    "h": 933,
     "caption": "Original corridors of the Old War Office"
    },
    {
@@ -13120,7 +13120,7 @@
    },
    {
     "b": "The Royal Penthouse.",
-    "t": "Two levels joined by a spiral staircase and a private lift. Upstairs: an entrance hall, a dining room for ten, a butler&rsquo;s kitchen and wine cellar, a lounge in the curve of the building and a study, with two connecting bedrooms. Downstairs: a living room with a balcony, a main bedroom with a walk-in wardrobe, a main bathroom, its own spa suite, a second bedroom and bathroom, and a wraparound terrace."
+    "t": "Two levels joined by a spiral staircase and a private lift. Upstairs: an entrance hall, a dining room for ten, a butler&rsquo;s kitchen and wine cellar, a lounge in the curve of the building and a study, with two connecting bedrooms. Downstairs: a living room with a balcony, a main bedroom with a walk-in wardrobe, a main bathroom, its own spa suite, a second bedroom and bathroom, and a wraparound terrace. See <a href=\"/corinthia-royal-penthouse-london.html\">my guide to the Royal Penthouse</a>."
    },
    {
     "b": "Penthouse inclusions.",
@@ -13203,28 +13203,28 @@
     "alt": "A curved penthouse living room at Corinthia London with floor-to-ceiling curtains and a blossom rug",
     "w": 1400,
     "h": 933,
-    "caption": "A penthouse living room in the curve of the building"
+    "caption": "The Royal Penthouse living room, in the curve of the building"
    },
    {
     "src": "/images/hotels/corinthia-london/penthouse-bedroom.jpg",
     "alt": "A penthouse bedroom at Corinthia London under the mansard roof, with an abstract painting and a chaise by the window",
     "w": 1400,
     "h": 934,
-    "caption": "A bedroom under the mansard roof"
+    "caption": "A Royal Penthouse bedroom under the mansard roof"
    },
    {
     "src": "/images/hotels/corinthia-london/spa-bathroom.jpg",
     "alt": "A penthouse bathroom at Corinthia London with a fireplace, onyx vanity and tufted ottoman",
     "w": 1400,
     "h": 934,
-    "caption": "A bathroom with its own fireplace"
+    "caption": "The Royal Penthouse spa suite, with its own fireplace"
    },
    {
     "src": "/images/hotels/corinthia-london/round-tub.jpg",
     "alt": "A round freestanding tub in a curved marble alcove at Corinthia London",
     "w": 1400,
     "h": 934,
-    "caption": "The round tub"
+    "caption": "The round tub in the spa suite"
    },
    {
     "src": "/images/hotels/corinthia-london/butterfly-bedroom.jpg",
@@ -13253,6 +13253,27 @@
     "w": 1400,
     "h": 933,
     "caption": "Waterloo Bridge at dusk"
+   },
+   {
+    "src": "/images/hotels/corinthia-london/suite-window-table.jpg",
+    "alt": "A table for two by tall curtained windows in a suite at Corinthia London",
+    "w": 1400,
+    "h": 934,
+    "caption": "A table for two by the window"
+   },
+   {
+    "src": "/images/hotels/corinthia-london/bar-chandelier.jpg",
+    "alt": "A marble bar under a tiered candle chandelier at Corinthia London, decorated with red stars for Christmas",
+    "w": 1400,
+    "h": 933,
+    "caption": "The bar at Christmas"
+   },
+   {
+    "src": "/images/hotels/corinthia-london/kerridges.jpg",
+    "alt": "Kerridge&rsquo;s Bar &amp; Grill at Corinthia London: a dark round dining room with white columns, leather chairs and a Christmas tree",
+    "w": 1400,
+    "h": 934,
+    "caption": "Kerridge&rsquo;s Bar &amp; Grill"
    }
   ]
  },
@@ -14487,9 +14508,9 @@
   "tagline": "A Grade I listed Piccadilly mansion reborn as a hotel that feels like a private residence, opening February 2027.",
   "meta_desc": "A first look at Cambridge House, Auberge Collection, from Keith's hard-hat tour before opening: a Grade I listed Piccadilly mansion opening in 2027 with 102 rooms, six Piano Nobile suites that connect into a 6,500 sq ft private floor, Major Food Group dining and a Roman bathhouse spa.",
   "style_label": "Restored Piccadilly mansion (Auberge Collection)",
-  "perfect_for": "Travelers who want heritage with contemporary design, Mayfair regulars, large families and groups who want a whole floor",
+  "perfect_for": "Travelers who want heritage with contemporary design, London regulars, large families and groups who want a whole floor",
   "region_label": "Neighborhood",
-  "region_html": "Piccadilly, by Shepherd Market, Mayfair, London",
+  "region_html": "Piccadilly, by Shepherd Market and Green Park, London",
   "rank_text": "Opening 2027 &middot; London guide",
   "rank_href": "london.html",
   "stat1_num": "102",
