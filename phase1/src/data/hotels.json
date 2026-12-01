@@ -12196,6 +12196,13 @@
     "caption": "The library at Christmas"
    },
    {
+    "src": "/images/hotels/ham-yard/drawing-room.jpg",
+    "alt": "A drawing room at Ham Yard Hotel with lit bookshelves, a fireplace and a grand piano",
+    "w": 1400,
+    "h": 934,
+    "caption": "A drawing room with a piano"
+   },
+   {
     "src": "/images/hotels/ham-yard/suite-sitting-room.jpg",
     "alt": "A sitting room at Ham Yard Hotel with patterned armchairs and tall windows onto the trees",
     "w": 1400,
@@ -12231,6 +12238,20 @@
     "caption": "A private terrace with a city view"
    },
    {
+    "src": "/images/hotels/ham-yard/kitchen.jpg",
+    "alt": "A full kitchen beside the dining table, with doors to the terrace, at Ham Yard Hotel",
+    "w": 1400,
+    "h": 933,
+    "caption": "A full kitchen off the dining room"
+   },
+   {
+    "src": "/images/hotels/ham-yard/rooftop.jpg",
+    "alt": "The rooftop terrace at Ham Yard Hotel under woven lanterns, with sofas, bistro tables and heaters",
+    "w": 1400,
+    "h": 934,
+    "caption": "The rooftop, for hotel guests"
+   },
+   {
     "src": "/images/hotels/ham-yard/spa-relaxation.jpg",
     "alt": "The curtained relaxation room in the spa at Ham Yard Hotel",
     "w": 1400,
@@ -12257,6 +12278,13 @@
     "w": 1400,
     "h": 934,
     "caption": "Its own bowling alley"
+   },
+   {
+    "src": "/images/hotels/ham-yard/exterior-christmas.jpg",
+    "alt": "The entrance to Ham Yard Hotel lit with a curtain of Christmas lights, with trees strung with lights in the yard",
+    "w": 1400,
+    "h": 934,
+    "caption": "The yard at Christmas"
    }
   ]
  },
