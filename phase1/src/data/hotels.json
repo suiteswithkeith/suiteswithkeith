@@ -12678,6 +12678,294 @@
   "cta_island_text": "My London Guide",
   "cta2_text": "All My Rankings",
   "cta2_href": "rankings.html",
+  "slug": "waldorf-astoria-london-admiralty-arch",
+  "name": "Waldorf Astoria London Admiralty Arch",
+  "plain_name": "Waldorf Astoria London Admiralty Arch",
+  "short_name": "Waldorf Astoria Admiralty Arch",
+  "img_dir": "hotels",
+  "hero_img": "",
+  "img2": "",
+  "tagline": "A hotel inside Admiralty Arch itself, facing Buckingham Palace down The Mall, opening in early 2027.",
+  "meta_desc": "Keith's preview of Waldorf Astoria London Admiralty Arch from a November 2026 site visit before opening: the history of the arch, which rooms to book, the Royal Suite above the arch, connecting rooms for families, the rooftop, and the perks of booking through him.",
+  "style_label": "Historic landmark, opening 2027 (Waldorf Astoria)",
+  "perfect_for": "Families who need connecting rooms, royal-occasion trips, travelers who want history with St. James&rsquo;s Park on the doorstep",
+  "region_html": "The Mall, St. James&rsquo;s, London",
+  "rank_text": "The most anticipated opening on my London list &middot; London guide",
+  "stat1_num": "114",
+  "stat1_label": "Keys, 29 Of Them Suites",
+  "stat2_num": "1912",
+  "stat2_label": "Year The Arch Was Completed",
+  "cta_line": "Opening in early 2027. Tell me your dates and I&rsquo;ll get you on the books, and into the right room.",
+  "intro": [
+   "Admiralty Arch was commissioned by King Edward VII in memory of Queen Victoria, and it still stands at the head of The Mall facing Buckingham Palace. Royal processions pass through it, and the central gate only opens for the sovereign. For most of its life it was a government building, home to senior figures of the Royal Navy, and Winston Churchill had an office here.",
+   "Now it&rsquo;s becoming a Waldorf Astoria, opening in early 2027 after more than a decade in development. I toured it in a hard hat. There are 114 keys, 85 rooms and 29 suites, across six floors in two wings, and every room faces outward. Triple glazing means you won&rsquo;t hear the street.",
+   "Standard rooms are classically British; the Signature Suites each have a distinct, bolder style; and the residences lean contemporary, which is more my personal taste."
+  ],
+  "stood_out": [
+   {
+    "b": "The Royal Suite.",
+    "t": "Directly above the arch, looking down The Mall to the palace. One bedroom, connecting to up to six, from around &pound;18,000 a night. For a royal procession, there&rsquo;s nothing like it."
+   },
+   {
+    "b": "Churchill&rsquo;s meeting room.",
+    "t": "The largest residence, about 220 m&sup2;, was Churchill&rsquo;s former meeting room. It connects to three more bedrooms. Around &pound;24,000 a night."
+   },
+   {
+    "b": "Families, done properly.",
+    "t": "Connecting rooms in lots of configurations throughout: a Grand Deluxe with two Superiors, a suite with a double-double, a Signature Suite as four bedrooms."
+   },
+   {
+    "b": "In-room check-in.",
+    "t": "No reception desk queue. The north wing has its own entrance, private staircase and lift for Signature Suite guests."
+   },
+   {
+    "b": "Dining on the roof.",
+    "t": "Café Boulud on the rooftop, with terrace seating looking toward Buckingham Palace, plus Clare Smyth&rsquo;s Coreus on the ground floor and a speakeasy below."
+   },
+   {
+    "b": "The Peacock Bar.",
+    "t": "The Waldorf Astoria signature, with cocktails made at the table and a mezzanine gallery."
+   }
+  ],
+  "know": [
+   {
+    "b": "Book Grand Deluxe or above.",
+    "t": "The step from Superior (29 m&sup2;) to Deluxe (33 m&sup2;) is small. Grand Deluxe, from about &pound;1,100 a night, is where you feel the difference."
+   },
+   {
+    "b": "Want a bath?",
+    "t": "Junior Suites are the first category with a guaranteed tub."
+   },
+   {
+    "b": "Short stays on big suites.",
+    "t": "Two- and three-night stays are possible on the top suites; no seven-night minimums."
+   },
+   {
+    "b": "Opening dates.",
+    "t": "A soft opening is planned for late January 2027, with a full opening in February. The spa and pool are nearly finished. There&rsquo;s no kids&rsquo; club."
+   },
+   {
+    "b": "Waldorf or Raffles?",
+    "t": "See <a href=\"/waldorf-astoria-admiralty-arch-vs-raffles-london-owo.html\">my comparison</a> with Raffles at The OWO, five minutes away."
+   },
+   {
+    "b": "Compare the rest of London.",
+    "t": "My <a href=\"/london.html\">London guide</a> puts every hotel I&rsquo;ve seen side by side."
+   }
+  ],
+  "verdict": "History you can sleep inside, facing the palace. The opening I&rsquo;m most excited to send families to.",
+  "perks_html": "Book through me and you get daily breakfast for two, a $100 hotel credit, an upgrade subject to availability, and 8am check-in, guaranteed. I&rsquo;m also your direct line to the team while you&rsquo;re there. Rates are identical to booking direct.",
+  "seo_title": "Waldorf Astoria London Admiralty Arch Preview: Rooms, Royal Suite and Opening (2027)",
+  "review": {
+   "stamp": "Hard-hat tour, November 2026",
+   "date": "2026-12-01",
+   "city": "London",
+   "country": "GB",
+   "word": "preview"
+  },
+  "perks_list": [
+   "<b>8am check-in, guaranteed</b>",
+   "Daily breakfast for two",
+   "A $100 hotel credit per stay",
+   "An upgrade, subject to availability"
+  ]
+ },
+ {
+  "island": "London",
+  "island_page": "london.html",
+  "locale": "London, England",
+  "region_label": "Neighborhood",
+  "rank_href": "london.html",
+  "know_heading": "The Fine Print, From Your Advisor",
+  "cta_island_text": "My London Guide",
+  "cta2_text": "All My Rankings",
+  "cta2_href": "rankings.html",
+  "slug": "raffles-london-owo",
+  "name": "Raffles London at The OWO",
+  "plain_name": "Raffles London at The OWO",
+  "short_name": "Raffles at The OWO",
+  "img_dir": "destinations",
+  "hero_img": "raffles-owo.jpg",
+  "img2": "raffles-owo.jpg",
+  "hide_hero_in_gallery": true,
+  "tagline": "The Old War Office on Whitehall, restored into a hotel with a butler for every room, nine restaurants and a 27,000-square-foot spa.",
+  "meta_desc": "Keith's Raffles London at The OWO review from a December 2026 site visit: the Old War Office restoration, a butler for every room, the restaurants and bars, the spa and pool, history tours, family packages and the perks of booking through him.",
+  "style_label": "Edwardian landmark (Raffles, Fora Reserve)",
+  "perfect_for": "History lovers, families, first-timers who want Westminster on foot, spa lovers",
+  "region_html": "Whitehall, Westminster, London",
+  "rank_text": "My pick for history and a big spa &middot; London guide",
+  "stat1_num": "120",
+  "stat1_label": "Rooms And Suites, Each With A Butler",
+  "stat2_num": "27,000",
+  "stat2_label": "Square Feet Of Spa",
+  "cta_line": "History, a big spa and a butler for every room. Tell me your dates and I&rsquo;ll match you to the right suite.",
+  "intro": [
+   "The OWO is the Old War Office, purpose-built on Whitehall in 1906, where Churchill once worked. After a restoration by the Hinduja family, its first hotel, it opened as Raffles in September 2023.",
+   "It&rsquo;s a whole world inside: 120 rooms and suites, nine restaurants, three bars, a ballroom and a 27,000-square-foot spa across three floors. Butler service comes with every room, not just the suites, and an in-room iPad runs the blinds, the TV and a WhatsApp line to the team.",
+   "The history is part of the stay: in-house guests get a 45-minute history tour every morning at 10:30, and there are bedtime history stories in the rooms."
+  ],
+  "stood_out": [
+   {
+    "b": "A butler for every room.",
+    "t": "Standard across every room and suite, as it is at Raffles everywhere."
+   },
+   {
+    "b": "The spa.",
+    "t": "Three floors: a dark, calm treatment floor, then a movement studio, a 24-hour gym, a 20-meter lap pool, a vitality pool, steam and sauna. Kids&rsquo; splash hours morning and afternoon; otherwise it&rsquo;s very quiet."
+   },
+   {
+    "b": "Somewhere to eat for every mood.",
+    "t": "Saison for a French brasserie breakfast, lunch or dinner; afternoon tea and all-day dining in the Drawing Room; Paper Moon for family-style pizza and pasta in the courtyard; a second, seafood-focused Italian; and Café Ciel for coffee and croissants."
+   },
+   {
+    "b": "Daily history tours.",
+    "t": "Forty-five minutes at 10:30 for in-house guests, and a great way to start a first day in London."
+   },
+   {
+    "b": "The Spy Bar.",
+    "t": "A nod to the building&rsquo;s past. Ask me and I&rsquo;ll arrange access."
+   }
+  ],
+  "know": [
+   {
+    "b": "Families, in the first half of the year.",
+    "t": "From early in the year to around June, book a suite and get a connecting Deluxe room free for children under 18. It has to be booked directly with Raffles, so I&rsquo;ll arrange it for you."
+   },
+   {
+    "b": "Upgrades and early check-in vary by season.",
+    "t": "They aren&rsquo;t guaranteed in busy periods like December. I&rsquo;ll always ask."
+   },
+   {
+    "b": "Raffles or Waldorf Astoria?",
+    "t": "See <a href=\"/waldorf-astoria-admiralty-arch-vs-raffles-london-owo.html\">my comparison</a> with Admiralty Arch, five minutes away."
+   },
+   {
+    "b": "Raffles or Corinthia?",
+    "t": "See <a href=\"/corinthia-london-vs-raffles-london-owo.html\">my comparison</a> with its Whitehall neighbor."
+   },
+   {
+    "b": "Compare the rest of London.",
+    "t": "My <a href=\"/london.html\">London guide</a> puts every hotel I&rsquo;ve seen side by side."
+   }
+  ],
+  "verdict": "A palace of history on Whitehall, with a butler for every room and one of the biggest spas in London.",
+  "perks_html": "Book through me and you get daily breakfast for two, a $100 hotel credit, a VIP welcome, and an upgrade, early check-in and late check-out, subject to availability. I&rsquo;m also your direct line to the team while you&rsquo;re there. Rates are identical to booking direct.",
+  "seo_title": "Raffles London at The OWO Review: Butlers, Spa and the Old War Office (2026)",
+  "review": {
+   "stamp": "Visited December 2026",
+   "date": "2026-12-01",
+   "city": "London",
+   "country": "GB"
+  },
+  "perks_list": [
+   "Daily breakfast for two",
+   "A $100 hotel credit",
+   "A VIP welcome",
+   "An upgrade, early check-in and late check-out, subject to availability"
+  ]
+ },
+ {
+  "island": "London",
+  "island_page": "london.html",
+  "locale": "London, England",
+  "region_label": "Neighborhood",
+  "rank_href": "london.html",
+  "know_heading": "The Fine Print, From Your Advisor",
+  "cta_island_text": "My London Guide",
+  "cta2_text": "All My Rankings",
+  "cta2_href": "rankings.html",
+  "slug": "corinthia-london",
+  "name": "Corinthia London",
+  "plain_name": "Corinthia London",
+  "short_name": "Corinthia",
+  "img_dir": "hotels",
+  "hero_img": "",
+  "img2": "",
+  "tagline": "A grand 1885 building between the Thames and Trafalgar Square, with seven penthouses, butler suites and a four-floor spa.",
+  "meta_desc": "Keith's Corinthia London review from a December 2026 site visit: the penthouses and butler suites, the Biome spa and gym, who it suits, current offers and the perks of booking through him.",
+  "style_label": "Grand Victorian on the river (Corinthia, Fora Reserve)",
+  "perfect_for": "Couples, families who need connecting rooms, business travelers, safari travelers routing through London",
+  "region_html": "Whitehall Place, by the Thames, London",
+  "rank_text": "My pick for penthouses and wellness by the river &middot; London guide",
+  "stat1_num": "7",
+  "stat1_label": "Penthouses, One With A Full River View",
+  "stat2_num": "17",
+  "stat2_label": "Treatment Rooms Over Four Floors",
+  "cta_line": "A penthouse, a butler suite or connecting rooms for the family? Tell me your dates and I&rsquo;ll set it up.",
+  "intro": [
+   "Corinthia London fills a grand building from 1885, between the Thames, Trafalgar Square and St. James&rsquo;s Park, and has been a hotel for about 15 years. Rooms are generous for London, and it&rsquo;s set up well for couples, families who need more than one room, and anyone who wants a proper desk.",
+   "At the top are seven penthouses, each named and each different: the Hamilton with a hot tub looking over Trafalgar Square, the Writers with a terrace over St. James&rsquo;s Park, the Musicians, the Royal, and one with a full river view.",
+   "Downstairs, Biome is one of the most serious hotel spas in the city: science-led wellness across four floors."
+  ],
+  "stood_out": [
+   {
+    "b": "The penthouses.",
+    "t": "Seven of them, with the full river-view penthouse from about $25,000 a night. Staying and hosting friends is welcome."
+   },
+   {
+    "b": "Butler suites.",
+    "t": "The penthouses and select suites come with a dedicated butler, round-trip transfers, afternoon tea for a day, five items pressed and soft drinks in the minibar."
+   },
+   {
+    "b": "Biome.",
+    "t": "Seventeen treatment rooms over four floors, with Wildsmith, Augustinus Bader facials and Athletic Medical Performance for recovery. The 24-hour gym has squat racks, a track and Normatec, and classes from HIIT to reformer Pilates and sound healing are complimentary."
+   },
+   {
+    "b": "Going on safari?",
+    "t": "Leave your city luggage here, take only your safari kit, and pick it up when you come back through London."
+   },
+   {
+    "b": "The Trafalgar Suite.",
+    "t": "Recently redone, with two bedrooms, at the back of the building."
+   }
+  ],
+  "know": [
+   {
+    "b": "Third night free.",
+    "t": "Running through April 2027, and it can be used to lock in early check-in or late check-out even on a two-night stay."
+   },
+   {
+    "b": "December.",
+    "t": "A current offer adds flexible check-in and check-out and a guaranteed upgrade. Ask me before you book."
+   },
+   {
+    "b": "New Year&rsquo;s Eve.",
+    "t": "The penthouses carry a minimum stay over New Year&rsquo;s."
+   },
+   {
+    "b": "Corinthia or Raffles?",
+    "t": "See <a href=\"/corinthia-london-vs-raffles-london-owo.html\">my comparison</a> with its Whitehall neighbor."
+   },
+   {
+    "b": "Compare the rest of London.",
+    "t": "My <a href=\"/london.html\">London guide</a> puts every hotel I&rsquo;ve seen side by side."
+   }
+  ],
+  "verdict": "Big rooms, serious wellness and some of London&rsquo;s best penthouses, steps from the river.",
+  "perks_html": "Book through me and you get daily breakfast for two, a $100 food and drink credit once per stay, and an upgrade, early check-in and late check-out, subject to availability. I&rsquo;m also your direct line to the team while you&rsquo;re there. Rates are identical to booking direct.",
+  "seo_title": "Corinthia London Review: Penthouses, Butler Suites and Biome Spa (2026)",
+  "review": {
+   "stamp": "Visited December 2026",
+   "date": "2026-12-01",
+   "city": "London",
+   "country": "GB"
+  },
+  "perks_list": [
+   "Daily breakfast for two",
+   "A $100 food and drink credit once per stay",
+   "An upgrade, early check-in and late check-out, subject to availability"
+  ]
+ },
+ {
+  "island": "London",
+  "island_page": "london.html",
+  "locale": "London, England",
+  "region_label": "Neighborhood",
+  "rank_href": "london.html",
+  "know_heading": "The Fine Print, From Your Advisor",
+  "cta_island_text": "My London Guide",
+  "cta2_text": "All My Rankings",
+  "cta2_href": "rankings.html",
   "slug": "the-peninsula-london",
   "name": "The Peninsula London",
   "plain_name": "The Peninsula London",
