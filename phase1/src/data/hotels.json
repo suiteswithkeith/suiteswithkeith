@@ -11629,9 +11629,9 @@
   "name": "Mandarin Oriental Hyde Park",
   "plain_name": "Mandarin Oriental Hyde Park",
   "short_name": "Mandarin Oriental Hyde Park",
-  "img_dir": "hotels",
-  "hero_img": "",
-  "img2": "",
+  "img_dir": "hotels/mandarin-oriental-hyde-park",
+  "hero_img": "exterior-christmas-night.jpg",
+  "img2": "exterior-christmas-night.jpg",
   "tagline": "Right on Hyde Park, with Harrods and Harvey Nichols on the doorstep: traditional with a modern touch, and service that notices the little things.",
   "meta_desc": "Keith's Mandarin Oriental Hyde Park review from a November 2026 stay: the Hyde Park and Knightsbridge location, which floors and suites to book, the spa and pool, the Heston Blumenthal changes coming in 2027, and the perks of booking through him.",
   "style_label": "Traditional with a modern touch (Mandarin Oriental, Fora Reserve)",
@@ -11706,6 +11706,79 @@
    "A $100 food and drink or spa credit per stay; in suites, $100 for each",
    "A personalized welcome amenity and card from hotel leadership",
    "An upgrade, early check-in and late check-out, subject to availability"
+  ],
+  "hide_hero_in_gallery": true,
+  "gallery": [
+   {
+    "src": "/images/hotels/mandarin-oriental-hyde-park/suite-living-room.jpg",
+    "alt": "A suite living room at Mandarin Oriental Hyde Park with a velvet sofa, a convex mirror and doors to a balcony",
+    "w": 933,
+    "h": 1400,
+    "caption": "A suite living room"
+   },
+   {
+    "src": "/images/hotels/mandarin-oriental-hyde-park/bedroom.jpg",
+    "alt": "A bedroom at Mandarin Oriental Hyde Park with a green leather headboard and antiqued mirror panels",
+    "w": 1400,
+    "h": 934,
+    "caption": "The bedroom"
+   },
+   {
+    "src": "/images/hotels/mandarin-oriental-hyde-park/bedside.jpg",
+    "alt": "Glass globe lamps and an antiqued mirror beside the bed at Mandarin Oriental Hyde Park",
+    "w": 934,
+    "h": 1400,
+    "caption": "Art Deco details by the bed"
+   },
+   {
+    "src": "/images/hotels/mandarin-oriental-hyde-park/lobby-christmas.jpg",
+    "alt": "The marble lobby and staircase at Mandarin Oriental Hyde Park, with a chandelier hung with Christmas baubles",
+    "w": 1400,
+    "h": 934,
+    "caption": "The lobby at Christmas"
+   },
+   {
+    "src": "/images/hotels/mandarin-oriental-hyde-park/marble-hall.jpg",
+    "alt": "A marble hall with green columns and a gilded ceiling at Mandarin Oriental Hyde Park",
+    "w": 934,
+    "h": 1400,
+    "caption": "Marble and gilt"
+   },
+   {
+    "src": "/images/hotels/mandarin-oriental-hyde-park/rosebery.jpg",
+    "alt": "The Rosebery lounge at Mandarin Oriental Hyde Park, set for afternoon tea",
+    "w": 1400,
+    "h": 934,
+    "caption": "The Rosebery, set for afternoon tea"
+   },
+   {
+    "src": "/images/hotels/mandarin-oriental-hyde-park/aubrey.jpg",
+    "alt": "The dining room at Aubrey, the Japanese restaurant at Mandarin Oriental Hyde Park",
+    "w": 1400,
+    "h": 933,
+    "caption": "Aubrey"
+   },
+   {
+    "src": "/images/hotels/mandarin-oriental-hyde-park/aubrey-library.jpg",
+    "alt": "A wood-paneled library corner at Aubrey with bookshelves and a fireplace",
+    "w": 933,
+    "h": 1400,
+    "caption": "The library corner at Aubrey"
+   },
+   {
+    "src": "/images/hotels/mandarin-oriental-hyde-park/aubrey-bar.jpg",
+    "alt": "The bar at Aubrey, with mushroom lamps along a green marble counter",
+    "w": 1400,
+    "h": 933,
+    "caption": "The bar at Aubrey"
+   },
+   {
+    "src": "/images/hotels/mandarin-oriental-hyde-park/exterior-park.jpg",
+    "alt": "The Hyde Park side of Mandarin Oriental Hyde Park, with the park in autumn",
+    "w": 1400,
+    "h": 934,
+    "caption": "The park side"
+   }
   ]
  },
  {
@@ -11842,7 +11915,7 @@
   "stat2_label": "Of Rooms Refreshed Every Year",
   "cta_line": "Theaters, dinners and a suite with a view? Tell me your dates and I&rsquo;ll pick the room.",
   "intro": [
-   "The Soho Hotel is Firmdale&rsquo;s purpose-built hotel in the middle of Soho, unlike its sisters in Covent Garden, Charlotte Street and Haymarket, which are historic conversions. It&rsquo;s tucked off the main street, and with double glazing it&rsquo;s surprisingly quiet for where it is.",
+   "The Soho Hotel is Firmdale&rsquo;s 102-room, purpose-built hotel in the middle of Soho, unlike its sisters in Covent Garden, Charlotte Street and Haymarket, which are historic conversions. It&rsquo;s tucked off the main street, and with double glazing it&rsquo;s surprisingly quiet for where it is.",
    "Firmdale is owned by the designer Kit Kemp and her family, and it shows. Every headboard is individually designed, the fabrics come from houses like Christopher Farr, and at least 10% of the rooms are refreshed every year, so nothing looks tired.",
    "Downstairs there&rsquo;s the restaurant and bar with an open kitchen, a library, a drawing room and an honesty bar you open with your room key."
   ],
@@ -11939,7 +12012,7 @@
   "cta_line": "Soho, Mayfair or both? Tell me your dates and who&rsquo;s coming, and I&rsquo;ll set it up.",
   "intro": [
    "Ham Yard feels like a village. It sits around its own courtyard at the edge of Soho: cross the street and you&rsquo;re in Mayfair, stay put and you&rsquo;re in Soho, with great restaurants in both directions.",
-   "It&rsquo;s Firmdale, so the interiors are Kit Kemp: bold fabrics, individually designed headboards and art everywhere, refreshed every year. Alongside the hotel are 24 residences for longer stays.",
+   "It&rsquo;s Firmdale, so the interiors are Kit Kemp: bold fabrics, individually designed headboards and art everywhere, refreshed every year. It has 98 rooms and suites, and alongside the hotel are 24 residences for longer stays.",
    "It has the facilities the smaller Firmdale hotels don&rsquo;t: a full spa, the group&rsquo;s best gym, a rooftop terrace for hotel guests and a two-level cinema."
   ],
   "stood_out": [
@@ -12021,7 +12094,7 @@
   "img2": "connaught.jpg",
   "hide_hero_in_gallery": true,
   "tagline": "Mayfair&rsquo;s quiet, clubby classic: freshly refurbished, a butler for every suite, Hélène Darroze downstairs and the Connaught Bar&rsquo;s martini trolley.",
-  "meta_desc": "Keith's Connaught review from a November 2026 site visit: the freshly refurbished rooms and suites, the Grosvenor Suite for families, the apartment-style signature suite, Hélène Darroze and the bars, the Aman Spa, and the Maybourne perks of booking through him.",
+  "meta_desc": "Keith's Connaught review from a November 2026 site visit: the freshly refurbished rooms and suites, the Grosvenor Suite for families, The Apartment, its signature suite, Hélène Darroze and the bars, the Aman Spa, and the Maybourne perks of booking through him.",
   "style_label": "Classic Mayfair club (Maybourne, Fora Reserve)",
   "perfect_for": "Repeat London visitors, food and martini lovers, families in connecting suites, anyone who wants quiet discretion",
   "region_html": "Carlos Place, Mayfair, London",
@@ -12050,8 +12123,8 @@
     "t": "Tableside steak Diane, flambéed desserts and counter seats facing the kitchen. Jean-Georges at The Connaught covers breakfast through dinner, and afternoon tea."
    },
    {
-    "b": "The signature suite.",
-    "t": "286 m&sup2;, apartment-style, with two balconies and a full kitchen. Lower ceilings make it feel like a cozy European loft. Around $21,000 a night, usually with a three- to five-night minimum."
+    "b": "The Apartment.",
+    "t": "The Connaught&rsquo;s signature suite, on the top floor: 286 m&sup2;, apartment-style, with two balconies, a full kitchen and a Bryan O&rsquo;Sullivan chandelier. Lower ceilings make it feel like a cozy European loft. Around $21,000 a night, usually with a three- to five-night minimum."
    },
    {
     "b": "The Aman Spa.",
