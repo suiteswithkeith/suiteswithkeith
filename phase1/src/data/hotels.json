@@ -12938,9 +12938,9 @@
   "name": "Raffles London at The OWO",
   "plain_name": "Raffles London at The OWO",
   "short_name": "Raffles at The OWO",
-  "img_dir": "destinations",
-  "hero_img": "raffles-owo.jpg",
-  "img2": "raffles-owo.jpg",
+  "img_dir": "hotels/raffles-london-owo",
+  "hero_img": "grand-staircase.jpg",
+  "img2": "grand-staircase.jpg",
   "hide_hero_in_gallery": true,
   "tagline": "The Old War Office on Whitehall, restored into a hotel with a butler for every room, nine restaurants and a 27,000-square-foot spa.",
   "meta_desc": "Keith's Raffles London at The OWO review from a December 2026 site visit: the Old War Office restoration, a butler for every room, the restaurants and bars, the spa and pool, history tours, family packages and the perks of booking through him.",
@@ -13020,6 +13020,64 @@
    "A $100 hotel credit",
    "A VIP welcome",
    "An upgrade, early check-in and late check-out, subject to availability"
+  ],
+  "gallery": [
+   {
+    "src": "/images/hotels/raffles-london-owo/entrance.jpg",
+    "alt": "The arched Whitehall entrance of Raffles London at The OWO, with Raffles and OWO plaques",
+    "w": 934,
+    "h": 1400,
+    "caption": "The Whitehall entrance"
+   },
+   {
+    "src": "/images/hotels/raffles-london-owo/corridor.jpg",
+    "alt": "A wood-paneled corridor with arched ceilings and bell lanterns at Raffles London at The OWO",
+    "w": 1400,
+    "h": 934,
+    "caption": "Original corridors of the Old War Office"
+   },
+   {
+    "src": "/images/hotels/raffles-london-owo/suite-living-room.jpg",
+    "alt": "A suite living room at Raffles London at The OWO with wood paneling, an ornate ceiling and modern art",
+    "w": 1400,
+    "h": 934,
+    "caption": "A suite, in the old offices"
+   },
+   {
+    "src": "/images/hotels/raffles-london-owo/suite-sofa.jpg",
+    "alt": "A cream sofa with check cushions against wood paneling at Raffles London at The OWO",
+    "w": 933,
+    "h": 1400,
+    "caption": "Wood paneling and soft check"
+   },
+   {
+    "src": "/images/hotels/raffles-london-owo/bedroom.jpg",
+    "alt": "A bedroom at Raffles London at The OWO with a blue-and-white ship print above the bed",
+    "w": 934,
+    "h": 1400,
+    "caption": "Naval prints above the bed"
+   },
+   {
+    "src": "/images/hotels/raffles-london-owo/bathroom.jpg",
+    "alt": "A marble bathroom at Raffles London at The OWO with a double vanity and walk-in shower",
+    "w": 1400,
+    "h": 933,
+    "caption": "Marble bathrooms"
+   },
+   {
+    "src": "/images/hotels/raffles-london-owo/bathroom-tub.jpg",
+    "alt": "A marble bathroom with a deep tub and heated towel rail at Raffles London at The OWO",
+    "w": 933,
+    "h": 1400,
+    "caption": "A deep tub"
+   },
+   {
+    "src": "/images/hotels/raffles-london-owo/pool.jpg",
+    "alt": "The 20-meter pool at Raffles London at The OWO, with daybeds under arches and the gym above",
+    "w": 1400,
+    "h": 934,
+    "caption": "The 20-meter pool"
+   }
   ]
  },
  {
