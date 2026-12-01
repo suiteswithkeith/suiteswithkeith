@@ -1,0 +1,170 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const D = '/images/hotels/mandarin-oriental-mayfair/penthouse/';
+const photos = [
+  ['dining-room', 'The Mayfair Penthouse dining room at Mandarin Oriental Mayfair, with a glass chandelier, a round table for eight and the terrace beyond', 'Dining for eight, terrace beyond'],
+  ['dining-terrace', 'A second round dining table and curved sofa opening onto the planted terrace of the Mayfair Penthouse', 'Out to the wraparound terrace'],
+  ['sofa-terrace', 'A curved cream sofa by the terrace doors in the Mayfair Penthouse', 'A corner by the terrace'],
+  ['kitchen', 'The marble island kitchen with leather stools and a wine fridge in the Mayfair Penthouse', 'The kitchen and wine fridge'],
+  ['gallery-hallway', 'A hallway hung with framed paintings in the Mayfair Penthouse', 'A gallery hallway'],
+  ['bedroom-blossom', 'A Mayfair Penthouse bedroom with hand-painted blossom wallpaper panels', 'Hand-painted wallpaper'],
+  ['bedroom-blossom-detail', 'Hand-painted blossom branches above a bed in the Mayfair Penthouse', 'Every wallpaper is painted by hand'],
+  ['bedroom-pearl', 'A Mayfair Penthouse bedroom with a shimmering mother-of-pearl wall and a gilt-framed landscape', 'Mother-of-pearl walls'],
+  ['bedroom-ginkgo', 'A Mayfair Penthouse bedroom with ginkgo-leaf wallpaper and a rust velvet headboard wall', 'Ginkgo leaves and rust velvet'],
+  ['bedroom-mirror', 'A Mayfair Penthouse bedroom with a painted mirror above the bed', 'Four bedrooms, each different'],
+  ['bathroom', 'A double vanity and bathtub in white stone in the Mayfair Penthouse', 'A double vanity and deep tub'],
+];
+
+const faq = [
+  ['How many people does the Mayfair Penthouse sleep?', 'It has four bedrooms, each designed differently, and is set up for families and groups. For a New Year&rsquo;s Eve party, the hotel&rsquo;s package hosts up to 15 guests.'],
+  ['How much is the Mayfair Penthouse?', 'Around $20,000 a night as a standard rate, depending on dates. Over New Year&rsquo;s Eve, a $35,000 package includes a butler, champagne, caviar and dessert. Send me your dates and I&rsquo;ll check.'],
+  ['Is there a minimum stay?', 'No. The residences at Mandarin Oriental Mayfair have no minimum stay.'],
+  ['What comes with it?', 'A full kitchen with a wine fridge, a stocked fridge of drinks, the hotel&rsquo;s complimentary Rolls-Royce for trips within a mile, and everything downstairs: the Atrium restaurant, Hanover Bar on the roof and a spa with a 25-meter pool.'],
+  ['What do I get booking through you?', 'Mandarin Oriental Mayfair is part of the Mandarin Oriental Fan Club and Fora Reserve, so booking through me adds daily breakfast for two, a $100 food and drink credit and a $100 spa credit, a personalized welcome amenity and card from hotel leadership, and an upgrade, early check-in and late check-out where available. Rates are identical to booking direct.'],
+];
+
+const kv = [
+  ['Where', 'The top of Mandarin Oriental Mayfair, Hanover Square'],
+  ['Bedrooms', 'Four, each with its own hand-painted or textured walls'],
+  ['Outside', 'A wraparound planted terrace with skyline views'],
+  ['Rate', 'Around $20,000 a night; New Year&rsquo;s Eve package $35,000'],
+  ['Minimum stay', 'None'],
+  ['My visit', 'Toured with the hotel, November 2026'],
+];
+---
+<Layout
+  canonical="mandarin-oriental-mayfair-penthouse-london.html"
+  title="The Mayfair Penthouse at Mandarin Oriental Mayfair, London: Four Bedrooms & a Terrace | Suites With Keith"
+  description="Keith's look at the four-bedroom Mayfair Penthouse at Mandarin Oriental Mayfair: a wraparound terrace with skyline views, hand-painted wallpaper in every bedroom, a full kitchen, around $20,000 a night, and a $35,000 New Year's Eve package for up to 15 guests."
+  preload={D + 'living-room.jpg'}
+  ctaLabel="Ask about the Penthouse"
+>
+
+<script type="application/ld+json" slot="head" set:html={JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q.replace(/&rsquo;/g, '’'), acceptedAnswer: { '@type': 'Answer', text: a.replace(/<[^>]+>/g, '').replace(/&rsquo;/g, '’') } })),
+})} />
+
+<header class="hero" style="min-height:min(78svh,720px);">
+  <img class="hero-img" src={D + 'living-room.jpg'} alt="The Mayfair Penthouse living room at Mandarin Oriental Mayfair, under a cloud of crystal pendants" fetchpriority="high" />
+  <div class="container">
+    <p class="eyebrow">London &middot; Toured November 2026</p>
+    <h1 class="display-xl" style="margin-top:18px;">The Mayfair Penthouse</h1>
+    <p class="sub">Four bedrooms at the top of Mandarin Oriental Mayfair, wrapped in a planted terrace with views over London.</p>
+    <div class="hero-ctas">
+      <a class="btn" href="#inquire" data-gtag-label="start_planning" data-gtag-location="hero">Ask about the Penthouse</a>
+      <a class="btn btn-ghost on-shadow" href="/hotels/mandarin-oriental-mayfair-london.html" style="border-color:rgba(242,239,230,.4); color:var(--band-ink);">Read my MO Mayfair review</a>
+    </div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container intro-grid">
+    <div class="reveal">
+      <p class="deck" style="max-width:44ch;">A four-bedroom home on top of one of Mayfair&rsquo;s newest hotels, with a terrace that wraps around it.</p>
+      <p class="body-2" style="margin-top:20px; max-width:58ch;">The living room sits under a cloud of crystal pendants, with a bar and a dining table for eight beside it and doors out to the terrace. There&rsquo;s a full marble kitchen with a wine fridge, a hallway hung like a gallery, and four bedrooms that are each completely different: hand-painted blossom panels in one, mother-of-pearl walls in another, ginkgo leaves and rust velvet in a third.</p>
+      <p class="body-2" style="margin-top:14px; max-width:58ch;">It&rsquo;s the hotel&rsquo;s signature residence, so you get the privacy of an apartment with Mandarin Oriental downstairs: the Atrium, Hanover Bar on the roof, a 25-meter pool, and a Rolls-Royce to take you anywhere within a mile.</p>
+    </div>
+    <div class="reveal">
+      <dl class="kv">
+        {kv.map(([k, v]) => <div class="kv-row"><dt set:html={k} /><dd set:html={v} /></div>)}
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;">
+  <div class="container">
+    <div class="photos">
+      {photos.map(([f, alt, cap]) => (
+        <figure><img src={D + f + '.jpg'} alt={alt} loading="lazy" decoding="async" /><figcaption set:html={cap} /></figure>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="section band on-shadow">
+  <div class="container" style="max-width:860px;">
+    <span class="eyebrow reveal" style="display:block; margin-bottom:16px;">New Year&rsquo;s Eve</span>
+    <h2 class="display-l reveal">Ring in 2027 at the top of Mayfair</h2>
+    <p class="body-2 reveal" style="margin-top:18px; max-width:60ch;">For New Year&rsquo;s Eve, the hotel offers the Penthouse as a $35,000 package for the night, with a butler, champagne, caviar and dessert, for up to 15 guests. Ask me if it&rsquo;s still available.</p>
+    <p class="reveal" style="margin-top:24px;"><a class="btn" href="#inquire" data-gtag-label="nye_package" data-gtag-location="penthouse">Ask about New Year&rsquo;s Eve</a></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container" style="max-width:860px;">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Booking through me</span>
+      <h2 class="display-l">What I add</h2>
+    </div>
+    <ul class="why reveal">
+      <li>Daily breakfast for two</li>
+      <li>A $100 food and drink credit and a $100 spa credit</li>
+      <li>A personalized welcome amenity and card from hotel leadership</li>
+      <li>An upgrade, early check-in and late check-out, where available</li>
+    </ul>
+    <p class="body-2 reveal" style="margin-top:18px; max-width:62ch;">Same rate as booking direct. I&rsquo;ve toured the Penthouse and know the team, so I&rsquo;ll set up the details before you arrive.</p>
+    <dl class="kv reveal" style="margin-top:24px;">
+      <div class="kv-row"><dt>The hotel</dt><dd><a href="/hotels/mandarin-oriental-mayfair-london.html">My Mandarin Oriental Mayfair review</a></dd></div>
+      <div class="kv-row"><dt>Comparing London?</dt><dd><a href="/chancery-rosewood-residences-london.html">The Chancery Rosewood Houses</a>, <a href="/the-newman-penthouse-london.html">The Newman Penthouse</a>, and more <a href="/luxury-villas.html">villas &amp; penthouses</a></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;">
+  <div class="container" style="max-width:820px;">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Before you ask</span>
+      <h2 class="display-l">The questions I get</h2>
+    </div>
+    <div class="faq reveal">
+      {faq.map(([q, a]) => (
+        <details>
+          <summary set:html={q} />
+          <p class="body-2" set:html={a} />
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="section inquire band on-shadow" id="inquire" style="scroll-margin-top:70px;">
+  <div class="container">
+    <span class="eyebrow reveal" style="display:block; margin-bottom:16px;">The Mayfair Penthouse</span>
+    <h2 class="display-l reveal">When are you thinking?</h2>
+    <p class="deck reveal" style="margin:18px auto 0; max-width:44ch;">Tell me your dates and who&rsquo;s coming, and I&rsquo;ll check the Penthouse for you.</p>
+    <form class="inquire-form reveal" action="https://formspree.io/f/mjgnadov" method="POST">
+      <input type="hidden" name="_subject" value="MO Mayfair Penthouse inquiry" />
+      <input type="hidden" name="hotel" value="Mandarin Oriental Mayfair Penthouse, London" />
+      <input type="hidden" name="page" value="mandarin-oriental-mayfair-penthouse-london" />
+      <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
+      <div class="step1">
+        <label for="q-when" style="color:var(--band-ash);">When are you thinking?</label>
+        <input id="q-when" type="text" name="travel_dates" placeholder="New Year's Eve · 12 guests" required autocomplete="off" />
+      </div>
+      <div class="step2">
+        <label for="q-name" style="color:var(--band-ash);">And where do I send the plan?</label>
+        <input id="q-name" type="text" name="name" placeholder="Name" required autocomplete="name" />
+        <input id="q-email" type="email" name="email" placeholder="Email" required autocomplete="email" />
+        <label for="q-details" style="margin-top:2px; color:var(--band-ash);">Anything else? Occasion, group size (optional)</label>
+        <input id="q-details" type="text" name="details" placeholder="Family of six · 5 nights" autocomplete="off" />
+      </div>
+      <button type="submit" class="btn" data-gtag-label="villa_inquiry_send" data-gtag-location="villa_cta">Send</button>
+      <p class="note" style="color:var(--band-ash);">Traveling within the next 30 days? You&rsquo;ll hear from me today.</p>
+      <p class="status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+</Layout>
+
+<style>
+  .intro-grid { display: grid; gap: 44px; grid-template-columns: 1fr; align-items: start; }
+  @media (min-width: 900px) { .intro-grid { grid-template-columns: 1.4fr 1fr; gap: 80px; } }
+  .intro-grid > * { min-width: 0; }
+  .why { margin-top: 24px; padding-left: 1.1em; max-width: 62ch; }
+  .why li { margin-bottom: 10px; line-height: 1.55; }
+</style>
