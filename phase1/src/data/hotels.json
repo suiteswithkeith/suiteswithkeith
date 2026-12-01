@@ -12124,7 +12124,7 @@
    },
    {
     "b": "The Apartment.",
-    "t": "The Connaught&rsquo;s signature suite, on the top floor: 286 m&sup2;, apartment-style, with two balconies, a full kitchen and a Bryan O&rsquo;Sullivan chandelier. Lower ceilings make it feel like a cozy European loft. Around $21,000 a night, usually with a three- to five-night minimum."
+    "t": "The Connaught&rsquo;s signature suite, on the top floor: 286 m&sup2;, apartment-style, with a living room and a dining room for eight, each opening onto its own terrace, a main bedroom with a dressing room and a bathroom built around a freestanding tub, a kitchen, and a guest powder room. A connecting Deluxe Room makes it a two-bedroom. Lower ceilings make it feel like a cozy European loft, with a Bryan O&rsquo;Sullivan chandelier. Around $21,000 a night, usually with a three- to five-night minimum."
    },
    {
     "b": "The Aman Spa.",
@@ -12265,7 +12265,15 @@
     "h": 934,
     "caption": "The Aman Spa pool"
    }
-  ]
+  ],
+  "floor_plan": {
+   "src": "/images/hotels/the-connaught/apartment-floor-plan.jpg",
+   "w": 1600,
+   "h": 938,
+   "heading": "The Apartment, room by room",
+   "alt": "Floor plan of The Apartment at The Connaught: main bedroom, dressing room, bathroom, living room, dining room, kitchen, two terraces and the connecting Deluxe Room 601",
+   "caption": "Floor plan courtesy of The Connaught. Tap to see it full size."
+  }
  },
  {
   "island": "London",
