@@ -12232,17 +12232,17 @@
    },
    {
     "src": "/images/hotels/ham-yard/terrace-dining.jpg",
-    "alt": "A dining table under a globe chandelier opening onto a private terrace with views to the BT Tower at Ham Yard Hotel",
+    "alt": "A dining table under a globe chandelier opening onto a private terrace with views to the BT Tower in a residence at Ham Yard Hotel",
     "w": 1400,
     "h": 934,
-    "caption": "A private terrace with a city view"
+    "caption": "A residence, with a private terrace and city view"
    },
    {
     "src": "/images/hotels/ham-yard/kitchen.jpg",
     "alt": "A full kitchen beside the dining table, with doors to the terrace, at Ham Yard Hotel",
     "w": 1400,
     "h": 933,
-    "caption": "A full kitchen off the dining room"
+    "caption": "The residence kitchen"
    },
    {
     "src": "/images/hotels/ham-yard/rooftop.jpg",
@@ -12286,7 +12286,21 @@
     "h": 934,
     "caption": "The yard at Christmas"
    }
-  ]
+  ],
+  "floor_plan": {
+   "eyebrow": "Where it is",
+   "heading": "Between Soho and Mayfair",
+   "intro": "Ham Yard sits on its own little yard off Great Windmill Street, a few minutes from Piccadilly Circus. Mayfair, Carnaby Street and Liberty are one way; Soho, Chinatown and the West End theaters the other.",
+   "src": "/images/hotels/ham-yard/map-neighborhood.jpg",
+   "w": 1280,
+   "h": 1177,
+   "alt": "Illustrated map of the streets around Ham Yard Hotel: Mayfair, Soho, Carnaby Street, Piccadilly Circus, Covent Garden and Trafalgar Square",
+   "src2": "/images/hotels/ham-yard/map-village.jpg",
+   "w2": 1600,
+   "h2": 1063,
+   "alt2": "Illustrated map of Ham Yard itself: the hotel, the bar and restaurant, the shops around the yard and the Lyric pub",
+   "caption": "Maps courtesy of Firmdale Hotels. Tap to see them full size."
+  }
  },
  {
   "island": "London",
