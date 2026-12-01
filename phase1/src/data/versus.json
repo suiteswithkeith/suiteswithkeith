@@ -7015,5 +7015,202 @@
     "label": "My London guide"
    }
   ]
+ },
+ "the-goring-vs-the-connaught": {
+  "title": "The Goring or The Connaught | Suites With Keith",
+  "description": "Keith compares The Goring and The Connaught, two of London's most discreet classic hotels: family-owned Belgravia warmth versus Mayfair's members'-club polish, dining, rooms and booking perks.",
+  "eyebrow": "Head-to-head &middot; London",
+  "h1_a": "The Goring",
+  "h1_b": "The Connaught?",
+  "deck": "Two of London&rsquo;s most discreet classics. One is family-owned and warm in Belgravia; the other feels like a private members&rsquo; club in Mayfair.",
+  "stamp": "From my 2026 site visits",
+  "preload": "/images/hotels/the-connaught/exterior-christmas.jpg",
+  "choose": [
+   {
+    "eyebrow": "Choose The Goring",
+    "h3": "If you want warmth and a family story",
+    "lead": "Four generations of the Goring family, 69 individually designed rooms, a private garden, guaranteed connecting rooms and a Michelin-starred Dining Room with trolleys of champagne and cheese."
+   },
+   {
+    "eyebrow": "Choose The Connaught",
+    "h3": "If you want a Mayfair club",
+    "lead": "Hidden corners, Hélène Darroze&rsquo;s three stars, the Connaught Bar&rsquo;s martini trolley, the Aman Spa and a butler for every suite.",
+    "img": "/images/hotels/the-connaught/exterior-christmas.jpg",
+    "alt": "The Connaught",
+    "w": 1400,
+    "h": 934
+   }
+  ],
+  "rows": [
+   [
+    "Where",
+    "Belgravia, by Buckingham Palace",
+    "Mayfair, by Mount Street"
+   ],
+   [
+    "Ownership",
+    "Family-owned, four generations",
+    "Maybourne"
+   ],
+   [
+    "Size",
+    "69 rooms",
+    "116 rooms"
+   ],
+   [
+    "The feel",
+    "Warm and personal",
+    "Discreet and exclusive"
+   ],
+   [
+    "Dining",
+    "The Dining Room (one Michelin star)",
+    "Hélène Darroze (three stars), the Grill"
+   ],
+   [
+    "Spa",
+    "No big spa",
+    "The Aman Spa"
+   ],
+   [
+    "For families",
+    "Connecting rooms guaranteed at booking",
+    "The Grosvenor Suite, one to three bedrooms"
+   ],
+   [
+    "Through me",
+    "Breakfast, a $100 credit, upgrade on availability",
+    "Breakfast, a &pound;100 to &pound;250 credit, upgrade on availability"
+   ]
+  ],
+  "footnote": "Both are bookable through me at the same rate as booking direct, with the perks below.",
+  "verdict": {
+   "h2": "Warmth, or polish?",
+   "paras": [
+    "The Goring is the one for travelers who want classic British style with genuine warmth: it&rsquo;s still run by the family who built it, and the service is about grace, not rules.",
+    "The Connaught is more polished and more exclusive, with better dining, a real spa and the Connaught Bar. For families who need connecting rooms, The Goring guarantees them at booking."
+   ]
+  },
+  "subject": "The Goring vs Connaught Inquiry",
+  "hotel": "The Goring / The Connaught",
+  "placeholder": "June, 4 nights, family of four",
+  "related": [
+   {
+    "href": "/hotels/the-goring-london.html",
+    "label": "The Goring review"
+   },
+   {
+    "href": "/hotels/connaught-london.html",
+    "label": "The Connaught review"
+   },
+   {
+    "href": "/the-goring-vs-the-lanesborough.html",
+    "label": "The Goring or The Lanesborough"
+   },
+   {
+    "href": "/claridges-vs-the-connaught.html",
+    "label": "Claridge&rsquo;s or The Connaught"
+   },
+   {
+    "href": "/london.html",
+    "label": "My London guide"
+   }
+  ]
+ },
+ "the-goring-vs-the-lanesborough": {
+  "title": "The Goring or The Lanesborough | Suites With Keith",
+  "description": "Keith compares The Goring and The Lanesborough, London's two most quintessentially British hotels near Buckingham Palace and Hyde Park Corner: family ownership, butlers, families and booking perks.",
+  "eyebrow": "Head-to-head &middot; London",
+  "h1_a": "The Goring",
+  "h1_b": "The Lanesborough?",
+  "deck": "London&rsquo;s two most quintessentially British hotels, a short walk apart. Both are about warmth; they deliver it differently.",
+  "stamp": "From my 2026 site visits",
+  "preload": "/images/hotels/the-lanesborough/bedroom.jpg",
+  "choose": [
+   {
+    "eyebrow": "Choose The Goring",
+    "h3": "If you want a family-run classic",
+    "lead": "Owned by the same family for four generations, with a private garden, a Michelin-starred Dining Room and connecting rooms guaranteed at booking."
+   },
+   {
+    "eyebrow": "Choose The Lanesborough",
+    "h3": "If you want a butler for everyone",
+    "lead": "A Grade I listed Regency house with a personal butler in every room, a large subterranean spa and the Royal Suite for up to seven bedrooms.",
+    "img": "/images/hotels/the-lanesborough/bedroom.jpg",
+    "alt": "The Lanesborough",
+    "w": 1600,
+    "h": 1066
+   }
+  ],
+  "rows": [
+   [
+    "Where",
+    "Belgravia, by Buckingham Palace",
+    "Hyde Park Corner"
+   ],
+   [
+    "Ownership",
+    "Family-owned",
+    "Oetker Collection"
+   ],
+   [
+    "Size",
+    "69 rooms",
+    "93 rooms, half suites"
+   ],
+   [
+    "Service",
+    "Warm and personal",
+    "A butler in every room"
+   ],
+   [
+    "Spa",
+    "No big spa",
+    "A large spa with daily classes"
+   ],
+   [
+    "For families",
+    "Connecting rooms guaranteed",
+    "The Royal Suite, up to seven bedrooms"
+   ],
+   [
+    "Through me",
+    "Breakfast, a $100 credit, upgrade on availability",
+    "Breakfast, a &euro;100 to &euro;200 credit, the hotel car"
+   ]
+  ],
+  "footnote": "Both are bookable through me at the same rate as booking direct, with the perks below.",
+  "verdict": {
+   "h2": "Family-run, or butler-led?",
+   "paras": [
+    "The Goring is the more personal of the two, a hotel still run by the family who built it, with a garden and a dining room that feel like old London.",
+    "The Lanesborough is grander, with a spa and a butler for every guest, and its Royal Suite is the answer for big multi-generational trips."
+   ]
+  },
+  "subject": "The Goring vs Lanesborough Inquiry",
+  "hotel": "The Goring / The Lanesborough",
+  "placeholder": "May, 5 nights, three generations",
+  "related": [
+   {
+    "href": "/hotels/the-goring-london.html",
+    "label": "The Goring review"
+   },
+   {
+    "href": "/hotels/lanesborough-london.html",
+    "label": "The Lanesborough review"
+   },
+   {
+    "href": "/the-goring-vs-the-connaught.html",
+    "label": "The Goring or The Connaught"
+   },
+   {
+    "href": "/the-lanesborough-vs-the-dorchester.html",
+    "label": "The Lanesborough or The Dorchester"
+   },
+   {
+    "href": "/london.html",
+    "label": "My London guide"
+   }
+  ]
  }
 }
