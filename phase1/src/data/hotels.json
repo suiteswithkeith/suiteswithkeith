@@ -12590,9 +12590,9 @@
   "name": "The Goring",
   "plain_name": "The Goring",
   "short_name": "The Goring",
-  "img_dir": "hotels",
-  "hero_img": "",
-  "img2": "",
+  "img_dir": "hotels/the-goring",
+  "hero_img": "veranda.jpg",
+  "img2": "veranda.jpg",
   "tagline": "London&rsquo;s family-owned grand hotel in Belgravia: four generations of Gorings, 69 individually designed rooms, a Michelin-starred dining room and warmth over formality.",
   "meta_desc": "Keith's review of The Goring, London, from a November 2026 visit: the family-owned Belgravia hotel, its Belgravia Suites and garden rooms, the Michelin-starred Dining Room, its royal story, who it suits and the perks of booking through him.",
   "style_label": "Family-owned Belgravia classic (independent)",
@@ -12666,6 +12666,72 @@
    "Daily full breakfast for two per bedroom",
    "A $100 food and drink credit",
    "An upgrade, early check-in and late check-out, subject to availability"
+  ],
+  "hide_hero_in_gallery": true,
+  "gallery": [
+   {
+    "src": "/images/hotels/the-goring/bedroom-sheep.jpg",
+    "alt": "A bedroom at The Goring with gold damask walls, a black headboard and Barbara the sheep in a Santa hat on the bed",
+    "w": 1400,
+    "h": 933,
+    "caption": "Barbara the sheep, dressed for Christmas"
+   },
+   {
+    "src": "/images/hotels/the-goring/bedroom-window.jpg",
+    "alt": "A bedroom at The Goring with gold silk walls, swagged curtains and a glass chandelier",
+    "w": 1400,
+    "h": 933,
+    "caption": "Silk walls and swagged curtains"
+   },
+   {
+    "src": "/images/hotels/the-goring/red-bedroom.jpg",
+    "alt": "A bedroom at The Goring with deep red embroidered wallpaper and a carved headboard",
+    "w": 1400,
+    "h": 934,
+    "caption": "Every room is designed differently"
+   },
+   {
+    "src": "/images/hotels/the-goring/suite-sitting-room.jpg",
+    "alt": "A suite sitting room at The Goring with a marble fireplace, a gilded oval mirror and hand-painted bird wallpaper",
+    "w": 1400,
+    "h": 934,
+    "caption": "A suite sitting room with hand-painted birds"
+   },
+   {
+    "src": "/images/hotels/the-goring/dining-room.jpg",
+    "alt": "The Dining Room at The Goring with green silk walls, mirrors and paintings",
+    "w": 1400,
+    "h": 934,
+    "caption": "The Michelin-starred Dining Room"
+   },
+   {
+    "src": "/images/hotels/the-goring/dining-room-chandelier.jpg",
+    "alt": "The Dining Room at The Goring with crystal chandeliers and swagged curtains",
+    "w": 1400,
+    "h": 934,
+    "caption": "The Dining Room, by day"
+   },
+   {
+    "src": "/images/hotels/the-goring/garden-entrance.jpg",
+    "alt": "Black glazed doors flanked by palms at The Goring&rsquo;s garden entrance",
+    "w": 1400,
+    "h": 934,
+    "caption": "The garden door"
+   },
+   {
+    "src": "/images/hotels/the-goring/veranda-exterior.jpg",
+    "alt": "The black-framed glass Veranda at The Goring seen from the garden",
+    "w": 1400,
+    "h": 933,
+    "caption": "The Veranda from the garden"
+   },
+   {
+    "src": "/images/hotels/the-goring/garden-bar.jpg",
+    "alt": "The Garden Bar at The Goring framed by a Christmas arch of greenery and berries",
+    "w": 933,
+    "h": 1400,
+    "caption": "The Garden Bar at Christmas"
+   }
   ]
  },
  {

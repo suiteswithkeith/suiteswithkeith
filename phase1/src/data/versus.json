@@ -7029,7 +7029,11 @@
    {
     "eyebrow": "Choose The Goring",
     "h3": "If you want warmth and a family story",
-    "lead": "Four generations of the Goring family, 69 individually designed rooms, a private garden, guaranteed connecting rooms and a Michelin-starred Dining Room with trolleys of champagne and cheese."
+    "lead": "Four generations of the Goring family, 69 individually designed rooms, a private garden, guaranteed connecting rooms and a Michelin-starred Dining Room with trolleys of champagne and cheese.",
+    "img": "/images/hotels/the-goring/veranda.jpg",
+    "alt": "The Veranda at The Goring",
+    "w": 1400,
+    "h": 934
    },
    {
     "eyebrow": "Choose The Connaught",
@@ -7130,7 +7134,11 @@
    {
     "eyebrow": "Choose The Goring",
     "h3": "If you want a family-run classic",
-    "lead": "Owned by the same family for four generations, with a private garden, a Michelin-starred Dining Room and connecting rooms guaranteed at booking."
+    "lead": "Owned by the same family for four generations, with a private garden, a Michelin-starred Dining Room and connecting rooms guaranteed at booking.",
+    "img": "/images/hotels/the-goring/veranda.jpg",
+    "alt": "The Veranda at The Goring",
+    "w": 1400,
+    "h": 934
    },
    {
     "eyebrow": "Choose The Lanesborough",
@@ -7755,7 +7763,11 @@
    {
     "eyebrow": "Choose The Goring",
     "h3": "If you want a family-run classic",
-    "lead": "Four generations of the Goring family, a private garden, a Michelin-starred Dining Room and connecting rooms guaranteed at booking."
+    "lead": "Four generations of the Goring family, a private garden, a Michelin-starred Dining Room and connecting rooms guaranteed at booking.",
+    "img": "/images/hotels/the-goring/veranda.jpg",
+    "alt": "The Veranda at The Goring",
+    "w": 1400,
+    "h": 934
    }
   ],
   "rows": [
