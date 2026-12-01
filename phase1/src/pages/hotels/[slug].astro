@@ -69,6 +69,7 @@ const reviewSchema = h.review && JSON.stringify({
         <p class="stamp plain" style="font-weight:400; color:var(--brass); margin:0 0 14px;" set:html={`Book ${h.short_name} through me and you get`} />
         <ul style="list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:10px;">
           {h.perks_list.map((x) => <li style="padding-left:22px; position:relative; line-height:1.5;"><span style="position:absolute; left:0; color:var(--brass);">&#10003;</span><span set:html={x} /></li>)}
+          {/^(Visited|Stayed|Toured|Hard-hat)/.test(h.review?.stamp ?? '') && <li style="padding-left:22px; position:relative; line-height:1.5;"><span style="position:absolute; left:0; color:var(--brass);">&#10003;</span><span>Someone who knows the team on a first-name basis, and briefs them on you before you arrive</span></li>}
         </ul>
         <p class="body-2" style="margin-top:16px;">Same rate as booking direct. You only get these by booking through an advisor like me.</p>
         <p style="margin-top:18px;"><a class="btn" href="#inquire" data-gtag-label="perks_box" data-gtag-location="hotel_top">Check my dates and perks</a></p>
