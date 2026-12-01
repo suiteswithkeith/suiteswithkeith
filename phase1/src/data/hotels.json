@@ -13094,9 +13094,9 @@
   "name": "Corinthia London",
   "plain_name": "Corinthia London",
   "short_name": "Corinthia",
-  "img_dir": "hotels",
-  "hero_img": "",
-  "img2": "",
+  "img_dir": "hotels/corinthia-london",
+  "hero_img": "view-skyline.jpg",
+  "img2": "view-skyline.jpg",
   "tagline": "A grand 1885 building between the Thames and Trafalgar Square, with seven penthouses, butler suites and a four-floor spa.",
   "meta_desc": "Keith's Corinthia London review from a December 2026 site visit: the penthouses and butler suites, the Biome spa and gym, who it suits, current offers and the perks of booking through him.",
   "style_label": "Grand Victorian on the river (Corinthia, Fora Reserve)",
@@ -13188,7 +13188,73 @@
    "h2": 1440,
    "alt2": "Floor plan of the Trafalgar Suite at Corinthia London: living room, bathroom with freestanding tub and bedroom",
    "caption": "Floor plans courtesy of Corinthia London."
-  }
+  },
+  "hide_hero_in_gallery": true,
+  "gallery": [
+   {
+    "src": "/images/hotels/corinthia-london/view-london-eye.jpg",
+    "alt": "The London Eye across the Thames from the top of Corinthia London",
+    "w": 933,
+    "h": 1400,
+    "caption": "The London Eye, across the river"
+   },
+   {
+    "src": "/images/hotels/corinthia-london/penthouse-living-room.jpg",
+    "alt": "A curved penthouse living room at Corinthia London with floor-to-ceiling curtains and a blossom rug",
+    "w": 1400,
+    "h": 933,
+    "caption": "A penthouse living room in the curve of the building"
+   },
+   {
+    "src": "/images/hotels/corinthia-london/penthouse-bedroom.jpg",
+    "alt": "A penthouse bedroom at Corinthia London under the mansard roof, with an abstract painting and a chaise by the window",
+    "w": 1400,
+    "h": 934,
+    "caption": "A bedroom under the mansard roof"
+   },
+   {
+    "src": "/images/hotels/corinthia-london/spa-bathroom.jpg",
+    "alt": "A penthouse bathroom at Corinthia London with a fireplace, onyx vanity and tufted ottoman",
+    "w": 1400,
+    "h": 934,
+    "caption": "A bathroom with its own fireplace"
+   },
+   {
+    "src": "/images/hotels/corinthia-london/round-tub.jpg",
+    "alt": "A round freestanding tub in a curved marble alcove at Corinthia London",
+    "w": 1400,
+    "h": 934,
+    "caption": "The round tub"
+   },
+   {
+    "src": "/images/hotels/corinthia-london/butterfly-bedroom.jpg",
+    "alt": "A bedroom at Corinthia London with a tufted headboard and a framed butterfly artwork",
+    "w": 1400,
+    "h": 934,
+    "caption": "Butterflies above the bed"
+   },
+   {
+    "src": "/images/hotels/corinthia-london/trafalgar-living-room.jpg",
+    "alt": "A living room at Corinthia London with a curved green velvet sofa and a marble table",
+    "w": 1400,
+    "h": 934,
+    "caption": "A newly redone suite"
+   },
+   {
+    "src": "/images/hotels/corinthia-london/suite-bedroom.jpg",
+    "alt": "A suite bedroom at Corinthia London with a dark velvet headboard and an abstract print",
+    "w": 1400,
+    "h": 934,
+    "caption": "A suite bedroom"
+   },
+   {
+    "src": "/images/hotels/corinthia-london/view-bridges.jpg",
+    "alt": "The Thames and Waterloo Bridge from the top of Corinthia London at dusk",
+    "w": 1400,
+    "h": 933,
+    "caption": "Waterloo Bridge at dusk"
+   }
+  ]
  },
  {
   "island": "London",

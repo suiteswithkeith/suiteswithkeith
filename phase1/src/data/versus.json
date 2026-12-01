@@ -7335,7 +7335,11 @@
    {
     "eyebrow": "Choose Corinthia London",
     "h3": "If you want penthouses and wellness",
-    "lead": "Seven penthouses including one with a full river view, butler suites with transfers and afternoon tea, and Biome: 17 treatment rooms and a serious gym."
+    "lead": "Seven penthouses including one with a full river view, butler suites with transfers and afternoon tea, and Biome: 17 treatment rooms and a serious gym.",
+    "img": "/images/hotels/corinthia-london/penthouse-living-room.jpg",
+    "alt": "A penthouse living room at Corinthia London",
+    "w": 1400,
+    "h": 934
    },
    {
     "eyebrow": "Choose Raffles at The OWO",
@@ -7422,7 +7426,11 @@
    {
     "eyebrow": "Choose Corinthia London",
     "h3": "If you want penthouses and a big spa",
-    "lead": "Seven penthouses, butler suites, and Biome, with 17 treatment rooms and complimentary classes."
+    "lead": "Seven penthouses, butler suites, and Biome, with 17 treatment rooms and complimentary classes.",
+    "img": "/images/hotels/corinthia-london/penthouse-living-room.jpg",
+    "alt": "A penthouse living room at Corinthia London",
+    "w": 1400,
+    "h": 934
    },
    {
     "eyebrow": "Choose The Savoy",
@@ -7606,7 +7614,11 @@
    {
     "eyebrow": "Choose Corinthia London",
     "h3": "If you want a proven hotel with a big spa",
-    "lead": "Generous rooms, seven penthouses, butler suites with transfers and afternoon tea, and Biome across four floors."
+    "lead": "Generous rooms, seven penthouses, butler suites with transfers and afternoon tea, and Biome across four floors.",
+    "img": "/images/hotels/corinthia-london/penthouse-living-room.jpg",
+    "alt": "A penthouse living room at Corinthia London",
+    "w": 1400,
+    "h": 934
    }
   ],
   "rows": [
