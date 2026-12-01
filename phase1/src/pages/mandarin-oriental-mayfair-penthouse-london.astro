@@ -17,6 +17,7 @@ const photos = [
 ];
 
 const faq = [
+  ['How big is the Mayfair Penthouse?', 'It&rsquo;s 5,444 square feet (506 m&sup2;) inside, with another 2,500 square feet (232 m&sup2;) of terraces across two levels. The living room is 527 square feet, the dining room 463, the kitchen 280 and the main bedroom 474.'],
   ['How many people does the Mayfair Penthouse sleep?', 'It has four bedrooms, each designed differently, and is set up for families and groups. For a New Year&rsquo;s Eve party, the hotel&rsquo;s package hosts up to 15 guests.'],
   ['How much is the Mayfair Penthouse?', 'Around $20,000 a night as a standard rate, depending on dates. Over New Year&rsquo;s Eve, a $35,000 package includes a butler, champagne, caviar and dessert. Send me your dates and I&rsquo;ll check.'],
   ['Is there a minimum stay?', 'No. The residences at Mandarin Oriental Mayfair have no minimum stay.'],
@@ -26,8 +27,9 @@ const faq = [
 
 const kv = [
   ['Where', 'The top of Mandarin Oriental Mayfair, Hanover Square'],
+  ['Size', '5,444 sq ft (506 m&sup2;) inside, plus 2,500 sq ft (232 m&sup2;) of terraces on two levels'],
   ['Bedrooms', 'Four, each with its own hand-painted or textured walls'],
-  ['Outside', 'A wraparound planted terrace with skyline views'],
+  ['Outside', 'A wraparound terrace with a table for eight and a lounge, and a spiral stair to a roof terrace with sun loungers'],
   ['Rate', 'Around $20,000 a night; New Year&rsquo;s Eve package $35,000'],
   ['Minimum stay', 'None'],
   ['My visit', 'Toured with the hotel, November 2026'],
@@ -36,7 +38,7 @@ const kv = [
 <Layout
   canonical="mandarin-oriental-mayfair-penthouse-london.html"
   title="The Mayfair Penthouse at Mandarin Oriental Mayfair, London: Four Bedrooms & a Terrace | Suites With Keith"
-  description="Keith's look at the four-bedroom Mayfair Penthouse at Mandarin Oriental Mayfair: a wraparound terrace with skyline views, hand-painted wallpaper in every bedroom, a full kitchen, around $20,000 a night, and a $35,000 New Year's Eve package for up to 15 guests."
+  description="Keith's look at the four-bedroom Mayfair Penthouse at Mandarin Oriental Mayfair: 5,444 square feet with floor plans, 2,500 square feet of terraces with skyline views, hand-painted wallpaper in every bedroom, a full kitchen, around $20,000 a night, and a $35,000 New Year's Eve package for up to 15 guests."
   preload={D + 'living-room.jpg'}
   ctaLabel="Ask about the Penthouse"
 >
@@ -82,6 +84,21 @@ const kv = [
         <figure><img src={D + f + '.jpg'} alt={alt} loading="lazy" decoding="async" /><figcaption set:html={cap} /></figure>
       ))}
     </div>
+  </div>
+</section>
+
+<section class="section plans-sec">
+  <div class="container" style="max-width:1100px;">
+    <div class="sec-head reveal">
+      <span class="eyebrow">The layout</span>
+      <h2 class="display-l">5,444 square feet, and a roof terrace above</h2>
+    </div>
+    <p class="body-2 reveal" style="max-width:62ch;">The main floor: a foyer from the lift, the main bedroom with its dressing room, three more bedrooms, the kitchen with an island, and the living and dining rooms opening onto the terrace. A spiral stair climbs to a second terrace on the roof, with sun loungers. Tap a plan to see it full size.</p>
+    <div class="plans">
+      <figure><a href={D + 'plan-main.jpg'} target="_blank" rel="noopener"><img src={D + 'plan-main.jpg'} alt="Floor plan of the Mayfair Penthouse main floor: four bedrooms, kitchen, living and dining rooms and the wraparound terrace" width="1095" height="1210" loading="lazy" decoding="async" /></a><figcaption>Main floor and terrace</figcaption></figure>
+      <figure><a href={D + 'plan-roof.jpg'} target="_blank" rel="noopener"><img src={D + 'plan-roof.jpg'} alt="Floor plan of the Mayfair Penthouse roof terrace with sun loungers above the main floor" width="1095" height="1210" loading="lazy" decoding="async" /></a><figcaption>The roof terrace above</figcaption></figure>
+    </div>
+    <p class="body-2" style="margin-top:14px; font-size:.85rem; color:var(--ash);">Floor plans courtesy of Mandarin Oriental Mayfair.</p>
   </div>
 </section>
 
@@ -167,4 +184,11 @@ const kv = [
   .intro-grid > * { min-width: 0; }
   .why { margin-top: 24px; padding-left: 1.1em; max-width: 62ch; }
   .why li { margin-bottom: 10px; line-height: 1.55; }
+  .plans { display: grid; gap: 28px; grid-template-columns: 1fr; margin-top: 28px; }
+  @media (min-width: 760px) { .plans { grid-template-columns: 1fr 1fr; } }
+  .plans figure { margin: 0; }
+  .plans a { display: block; background: #FBFAF6; border: 1px solid rgba(131,98,41,.25); padding: 14px; }
+  .plans img { display: block; width: 100%; height: auto; }
+  .plans figcaption { font-size: 13px; color: var(--ash); margin-top: 10px; letter-spacing: .04em; }
+  .plans-sec { border-top: 1px solid rgba(0,0,0,.08); }
 </style>
