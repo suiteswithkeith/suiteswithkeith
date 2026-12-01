@@ -124,7 +124,9 @@ const reviewSchema = h.review && JSON.stringify({
       <span class="eyebrow" set:html={h.floor_plan.eyebrow ?? 'The layout'} />
       <h2 class="display-l" set:html={h.floor_plan.heading} />
     </div>
+    {h.floor_plan.intro && <p class="reveal" style="max-width:62ch; margin-bottom:28px;" set:html={h.floor_plan.intro} />}
     <a href={h.floor_plan.src} target="_blank" rel="noopener" style="display:block; background:#FBFAF6; border:1px solid rgba(131,98,41,.25); padding:clamp(12px,3vw,28px);"><img src={h.floor_plan.src} alt={h.floor_plan.alt} width={h.floor_plan.w} height={h.floor_plan.h} loading="lazy" decoding="async" style="display:block; width:100%; height:auto;" /></a>
+    {h.floor_plan.src2 && <a href={h.floor_plan.src2} target="_blank" rel="noopener" style="display:block; margin-top:22px; background:#FBFAF6; border:1px solid rgba(131,98,41,.25); padding:clamp(12px,3vw,28px);"><img src={h.floor_plan.src2} alt={h.floor_plan.alt2} width={h.floor_plan.w2} height={h.floor_plan.h2} loading="lazy" decoding="async" style="display:block; width:100%; height:auto;" /></a>}
     {h.floor_plan.caption && <p class="body-2" style="margin-top:14px; font-size:.85rem; color:var(--ash);" set:html={h.floor_plan.caption} />}
   </div>
 </section>
