@@ -12586,6 +12586,98 @@
   "cta_island_text": "My London Guide",
   "cta2_text": "All My Rankings",
   "cta2_href": "rankings.html",
+  "slug": "the-goring-london",
+  "name": "The Goring",
+  "plain_name": "The Goring",
+  "short_name": "The Goring",
+  "img_dir": "hotels",
+  "hero_img": "",
+  "img2": "",
+  "tagline": "London&rsquo;s family-owned grand hotel in Belgravia: four generations of Gorings, 69 individually designed rooms, a Michelin-starred dining room and warmth over formality.",
+  "meta_desc": "Keith's review of The Goring, London, from a November 2026 visit: the family-owned Belgravia hotel, its Belgravia Suites and garden rooms, the Michelin-starred Dining Room, its royal story, who it suits and the perks of booking through him.",
+  "style_label": "Family-owned Belgravia classic (independent)",
+  "perfect_for": "Travelers who want classic British warmth, families who need connecting rooms, food lovers, anyone tired of chain hotels",
+  "region_html": "Beeston Place, Belgravia, London",
+  "rank_text": "My pick for family-owned charm &middot; London guide",
+  "stat1_num": "4",
+  "stat1_label": "Generations Of The Goring Family",
+  "stat2_num": "69",
+  "stat2_label": "Rooms, Each Designed Individually",
+  "cta_line": "Garden view, a Belgravia Suite or connecting rooms for the family? Tell me your dates and I&rsquo;ll set it up.",
+  "intro": [
+   "The Goring was built in 1910 by Otto Goring, and it&rsquo;s still run by his great-grandson, Jeremy Goring. In a city where almost every grand hotel belongs to a group or a fund, it&rsquo;s fully independent and family-owned, and you feel that the moment you walk in.",
+   "It&rsquo;s small for a grand hotel: 69 rooms over five floors in Belgravia, a few minutes from Buckingham Palace. Every room is individually designed, with silk or embroidered wallpaper and bespoke furniture, and many look over The Goring&rsquo;s private garden.",
+   "The philosophy is warmth and personality over rigid service standards: look after people graciously rather than obsess over where the plates sit. Catherine, Princess of Wales, stayed here the night before her wedding."
+  ],
+  "stood_out": [
+   {
+    "b": "Family-owned, four generations.",
+    "t": "No chain, no fund behind it. It&rsquo;s a story you can feel in the service and the details."
+   },
+   {
+    "b": "The Belgravia Suites.",
+    "t": "Four of them, in blue, green, yellow and pink, the pink one with embroidered birds."
+   },
+   {
+    "b": "The Dining Room.",
+    "t": "A Michelin star at lunch and dinner, hand-painted Fromental wallpaper with cheeky monkeys, and champagne, flambé and cheese trolleys."
+   },
+   {
+    "b": "Barbara the sheep.",
+    "t": "The hotel&rsquo;s mascot appears all over the building, down to hand-carved figures."
+   },
+   {
+    "b": "Garden-view rooms.",
+    "t": "Ask for one: the garden is one of the largest private gardens in London."
+   }
+  ],
+  "know": [
+   {
+    "b": "Connecting rooms are guaranteed.",
+    "t": "Interconnecting rooms are confirmed at the time of booking, a rarity in London and a big deal for families."
+   },
+   {
+    "b": "Classic, not cutting-edge.",
+    "t": "If you want a big, sleek spa or ultra-modern rooms, look at <a href=\"the-emory-london.html\">The Emory</a> or <a href=\"the-chancery-rosewood-london.html\">The Chancery Rosewood</a> instead."
+   },
+   {
+    "b": "Book the bigger rooms.",
+    "t": "Rooms are individually designed and vary in size; I&rsquo;ll steer you to a garden view or a Belgravia Suite."
+   },
+   {
+    "b": "The Goring or The Connaught?",
+    "t": "See <a href=\"/the-goring-vs-the-connaught.html\">my comparison</a>. Both are classic and discreet; The Goring is warmer and family-run."
+   },
+   {
+    "b": "Compare the rest of London.",
+    "t": "My <a href=\"/london.html\">London guide</a> puts every hotel I&rsquo;ve seen side by side."
+   }
+  ],
+  "verdict": "The warmest classic in London, and the only great hotel I know where the family that built it still runs it.",
+  "perks_html": "Book through me and you get daily full breakfast for two per bedroom, a $100 food and drink credit, and an upgrade, early check-in and late check-out, subject to availability. I&rsquo;m also your direct line to the team while you&rsquo;re there. Rates are identical to booking direct.",
+  "seo_title": "The Goring Review, London: Belgravia's Family-Owned Grand Hotel (2026)",
+  "review": {
+   "stamp": "Visited December 2026",
+   "date": "2026-12-01",
+   "city": "London",
+   "country": "GB"
+  },
+  "perks_list": [
+   "Daily full breakfast for two per bedroom",
+   "A $100 food and drink credit",
+   "An upgrade, early check-in and late check-out, subject to availability"
+  ]
+ },
+ {
+  "island": "London",
+  "island_page": "london.html",
+  "locale": "London, England",
+  "region_label": "Neighborhood",
+  "rank_href": "london.html",
+  "know_heading": "The Fine Print, From Your Advisor",
+  "cta_island_text": "My London Guide",
+  "cta2_text": "All My Rankings",
+  "cta2_href": "rankings.html",
   "slug": "the-peninsula-london",
   "name": "The Peninsula London",
   "plain_name": "The Peninsula London",
