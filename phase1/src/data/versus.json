@@ -5074,5 +5074,1946 @@
     "label": "My London guide"
    }
   ]
+ },
+ "45-park-lane-vs-the-dorchester": {
+  "title": "45 Park Lane or The Dorchester | Suites With Keith",
+  "description": "Keith compares 45 Park Lane and The Dorchester after staying at both in November 2026: the intimate hideaway versus the grand British classic, the shared spa, and the guaranteed perks of booking through him.",
+  "eyebrow": "Head-to-head &middot; London",
+  "h1_a": "45 Park Lane",
+  "h1_b": "The Dorchester?",
+  "deck": "Two Dorchester Collection hotels across the street from each other, sharing a spa and the same standard of service. One is the scene; the other is the hideaway.",
+  "stamp": "From my 2026 stays and site visits",
+  "preload": "/images/hotels/45-park-lane/exterior-night.jpg",
+  "choose": [
+   {
+    "eyebrow": "Choose 45 Park Lane",
+    "h3": "If you want discretion",
+    "lead": "Forty-five rooms, every one facing Hyde Park, with a host on every floor and the moody, intimate feel of a private townhouse. Sushi Kanazawa, a hidden 13-seat omakase, is downstairs.",
+    "img": "/images/hotels/45-park-lane/exterior-night.jpg",
+    "alt": "45 Park Lane",
+    "w": 1066,
+    "h": 1600
+   },
+   {
+    "eyebrow": "Choose The Dorchester",
+    "h3": "If you want the British experience",
+    "lead": "Afternoon tea in the Promenade, a lively Vesper Bar, Alain Ducasse&rsquo;s three Michelin stars and rooms renovated in 2022 that feel classic without feeling heavy.",
+    "img": "/images/hotels/the-dorchester/exterior-night.jpg",
+    "alt": "The Dorchester",
+    "w": 1400,
+    "h": 933
+   }
+  ],
+  "rows": [
+   [
+    "Where",
+    "Park Lane, facing Hyde Park",
+    "Park Lane, across the street"
+   ],
+   [
+    "Size",
+    "45 rooms",
+    "The larger grand hotel"
+   ],
+   [
+    "The feel",
+    "Moody, intimate, discreet",
+    "Classic, lively, quintessentially British"
+   ],
+   [
+    "Best for",
+    "Privacy, couples, repeat guests who want to be remembered",
+    "Celebrations, afternoon tea, the full London grand-hotel experience"
+   ],
+   [
+    "Dining",
+    "Sushi Kanazawa omakase",
+    "Alain Ducasse (three stars), The Grill, the Promenade"
+   ],
+   [
+    "Shared",
+    "The same spa and gym",
+    "The same spa and gym"
+   ],
+   [
+    "Through me",
+    "Guaranteed upgrade, 8am check-in, 8pm check-out",
+    "Guaranteed upgrade, 8am check-in, 8pm check-out"
+   ]
+  ],
+  "footnote": "Both are Dorchester Collection, so booking through me guarantees a one-category upgrade, 8am check-in and 8pm check-out at either.",
+  "verdict": {
+   "h2": "The scene, or the hideaway?",
+   "paras": [
+    "It&rsquo;s a bit like Grand Hotel Tremezzo and Passalacqua on Lake Como. The Dorchester is for the quintessential British experience: tea in the Promenade, a lively bar, a classic lobby and a butler happy to do anything you wish, so long as it&rsquo;s legal.",
+    "45 Park Lane is for privacy and a more high-touch stay. With 45 rooms they remember everything, and if you want afternoon tea, The Dorchester is across the street. Either way, book through me and the upgrade, 8am check-in and 8pm check-out are guaranteed."
+   ]
+  },
+  "subject": "45 Park Lane vs The Dorchester Inquiry",
+  "hotel": "45 Park Lane / The Dorchester",
+  "placeholder": "May, 4 nights, anniversary",
+  "related": [
+   {
+    "href": "/hotels/45-park-lane-london.html",
+    "label": "45 Park Lane review"
+   },
+   {
+    "href": "/hotels/the-dorchester-london.html",
+    "label": "The Dorchester review"
+   },
+   {
+    "href": "/the-connaught-vs-the-dorchester.html",
+    "label": "The Connaught or The Dorchester"
+   },
+   {
+    "href": "/45-park-lane-vs-the-emory.html",
+    "label": "45 Park Lane or The Emory"
+   },
+   {
+    "href": "/claridges-vs-the-dorchester.html",
+    "label": "Claridge&rsquo;s or The Dorchester"
+   },
+   {
+    "href": "/london.html",
+    "label": "My London guide"
+   }
+  ]
+ },
+ "the-connaught-vs-the-dorchester": {
+  "title": "The Connaught or The Dorchester | Suites With Keith",
+  "description": "Keith compares The Connaught and The Dorchester from November 2026 visits: Mayfair's discreet members'-club classic versus Park Lane's grand British hotel, both with three Michelin stars in house.",
+  "eyebrow": "Head-to-head &middot; London",
+  "h1_a": "The Connaught",
+  "h1_b": "The Dorchester?",
+  "deck": "Two of Mayfair&rsquo;s great classics, each with three Michelin stars in the house. One feels like a private members&rsquo; club; the other is the grand British stage on Park Lane.",
+  "stamp": "From my 2026 stays and site visits",
+  "preload": "/images/hotels/the-connaught/exterior-christmas.jpg",
+  "choose": [
+   {
+    "eyebrow": "Choose The Connaught",
+    "h3": "If you want a private club",
+    "lead": "Hidden corners, an exclusive, discreet atmosphere, Hélène Darroze&rsquo;s three-star dining room and the Connaught Bar&rsquo;s martini trolley, on a quiet corner by Mount Street.",
+    "img": "/images/hotels/the-connaught/exterior-christmas.jpg",
+    "alt": "The Connaught",
+    "w": 1400,
+    "h": 934
+   },
+   {
+    "eyebrow": "Choose The Dorchester",
+    "h3": "If you want the grand British stage",
+    "lead": "Tea in the Promenade, the Vesper Bar, Alain Ducasse and a butler who&rsquo;ll do anything you wish, so long as it&rsquo;s legal, facing Hyde Park.",
+    "img": "/images/hotels/the-dorchester/exterior-night.jpg",
+    "alt": "The Dorchester",
+    "w": 1400,
+    "h": 933
+   }
+  ],
+  "rows": [
+   [
+    "Where",
+    "Carlos Place, by Mount Street",
+    "Park Lane, facing Hyde Park"
+   ],
+   [
+    "The feel",
+    "A discreet members&rsquo; club",
+    "Classic, lively and British"
+   ],
+   [
+    "Three-star dining",
+    "Hélène Darroze",
+    "Alain Ducasse"
+   ],
+   [
+    "The bar",
+    "The Connaught Bar and its martini trolley",
+    "The Vesper Bar"
+   ],
+   [
+    "Spa",
+    "The Aman Spa",
+    "Shared with 45 Park Lane, with a pool"
+   ],
+   [
+    "Signature suite",
+    "The Apartment, 286 m&sup2; with two terraces",
+    "Suites renovated since 2022"
+   ],
+   [
+    "Through me",
+    "Breakfast, a &pound;100 to &pound;250 credit, upgrade on availability",
+    "Guaranteed upgrade, 8am check-in, 8pm check-out"
+   ]
+  ],
+  "footnote": "Both are bookable through me at the same rate as booking direct, with the perks below.",
+  "verdict": {
+   "h2": "Discretion, or the full experience?",
+   "paras": [
+    "The Connaught is where you go to disappear in the best way: so many hidden little corners, a private, exclusive feel, and the kind of guest list where I spotted two famous faces in one visit.",
+    "The Dorchester is the quintessential British hotel experience, beautifully renovated and full of life. For a first big London trip or a celebration, it&rsquo;s the one. For a return trip where you want to be left alone beautifully, choose The Connaught."
+   ]
+  },
+  "subject": "The Connaught vs The Dorchester Inquiry",
+  "hotel": "The Connaught / The Dorchester",
+  "placeholder": "October, 3 nights, birthday",
+  "related": [
+   {
+    "href": "/hotels/connaught-london.html",
+    "label": "The Connaught review"
+   },
+   {
+    "href": "/hotels/the-dorchester-london.html",
+    "label": "The Dorchester review"
+   },
+   {
+    "href": "/45-park-lane-vs-the-dorchester.html",
+    "label": "45 Park Lane or The Dorchester"
+   },
+   {
+    "href": "/claridges-vs-the-dorchester.html",
+    "label": "Claridge&rsquo;s or The Dorchester"
+   },
+   {
+    "href": "/the-savoy-vs-the-dorchester.html",
+    "label": "The Savoy or The Dorchester"
+   },
+   {
+    "href": "/london.html",
+    "label": "My London guide"
+   }
+  ]
+ },
+ "45-park-lane-vs-the-emory": {
+  "title": "45 Park Lane or The Emory | Suites With Keith",
+  "description": "Keith compares 45 Park Lane and The Emory, London's two best small hotels for privacy, from November 2026 visits: rooms, minibars, wellness and the perks of booking through him.",
+  "eyebrow": "Head-to-head &middot; London",
+  "h1_a": "45 Park Lane",
+  "h1_b": "The Emory?",
+  "deck": "London&rsquo;s two best small hotels for privacy, both on Hyde Park. One is a moody Dorchester townhouse; the other is all suites, with everything included.",
+  "stamp": "From my 2026 stays and site visits",
+  "preload": "/images/hotels/45-park-lane/exterior-night.jpg",
+  "choose": [
+   {
+    "eyebrow": "Choose 45 Park Lane",
+    "h3": "If you want moody and intimate",
+    "lead": "Forty-five rooms, every one facing the park, Dorchester-quality beds, stunning marble bathrooms and a guaranteed upgrade with 8am check-in and 8pm check-out through me.",
+    "img": "/images/hotels/45-park-lane/exterior-night.jpg",
+    "alt": "45 Park Lane",
+    "w": 1066,
+    "h": 1600
+   },
+   {
+    "eyebrow": "Choose The Emory",
+    "h3": "If you want space and wellness",
+    "lead": "Sixty suites of at least 50 m&sup2;, the full minibar included (alcohol too), a butler on WhatsApp and four floors of wellness with resident doctors.",
+    "img": "/images/hotels/the-emory/suite-park-view.jpg",
+    "alt": "The Emory",
+    "w": 1600,
+    "h": 1066
+   }
+  ],
+  "rows": [
+   [
+    "Where",
+    "Park Lane, Mayfair",
+    "Knightsbridge, on Hyde Park"
+   ],
+   [
+    "Size",
+    "45 rooms",
+    "60 suites"
+   ],
+   [
+    "Rooms",
+    "Every room faces the park",
+    "Every room is a suite, 50 m&sup2; and up"
+   ],
+   [
+    "Minibar",
+    "Non-alcoholic included",
+    "Everything included, plus a daily bottle"
+   ],
+   [
+    "Wellness",
+    "The Dorchester spa next door",
+    "Four floors, Tracy Anderson and resident doctors"
+   ],
+   [
+    "Through me",
+    "Guaranteed upgrade, 8am check-in, 8pm check-out",
+    "Guaranteed park-side upgrade on junior suites"
+   ]
+  ],
+  "footnote": "Both are bookable through me at the same rate as booking direct, with the perks below.",
+  "verdict": {
+   "h2": "Townhouse, or all-suite sanctuary?",
+   "paras": [
+    "Both are in the same small league, which is why the service is so personal. 45 Park Lane feels like a private Mayfair townhouse, moody and discreet, with The Dorchester&rsquo;s spa and tea across the street.",
+    "The Emory is for space and wellness: every room is a suite, the minibar is fully included, and the wellness floors go far beyond a hotel spa. For a longer stay, or anyone who trains while traveling, I&rsquo;d choose The Emory."
+   ]
+  },
+  "subject": "45 Park Lane vs The Emory Inquiry",
+  "hotel": "45 Park Lane / The Emory",
+  "placeholder": "March, 5 nights, two of us",
+  "related": [
+   {
+    "href": "/hotels/45-park-lane-london.html",
+    "label": "45 Park Lane review"
+   },
+   {
+    "href": "/hotels/the-emory-london.html",
+    "label": "The Emory review"
+   },
+   {
+    "href": "/45-park-lane-vs-the-dorchester.html",
+    "label": "45 Park Lane or The Dorchester"
+   },
+   {
+    "href": "/the-emory-vs-the-chancery-rosewood.html",
+    "label": "The Emory or The Chancery Rosewood"
+   },
+   {
+    "href": "/the-emory-vs-the-berkeley.html",
+    "label": "The Emory or The Berkeley"
+   },
+   {
+    "href": "/london.html",
+    "label": "My London guide"
+   }
+  ]
+ },
+ "the-emory-vs-the-chancery-rosewood": {
+  "title": "The Emory or The Chancery Rosewood | Suites With Keith",
+  "description": "Keith compares The Emory and The Chancery Rosewood, two of London's all-suite hotels, from November 2026 visits: wellness, design, minibars, the Houses and the perks of booking through him.",
+  "eyebrow": "Head-to-head &middot; London",
+  "h1_a": "The Emory",
+  "h1_b": "The Chancery Rosewood?",
+  "deck": "Two new, all-suite hotels where even the entry room is a junior suite. One is a wellness sanctuary on Hyde Park; the other is a grand, art-filled landmark on Grosvenor Square.",
+  "stamp": "From my 2026 stays and site visits",
+  "preload": "/images/hotels/the-emory/suite-park-view.jpg",
+  "choose": [
+   {
+    "eyebrow": "Choose The Emory",
+    "h3": "If wellness and the park come first",
+    "lead": "Four floors of wellness, a butler on WhatsApp, the full minibar included and suites over Hyde Park in Knightsbridge.",
+    "img": "/images/hotels/the-emory/suite-park-view.jpg",
+    "alt": "The Emory",
+    "w": 1600,
+    "h": 1066
+   },
+   {
+    "eyebrow": "Choose The Chancery Rosewood",
+    "h3": "If you want design and Mayfair",
+    "lead": "A grand contemporary landmark in the former US Embassy, striking art, a 25-meter pool and six private Houses up to 4,337 square feet.",
+    "img": "/images/hotels/the-chancery-rosewood/exterior.jpg",
+    "alt": "The Chancery Rosewood",
+    "w": 1600,
+    "h": 1049
+   }
+  ],
+  "rows": [
+   [
+    "Where",
+    "Knightsbridge, on Hyde Park",
+    "Grosvenor Square, Mayfair"
+   ],
+   [
+    "Rooms",
+    "60 suites, 50 m&sup2; and up",
+    "Every room starts at a junior suite"
+   ],
+   [
+    "The feel",
+    "Calm, private, wellness-led",
+    "Grand, contemporary, international"
+   ],
+   [
+    "Minibar",
+    "Everything included",
+    "Non-alcoholic included"
+   ],
+   [
+    "Wellness",
+    "Four floors, Tracy Anderson, resident doctors",
+    "25-meter pool, sauna, plunge pool, 24-hour gym"
+   ],
+   [
+    "For families",
+    "Big suites",
+    "The Houses, up to eight guests"
+   ],
+   [
+    "Through me",
+    "Guaranteed park-side upgrade on junior suites",
+    "Upgrade, breakfast, credit (&pound;100 a day in the Houses)"
+   ]
+  ],
+  "footnote": "Both are bookable through me at the same rate as booking direct, with the perks below.",
+  "verdict": {
+   "h2": "Sanctuary, or statement?",
+   "paras": [
+    "The Emory is the one I&rsquo;d choose for privacy and wellness, with everything included and the park outside.",
+    "The Chancery Rosewood is grand and beautifully designed, and the Houses are some of the best apartments in Mayfair. It feels international rather than distinctly British, which makes it a great pick for return visitors who want contemporary design."
+   ]
+  },
+  "subject": "The Emory vs The Chancery Rosewood Inquiry",
+  "hotel": "The Emory / The Chancery Rosewood",
+  "placeholder": "June, 6 nights, family of four",
+  "related": [
+   {
+    "href": "/hotels/the-emory-london.html",
+    "label": "The Emory review"
+   },
+   {
+    "href": "/hotels/the-chancery-rosewood-london.html",
+    "label": "The Chancery Rosewood review"
+   },
+   {
+    "href": "/45-park-lane-vs-the-emory.html",
+    "label": "45 Park Lane or The Emory"
+   },
+   {
+    "href": "/the-emory-vs-the-berkeley.html",
+    "label": "The Emory or The Berkeley"
+   },
+   {
+    "href": "/rosewood-london-vs-the-chancery-rosewood.html",
+    "label": "Rosewood London or The Chancery Rosewood"
+   },
+   {
+    "href": "/london.html",
+    "label": "My London guide"
+   }
+  ]
+ },
+ "the-emory-vs-the-berkeley": {
+  "title": "The Emory or The Berkeley | Suites With Keith",
+  "description": "Keith compares The Emory and The Berkeley, Maybourne's Knightsbridge neighbors, from November 2026 visits: suites versus buzz, shared wellness, minibars and booking perks.",
+  "eyebrow": "Head-to-head &middot; London",
+  "h1_a": "The Emory",
+  "h1_b": "The Berkeley?",
+  "deck": "Maybourne sisters side by side in Knightsbridge, sharing the same wellness floors. The difference is energy.",
+  "stamp": "From my 2026 stays and site visits",
+  "preload": "/images/hotels/the-emory/suite-park-view.jpg",
+  "choose": [
+   {
+    "eyebrow": "Choose The Emory",
+    "h3": "If you want calm and space",
+    "lead": "All suites, the full minibar included, a butler on WhatsApp and the wellness floors right in the building.",
+    "img": "/images/hotels/the-emory/suite-park-view.jpg",
+    "alt": "The Emory",
+    "w": 1600,
+    "h": 1066
+   },
+   {
+    "eyebrow": "Choose The Berkeley",
+    "h3": "If you want buzz",
+    "lead": "The livelier of the two: the Bar &amp; Terrace, a rooftop pool that turns into a Christmas pop-up, and first-floor rooms with their own balconies and terraces.",
+    "img": "/images/hotels/the-berkeley/living-room.jpg",
+    "alt": "The Berkeley",
+    "w": 1600,
+    "h": 1066
+   }
+  ],
+  "rows": [
+   [
+    "Where",
+    "Knightsbridge, on Hyde Park",
+    "Wilton Place, next door"
+   ],
+   [
+    "Size",
+    "60 suites",
+    "190 rooms and suites"
+   ],
+   [
+    "The feel",
+    "Calm and private",
+    "Lively and stylish"
+   ],
+   [
+    "Minibar",
+    "Everything included",
+    "Charged"
+   ],
+   [
+    "Wellness",
+    "Four floors in house",
+    "The Emory&rsquo;s, next door"
+   ],
+   [
+    "Through me",
+    "Guaranteed park-side upgrade on junior suites, breakfast, credit",
+    "Breakfast, a &pound;100 to &pound;250 credit, upgrade on availability"
+   ]
+  ],
+  "footnote": "Both are Maybourne and Fora Reserve, and Berkeley guests have access to The Emory&rsquo;s wellness floors.",
+  "verdict": {
+   "h2": "Sanctuary, or scene?",
+   "paras": [
+    "These two work as a pair. The Emory is the quiet, all-suite sanctuary with everything included; The Berkeley is where the energy is, with a bar and terrace that fill up and a rooftop that changes with the seasons.",
+    "Berkeley guests use The Emory&rsquo;s wellness floors, so you don&rsquo;t give that up by choosing the livelier hotel. Choose on room and mood."
+   ]
+  },
+  "subject": "The Emory vs The Berkeley Inquiry",
+  "hotel": "The Emory / The Berkeley",
+  "placeholder": "April, 4 nights",
+  "related": [
+   {
+    "href": "/hotels/the-emory-london.html",
+    "label": "The Emory review"
+   },
+   {
+    "href": "/hotels/the-berkeley-london.html",
+    "label": "The Berkeley review"
+   },
+   {
+    "href": "/45-park-lane-vs-the-emory.html",
+    "label": "45 Park Lane or The Emory"
+   },
+   {
+    "href": "/the-emory-vs-the-chancery-rosewood.html",
+    "label": "The Emory or The Chancery Rosewood"
+   },
+   {
+    "href": "/the-peninsula-london-vs-the-emory.html",
+    "label": "The Peninsula London or The Emory"
+   },
+   {
+    "href": "/london.html",
+    "label": "My London guide"
+   }
+  ]
+ },
+ "rosewood-london-vs-the-chancery-rosewood": {
+  "title": "Rosewood London or The Chancery Rosewood | Suites With Keith",
+  "description": "Keith compares Rosewood London and The Chancery Rosewood: classic Holborn versus contemporary Mayfair, who each suits, and the Rosewood Elite perks of booking through him.",
+  "eyebrow": "Head-to-head &middot; London",
+  "h1_a": "Rosewood London",
+  "h1_b": "The Chancery Rosewood?",
+  "deck": "Same family, two very different Londons. One is classic, old-luxury London in Holborn; the other is a sleek contemporary landmark in Mayfair.",
+  "stamp": "From my 2026 stays and site visits",
+  "preload": "/images/hotels/rosewood-london/exterior-christmas.jpg",
+  "choose": [
+   {
+    "eyebrow": "Choose Rosewood London",
+    "h3": "If it&rsquo;s your first trip",
+    "lead": "A grand Edwardian building with large rooms for London, a massive one-bedroom suite, a World&rsquo;s 50 Best bar and a lovely high tea.",
+    "img": "/images/hotels/rosewood-london/exterior-christmas.jpg",
+    "alt": "Rosewood London",
+    "w": 1066,
+    "h": 1600
+   },
+   {
+    "eyebrow": "Choose The Chancery Rosewood",
+    "h3": "If you know London already",
+    "lead": "Every room starts at a junior suite, the art is striking, the spa has a 25-meter pool, and the Houses are private apartments on Grosvenor Square.",
+    "img": "/images/hotels/the-chancery-rosewood/exterior.jpg",
+    "alt": "The Chancery Rosewood",
+    "w": 1600,
+    "h": 1049
+   }
+  ],
+  "rows": [
+   [
+    "Where",
+    "High Holborn",
+    "Grosvenor Square, Mayfair"
+   ],
+   [
+    "The feel",
+    "Classic, old-luxury London",
+    "Contemporary and international"
+   ],
+   [
+    "Rooms",
+    "Large for London; massive one-bedroom suite",
+    "All suites; six Houses"
+   ],
+   [
+    "Best for",
+    "First-timers, families, business travelers",
+    "Return visitors, design lovers, families in the Houses"
+   ],
+   [
+    "Don&rsquo;t miss",
+    "The bar and the high tea",
+    "A very modern afternoon tea"
+   ],
+   [
+    "Through me",
+    "Upgrade, breakfast, an &pound;85 credit",
+    "Upgrade, breakfast, credit (&pound;100 a day in the Houses)"
+   ]
+  ],
+  "footnote": "Both are Rosewood Elite and Fora Reserve, so you get an upgrade, daily breakfast and a credit either way.",
+  "verdict": {
+   "h2": "Classic, or contemporary?",
+   "paras": [
+    "For a first trip, I send people to Rosewood London: it&rsquo;s classic, central and generous, and it feels like London.",
+    "The Chancery Rosewood is grand and beautiful, but it could be in New York as easily as London. That&rsquo;s exactly why it suits return visitors who&rsquo;ve done the classics and want something contemporary in Mayfair."
+   ]
+  },
+  "subject": "Rosewood London vs The Chancery Rosewood Inquiry",
+  "hotel": "Rosewood London / The Chancery Rosewood",
+  "placeholder": "September, 5 nights, first time in London",
+  "related": [
+   {
+    "href": "/hotels/rosewood-london.html",
+    "label": "Rosewood London review"
+   },
+   {
+    "href": "/hotels/the-chancery-rosewood-london.html",
+    "label": "The Chancery Rosewood review"
+   },
+   {
+    "href": "/the-emory-vs-the-chancery-rosewood.html",
+    "label": "The Emory or The Chancery Rosewood"
+   },
+   {
+    "href": "/claridges-vs-the-chancery-rosewood.html",
+    "label": "Claridge&rsquo;s or The Chancery Rosewood"
+   },
+   {
+    "href": "/rosewood-london-vs-the-savoy.html",
+    "label": "Rosewood London or The Savoy"
+   },
+   {
+    "href": "/london.html",
+    "label": "My London guide"
+   }
+  ]
+ },
+ "mandarin-oriental-hyde-park-vs-mandarin-oriental-mayfair": {
+  "title": "Mandarin Oriental Hyde Park or Mandarin Oriental Mayfair | Suites With Keith",
+  "description": "Keith compares Mandarin Oriental Hyde Park and Mandarin Oriental Mayfair from November 2026 visits: the park classic versus the 50-room boutique, residences, dining and Fan Club perks.",
+  "eyebrow": "Head-to-head &middot; London",
+  "h1_a": "Mandarin Oriental Hyde Park",
+  "h1_b": "Mandarin Oriental Mayfair?",
+  "deck": "Two Mandarin Orientals a short taxi ride apart. One is the established classic on the park; the other is a 50-room boutique that opened in 2024.",
+  "stamp": "From my 2026 stays and site visits",
+  "preload": "/images/hotels/mandarin-oriental-hyde-park/exterior-christmas-night.jpg",
+  "choose": [
+   {
+    "eyebrow": "Choose Mandarin Oriental Hyde Park",
+    "h3": "If you want the park and shopping",
+    "lead": "On Hyde Park, with Harrods and Harvey Nichols on foot, a spa with a pool, alfresco dining in summer and Knightsbridge Suites that can sleep a family.",
+    "img": "/images/hotels/mandarin-oriental-hyde-park/exterior-christmas-night.jpg",
+    "alt": "Mandarin Oriental Hyde Park",
+    "w": 1400,
+    "h": 933
+   },
+   {
+    "eyebrow": "Choose Mandarin Oriental Mayfair",
+    "h3": "If you want boutique privacy",
+    "lead": "Fifty rooms, seven to nine per floor, hand-painted wallpaper, a Rolls-Royce house car, a 25-meter pool and residences up to a four-bedroom penthouse.",
+    "img": "/images/hotels/mandarin-oriental-mayfair/hanover-bar-lounge.jpg",
+    "alt": "Mandarin Oriental Mayfair",
+    "w": 1400,
+    "h": 934
+   }
+  ],
+  "rows": [
+   [
+    "Where",
+    "Knightsbridge, on Hyde Park",
+    "Hanover Square, Mayfair"
+   ],
+   [
+    "Size",
+    "181 rooms and suites",
+    "50 rooms, plus residences"
+   ],
+   [
+    "The feel",
+    "Traditional with a modern touch",
+    "Ornate hotel floors, calm Japanese-influenced residences"
+   ],
+   [
+    "Best for",
+    "Shoppers, park lovers, families",
+    "Couples, Bond Street shoppers, families in the residences"
+   ],
+   [
+    "Dining",
+    "Aubrey; Dinner by Heston closes for renovation in March 2027",
+    "The Atrium and Hanover Bar on the roof"
+   ],
+   [
+    "Through me",
+    "Breakfast, a $100 credit ($100 each for dining and spa in suites), welcome amenity",
+    "The same Fan Club perks"
+   ]
+  ],
+  "footnote": "Both are part of the Mandarin Oriental Fan Club and Fora Reserve, so the same perks apply either way.",
+  "verdict": {
+   "h2": "The park, or the boutique?",
+   "paras": [
+    "Mandarin Oriental Hyde Park is the one taxi drivers mean when you say &ldquo;Mandarin Oriental,&rdquo; and its location on the park is hard to beat for shopping and families.",
+    "Mandarin Oriental Mayfair is the newer, more private choice. With only 50 rooms, the service is next level, and the residences and penthouse give families and groups real space. Just tell the driver &ldquo;Mayfair.&rdquo;"
+   ]
+  },
+  "subject": "Mandarin Oriental Hyde Park vs Mandarin Oriental Mayfair Inquiry",
+  "hotel": "Mandarin Oriental Hyde Park / Mandarin Oriental Mayfair",
+  "placeholder": "February, 4 nights, couple",
+  "related": [
+   {
+    "href": "/hotels/mandarin-oriental-hyde-park-london.html",
+    "label": "Mandarin Oriental Hyde Park review"
+   },
+   {
+    "href": "/hotels/mandarin-oriental-mayfair-london.html",
+    "label": "Mandarin Oriental Mayfair review"
+   },
+   {
+    "href": "/mandarin-oriental-hyde-park-vs-the-emory.html",
+    "label": "Mandarin Oriental Hyde Park or The Emory"
+   },
+   {
+    "href": "/mandarin-oriental-mayfair-vs-45-park-lane.html",
+    "label": "Mandarin Oriental Mayfair or 45 Park Lane"
+   },
+   {
+    "href": "/the-berkeley-vs-mandarin-oriental-hyde-park.html",
+    "label": "The Berkeley or Mandarin Oriental Hyde Park"
+   },
+   {
+    "href": "/london.html",
+    "label": "My London guide"
+   }
+  ]
+ },
+ "claridges-vs-the-dorchester": {
+  "title": "Claridge's or The Dorchester | Suites With Keith",
+  "description": "Keith compares Claridge's and The Dorchester, London's two most famous grand hotels, from November 2026 visits: rooms, dining, spas and the perks of booking through him.",
+  "eyebrow": "Head-to-head &middot; London",
+  "h1_a": "Claridge&rsquo;s",
+  "h1_b": "The Dorchester?",
+  "deck": "London&rsquo;s two most famous grandes dames. One is Art Deco Mayfair with contemporary floors above; the other is the quintessential British hotel on Park Lane.",
+  "stamp": "From my 2026 stays and site visits",
+  "preload": "/images/hotels/claridges/exterior-christmas.jpg",
+  "choose": [
+   {
+    "eyebrow": "Choose Claridge&rsquo;s",
+    "h3": "If you want Mayfair and design",
+    "lead": "Classic Art Deco floors or contemporary ones up top, Dante, the Fumoir, eleven designer Signature Suites and a spa dug six floors down by hand.",
+    "img": "/images/hotels/claridges/exterior-christmas.jpg",
+    "alt": "Claridge&rsquo;s",
+    "w": 1400,
+    "h": 933
+   },
+   {
+    "eyebrow": "Choose The Dorchester",
+    "h3": "If you want the British classic",
+    "lead": "Tea in the Promenade, the Vesper Bar, Alain Ducasse&rsquo;s three stars, same-day tailoring and Hyde Park across the road.",
+    "img": "/images/hotels/the-dorchester/exterior-night.jpg",
+    "alt": "The Dorchester",
+    "w": 1400,
+    "h": 933
+   }
+  ],
+  "rows": [
+   [
+    "Where",
+    "Brook Street, Mayfair",
+    "Park Lane, facing Hyde Park"
+   ],
+   [
+    "The feel",
+    "Lively Art Deco grande dame",
+    "Classic, quintessentially British"
+   ],
+   [
+    "Rooms",
+    "Art Deco (floors 1&ndash;3) or contemporary (7&ndash;9)",
+    "Renovated in 2022, classic but light"
+   ],
+   [
+    "Dining",
+    "Dante, the Fumoir, the Painter&rsquo;s Room",
+    "Alain Ducasse, The Grill, the Promenade"
+   ],
+   [
+    "Spa",
+    "Dug by hand, expanding in 2027",
+    "With a pool, shared with 45 Park Lane"
+   ],
+   [
+    "Through me",
+    "Breakfast, a &pound;100 to &pound;250 credit, upgrade on availability",
+    "Guaranteed upgrade, 8am check-in, 8pm check-out"
+   ]
+  ],
+  "footnote": "Both are bookable through me at the same rate as booking direct, with the perks below.",
+  "verdict": {
+   "h2": "Mayfair, or Park Lane?",
+   "paras": [
+    "Claridge&rsquo;s is the more design-led of the two, and the livelier: choose your floor, classic or contemporary, and plan a night at Dante.",
+    "The Dorchester is the most British experience in London, beautifully renovated, and booking through me guarantees the upgrade and the 8am and 8pm check-in and check-out. For afternoon tea and tradition, The Dorchester; for Mayfair energy and design, Claridge&rsquo;s."
+   ]
+  },
+  "subject": "Claridge's vs The Dorchester Inquiry",
+  "hotel": "Claridge's / The Dorchester",
+  "placeholder": "December, 3 nights, Christmas in London",
+  "related": [
+   {
+    "href": "/hotels/claridges-london.html",
+    "label": "Claridge&rsquo;s review"
+   },
+   {
+    "href": "/hotels/the-dorchester-london.html",
+    "label": "The Dorchester review"
+   },
+   {
+    "href": "/45-park-lane-vs-the-dorchester.html",
+    "label": "45 Park Lane or The Dorchester"
+   },
+   {
+    "href": "/the-connaught-vs-the-dorchester.html",
+    "label": "The Connaught or The Dorchester"
+   },
+   {
+    "href": "/the-savoy-vs-the-dorchester.html",
+    "label": "The Savoy or The Dorchester"
+   },
+   {
+    "href": "/london.html",
+    "label": "My London guide"
+   }
+  ]
+ },
+ "the-savoy-vs-the-dorchester": {
+  "title": "The Savoy or The Dorchester | Suites With Keith",
+  "description": "Keith compares The Savoy and The Dorchester from November 2026 visits: the river versus the park, family suites, bars and the perks of booking through him.",
+  "eyebrow": "Head-to-head &middot; London",
+  "h1_a": "The Savoy",
+  "h1_b": "The Dorchester?",
+  "deck": "Two London icons, one on the Thames and one on Hyde Park. The view out the window is the first decision.",
+  "stamp": "From my 2026 stays and site visits",
+  "preload": "/images/hotels/the-savoy/christmas-entrance.jpg",
+  "choose": [
+   {
+    "eyebrow": "Choose The Savoy",
+    "h3": "If you want the river",
+    "lead": "Freshly refurbished, half the rooms on the Thames, the American Bar, the Savoy Grill and suites that sleep a family of five, close to the theaters.",
+    "img": "/images/hotels/the-savoy/christmas-entrance.jpg",
+    "alt": "The Savoy",
+    "w": 1600,
+    "h": 1067
+   },
+   {
+    "eyebrow": "Choose The Dorchester",
+    "h3": "If you want the park and tradition",
+    "lead": "The quintessential British grand hotel: the Promenade, the Vesper Bar, three-star dining and a butler happy to do anything you wish, so long as it&rsquo;s legal.",
+    "img": "/images/hotels/the-dorchester/exterior-night.jpg",
+    "alt": "The Dorchester",
+    "w": 1400,
+    "h": 933
+   }
+  ],
+  "rows": [
+   [
+    "Where",
+    "The Strand, on the Thames",
+    "Park Lane, facing Hyde Park"
+   ],
+   [
+    "The view",
+    "The river and the London Eye",
+    "Hyde Park"
+   ],
+   [
+    "Best for",
+    "Families, theater weekends, cocktail lovers",
+    "Celebrations, afternoon tea, the classic experience"
+   ],
+   [
+    "The bar",
+    "The American Bar, with live music",
+    "The Vesper Bar"
+   ],
+   [
+    "Family suites",
+    "Grand River View Suite, sleeps five",
+    "Suites on request"
+   ],
+   [
+    "Through me",
+    "Breakfast, a $100 credit; stay 4 pay 3 or stay 3 pay 2 on some dates",
+    "Guaranteed upgrade, 8am check-in, 8pm check-out"
+   ]
+  ],
+  "footnote": "Both are bookable through me at the same rate as booking direct, with the perks below.",
+  "verdict": {
+   "h2": "River, or park?",
+   "paras": [
+    "The Savoy is the more fun, family-friendly icon: book a river view, because sightseeing from bed is the point, and save an evening for the American Bar.",
+    "The Dorchester is the most quintessentially British. For a theater weekend or kids in tow, The Savoy; for afternoon tea and Mayfair, The Dorchester."
+   ]
+  },
+  "subject": "The Savoy vs The Dorchester Inquiry",
+  "hotel": "The Savoy / The Dorchester",
+  "placeholder": "July, 5 nights, family of five",
+  "related": [
+   {
+    "href": "/hotels/the-savoy-london.html",
+    "label": "The Savoy review"
+   },
+   {
+    "href": "/hotels/the-dorchester-london.html",
+    "label": "The Dorchester review"
+   },
+   {
+    "href": "/45-park-lane-vs-the-dorchester.html",
+    "label": "45 Park Lane or The Dorchester"
+   },
+   {
+    "href": "/the-connaught-vs-the-dorchester.html",
+    "label": "The Connaught or The Dorchester"
+   },
+   {
+    "href": "/claridges-vs-the-dorchester.html",
+    "label": "Claridge&rsquo;s or The Dorchester"
+   },
+   {
+    "href": "/london.html",
+    "label": "My London guide"
+   }
+  ]
+ },
+ "the-lanesborough-vs-the-peninsula-london": {
+  "title": "The Lanesborough or The Peninsula London | Suites With Keith",
+  "description": "Keith compares The Lanesborough and The Peninsula London, neighbors at Hyde Park Corner: Regency butlers versus modern penthouses, families, and booking perks.",
+  "eyebrow": "Head-to-head &middot; London",
+  "h1_a": "The Lanesborough",
+  "h1_b": "The Peninsula London?",
+  "deck": "Neighbors at Hyde Park Corner with nothing else in common. One is a Regency palace with a butler in every room; the other is a modern palace with London&rsquo;s biggest penthouses.",
+  "stamp": "From my 2026 stays and site visits",
+  "preload": "/images/hotels/the-lanesborough/bedroom.jpg",
+  "choose": [
+   {
+    "eyebrow": "Choose The Lanesborough",
+    "h3": "If you want classic British service",
+    "lead": "A Grade I listed Regency house, a personal butler in every room, the Bridgerton afternoon tea and the Royal Suite for up to seven bedrooms.",
+    "img": "/images/hotels/the-lanesborough/bedroom.jpg",
+    "alt": "The Lanesborough",
+    "w": 1600,
+    "h": 1066
+   },
+   {
+    "eyebrow": "Choose The Peninsula London",
+    "h3": "If you want modern scale and privacy",
+    "lead": "Some of the largest penthouses I&rsquo;ve ever seen, private entrances, the rally-car dining venue and a Michelin-starred restaurant."
+   }
+  ],
+  "rows": [
+   [
+    "Where",
+    "Hyde Park Corner",
+    "Hyde Park Corner"
+   ],
+   [
+    "The feel",
+    "Regency, classic British",
+    "Modern palace, polished Peninsula design"
+   ],
+   [
+    "Service",
+    "A butler in every room",
+    "Discreet and VIP-ready"
+   ],
+   [
+    "For big families",
+    "The Royal Suite, up to seven bedrooms",
+    "Penthouses with private entrances"
+   ],
+   [
+    "Through me",
+    "Breakfast, a &euro;100 to &euro;200 credit, priority use of the hotel car",
+    "Guaranteed upgrade, check-in from 6am and check-out until 10pm"
+   ]
+  ],
+  "footnote": "Both are bookable through me at the same rate as booking direct, with the perks below.",
+  "verdict": {
+   "h2": "Tradition, or a modern palace?",
+   "paras": [
+    "The Lanesborough is quintessentially British, with around 360 staff for 93 rooms, and the service is what you remember.",
+    "The Peninsula is my first call for ultra-VIPs and anyone who wants space and privacy, and its Peninsula Time perk, check-in from 6am and check-out until 10pm, is one of the best in London."
+   ]
+  },
+  "subject": "The Lanesborough vs The Peninsula London Inquiry",
+  "hotel": "The Lanesborough / The Peninsula London",
+  "placeholder": "August, 6 nights, three generations",
+  "related": [
+   {
+    "href": "/hotels/lanesborough-london.html",
+    "label": "The Lanesborough review"
+   },
+   {
+    "href": "/hotels/the-peninsula-london.html",
+    "label": "The Peninsula London review"
+   },
+   {
+    "href": "/the-peninsula-london-vs-the-emory.html",
+    "label": "The Peninsula London or The Emory"
+   },
+   {
+    "href": "/the-lanesborough-vs-the-dorchester.html",
+    "label": "The Lanesborough or The Dorchester"
+   },
+   {
+    "href": "/london.html",
+    "label": "My London guide"
+   }
+  ]
+ },
+ "the-peninsula-london-vs-the-emory": {
+  "title": "The Peninsula London or The Emory | Suites With Keith",
+  "description": "Keith compares The Peninsula London and The Emory, two of London's most private hotels on Hyde Park: penthouses versus wellness, minibars and booking perks.",
+  "eyebrow": "Head-to-head &middot; London",
+  "h1_a": "The Peninsula London",
+  "h1_b": "The Emory?",
+  "deck": "Two of the most private hotels in London, both on Hyde Park. One is about scale; the other is about wellness.",
+  "stamp": "From my 2026 stays and site visits",
+  "preload": "/images/hotels/the-emory/suite-park-view.jpg",
+  "choose": [
+   {
+    "eyebrow": "Choose The Peninsula London",
+    "h3": "If you need space and discretion",
+    "lead": "Penthouses with private entrances, among the largest I&rsquo;ve seen, plus the rally-car venue and a Michelin-starred restaurant downstairs."
+   },
+   {
+    "eyebrow": "Choose The Emory",
+    "h3": "If you want wellness, all included",
+    "lead": "Sixty suites, the full minibar and a daily bottle included, a butler on WhatsApp and four floors of wellness with resident doctors.",
+    "img": "/images/hotels/the-emory/suite-park-view.jpg",
+    "alt": "The Emory",
+    "w": 1600,
+    "h": 1066
+   }
+  ],
+  "rows": [
+   [
+    "Where",
+    "Hyde Park Corner",
+    "Knightsbridge, on Hyde Park"
+   ],
+   [
+    "Best for",
+    "Ultra-VIPs, large families and groups",
+    "Privacy seekers, wellness travelers"
+   ],
+   [
+    "Rooms",
+    "Up to vast penthouses",
+    "All suites, 50 m&sup2; and up"
+   ],
+   [
+    "Minibar",
+    "Non-alcoholic included",
+    "Everything included"
+   ],
+   [
+    "Through me",
+    "Guaranteed upgrade, 6am check-in, 10pm check-out",
+    "Guaranteed park-side upgrade on junior suites"
+   ]
+  ],
+  "footnote": "Both are bookable through me at the same rate as booking direct, with the perks below.",
+  "verdict": {
+   "h2": "Scale, or sanctuary?",
+   "paras": [
+    "For a high-profile guest or a big family, The Peninsula&rsquo;s penthouses and private entrances are hard to beat.",
+    "For two people who want privacy, space and wellness with nothing to sign for, The Emory is the one."
+   ]
+  },
+  "subject": "The Peninsula London vs The Emory Inquiry",
+  "hotel": "The Peninsula London / The Emory",
+  "placeholder": "January, 7 nights, wellness reset",
+  "related": [
+   {
+    "href": "/hotels/the-peninsula-london.html",
+    "label": "The Peninsula London review"
+   },
+   {
+    "href": "/hotels/the-emory-london.html",
+    "label": "The Emory review"
+   },
+   {
+    "href": "/45-park-lane-vs-the-emory.html",
+    "label": "45 Park Lane or The Emory"
+   },
+   {
+    "href": "/the-emory-vs-the-chancery-rosewood.html",
+    "label": "The Emory or The Chancery Rosewood"
+   },
+   {
+    "href": "/the-emory-vs-the-berkeley.html",
+    "label": "The Emory or The Berkeley"
+   },
+   {
+    "href": "/london.html",
+    "label": "My London guide"
+   }
+  ]
+ },
+ "claridges-vs-the-savoy": {
+  "title": "Claridge's or The Savoy | Suites With Keith",
+  "description": "Keith compares Claridge's and The Savoy from November 2026 visits: Mayfair versus the Thames, bars, spas, families and booking perks.",
+  "eyebrow": "Head-to-head &middot; London",
+  "h1_a": "Claridge&rsquo;s",
+  "h1_b": "The Savoy?",
+  "deck": "Two legends with Art Deco in their bones. One is Mayfair; the other is the river.",
+  "stamp": "From my 2026 stays and site visits",
+  "preload": "/images/hotels/claridges/exterior-christmas.jpg",
+  "choose": [
+   {
+    "eyebrow": "Choose Claridge&rsquo;s",
+    "h3": "If you want Mayfair",
+    "lead": "Brook Street, Dante, the Fumoir and a choice between classic and contemporary floors, with Bond Street on foot.",
+    "img": "/images/hotels/claridges/exterior-christmas.jpg",
+    "alt": "Claridge&rsquo;s",
+    "w": 1400,
+    "h": 933
+   },
+   {
+    "eyebrow": "Choose The Savoy",
+    "h3": "If you want the river and the theaters",
+    "lead": "The Thames out the window, the American Bar, the Savoy Grill and suites for families, a short walk from the West End.",
+    "img": "/images/hotels/the-savoy/christmas-entrance.jpg",
+    "alt": "The Savoy",
+    "w": 1600,
+    "h": 1067
+   }
+  ],
+  "rows": [
+   [
+    "Where",
+    "Brook Street, Mayfair",
+    "The Strand, on the Thames"
+   ],
+   [
+    "The feel",
+    "Lively Mayfair grande dame",
+    "Freshly refurbished icon"
+   ],
+   [
+    "Best for",
+    "Celebrations, design lovers, shoppers",
+    "Families, theater weekends, river views"
+   ],
+   [
+    "The bar",
+    "Champagne bar, the Fumoir",
+    "The American Bar"
+   ],
+   [
+    "Spa",
+    "Expanding in 2027",
+    "Renovated, reopening March 2027; a heated daylight pool"
+   ],
+   [
+    "Through me",
+    "Breakfast, a &pound;100 to &pound;250 credit, upgrade on availability",
+    "Breakfast, a $100 credit, upgrade on availability"
+   ]
+  ],
+  "footnote": "Both are bookable through me at the same rate as booking direct, with the perks below.",
+  "verdict": {
+   "h2": "Mayfair, or the Thames?",
+   "paras": [
+    "Claridge&rsquo;s is the Mayfair choice, buzzy and design-led, and the Christmas facade is an event in itself.",
+    "The Savoy is the more family-friendly and the closer to the theaters, and a river view is the reason to book it."
+   ]
+  },
+  "subject": "Claridge's vs The Savoy Inquiry",
+  "hotel": "Claridge's / The Savoy",
+  "placeholder": "November, 4 nights, theater and shopping",
+  "related": [
+   {
+    "href": "/hotels/claridges-london.html",
+    "label": "Claridge&rsquo;s review"
+   },
+   {
+    "href": "/hotels/the-savoy-london.html",
+    "label": "The Savoy review"
+   },
+   {
+    "href": "/claridges-vs-the-dorchester.html",
+    "label": "Claridge&rsquo;s or The Dorchester"
+   },
+   {
+    "href": "/the-savoy-vs-the-dorchester.html",
+    "label": "The Savoy or The Dorchester"
+   },
+   {
+    "href": "/claridges-vs-the-chancery-rosewood.html",
+    "label": "Claridge&rsquo;s or The Chancery Rosewood"
+   },
+   {
+    "href": "/london.html",
+    "label": "My London guide"
+   }
+  ]
+ },
+ "the-lanesborough-vs-the-dorchester": {
+  "title": "The Lanesborough or The Dorchester | Suites With Keith",
+  "description": "Keith compares The Lanesborough and The Dorchester, London's most British grand hotels: butlers, afternoon tea, family suites and booking perks.",
+  "eyebrow": "Head-to-head &middot; London",
+  "h1_a": "The Lanesborough",
+  "h1_b": "The Dorchester?",
+  "deck": "The two most British grand hotels on my list, both on Hyde Park. The difference is scale and how the service is delivered.",
+  "stamp": "From my 2026 stays and site visits",
+  "preload": "/images/hotels/the-lanesborough/bedroom.jpg",
+  "choose": [
+   {
+    "eyebrow": "Choose The Lanesborough",
+    "h3": "If you want a butler for everyone",
+    "lead": "A Regency house with 93 rooms and around 360 staff, a personal butler in every room, and Café LPM and the Bridgerton tea downstairs.",
+    "img": "/images/hotels/the-lanesborough/bedroom.jpg",
+    "alt": "The Lanesborough",
+    "w": 1600,
+    "h": 1066
+   },
+   {
+    "eyebrow": "Choose The Dorchester",
+    "h3": "If you want the grand-hotel buzz",
+    "lead": "The Promenade, the Vesper Bar, Alain Ducasse and same-day tailoring, with a guaranteed upgrade and 8am and 8pm check-in and out through me.",
+    "img": "/images/hotels/the-dorchester/exterior-night.jpg",
+    "alt": "The Dorchester",
+    "w": 1400,
+    "h": 933
+   }
+  ],
+  "rows": [
+   [
+    "Where",
+    "Hyde Park Corner",
+    "Park Lane"
+   ],
+   [
+    "The feel",
+    "Regency, intimate, family warmth",
+    "Grand, lively, classic"
+   ],
+   [
+    "Service",
+    "A butler in every room",
+    "A butler happy to do anything you wish, so long as it&rsquo;s legal"
+   ],
+   [
+    "Afternoon tea",
+    "The official Bridgerton partner",
+    "The Promenade"
+   ],
+   [
+    "Big families",
+    "The Royal Suite, up to seven bedrooms",
+    "Connecting suites"
+   ],
+   [
+    "Through me",
+    "Breakfast, a &euro;100 to &euro;200 credit, the hotel car",
+    "Guaranteed upgrade, 8am check-in, 8pm check-out"
+   ]
+  ],
+  "footnote": "Both are bookable through me at the same rate as booking direct, with the perks below.",
+  "verdict": {
+   "h2": "Intimate, or grand?",
+   "paras": [
+    "The Lanesborough is quintessentially British at a more intimate scale, with Oetker Collection warmth and a butler for every guest.",
+    "The Dorchester is the bigger stage, with more going on. For multi-generational families, The Lanesborough&rsquo;s Royal Suite; for a lively celebration, The Dorchester."
+   ]
+  },
+  "subject": "The Lanesborough vs The Dorchester Inquiry",
+  "hotel": "The Lanesborough / The Dorchester",
+  "placeholder": "March, 4 nights, three generations",
+  "related": [
+   {
+    "href": "/hotels/lanesborough-london.html",
+    "label": "The Lanesborough review"
+   },
+   {
+    "href": "/hotels/the-dorchester-london.html",
+    "label": "The Dorchester review"
+   },
+   {
+    "href": "/45-park-lane-vs-the-dorchester.html",
+    "label": "45 Park Lane or The Dorchester"
+   },
+   {
+    "href": "/the-connaught-vs-the-dorchester.html",
+    "label": "The Connaught or The Dorchester"
+   },
+   {
+    "href": "/claridges-vs-the-dorchester.html",
+    "label": "Claridge&rsquo;s or The Dorchester"
+   },
+   {
+    "href": "/london.html",
+    "label": "My London guide"
+   }
+  ]
+ },
+ "mandarin-oriental-hyde-park-vs-the-emory": {
+  "title": "Mandarin Oriental Hyde Park or The Emory | Suites With Keith",
+  "description": "Keith compares Mandarin Oriental Hyde Park and The Emory, Knightsbridge neighbors on Hyde Park: rooms, wellness, minibars and booking perks.",
+  "eyebrow": "Head-to-head &middot; London",
+  "h1_a": "Mandarin Oriental Hyde Park",
+  "h1_b": "The Emory?",
+  "deck": "Two Knightsbridge hotels on Hyde Park, a short walk apart. One is the established classic; the other is all suites and all-inclusive.",
+  "stamp": "From my 2026 stays and site visits",
+  "preload": "/images/hotels/mandarin-oriental-hyde-park/exterior-christmas-night.jpg",
+  "choose": [
+   {
+    "eyebrow": "Choose Mandarin Oriental Hyde Park",
+    "h3": "If you want the classic, with a pool",
+    "lead": "181 rooms on the park, Harrods and Harvey Nichols on foot, a spa with a pool, and service that notices the little things.",
+    "img": "/images/hotels/mandarin-oriental-hyde-park/exterior-christmas-night.jpg",
+    "alt": "Mandarin Oriental Hyde Park",
+    "w": 1400,
+    "h": 933
+   },
+   {
+    "eyebrow": "Choose The Emory",
+    "h3": "If you want suites and wellness",
+    "lead": "Sixty suites, everything in the minibar included, a butler on WhatsApp and four floors of wellness.",
+    "img": "/images/hotels/the-emory/suite-park-view.jpg",
+    "alt": "The Emory",
+    "w": 1600,
+    "h": 1066
+   }
+  ],
+  "rows": [
+   [
+    "Where",
+    "Knightsbridge, on Hyde Park",
+    "Knightsbridge, on Hyde Park"
+   ],
+   [
+    "Size",
+    "181 rooms and suites",
+    "60 suites"
+   ],
+   [
+    "The feel",
+    "Traditional with a modern touch",
+    "Calm, modern, private"
+   ],
+   [
+    "Wellness",
+    "13 treatment rooms and a pool",
+    "Four floors, Tracy Anderson, resident doctors"
+   ],
+   [
+    "Through me",
+    "Breakfast, a $100 credit, welcome amenity",
+    "Guaranteed park-side upgrade on junior suites"
+   ]
+  ],
+  "footnote": "Both are bookable through me at the same rate as booking direct, with the perks below.",
+  "verdict": {
+   "h2": "Classic, or all-suite?",
+   "paras": [
+    "Mandarin Oriental Hyde Park is the easier all-round pick for families and shoppers, with a pool and alfresco dining on the park in summer.",
+    "The Emory is for privacy and space: every room is a suite and nothing in the minibar is charged."
+   ]
+  },
+  "subject": "Mandarin Oriental Hyde Park vs The Emory Inquiry",
+  "hotel": "Mandarin Oriental Hyde Park / The Emory",
+  "placeholder": "May, 4 nights, shopping trip",
+  "related": [
+   {
+    "href": "/hotels/mandarin-oriental-hyde-park-london.html",
+    "label": "Mandarin Oriental Hyde Park review"
+   },
+   {
+    "href": "/hotels/the-emory-london.html",
+    "label": "The Emory review"
+   },
+   {
+    "href": "/45-park-lane-vs-the-emory.html",
+    "label": "45 Park Lane or The Emory"
+   },
+   {
+    "href": "/the-emory-vs-the-chancery-rosewood.html",
+    "label": "The Emory or The Chancery Rosewood"
+   },
+   {
+    "href": "/the-emory-vs-the-berkeley.html",
+    "label": "The Emory or The Berkeley"
+   },
+   {
+    "href": "/london.html",
+    "label": "My London guide"
+   }
+  ]
+ },
+ "mandarin-oriental-mayfair-vs-45-park-lane": {
+  "title": "Mandarin Oriental Mayfair or 45 Park Lane | Suites With Keith",
+  "description": "Keith compares Mandarin Oriental Mayfair and 45 Park Lane, two of Mayfair's smallest luxury hotels: design, park views, pools, families and booking perks.",
+  "eyebrow": "Head-to-head &middot; London",
+  "h1_a": "Mandarin Oriental Mayfair",
+  "h1_b": "45 Park Lane?",
+  "deck": "Two of Mayfair&rsquo;s smallest luxury hotels, around 50 rooms each, where the attention to detail is next level.",
+  "stamp": "From my 2026 stays and site visits",
+  "preload": "/images/hotels/mandarin-oriental-mayfair/hanover-bar-lounge.jpg",
+  "choose": [
+   {
+    "eyebrow": "Choose Mandarin Oriental Mayfair",
+    "h3": "If you want design and residences",
+    "lead": "Hand-painted wallpaper, a Rolls-Royce house car, a 25-meter pool, a rooftop bar and residences up to a four-bedroom penthouse.",
+    "img": "/images/hotels/mandarin-oriental-mayfair/hanover-bar-lounge.jpg",
+    "alt": "Mandarin Oriental Mayfair",
+    "w": 1400,
+    "h": 934
+   },
+   {
+    "eyebrow": "Choose 45 Park Lane",
+    "h3": "If you want park views and Dorchester service",
+    "lead": "Every room faces Hyde Park, the marble bathrooms are stunning, and through me the upgrade and 8am and 8pm check-in and out are guaranteed.",
+    "img": "/images/hotels/45-park-lane/exterior-night.jpg",
+    "alt": "45 Park Lane",
+    "w": 1066,
+    "h": 1600
+   }
+  ],
+  "rows": [
+   [
+    "Where",
+    "Hanover Square",
+    "Park Lane"
+   ],
+   [
+    "Size",
+    "50 rooms",
+    "45 rooms"
+   ],
+   [
+    "The feel",
+    "Ornate, Oriental meets British",
+    "Moody, intimate townhouse"
+   ],
+   [
+    "Pool",
+    "25-meter pool",
+    "The Dorchester&rsquo;s spa pool"
+   ],
+   [
+    "For families",
+    "Residences, one to four bedrooms",
+    "Connecting rooms"
+   ],
+   [
+    "Through me",
+    "Breakfast, a $100 credit, welcome amenity",
+    "Guaranteed upgrade, 8am check-in, 8pm check-out"
+   ]
+  ],
+  "footnote": "Both are bookable through me at the same rate as booking direct, with the perks below.",
+  "verdict": {
+   "h2": "Hanover Square, or Park Lane?",
+   "paras": [
+    "Both are in the same small league, which is why they remember everything.",
+    "Choose Mandarin Oriental Mayfair for design, a pool in the building and residences for families; choose 45 Park Lane for park views, moody rooms and guaranteed perks."
+   ]
+  },
+  "subject": "Mandarin Oriental Mayfair vs 45 Park Lane Inquiry",
+  "hotel": "Mandarin Oriental Mayfair / 45 Park Lane",
+  "placeholder": "October, 3 nights, couple",
+  "related": [
+   {
+    "href": "/hotels/mandarin-oriental-mayfair-london.html",
+    "label": "Mandarin Oriental Mayfair review"
+   },
+   {
+    "href": "/hotels/45-park-lane-london.html",
+    "label": "45 Park Lane review"
+   },
+   {
+    "href": "/45-park-lane-vs-the-dorchester.html",
+    "label": "45 Park Lane or The Dorchester"
+   },
+   {
+    "href": "/45-park-lane-vs-the-emory.html",
+    "label": "45 Park Lane or The Emory"
+   },
+   {
+    "href": "/mandarin-oriental-hyde-park-vs-mandarin-oriental-mayfair.html",
+    "label": "Mandarin Oriental Hyde Park or Mandarin Oriental Mayfair"
+   },
+   {
+    "href": "/london.html",
+    "label": "My London guide"
+   }
+  ]
+ },
+ "the-connaught-vs-45-park-lane": {
+  "title": "The Connaught or 45 Park Lane | Suites With Keith",
+  "description": "Keith compares The Connaught and 45 Park Lane, Mayfair's most discreet hotels: club versus townhouse, dining, views and booking perks.",
+  "eyebrow": "Head-to-head &middot; London",
+  "h1_a": "The Connaught",
+  "h1_b": "45 Park Lane?",
+  "deck": "Mayfair&rsquo;s two most discreet addresses. One is a classic members&rsquo;-club hotel; the other is a moody modern townhouse.",
+  "stamp": "From my 2026 stays and site visits",
+  "preload": "/images/hotels/the-connaught/exterior-christmas.jpg",
+  "choose": [
+   {
+    "eyebrow": "Choose The Connaught",
+    "h3": "If you want a classic club",
+    "lead": "Hidden corners, three-star dining with Hélène Darroze, the Connaught Bar and a butler for every suite.",
+    "img": "/images/hotels/the-connaught/exterior-christmas.jpg",
+    "alt": "The Connaught",
+    "w": 1400,
+    "h": 934
+   },
+   {
+    "eyebrow": "Choose 45 Park Lane",
+    "h3": "If you want small and modern",
+    "lead": "Forty-five rooms facing Hyde Park, Sushi Kanazawa, Dorchester service and a guaranteed upgrade through me.",
+    "img": "/images/hotels/45-park-lane/exterior-night.jpg",
+    "alt": "45 Park Lane",
+    "w": 1066,
+    "h": 1600
+   }
+  ],
+  "rows": [
+   [
+    "Where",
+    "Carlos Place, by Mount Street",
+    "Park Lane"
+   ],
+   [
+    "Size",
+    "116 rooms",
+    "45 rooms"
+   ],
+   [
+    "The feel",
+    "Classic members&rsquo; club",
+    "Moody and modern"
+   ],
+   [
+    "Dining",
+    "Hélène Darroze, the Grill, Jean-Georges",
+    "Sushi Kanazawa"
+   ],
+   [
+    "The view",
+    "Mount Street and Mayfair",
+    "Every room faces the park"
+   ],
+   [
+    "Through me",
+    "Breakfast, a &pound;100 to &pound;250 credit, upgrade on availability",
+    "Guaranteed upgrade, 8am check-in, 8pm check-out"
+   ]
+  ],
+  "footnote": "Both are bookable through me at the same rate as booking direct, with the perks below.",
+  "verdict": {
+   "h2": "Classic club, or modern hideaway?",
+   "paras": [
+    "The Connaught is old Mayfair at its most private, with some of the best dining and drinking in London downstairs.",
+    "45 Park Lane is smaller and more modern, and the park views and guaranteed perks make it an easy yes for couples."
+   ]
+  },
+  "subject": "The Connaught vs 45 Park Lane Inquiry",
+  "hotel": "The Connaught / 45 Park Lane",
+  "placeholder": "April, 3 nights, anniversary",
+  "related": [
+   {
+    "href": "/hotels/connaught-london.html",
+    "label": "The Connaught review"
+   },
+   {
+    "href": "/hotels/45-park-lane-london.html",
+    "label": "45 Park Lane review"
+   },
+   {
+    "href": "/45-park-lane-vs-the-dorchester.html",
+    "label": "45 Park Lane or The Dorchester"
+   },
+   {
+    "href": "/the-connaught-vs-the-dorchester.html",
+    "label": "The Connaught or The Dorchester"
+   },
+   {
+    "href": "/45-park-lane-vs-the-emory.html",
+    "label": "45 Park Lane or The Emory"
+   },
+   {
+    "href": "/london.html",
+    "label": "My London guide"
+   }
+  ]
+ },
+ "the-berkeley-vs-mandarin-oriental-hyde-park": {
+  "title": "The Berkeley or Mandarin Oriental Hyde Park | Suites With Keith",
+  "description": "Keith compares The Berkeley and Mandarin Oriental Hyde Park, Knightsbridge neighbors: bars, wellness, the park and booking perks.",
+  "eyebrow": "Head-to-head &middot; London",
+  "h1_a": "The Berkeley",
+  "h1_b": "Mandarin Oriental Hyde Park?",
+  "deck": "Two Knightsbridge hotels a short walk apart. One is the stylish, lively choice; the other sits right on the park.",
+  "stamp": "From my 2026 stays and site visits",
+  "preload": "/images/hotels/the-berkeley/living-room.jpg",
+  "choose": [
+   {
+    "eyebrow": "Choose The Berkeley",
+    "h3": "If you want style and buzz",
+    "lead": "The Bar &amp; Terrace, a rooftop pool with a Christmas pop-up, balcony and terrace rooms, and The Emory&rsquo;s wellness next door.",
+    "img": "/images/hotels/the-berkeley/living-room.jpg",
+    "alt": "The Berkeley",
+    "w": 1600,
+    "h": 1066
+   },
+   {
+    "eyebrow": "Choose Mandarin Oriental Hyde Park",
+    "h3": "If you want the park",
+    "lead": "On Hyde Park, with Harvey Nichols opposite, a spa with a pool and Knightsbridge Suites that can sleep a family.",
+    "img": "/images/hotels/mandarin-oriental-hyde-park/exterior-christmas-night.jpg",
+    "alt": "Mandarin Oriental Hyde Park",
+    "w": 1400,
+    "h": 933
+   }
+  ],
+  "rows": [
+   [
+    "Where",
+    "Wilton Place",
+    "On Hyde Park"
+   ],
+   [
+    "Size",
+    "190 rooms and suites",
+    "181 rooms and suites"
+   ],
+   [
+    "The feel",
+    "Contemporary and lively",
+    "Traditional with a modern touch"
+   ],
+   [
+    "Wellness",
+    "The Emory&rsquo;s floors next door",
+    "13 treatment rooms and a pool"
+   ],
+   [
+    "Through me",
+    "Breakfast, a &pound;100 to &pound;250 credit, upgrade on availability",
+    "Breakfast, a $100 credit, upgrade on availability"
+   ]
+  ],
+  "footnote": "Both are bookable through me at the same rate as booking direct, with the perks below.",
+  "verdict": {
+   "h2": "Buzz, or the park?",
+   "paras": [
+    "The Berkeley is where Knightsbridge goes for a drink, and its guests get The Emory&rsquo;s wellness floors.",
+    "Mandarin Oriental Hyde Park is the better pick if being on the park matters, or for families who want a pool in the building."
+   ]
+  },
+  "subject": "The Berkeley vs Mandarin Oriental Hyde Park Inquiry",
+  "hotel": "The Berkeley / Mandarin Oriental Hyde Park",
+  "placeholder": "June, 4 nights, shopping trip",
+  "related": [
+   {
+    "href": "/hotels/the-berkeley-london.html",
+    "label": "The Berkeley review"
+   },
+   {
+    "href": "/hotels/mandarin-oriental-hyde-park-london.html",
+    "label": "Mandarin Oriental Hyde Park review"
+   },
+   {
+    "href": "/the-emory-vs-the-berkeley.html",
+    "label": "The Emory or The Berkeley"
+   },
+   {
+    "href": "/mandarin-oriental-hyde-park-vs-mandarin-oriental-mayfair.html",
+    "label": "Mandarin Oriental Hyde Park or Mandarin Oriental Mayfair"
+   },
+   {
+    "href": "/mandarin-oriental-hyde-park-vs-the-emory.html",
+    "label": "Mandarin Oriental Hyde Park or The Emory"
+   },
+   {
+    "href": "/london.html",
+    "label": "My London guide"
+   }
+  ]
+ },
+ "claridges-vs-the-chancery-rosewood": {
+  "title": "Claridge's or The Chancery Rosewood | Suites With Keith",
+  "description": "Keith compares Claridge's and The Chancery Rosewood, Mayfair's classic and contemporary landmarks: rooms, spas, the Houses and booking perks.",
+  "eyebrow": "Head-to-head &middot; London",
+  "h1_a": "Claridge&rsquo;s",
+  "h1_b": "The Chancery Rosewood?",
+  "deck": "Two Mayfair landmarks a few streets apart: the classic grande dame and the contemporary newcomer.",
+  "stamp": "From my 2026 stays and site visits",
+  "preload": "/images/hotels/claridges/exterior-christmas.jpg",
+  "choose": [
+   {
+    "eyebrow": "Choose Claridge&rsquo;s",
+    "h3": "If you want classic Mayfair",
+    "lead": "Art Deco floors (or contemporary ones up top), Dante, the Fumoir and a spa dug by hand, in London&rsquo;s most famous hotel.",
+    "img": "/images/hotels/claridges/exterior-christmas.jpg",
+    "alt": "Claridge&rsquo;s",
+    "w": 1400,
+    "h": 933
+   },
+   {
+    "eyebrow": "Choose The Chancery Rosewood",
+    "h3": "If you want contemporary and space",
+    "lead": "Every room starts at a junior suite, the art is striking, the 25-meter pool is in the building, and the Houses are private apartments.",
+    "img": "/images/hotels/the-chancery-rosewood/exterior.jpg",
+    "alt": "The Chancery Rosewood",
+    "w": 1600,
+    "h": 1049
+   }
+  ],
+  "rows": [
+   [
+    "Where",
+    "Brook Street",
+    "Grosvenor Square"
+   ],
+   [
+    "The feel",
+    "Art Deco grande dame",
+    "Contemporary and international"
+   ],
+   [
+    "Rooms",
+    "Art Deco or contemporary floors",
+    "All suites; six Houses"
+   ],
+   [
+    "Spa",
+    "Dug by hand, expanding in 2027",
+    "25-meter pool, sauna, plunge pool"
+   ],
+   [
+    "Best for",
+    "First serious trips, celebrations",
+    "Return visitors, design lovers, families in the Houses"
+   ],
+   [
+    "Through me",
+    "Breakfast, a &pound;100 to &pound;250 credit, upgrade on availability",
+    "Upgrade, breakfast, credit (&pound;100 a day in the Houses)"
+   ]
+  ],
+  "footnote": "Both are bookable through me at the same rate as booking direct, with the perks below.",
+  "verdict": {
+   "h2": "Classic, or contemporary?",
+   "paras": [
+    "Claridge&rsquo;s is the Mayfair experience, and I prefer its rooms to The Connaught&rsquo;s.",
+    "The Chancery Rosewood is for travelers who&rsquo;ve done the classics and want contemporary design, more space and a pool."
+   ]
+  },
+  "subject": "Claridge's vs The Chancery Rosewood Inquiry",
+  "hotel": "Claridge's / The Chancery Rosewood",
+  "placeholder": "May, 5 nights, return trip",
+  "related": [
+   {
+    "href": "/hotels/claridges-london.html",
+    "label": "Claridge&rsquo;s review"
+   },
+   {
+    "href": "/hotels/the-chancery-rosewood-london.html",
+    "label": "The Chancery Rosewood review"
+   },
+   {
+    "href": "/the-emory-vs-the-chancery-rosewood.html",
+    "label": "The Emory or The Chancery Rosewood"
+   },
+   {
+    "href": "/rosewood-london-vs-the-chancery-rosewood.html",
+    "label": "Rosewood London or The Chancery Rosewood"
+   },
+   {
+    "href": "/claridges-vs-the-dorchester.html",
+    "label": "Claridge&rsquo;s or The Dorchester"
+   },
+   {
+    "href": "/london.html",
+    "label": "My London guide"
+   }
+  ]
+ },
+ "broadwick-soho-vs-the-soho-hotel": {
+  "title": "Broadwick Soho or The Soho Hotel | Suites With Keith",
+  "description": "Keith compares Broadwick Soho and The Soho Hotel, two design hotels in the heart of Soho: art, energy, quiet rooms and booking perks.",
+  "eyebrow": "Head-to-head &middot; London",
+  "h1_a": "Broadwick Soho",
+  "h1_b": "The Soho Hotel?",
+  "deck": "Two design hotels in the middle of Soho. One is maximalist and young; the other is Kit Kemp, quiet inside.",
+  "stamp": "From my 2026 stays and site visits",
+  "preload": "/images/hotels/broadwick-soho/exterior.jpg",
+  "choose": [
+   {
+    "eyebrow": "Choose Broadwick Soho",
+    "h3": "If you want art and energy",
+    "lead": "Maximalist, playful design with Warhol pieces on the walls, right on Broadwick Street in the heart of Soho.",
+    "img": "/images/hotels/broadwick-soho/exterior.jpg",
+    "alt": "Broadwick Soho",
+    "w": 1600,
+    "h": 1066
+   },
+   {
+    "eyebrow": "Choose The Soho Hotel",
+    "h3": "If you want calm in the middle of it",
+    "lead": "Tucked off the main street and quiet with double glazing, with Kit Kemp&rsquo;s interiors, super king beds and suites up to the Circle Suite.",
+    "img": "/images/hotels/the-soho-hotel/exterior.jpg",
+    "alt": "The Soho Hotel",
+    "w": 934,
+    "h": 1400
+   }
+  ],
+  "rows": [
+   [
+    "Where",
+    "Broadwick Street",
+    "Off Dean Street, tucked away"
+   ],
+   [
+    "The feel",
+    "Maximalist, young, lively",
+    "Kit Kemp design, calm inside"
+   ],
+   [
+    "Best for",
+    "Art lovers, younger travelers",
+    "Theater weekends, couples, design lovers"
+   ],
+   [
+    "Spa",
+    "Choose it for the energy",
+    "Ham Yard&rsquo;s spa and Haymarket&rsquo;s pool"
+   ],
+   [
+    "Through me",
+    "Priority upgrade, welcome amenity; breakfast and credit on refundable rates",
+    "Breakfast, welcome amenity, upgrade on availability"
+   ]
+  ],
+  "footnote": "Both are bookable through me at the same rate as booking direct, with the perks below.",
+  "verdict": {
+   "h2": "Energy, or a calm base?",
+   "paras": [
+    "Broadwick Soho is the most fun address on my London list, for art lovers who want the action.",
+    "The Soho Hotel gives you the same neighborhood with a quieter room to come back to, and bigger suites."
+   ]
+  },
+  "subject": "Broadwick Soho vs The Soho Hotel Inquiry",
+  "hotel": "Broadwick Soho / The Soho Hotel",
+  "placeholder": "September, 3 nights, theater weekend",
+  "related": [
+   {
+    "href": "/hotels/broadwick-soho-london.html",
+    "label": "Broadwick Soho review"
+   },
+   {
+    "href": "/hotels/the-soho-hotel-london.html",
+    "label": "The Soho Hotel review"
+   },
+   {
+    "href": "/london.html",
+    "label": "My London guide"
+   }
+  ]
+ },
+ "rosewood-london-vs-the-savoy": {
+  "title": "Rosewood London or The Savoy | Suites With Keith",
+  "description": "Keith compares Rosewood London and The Savoy, his two favorite London hotels for first trips and families: rooms, bars, river views and booking perks.",
+  "eyebrow": "Head-to-head &middot; London",
+  "h1_a": "Rosewood London",
+  "h1_b": "The Savoy?",
+  "deck": "My two favorite London hotels for a first trip and for families. One is classic Holborn; the other is the river.",
+  "stamp": "From my 2026 stays and site visits",
+  "preload": "/images/hotels/rosewood-london/exterior-christmas.jpg",
+  "choose": [
+   {
+    "eyebrow": "Choose Rosewood London",
+    "h3": "If you want space and a great bar",
+    "lead": "Large rooms for London, a massive one-bedroom suite, a World&rsquo;s 50 Best bar and a lovely high tea, central for everything.",
+    "img": "/images/hotels/rosewood-london/exterior-christmas.jpg",
+    "alt": "Rosewood London",
+    "w": 1066,
+    "h": 1600
+   },
+   {
+    "eyebrow": "Choose The Savoy",
+    "h3": "If you want the river and the theaters",
+    "lead": "Half the rooms face the Thames, the Grand River View Suite sleeps five, and the American Bar is an institution.",
+    "img": "/images/hotels/the-savoy/christmas-entrance.jpg",
+    "alt": "The Savoy",
+    "w": 1600,
+    "h": 1067
+   }
+  ],
+  "rows": [
+   [
+    "Where",
+    "High Holborn",
+    "The Strand, on the Thames"
+   ],
+   [
+    "Best for",
+    "First-timers, families, business travelers",
+    "Families, theater weekends, river views"
+   ],
+   [
+    "Family rooms",
+    "Massive one-bedroom suite",
+    "Grand River View Suite, sleeps five"
+   ],
+   [
+    "The bar",
+    "A World&rsquo;s 50 Best bar",
+    "The American Bar"
+   ],
+   [
+    "Through me",
+    "Upgrade, breakfast, an &pound;85 credit",
+    "Breakfast, a $100 credit; stay 4 pay 3 or stay 3 pay 2 on some dates"
+   ]
+  ],
+  "footnote": "Both are bookable through me at the same rate as booking direct, with the perks below.",
+  "verdict": {
+   "h2": "Holborn, or the Thames?",
+   "paras": [
+    "Rosewood London is the easiest first-trip recommendation I can make: classic, central and generous.",
+    "The Savoy is the pick if a river view or the theaters are the point, and its offers make longer family stays good value."
+   ]
+  },
+  "subject": "Rosewood London vs The Savoy Inquiry",
+  "hotel": "Rosewood London / The Savoy",
+  "placeholder": "July, 6 nights, first trip with kids",
+  "related": [
+   {
+    "href": "/hotels/rosewood-london.html",
+    "label": "Rosewood London review"
+   },
+   {
+    "href": "/hotels/the-savoy-london.html",
+    "label": "The Savoy review"
+   },
+   {
+    "href": "/rosewood-london-vs-the-chancery-rosewood.html",
+    "label": "Rosewood London or The Chancery Rosewood"
+   },
+   {
+    "href": "/the-savoy-vs-the-dorchester.html",
+    "label": "The Savoy or The Dorchester"
+   },
+   {
+    "href": "/claridges-vs-the-savoy.html",
+    "label": "Claridge&rsquo;s or The Savoy"
+   },
+   {
+    "href": "/london.html",
+    "label": "My London guide"
+   }
+  ]
  }
 }
