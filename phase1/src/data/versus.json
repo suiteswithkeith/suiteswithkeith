@@ -7247,7 +7247,7 @@
     "img": "/images/hotels/raffles-london-owo/grand-staircase.jpg",
     "alt": "The grand staircase at Raffles London at The OWO",
     "w": 1400,
-    "h": 934
+    "h": 933
    }
   ],
   "rows": [
@@ -7339,7 +7339,7 @@
     "img": "/images/hotels/corinthia-london/penthouse-living-room.jpg",
     "alt": "A penthouse living room at Corinthia London",
     "w": 1400,
-    "h": 934
+    "h": 933
    },
    {
     "eyebrow": "Choose Raffles at The OWO",
@@ -7348,7 +7348,7 @@
     "img": "/images/hotels/raffles-london-owo/grand-staircase.jpg",
     "alt": "The grand staircase at Raffles London at The OWO",
     "w": 1400,
-    "h": 934
+    "h": 933
    }
   ],
   "rows": [
@@ -7430,7 +7430,7 @@
     "img": "/images/hotels/corinthia-london/penthouse-living-room.jpg",
     "alt": "A penthouse living room at Corinthia London",
     "w": 1400,
-    "h": 934
+    "h": 933
    },
    {
     "eyebrow": "Choose The Savoy",
@@ -7520,7 +7520,7 @@
    },
    {
     "eyebrow": "Choose Cambridge House",
-    "h3": "If you want a Mayfair mansion",
+    "h3": "If you want a Piccadilly mansion",
     "lead": "A Grade I listed Piccadilly mansion from Auberge: 102 rooms, six Piano Nobile suites that connect into a 6,500-square-foot private floor, a Roman bathhouse spa and Shepherd Market next door.",
     "img": "/images/hotels/cambridge-house/piano-nobile-suite.jpg",
     "alt": "Cambridge House, Auberge Collection",
@@ -7532,7 +7532,7 @@
    [
     "Where",
     "The Mall, facing Buckingham Palace",
-    "Piccadilly, Mayfair"
+    "Piccadilly, facing Green Park"
    ],
    [
     "Opens",
@@ -7572,10 +7572,10 @@
   ],
   "footnote": "I toured the new opening in a hard hat before it opened. Both are bookable through me at the same rate as booking direct, with the perks below.",
   "verdict": {
-   "h2": "Royal London, or Mayfair house?",
+   "h2": "Royal London, or a Piccadilly house?",
    "paras": [
     "Admiralty Arch is pure royal London: you&rsquo;re sleeping inside the arch the processions pass through, facing the palace. Its connecting-room options make it the stronger choice for families, and through me 8am check-in and an upgrade from Grand Deluxe up are guaranteed.",
-    "Cambridge House feels like staying in a private Mayfair mansion: you arrive through a forecourt, the rooms are called the hall and the study, and the Piano Nobile can become a 6,500-square-foot private floor for a big group. For a celebration or a design-led stay in Mayfair, Cambridge House."
+    "Cambridge House feels like staying in a private London mansion: you arrive through a forecourt, the rooms are called the hall and the study, and the Piano Nobile can become a 6,500-square-foot private floor for a big group. For a celebration or a design-led stay on Piccadilly, Cambridge House."
    ]
   },
   "subject": "Waldorf Astoria Admiralty Arch vs Cambridge House Inquiry",
@@ -7618,7 +7618,7 @@
     "img": "/images/hotels/corinthia-london/penthouse-living-room.jpg",
     "alt": "A penthouse living room at Corinthia London",
     "w": 1400,
-    "h": 934
+    "h": 933
    }
   ],
   "rows": [
@@ -7843,7 +7843,7 @@
   "choose": [
    {
     "eyebrow": "Choose Cambridge House",
-    "h3": "If you want an intimate Mayfair house",
+    "h3": "If you want an intimate Piccadilly house",
     "lead": "A restored Piccadilly mansion with 102 rooms, the Piano Nobile suites and a Roman bathhouse below.",
     "img": "/images/hotels/cambridge-house/piano-nobile-suite.jpg",
     "alt": "Cambridge House, Auberge Collection",
@@ -7857,13 +7857,13 @@
     "img": "/images/hotels/raffles-london-owo/grand-staircase.jpg",
     "alt": "The grand staircase at Raffles London at The OWO",
     "w": 1400,
-    "h": 934
+    "h": 933
    }
   ],
   "rows": [
    [
     "Where",
-    "Piccadilly, Mayfair",
+    "Piccadilly, facing Green Park",
     "Whitehall"
    ],
    [
@@ -7892,7 +7892,7 @@
    "h2": "Mansion, or palace of history?",
    "paras": [
     "Raffles is the complete experience today, and its history is part of every stay.",
-    "Cambridge House will feel more like a private house in Mayfair, and its Piano Nobile is built for groups who want a whole floor."
+    "Cambridge House will feel more like a private house on Piccadilly, and its Piano Nobile is built for groups who want a whole floor."
    ]
   },
   "subject": "Cambridge House vs Raffles at The OWO Inquiry",
@@ -7911,11 +7911,11 @@
  },
  "cambridge-house-vs-the-connaught": {
   "title": "Cambridge House or The Connaught: A First Look Before Opening | Suites With Keith",
-  "description": "A first look from Keith, who toured Cambridge House before opening, compared with The Connaught: two Mayfair hotels in historic buildings.",
+  "description": "A first look from Keith, who toured Cambridge House before opening, compared with The Connaught: two London hotels in historic buildings.",
   "eyebrow": "First look &middot; Head-to-head &middot; London",
   "h1_a": "Cambridge House",
   "h1_b": "The Connaught?",
-  "deck": "Two Mayfair hotels in grand old buildings: the newest arrival on Piccadilly and the quietest classic on Carlos Place.",
+  "deck": "Two hotels in grand old buildings: the newest arrival on Piccadilly and the quietest classic on Carlos Place.",
   "stamp": "Toured before opening, November 2026",
   "preload": "/images/hotels/cambridge-house/piano-nobile-suite.jpg",
   "choose": [
@@ -7970,7 +7970,7 @@
    "h2": "Newcomer, or classic?",
    "paras": [
     "The Connaught is the safe, superb choice for discretion, dining and drinks.",
-    "Cambridge House is for travelers who want to be among the first in a new Mayfair landmark, with interiors that feel fresh and a private floor for a big group."
+    "Cambridge House is for travelers who want to be among the first in a new London landmark, with interiors that feel fresh and a private floor for a big group."
    ]
   },
   "subject": "Cambridge House vs The Connaught Inquiry",
@@ -7989,11 +7989,11 @@
  },
  "cambridge-house-vs-claridges": {
   "title": "Cambridge House or Claridge's: A First Look Before Opening | Suites With Keith",
-  "description": "A first look from Keith, who toured Cambridge House before opening, compared with Claridge's: Mayfair's newest grand hotel against its most famous.",
+  "description": "A first look from Keith, who toured Cambridge House before opening, compared with Claridge's: London's newest grand hotel against Mayfair's most famous.",
   "eyebrow": "First look &middot; Head-to-head &middot; London",
   "h1_a": "Cambridge House",
   "h1_b": "Claridge&rsquo;s?",
-  "deck": "The newest grand hotel in Mayfair against its most famous. I toured Cambridge House in a hard hat before opening.",
+  "deck": "London&rsquo;s newest grand hotel against Mayfair&rsquo;s most famous. I toured Cambridge House in a hard hat before opening.",
   "stamp": "Toured before opening, November 2026",
   "preload": "/images/hotels/cambridge-house/piano-nobile-suite.jpg",
   "choose": [
