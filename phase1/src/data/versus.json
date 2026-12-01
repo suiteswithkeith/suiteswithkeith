@@ -4878,5 +4878,97 @@
    }
   ],
   "preload": "/images/hotels/rosewood-blue-palace/rosewood-blue-palace-crete-pool-terrace.jpg"
+ },
+ "the-soho-hotel-vs-ham-yard-hotel": {
+  "title": "The Soho Hotel or Ham Yard Hotel | Suites With Keith",
+  "description": "Firmdale's two Soho hotels compared by Keith after visiting both in November 2026: The Soho Hotel for theater-district buzz, Ham Yard for a calmer village between Soho and Mayfair with a full spa, rooftop and cinema. Which one suits your trip.",
+  "eyebrow": "Head-to-head &middot; London",
+  "h1_a": "The Soho Hotel",
+  "h1_b": "Ham Yard?",
+  "deck": "Same family, same Kit Kemp interiors, a few minutes apart. The difference is the vibe: one puts you in the middle of Soho&rsquo;s energy, the other is a calm village where Soho meets Mayfair.",
+  "stamp": "Visited both in November 2026 &middot; Firmdale Hotels, Fora Reserve",
+  "preload": "",
+  "choose": [
+   {
+    "eyebrow": "Choose The Soho Hotel",
+    "h3": "If you want the buzz",
+    "lead": "Surrounded by theaters and restaurants, with real Friday-night energy, yet tucked off the main street and quiet inside. The suites are the draw, up to the Circle Suite with views to the London Eye."
+   },
+   {
+    "eyebrow": "Choose Ham Yard",
+    "h3": "If you want calm, and more on site",
+    "lead": "A village around its own courtyard: cross the street for Mayfair, stay put for Soho. It has the full spa, the best gym in the group, a rooftop for hotel guests and its own cinema, plus 24 residences."
+   }
+  ],
+  "rows": [
+   [
+    "Where",
+    "In the middle of Soho, off the main street",
+    "Ham Yard, on the Soho side of the Mayfair line"
+   ],
+   [
+    "The feel",
+    "Central buzz, theaters on the doorstep",
+    "A quieter village sanctuary"
+   ],
+   [
+    "Best for",
+    "Theater weekends, couples, design lovers",
+    "Families, first-timers who want calm, longer stays"
+   ],
+   [
+    "Spa and gym",
+    "One treatment room; use Ham Yard&rsquo;s spa and Haymarket&rsquo;s pool",
+    "Full spa, salon, steam room and an all-new gym"
+   ],
+   [
+    "Extras",
+    "Library, drawing room, honesty bar, screening rooms",
+    "Rooftop terrace, two-level cinema, residences"
+   ],
+   [
+    "Suites",
+    "Junior suites up to the Penthouse, Circle and Terrace Suites",
+    "Suites plus 24 residences with full kitchens"
+   ],
+   [
+    "Booking perks",
+    "Breakfast, welcome amenity, upgrade on availability",
+    "Breakfast, $100 food and drink credit, welcome amenity, upgrade on availability"
+   ]
+  ],
+  "footnote": "Both are Firmdale and Fora Reserve, and guests can use facilities across the group, so a Soho Hotel guest can still book Ham Yard&rsquo;s spa.",
+  "verdict": {
+   "h2": "The energy, or the village?",
+   "paras": [
+    "This one is about location and vibe, not the room. Both hotels have Kit Kemp&rsquo;s interiors, individually designed headboards, a constant refresh of at least 10% of rooms a year and super king beds.",
+    "Choose The Soho Hotel if you&rsquo;re in London for the theaters, the restaurants and a little Friday-night energy, and want to walk out the door into it. Choose Ham Yard if you want that on tap but prefer to come home to somewhere calmer, with a spa, a rooftop and a cinema under the same roof, or if you&rsquo;re a family who&rsquo;d use the residences."
+   ]
+  },
+  "subject": "Soho Hotel vs Ham Yard Inquiry",
+  "hotel": "The Soho Hotel / Ham Yard Hotel",
+  "placeholder": "April, 4 nights, two theater nights",
+  "related": [
+   {
+    "href": "/hotels/the-soho-hotel-london.html",
+    "label": "The Soho Hotel review"
+   },
+   {
+    "href": "/hotels/ham-yard-hotel-london.html",
+    "label": "Ham Yard Hotel review"
+   },
+   {
+    "href": "/hotels/broadwick-soho-london.html",
+    "label": "Broadwick Soho review"
+   },
+   {
+    "href": "/hotels/the-newman-london.html",
+    "label": "The Newman review"
+   },
+   {
+    "href": "/london.html",
+    "label": "My London guide"
+   }
+  ]
  }
 }

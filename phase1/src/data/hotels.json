@@ -11718,6 +11718,406 @@
   "cta_island_text": "My London Guide",
   "cta2_text": "All My Rankings",
   "cta2_href": "rankings.html",
+  "slug": "mandarin-oriental-mayfair-london",
+  "name": "Mandarin Oriental Mayfair",
+  "plain_name": "Mandarin Oriental Mayfair",
+  "short_name": "Mandarin Oriental Mayfair",
+  "img_dir": "hotels",
+  "hero_img": "",
+  "img2": "",
+  "tagline": "A 50-room boutique hotel on Hanover Square, the first purpose-built hotel in Mayfair in a decade, with residences up to a four-bedroom penthouse.",
+  "meta_desc": "Keith's Mandarin Oriental Mayfair review from a November 2026 site visit: the 50-room boutique hotel on Hanover Square, which rooms and residences to book, the four-bedroom penthouse and its New Year's Eve package, the Rolls-Royce house car, and the perks of booking through him.",
+  "style_label": "Boutique, Oriental meets British (Mandarin Oriental, Fora Reserve)",
+  "perfect_for": "Couples who want boutique privacy, families and groups in the residences, Bond Street shoppers",
+  "region_html": "Hanover Square, Mayfair, London",
+  "rank_text": "My pick for boutique Mayfair &middot; London guide",
+  "stat1_num": "50",
+  "stat1_label": "Rooms And Suites, Seven To Nine Per Floor",
+  "stat2_num": "4",
+  "stat2_label": "Bedrooms In The Mayfair Penthouse",
+  "cta_line": "A room, a residence or the penthouse? Tell me your dates and who&rsquo;s coming, and I&rsquo;ll match you to the right one.",
+  "intro": [
+   "Mandarin Oriental Mayfair opened in 2024 on Hanover Square, the first purpose-built hotel in Mayfair in a decade. It&rsquo;s a boutique: just 50 rooms and suites, with only seven to nine on each floor, so it feels private.",
+   "The design blends Mandarin Oriental&rsquo;s Asian heritage with British touches. On the hotel side, from the ground to the fifth floor, it&rsquo;s detailed and ornate, and every wallpaper is hand-painted. The residences next door are calmer, minimal and Japanese-influenced.",
+   "Alongside the hotel are 77 residences, 17 of which can be booked, from one to four bedrooms, each with a kitchen and no minimum stay. At the top is the four-bedroom Mayfair Penthouse with a wraparound terrace and skyline views."
+  ],
+  "stood_out": [
+   {
+    "b": "A Rolls-Royce house car.",
+    "t": "Complimentary for hotel and residence guests within a mile of the hotel."
+   },
+   {
+    "b": "Privacy.",
+    "t": "Only seven to nine rooms per floor, and the feel of a much smaller hotel."
+   },
+   {
+    "b": "The residences.",
+    "t": "One to four bedrooms with kitchens, a fridge stocked with drinks, and no minimum stay. The two-bedroom duplex spans two floors and is one of only two units with a balcony, from &pound;15,000 a night."
+   },
+   {
+    "b": "The Mayfair Penthouse.",
+    "t": "Four bedrooms, a wraparound terrace, skyline views and hand-painted wallpaper, from around $20,000 a night."
+   },
+   {
+    "b": "Hanover Bar.",
+    "t": "A covered rooftop bar with views over London, open to outside guests by reservation, with a winter terrace in season."
+   },
+   {
+    "b": "The spa.",
+    "t": "A 25-meter indoor pool, vitality pools and fitness facilities."
+   }
+  ],
+  "know": [
+   {
+    "b": "New Year&rsquo;s Eve in the Penthouse.",
+    "t": "A $35,000 package for the night, with a butler, champagne, caviar and dessert, for up to 15 guests. Ask me if it&rsquo;s still available."
+   },
+   {
+    "b": "Which room.",
+    "t": "The Deluxe Room (33 m&sup2;) has a walk-in shower and an open-plan layout; the Studio Suite is a little larger; the Deluxe Suite adds a living room behind a sliding divider, effectively a junior suite. Two Signature Suites sit above."
+   },
+   {
+    "b": "Construction next door.",
+    "t": "Some rooms face a building site next door, due to finish in mid-2027. The soundproofing is strong and I couldn&rsquo;t hear it inside, but I&rsquo;ll request a room on the other side."
+   },
+   {
+    "b": "The minibar.",
+    "t": "Not included in hotel rooms by default, though the team is flexible on request. In the residences, the fridge comes stocked."
+   },
+   {
+    "b": "Tell the taxi &ldquo;Mayfair.&rdquo;",
+    "t": "Say &ldquo;Mandarin Oriental&rdquo; and London drivers head to Hyde Park. Ask for Mandarin Oriental Mayfair, Hanover Square."
+   },
+   {
+    "b": "Mayfair or Hyde Park?",
+    "t": "Mayfair is the newer boutique; <a href=\"mandarin-oriental-hyde-park-london.html\">Mandarin Oriental Hyde Park</a> has the park views and the longer history."
+   },
+   {
+    "b": "Compare the rest of London.",
+    "t": "My <a href=\"/london.html\">London guide</a> puts every hotel I&rsquo;ve seen side by side."
+   }
+  ],
+  "verdict": "A private, beautifully designed boutique in Mayfair, with residences and a penthouse when you need more room.",
+  "perks_html": "Book through me and you get daily breakfast for two, a $100 food and drink or spa credit per stay (in suites, $100 for each), a personalized welcome amenity and card from hotel leadership, and an upgrade, early check-in and late check-out, subject to availability. I&rsquo;m also your direct line to the team while you&rsquo;re there. Rates are identical to booking direct.",
+  "seo_title": "Mandarin Oriental Mayfair Review, London: Rooms, Residences and Penthouse (2026)",
+  "review": {
+   "stamp": "Visited November 2026",
+   "date": "2026-12-01",
+   "city": "London",
+   "country": "GB"
+  },
+  "perks_list": [
+   "Daily breakfast for two",
+   "A $100 food and drink or spa credit per stay; in suites, $100 for each",
+   "A personalized welcome amenity and card from hotel leadership",
+   "An upgrade, early check-in and late check-out, subject to availability"
+  ]
+ },
+ {
+  "island": "London",
+  "island_page": "london.html",
+  "locale": "London, England",
+  "region_label": "Neighborhood",
+  "rank_href": "london.html",
+  "know_heading": "The Fine Print, From Your Advisor",
+  "cta_island_text": "My London Guide",
+  "cta2_text": "All My Rankings",
+  "cta2_href": "rankings.html",
+  "slug": "the-soho-hotel-london",
+  "name": "The Soho Hotel",
+  "plain_name": "The Soho Hotel",
+  "short_name": "The Soho Hotel",
+  "img_dir": "hotels",
+  "hero_img": "",
+  "img2": "",
+  "tagline": "Kit Kemp design in the middle of Soho, tucked off the main street and surprisingly quiet, with theaters and restaurants on the doorstep.",
+  "meta_desc": "Keith's review of The Soho Hotel, London, from a November 2026 site visit: Firmdale's purpose-built Soho hotel, Kit Kemp's interiors, which suites to book including the Circle Suite, the spa and pool at its sister hotels, and the perks of booking through him.",
+  "style_label": "Kit Kemp design hotel (Firmdale, Fora Reserve)",
+  "perfect_for": "Theater lovers, design lovers, anyone who wants Soho&rsquo;s energy on the doorstep",
+  "region_html": "Richmond Mews, Soho, London",
+  "rank_text": "My pick for Soho and the theaters &middot; London guide",
+  "stat1_num": "2&times;2m",
+  "stat1_label": "Super King Beds",
+  "stat2_num": "10%",
+  "stat2_label": "Of Rooms Refreshed Every Year",
+  "cta_line": "Theaters, dinners and a suite with a view? Tell me your dates and I&rsquo;ll pick the room.",
+  "intro": [
+   "The Soho Hotel is Firmdale&rsquo;s purpose-built hotel in the middle of Soho, unlike its sisters in Covent Garden, Charlotte Street and Haymarket, which are historic conversions. It&rsquo;s tucked off the main street, and with double glazing it&rsquo;s surprisingly quiet for where it is.",
+   "Firmdale is owned by the designer Kit Kemp and her family, and it shows. Every headboard is individually designed, the fabrics come from houses like Christopher Farr, and at least 10% of the rooms are refreshed every year, so nothing looks tired.",
+   "Downstairs there&rsquo;s the restaurant and bar with an open kitchen, a library, a drawing room and an honesty bar you open with your room key."
+  ],
+  "stood_out": [
+   {
+    "b": "The location.",
+    "t": "Surrounded by theaters and restaurants, with real Friday-night energy, yet quiet inside."
+   },
+   {
+    "b": "Kit Kemp&rsquo;s interiors.",
+    "t": "Individually designed headboards, bold fabrics and art, refreshed constantly."
+   },
+   {
+    "b": "Big beds.",
+    "t": "Super kings, two meters by two, about the size of a California king."
+   },
+   {
+    "b": "The Circle Suite.",
+    "t": "One or two bedrooms, with a hidden door to a Deluxe Terrace Room and views to the London Eye. Around $4,000 to $5,000 a night mid-season as a one-bedroom."
+   },
+   {
+    "b": "The penthouse residence.",
+    "t": "A private terrace, a full kitchen with a private chef on request and its own entrance. Around &pound;7,000 to &pound;8,000 a night as a one-bedroom, or by the month."
+   }
+  ],
+  "know": [
+   {
+    "b": "Room ladder.",
+    "t": "Superior, Luxury and Deluxe rooms, then Luxury and Deluxe Junior Suites (the Deluxe has a snug behind a sliding door), terrace versions, and at the top the Penthouse, Circle and Terrace Suites. Suites get white Carrara marble."
+   },
+   {
+    "b": "Spa and pool are next door.",
+    "t": "The Soho Hotel has one treatment room. Guests can use the full spa and gym at <a href=\"ham-yard-hotel-london.html\">Ham Yard</a> and the pool at Haymarket Hotel."
+   },
+   {
+    "b": "Arriving early?",
+    "t": "The changing rooms let you drop bags and shower before check-in."
+   },
+   {
+    "b": "The minibar is charged.",
+    "t": "Suites are welcomed with champagne and sweet treats."
+   },
+   {
+    "b": "Soho Hotel or Ham Yard?",
+    "t": "See <a href=\"/the-soho-hotel-vs-ham-yard-hotel.html\">my comparison</a>. In short: Soho for the buzz, Ham Yard for a calmer village feel."
+   },
+   {
+    "b": "Compare the rest of London.",
+    "t": "My <a href=\"/london.html\">London guide</a> puts every hotel I&rsquo;ve seen side by side."
+   }
+  ],
+  "verdict": "Kit Kemp&rsquo;s Soho, right in the action but quiet inside, and my pick for a theater weekend.",
+  "perks_html": "Book through me and you get daily breakfast, a welcome amenity, and an upgrade, early check-in and late check-out, subject to availability. I&rsquo;m also your direct line to the team while you&rsquo;re there. Rates are identical to booking direct.",
+  "seo_title": "The Soho Hotel Review, London: Kit Kemp's Soho and the Circle Suite (2026)",
+  "review": {
+   "stamp": "Visited November 2026",
+   "date": "2026-12-01",
+   "city": "London",
+   "country": "GB"
+  },
+  "perks_list": [
+   "Daily breakfast",
+   "A welcome amenity",
+   "An upgrade, early check-in and late check-out, subject to availability"
+  ]
+ },
+ {
+  "island": "London",
+  "island_page": "london.html",
+  "locale": "London, England",
+  "region_label": "Neighborhood",
+  "rank_href": "london.html",
+  "know_heading": "The Fine Print, From Your Advisor",
+  "cta_island_text": "My London Guide",
+  "cta2_text": "All My Rankings",
+  "cta2_href": "rankings.html",
+  "slug": "ham-yard-hotel-london",
+  "name": "Ham Yard Hotel",
+  "plain_name": "Ham Yard Hotel",
+  "short_name": "Ham Yard",
+  "img_dir": "hotels",
+  "hero_img": "",
+  "img2": "",
+  "tagline": "A Kit Kemp village on the edge of Soho and Mayfair, with a full spa, a rooftop terrace and its own cinema.",
+  "meta_desc": "Keith's Ham Yard Hotel review from a November 2026 site visit: Firmdale's village-style hotel between Soho and Mayfair, the spa, gym, cinema and rooftop, the residences, and the perks of booking through him.",
+  "style_label": "Kit Kemp urban village (Firmdale, Fora Reserve)",
+  "perfect_for": "Families, first-timers who want Soho without the noise, longer stays in the residences",
+  "region_html": "Ham Yard, Soho, at the edge of Mayfair, London",
+  "rank_text": "My pick for Soho with calm &middot; London guide",
+  "stat1_num": "24",
+  "stat1_label": "Residences Alongside The Hotel",
+  "stat2_num": "2",
+  "stat2_label": "Neighborhoods: Soho And Mayfair",
+  "cta_line": "Soho, Mayfair or both? Tell me your dates and who&rsquo;s coming, and I&rsquo;ll set it up.",
+  "intro": [
+   "Ham Yard feels like a village. It sits around its own courtyard at the edge of Soho: cross the street and you&rsquo;re in Mayfair, stay put and you&rsquo;re in Soho, with great restaurants in both directions.",
+   "It&rsquo;s Firmdale, so the interiors are Kit Kemp: bold fabrics, individually designed headboards and art everywhere, refreshed every year. Alongside the hotel are 24 residences for longer stays.",
+   "It has the facilities the smaller Firmdale hotels don&rsquo;t: a full spa, the group&rsquo;s best gym, a rooftop terrace for hotel guests and a two-level cinema."
+  ],
+  "stood_out": [
+   {
+    "b": "The village feel.",
+    "t": "A calm courtyard sanctuary with Soho and Mayfair on either side."
+   },
+   {
+    "b": "The spa and gym.",
+    "t": "Multiple treatment rooms, a hair salon and a steam room, and a gym with all-new equipment as of last year."
+   },
+   {
+    "b": "The cinema.",
+    "t": "Two levels, used for premieres, Q&amp;As and private screenings."
+   },
+   {
+    "b": "The rooftop.",
+    "t": "A terrace reserved for hotel guests."
+   },
+   {
+    "b": "The residences.",
+    "t": "Twenty-four apartments with full kitchens, and a private chef on request, in the kitchen or on the terrace in summer."
+   }
+  ],
+  "know": [
+   {
+    "b": "Ham Yard or The Soho Hotel?",
+    "t": "See <a href=\"/the-soho-hotel-vs-ham-yard-hotel.html\">my comparison</a>. Ham Yard is calmer with more on site; <a href=\"the-soho-hotel-london.html\">The Soho Hotel</a> has more buzz."
+   },
+   {
+    "b": "Use the whole group.",
+    "t": "Firmdale guests can move between properties, so the pool at Haymarket Hotel is yours too."
+   },
+   {
+    "b": "Arriving early?",
+    "t": "Use the spa changing rooms to drop bags and shower before check-in."
+   },
+   {
+    "b": "The minibar is charged.",
+    "t": "Suites are welcomed with champagne and sweet treats."
+   },
+   {
+    "b": "Compare the rest of London.",
+    "t": "My <a href=\"/london.html\">London guide</a> puts every hotel I&rsquo;ve seen side by side."
+   }
+  ],
+  "verdict": "Soho and Mayfair on either side, with a village calm and the most going on of any Firmdale hotel.",
+  "perks_html": "Book through me and you get daily breakfast, a $100 food and drink credit, a welcome amenity, and an upgrade, early check-in and late check-out, subject to availability. I&rsquo;m also your direct line to the team while you&rsquo;re there. Rates are identical to booking direct.",
+  "seo_title": "Ham Yard Hotel Review, London: Spa, Rooftop and Cinema (2026)",
+  "review": {
+   "stamp": "Visited November 2026",
+   "date": "2026-12-01",
+   "city": "London",
+   "country": "GB"
+  },
+  "perks_list": [
+   "Daily breakfast",
+   "A $100 food and drink credit",
+   "A welcome amenity",
+   "An upgrade, early check-in and late check-out, subject to availability"
+  ]
+ },
+ {
+  "island": "London",
+  "island_page": "london.html",
+  "locale": "London, England",
+  "region_label": "Neighborhood",
+  "rank_href": "london.html",
+  "know_heading": "The Fine Print, From Your Advisor",
+  "cta_island_text": "My London Guide",
+  "cta2_text": "All My Rankings",
+  "cta2_href": "rankings.html",
+  "slug": "connaught-london",
+  "name": "The Connaught",
+  "plain_name": "The Connaught",
+  "short_name": "The Connaught",
+  "img_dir": "destinations",
+  "hero_img": "connaught.jpg",
+  "img2": "connaught.jpg",
+  "hide_hero_in_gallery": true,
+  "tagline": "Mayfair&rsquo;s quiet, clubby classic: freshly refurbished, a butler for every suite, Hélène Darroze downstairs and the Connaught Bar&rsquo;s martini trolley.",
+  "meta_desc": "Keith's Connaught review from a November 2026 site visit: the freshly refurbished rooms and suites, the Grosvenor Suite for families, the apartment-style signature suite, Hélène Darroze and the bars, the Aman Spa, and the Maybourne perks of booking through him.",
+  "style_label": "Classic Mayfair club (Maybourne, Fora Reserve)",
+  "perfect_for": "Repeat London visitors, food and martini lovers, families in connecting suites, anyone who wants quiet discretion",
+  "region_html": "Carlos Place, Mayfair, London",
+  "rank_text": "My pick for discreet Mayfair &middot; London guide",
+  "stat1_num": "3",
+  "stat1_label": "Michelin Stars For Hélène Darroze",
+  "stat2_num": "3",
+  "stat2_label": "Bars And Three Restaurants",
+  "cta_line": "A quiet Mayfair base, or a suite for the whole family? Tell me your dates and I&rsquo;ll match you to the right one.",
+  "intro": [
+   "The Connaught began in the 1800s as the Coburg, and was renamed for the Duke of Connaught to drop its German name. The hound you see around the hotel is a nod to the Duke&rsquo;s favorite animal.",
+   "Today it&rsquo;s 116 bedrooms, three bars and three restaurants on Carlos Place, and it&rsquo;s quieter and clubbier than its sister <a href=\"claridges-london.html\">Claridge&rsquo;s</a>. A soft refurbishment finished last year touched every room, and the classic suites now come in light blue or sage green.",
+   "Every suite comes with a butler, and the details are right: Dyson hair tools, TOTO toilets in nearly every room, and a minibar where the soft drinks, teas and coffees are complimentary."
+  ],
+  "stood_out": [
+   {
+    "b": "Hélène Darroze at The Connaught.",
+    "t": "Three Michelin stars, with a tasting menu and wine flight, a Chef&rsquo;s Table for eight and a Wine Cellar Table for eight."
+   },
+   {
+    "b": "The bars.",
+    "t": "The Connaught Bar and its tableside martini trolley, a London ritual; the Coburg Bar, named for the original hotel; and the Red Room, an art bar where every piece is by a woman (open from 4pm, closed Mondays)."
+   },
+   {
+    "b": "The Grill.",
+    "t": "Tableside steak Diane, flambéed desserts and counter seats facing the kitchen. Jean-Georges at The Connaught covers breakfast through dinner, and afternoon tea."
+   },
+   {
+    "b": "The signature suite.",
+    "t": "286 m&sup2;, apartment-style, with two balconies and a full kitchen. Lower ceilings make it feel like a cozy European loft. Around $21,000 a night, usually with a three- to five-night minimum."
+   },
+   {
+    "b": "The Aman Spa.",
+    "t": "On site, with a gym and personal trainers."
+   }
+  ],
+  "know": [
+   {
+    "b": "For families.",
+    "t": "The Grosvenor Suite, the entry suite, can be set up with one, two or three bedrooms by connecting rooms, with views over Mount Street."
+   },
+   {
+    "b": "Tailoring.",
+    "t": "Laundry and tailoring run through Claridge&rsquo;s, and a seamstress will come to your room."
+   },
+   {
+    "b": "Arriving to champagne.",
+    "t": "Welcome amenities include champagne or wine, sweets and fruit."
+   },
+   {
+    "b": "Time the bar.",
+    "t": "The Connaught Bar fills by early evening. Hotel guests get priority, but plan your night around it."
+   },
+   {
+    "b": "Mount Street is your high street.",
+    "t": "Some of London&rsquo;s best small shops and galleries start at the front door."
+   },
+   {
+    "b": "Dinner nearby.",
+    "t": "Noble Rot&rsquo;s wine bistro is about a five-minute walk."
+   },
+   {
+    "b": "Claridge&rsquo;s or The Connaught?",
+    "t": "Both are Maybourne and Mayfair. The Connaught is quieter and more discreet; <a href=\"claridges-london.html\">Claridge&rsquo;s</a> has more buzz."
+   },
+   {
+    "b": "Compare the rest of London.",
+    "t": "My <a href=\"/london.html\">London guide</a> puts every hotel I&rsquo;ve seen side by side."
+   }
+  ],
+  "verdict": "Mayfair&rsquo;s most discreet classic, freshly refurbished, with three-star dining and a butler for every suite.",
+  "perks_html": "Book through me and you get daily breakfast for two, a hotel credit once per stay (&pound;100 in rooms, &pound;150 in suites, &pound;250 in Signature Suites), a VIP seasonal welcome amenity, and an upgrade, early check-in and late check-out, each subject to availability. I&rsquo;m also your direct line to the team while you&rsquo;re there. Rates are identical to booking direct.",
+  "seo_title": "The Connaught Review, London: Suites, Hélène Darroze and the Bars (2026)",
+  "review": {
+   "stamp": "Visited November 2026",
+   "date": "2026-12-01",
+   "city": "London",
+   "country": "GB"
+  },
+  "perks_list": [
+   "Daily breakfast for two",
+   "A hotel credit of &pound;100 to &pound;250 per stay",
+   "A VIP seasonal welcome amenity",
+   "An upgrade, early check-in and late check-out, subject to availability"
+  ]
+ },
+ {
+  "island": "London",
+  "island_page": "london.html",
+  "locale": "London, England",
+  "region_label": "Neighborhood",
+  "rank_href": "london.html",
+  "know_heading": "The Fine Print, From Your Advisor",
+  "cta_island_text": "My London Guide",
+  "cta2_text": "All My Rankings",
+  "cta2_href": "rankings.html",
   "slug": "the-peninsula-london",
   "name": "The Peninsula London",
   "plain_name": "The Peninsula London",
