@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Nida & Steve Ryder Cup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday travel proposal, client-facing, Suites With Keith editorial
+   IDEA a printed itinerary folio: one route band across 24 days, then a ledger per stop
+   PICTURE the September 1 to 24 route drawn to true day scale, each stay a block
+   COLOUR Plaster & Shadow: plaster ground, shadow bands, brass ink accent, olive for actions
+   TYPE Instrument Serif headlines and small labels + Newsreader body
+   LAYOUT dark opening band with title, note and route; then alternating plaster sections per stop */
+:root{color-scheme:light dark;--bg:light-dark(#F2EFE6,#161712);--deep:light-dark(#E9E5DA,#22231C);--card:light-dark(#FBFAF6,#1d1e18);--ink:light-dark(#1F201A,#F2EFE6);--ash:light-dark(#65665C,#9A9B90);--brass:light-dark(#836229,#BE975A);--olive:#4A5040;--rule:light-dark(rgba(22,23,18,.15),rgba(242,239,230,.18));--sh:#161712;--sh2:#22231C;--onsh:#F2EFE6;--onsh2:#9A9B90}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;border-radius:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Newsreader,Georgia,serif;overflow-x:clip;margin:0}
+h1,h2,h3,.lab{font-family:"Instrument Serif",Georgia,serif;font-weight:400}
+h1{font-size:clamp(40px,6vw,64px);line-height:1.02;letter-spacing:-.01em;margin:0 0 14px}
+h2{font-size:clamp(30px,4vw,42px);line-height:1.05;margin:0 0 6px}
+h3{font-size:26px;line-height:1.1;margin:0}
+.lab{text-transform:uppercase;letter-spacing:.08em;font-size:14px}
+.band{padding-block:clamp(32px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.dark{background:var(--sh);color:var(--onsh)}
+.dark .muted{color:var(--onsh2)}
+.alt{background:var(--deep)}
+.hero{margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 3.5rem)}
+.muted{color:var(--ash)}
+.lede{max-width:760px;font-size:18px}
+.route{margin-top:36px;border-top:1px solid rgba(242,239,230,.18);padding-top:18px}
+.days{position:relative;display:grid;grid-template-columns:repeat(23,minmax(0,1fr));gap:2px;height:96px}
+.seg{position:relative;padding:8px 8px;overflow:hidden;color:var(--sh);display:flex;flex-direction:column;justify-content:space-between}
+.seg b{font-family:"Instrument Serif",serif;font-weight:400;font-size:19px;line-height:1.05}
+.seg small{font-size:13px;line-height:1.2}
+.seg.one{padding:8px 4px}.seg.one b{font-size:15px}
+.s-keith{background:#E9E5DA}
+.s-now{background:#BE975A}
+.s-set{background:transparent;border:1px solid rgba(242,239,230,.35);color:var(--onsh)}
+.ticks{display:grid;grid-template-columns:repeat(23,minmax(0,1fr));margin-top:6px;font-size:13px;color:var(--onsh2)}
+.key{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:16px;font-size:14px;color:var(--onsh2)}
+.key i{display:inline-block;width:14px;height:14px;vertical-align:-2px;margin-right:7px}
+.note{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.note p{margin:0 0 14px}
+.callout{border-left:2px solid var(--brass);padding:4px 0 4px 20px}
+.callout .lab{color:var(--brass);margin-bottom:6px}
+.stop-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:22px}
+.stop-head .lab{color:var(--brass)}
+.hotels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:20px}
+.hotel{background:var(--card);border:1px solid var(--rule);padding:22px 22px 18px;display:flex;flex-direction:column}
+.hotel .photo{display:block;width:calc(100% + 44px);max-width:none;margin:-22px -22px 18px;aspect-ratio:16/9;object-fit:cover;background:var(--deep)}
+.hotel .tag{color:var(--brass);margin-bottom:4px}
+.hotel p{margin:8px 0 0;font-size:16px}
+.hotel .fine{font-size:14px;color:var(--ash);margin-top:6px}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:16px}
+th{font-family:"Instrument Serif",serif;font-weight:400;text-transform:uppercase;letter-spacing:.06em;font-size:13px;color:var(--ash);text-align:left;padding:6px 8px 6px 0;border-bottom:1px solid var(--rule)}
+td{padding:9px 8px 9px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+td.n,th.n{padding-left:12px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;padding-right:0}
+td .tier{display:block;font-size:13px;color:var(--ash)}
+td .sz{display:block;font-size:14px;color:var(--ash);line-height:1.35;margin-top:2px}
+.go{margin-top:auto;padding-top:16px}
+.btn{display:inline-block;background:var(--olive);color:#F2EFE6;text-decoration:none;font-family:"Instrument Serif",serif;text-transform:uppercase;letter-spacing:.08em;font-size:15px;padding:11px 18px}
+.btn:hover,.btn:focus-visible{background:#3B4033;outline:2px solid var(--brass);outline-offset:2px}
+.pending{border:1px dashed var(--rule);padding:20px 22px;background:transparent}
+.pending p{margin:6px 0 0;font-size:16px}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 40px;margin:0;padding:0;list-style:none}
+.list li{border-top:1px solid rgba(242,239,230,.18);padding:12px 0}
+.list li span{display:block;color:var(--onsh2);font-size:15px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;max-width:820px}
+.steps li{border-top:1px solid var(--rule);padding:14px 0 14px 0}
+.steps b{font-weight:500}
+.sig{font-family:"Instrument Serif",serif;font-size:30px;margin-top:26px}
+@media(max-width:820px){.note{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.days{height:auto;display:flex;flex-direction:column;gap:4px}.seg{min-height:52px;flex-direction:row;align-items:baseline;gap:12px}.seg small{margin-left:auto;text-align:right}.ticks{display:none}}
+@media(max-width:600px){table{font-size:15px}td,th{padding-right:6px}}
+</style>
+</head>
+<body>
+
+
+<section class="band dark hero">
+  <div class="wrap">
+    <div class="lab muted">Suites With Keith · Hotel proposal</div>
+    <h1>Nida & Steve: Scotland, London and Ireland for the Ryder Cup</h1>
+    <p class="lede muted">September 1 to 24, 2027. Here are the hotels I'd recommend for every stop around the Ryder Cup, with live rates pulled today for the two of you.</p>
+    <div class="route" aria-label="Trip route, September 1 to 24">
+      <div class="days" id="days"></div>
+      <div class="ticks" id="ticks"></div>
+      <div class="key">
+        <span><i style="background:#BE975A"></i>Lock in before December 31</span>
+        <span><i style="background:#E9E5DA"></i>Recommended below, live quotes</span>
+        <span><i style="border:1px solid rgba(242,239,230,.5)"></i>Already sorted (The Galmont)</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap note">
+    <div>
+      <h2>Where things stand</h2>
+      <p>Your Ryder Cup hospitality package and The Galmont in Galway are already set, so this covers everything in between: St Andrews, Gleneagles, Edinburgh, London, Dublin and Beaverbrook.</p>
+      <p>For each hotel I've quoted four levels so you can see the jump between them: the entry room, the next two categories up, and the entry suite. Every price is the total for the full stay for two, live as of today, and each one links to a quote you can open and review.</p>
+      <p>All the other pieces (golf, private transfers, the whisky tour, the Cliffs of Moher day and the experiences on your itinerary) are being quoted separately and I'll send those over as they come in.</p>
+    </div>
+    <div class="callout">
+      <div class="lab">Why book now</div>
+      <p>Ryder Cup week pulls golf travelers into Scotland and Ireland on both sides of the event, and September is already peak golf season. I'd like to lock in Gleneagles and St Andrews before the end of the year, and ideally the rest at the same time.</p>
+      <p>Every rate quoted here has free cancellation until shortly before arrival, so booking now holds the room and the price without committing you. Exact deadlines are listed under each hotel.</p>
+    </div>
+  </div>
+</section>
+
+<div id="stops"></div>
+
+<section class="band dark">
+  <div class="wrap">
+    <h2>Being quoted separately</h2>
+    <p class="muted lede">I'm working with my golf and ground partners on these and will send pricing as it comes in.</p>
+    <ul class="list">
+      <li>The Old Course, St Andrews<span>Fri Sept 3. Requested through my golf partner, access and tee time to follow.</span></li>
+      <li>Kingsbarns, 9 holes and lunch<span>Wed Sept 1, straight from Edinburgh Airport</span></li>
+      <li>King's Course, Gleneagles<span>Sun Sept 5</span></li>
+      <li>Old Course guided walk and Hickory Golf Workshop<span>Thu Sept 2</span></li>
+      <li>Private Highlands whisky tour<span>Wed Sept 8, Blair Athol and Glenturret</span></li>
+      <li>Cliffs of Moher private day<span>Sat Sept 18 from Galway</span></li>
+      <li>Private transfers<span>Edinburgh, St Andrews, Gleneagles, Galway, Dublin and Heathrow legs</span></li>
+      <li>Experiences on your itinerary<span>Clay shooting, tastings, Guinness private experience, ghost walk and more</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Next steps</h2>
+    <ol class="steps">
+      <li><b>Pick a hotel and room level for each stop.</b> Once you've had time to look this over, let's find a time to reconnect and go over the details and any questions.</li>
+      <li><b>I'd book Gleneagles and St Andrews first</b>, then the rest. You can book each hotel directly through its live quote link, on the flexible rates shown, and I'll handle Rusacks and Beaverbrook as soon as I have their rates.</li>
+      <li><b>You'll pay each hotel directly</b>, with the perks noted under each hotel attached to your booking.</li>
+      <li><b>Golf, transfers and experiences</b> follow as my partners come back with pricing.</li>
+    </ol>
+    <div class="sig">Keith</div>
+    <p class="muted" style="font-size:14px;margin-top:4px">Rates were pulled live on December 1, 2026 and can change until booked. UK hotels may add a discretionary service charge of about 5% at checkout.</p>
+  </div>
+</section>
+
+<script>
+{
+const Q={glen:"https://trips.foratravel.com/quotes/suites-with-keith/oorBGbHa1x",edi:"https://trips.foratravel.com/quotes/suites-with-keith/le4LO9zJIM",lonA:"https://trips.foratravel.com/quotes/suites-with-keith/5vNEec6YTl",lonB:"https://trips.foratravel.com/quotes/suites-with-keith/YVPBaFMYrq",lonC:"https://trips.foratravel.com/quotes/suites-with-keith/6EgY7vLGmg",dub:"https://trips.foratravel.com/quotes/suites-with-keith/UJjrm6RCwD"};
+const route=[
+ {n:"St Andrews",h:"Rusacks",d:"Sept 1 to 4",nights:3,c:"s-now"},
+ {n:"Gleneagles",h:"Gleneagles",d:"Sept 4 to 6",nights:2,c:"s-now"},
+ {n:"Edinburgh",h:"3 options",d:"Sept 6 to 9",nights:3,c:"s-keith"},
+ {n:"London",h:"8 options",d:"Sept 9 to 13",nights:4,c:"s-keith"},
+ {n:"Dublin",h:"Merrion or Shelbourne",d:"Sept 13 to 15",nights:2,c:"s-keith"},
+ {n:"Galway",h:"The Galmont",d:"Sept 15 to 20",nights:5,c:"s-set"},
+ {n:"Dublin",h:"1 night",d:"Sept 20 to 21",nights:1,c:"s-keith"},
+ {n:"Beaverbrook",h:"Surrey",d:"Sept 21 to 24",nights:3,c:"s-keith"}];
+document.getElementById("days").innerHTML=route.map(r=>`<div class="seg ${r.c}${r.nights<2?" one":""}" style="grid-column:span ${r.nights}"><b>${r.n}</b><small>${r.nights<2?"Sept 20":r.d}${r.nights>2?" · "+r.nights+" nights":""}</small></div>`).join("");
+document.getElementById("ticks").innerHTML=Array.from({length:23},(_,i)=>`<span>${i%3===0?i+1:""}</span>`).join("");
+const SZ={
+"The Gleneagles Hotel":["About 30 m² / 323 sq ft · inward facing, limited views","About 40 m² / 430 sq ft · larger, inward facing","About 30 m² / 323 sq ft · views over the grounds","About 70 m² / 753 sq ft · separate sitting and dining areas, grounds views"],
+"The Caledonian":["20 to 30 m² / 215 to 323 sq ft","About 20 m² / 215 sq ft · espresso machine","About 33 m² / 355 sq ft","About 44 m² / 474 sq ft · living area, Edinburgh Castle view"],
+"The Balmoral":["About 19 m² / 205 sq ft · city or courtyard view","About 25 m² / 269 sq ft · city or courtyard view","About 32 m² / 344 sq ft · seating area","About 38 m² / 409 sq ft · open-plan lounge"],
+"Gleneagles Townhouse":["26 to 36 m² / 280 to 388 sq ft · views vary","30 to 36 m² / 323 to 388 sq ft · better views","28 to 40 m² / 301 to 430 sq ft · over St Andrew Square, freestanding bath"],
+"The Dorchester":["About 34 m² / 366 sq ft · Mayfair view","About 39 m² / 420 sq ft · courtyard or Mayfair view","About 43 m² / 463 sq ft · Mayfair view, marble bath","About 59 m² / 635 sq ft · walk-in wardrobe"],
+"Claridge's":["About 35 m² / 377 sq ft · bath and walk-in shower","About 40 m² / 431 sq ft · traditional or Art Deco style","About 50 m² / 538 sq ft · twin basins","About 65 m² / 700 sq ft · separate living room"],
+"The Connaught":["About 29 m² / 312 sq ft · courtyard view","About 30 m² / 323 sq ft","About 33 m² / 355 sq ft · courtyard view","About 45 m² / 484 sq ft · entrance hall and seating area"],
+"The Emory":["About 50 m² / 538 sq ft · courtyard","About 55 m² / 592 sq ft · courtyard","About 50 m² / 538 sq ft · Hyde Park view","About 60 m² / 656 sq ft · private balcony over Hyde Park"],
+"Mandarin Oriental Hyde Park":["About 34 m² / 366 sq ft · courtyard view","About 38 m² / 409 sq ft · Knightsbridge view","About 36 m² / 388 sq ft · Hyde Park view, some with a small balcony","About 45 m² / 484 sq ft · sitting area, city or courtyard view"],
+"Raffles London at The OWO":["About 28 m² / 301 sq ft","About 29 m² / 312 sq ft","About 36 m² / 387 sq ft","About 51 m² / 548 sq ft"],
+"The Savoy":["About 27 m² / 290 sq ft","About 31 m² / 333 sq ft","About 34 m² / 365 sq ft","About 42 m² / 452 sq ft"],
+"The Merrion":["About 30 m² / 323 sq ft","About 34 m² / 366 sq ft · garden view","About 39 m² / 420 sq ft · city or garden view","About 53 m² / 570 sq ft · city or garden view"],
+"The Shelbourne":["About 25 m² / 269 sq ft","About 30 m² / 323 sq ft","About 32 m² / 344 sq ft · St Stephen's Green view","About 48 m² / 516 sq ft · sitting area, St Stephen's Green view"]};
+const IMG={"The Gleneagles Hotel":"gleneagles","The Caledonian":"caledonian","The Balmoral":"balmoral","Gleneagles Townhouse":"gleneagles-townhouse","The Dorchester":"dorchester","Claridge's":"claridges","The Connaught":"connaught","The Emory":"emory","Mandarin Oriental Hyde Park":"mandarin-oriental","Raffles London at The OWO":"raffles-owo","The Savoy":"savoy","The Merrion":"merrion","The Shelbourne":"shelbourne"};
+const T=["Entry","2nd category","3rd category","Entry suite"];
+const stops=[
+ {id:"st-andrews",lab:"Sept 1 to 4 · 3 nights",name:"St Andrews",alt:true,hotels:[
+  {pending:true,name:"Rusacks",text:"On the 18th hole of the Old Course, and the base your itinerary is built around. Rusacks isn't loading live rates for these dates in my booking system, so I'm requesting availability and pricing directly. This is one of the two I want to secure first."}]},
+ {id:"gleneagles",lab:"Sept 4 to 6 · 2 nights",name:"Gleneagles",hotels:[
+  {name:"The Gleneagles Hotel",tag:"Lock in first",cur:"£",n:2,q:Q.glen,text:"The 850-acre Perthshire estate that's home to the King's Course, with clay shooting, The Birnam and The Strathearn all on property.",perks:"Breakfast daily, $100 food and beverage credit, upgrade on arrival when available, early check-in and late check-out when available.",canc:"Refundable rate. I'll confirm the exact cancellation deadline in writing when I book.",rooms:[["Country Room",1645],["Large Manor Room",2245],["Manor View Room, grounds view",2445],["Estate Suite, king and sitting room",4145]]}]},
+ {id:"edinburgh",lab:"Sept 6 to 9 · 3 nights",name:"Edinburgh",alt:true,sub:"You're not locked into The Caledonian, so I've quoted two strong alternatives alongside it.",hotels:[
+  {name:"The Caledonian",tag:"On your itinerary",cur:"£",n:3,q:Q.edi,text:"The former railway hotel at the West End of Princes Street, in the shadow of the castle.",perks:"Breakfast daily, $100 hotel credit, upgrade on arrival when available, early check-in and late check-out when available.",canc:"Free cancellation until Sept 5, 2027.",rooms:[["King Deluxe Room",1748],["King Superior Room",1778],["King Premier Room",1838],["Junior Suite, castle view",2475]]},
+  {name:"The Balmoral",tag:"Alternative",cur:"£",n:3,q:Q.edi,text:"No. 1 Princes Street, under the famous clock tower, with a whisky bar of more than 500 bottles. Forbes five stars.",perks:"Breakfast daily, $100 food and beverage credit, upgrade on arrival when available.",canc:"Free cancellation until Sept 4, 2027.",rooms:[["Classic Room, queen",2693.25],["Executive Room, king",2929.5],["Deluxe Room, king",3008.25],["Junior Suite, king",4315.5]]},
+  {name:"Gleneagles Townhouse",tag:"Alternative",cur:"£",n:3,q:Q.edi,text:"Gleneagles' 33-room city house in a former bank on St Andrew Square, with the Lamplighters rooftop bar. It pairs well with your two nights at Gleneagles.",perks:"Breakfast daily, $100 food and beverage credit, upgrade on arrival when available, early check-in and late check-out when available.",canc:"Free cancellation until Aug 30, 2027.",note:"No suites in Fora inventory for these dates, so three room levels are shown.",rooms:[["House Room, king",2742],["Town Room, king",3135],["Master Room, freestanding bath",4317]]}]},
+ {id:"london",lab:"Sept 9 to 13 · 4 nights",name:"London",sub:"Several of these currently include a fourth night free, which is already reflected in the totals. The only quoted rooms with outdoor space are the Emory Balcony Park Suite and some Mandarin Oriental Hyde Park Rooms. Claridge’s and The Connaught also have balcony and terrace rooms, and I can quote those if you want one.",hotels:[
+  {name:"The Dorchester",tag:"My pick",cur:"£",n:4,q:Q.lonA,text:"Park Lane, facing Hyde Park, with a famous afternoon tea and Vesper Bar. My first choice for the two of you.",perks:"Fourth night free. Guaranteed one-category upgrade at booking on rooms, breakfast daily, £100 hotel credit.",canc:"Free cancellation until Sept 8, 2027.",rooms:[["Classic Room",3840],["Superior Room",4080],["Deluxe Room",4320],["Superior Junior Suite",5960]]},
+  {name:"Claridge's",cur:"£",n:4,q:Q.lonA,text:"The Art Deco heart of Mayfair, and the classic London stay.",perks:"Fourth night free. Breakfast daily, £100 hotel credit, VIP welcome amenity, upgrade on arrival when available.",canc:"Free cancellation until Sept 7, 2027.",rooms:[["Superior Room",3330],["Mayfair Room",3600],["Claridge's Room",3960],["Deluxe Junior Suite",6660]]},
+  {name:"The Connaught",cur:"£",n:4,q:Q.lonA,text:"Quiet, club-like Mayfair, home of the Connaught Bar.",perks:"Breakfast daily, £100 hotel credit, VIP welcome amenity, upgrade on arrival when available.",canc:"Free cancellation until Sept 7, 2027.",rooms:[["Courtyard Superior Room",4680],["Superior Room",5040],["Courtyard Deluxe Room",5400],["Deluxe Junior Suite",8640]]},
+  {name:"The Emory",cur:"£",n:4,q:Q.lonB,text:"An all-suite hotel on Hyde Park designed by Richard Rogers' studio, so even the entry level is a studio suite.",perks:"Fourth night free. Breakfast daily, hotel credit, VIP welcome amenity, upgrade on arrival when available.",canc:"Free cancellation until Sept 7, 2027.",rooms:[["Courtyard Studio",3960],["Deluxe Courtyard Studio",4320],["Park Junior Suite, Hyde Park view",5760],["Balcony Park Suite",7920]]},
+  {name:"Mandarin Oriental Hyde Park",cur:"£",n:4,q:Q.lonB,text:"Knightsbridge on the park, steps from Harrods, with Dinner by Heston and a full spa.",perks:"Fourth night free. Breakfast daily, $100 dining or spa credit, welcome amenity, upgrade when available.",canc:"Free cancellation until Sept 8, 2027 (Sept 5 for the suite).",rooms:[["Superior Room",4500],["Deluxe Room, Knightsbridge view",4950],["Hyde Park Room",6300],["Mandarin Junior Suite",6150]]},
+  {name:"Raffles London at The OWO",cur:"£",n:4,q:Q.lonB,text:"The Old War Office in Whitehall, restored with a big spa, pool and the Spy Bar.",perks:"Breakfast daily, $100 hotel credit, VIP welcome, upgrade on arrival when available.",canc:"Free cancellation until Sept 7, 2027.",rooms:[["Classic Room",4030],["Superior Room",4410],["Deluxe Room",4625],["Junior Suite",6345]]},
+  {name:"The Savoy",cur:"£",n:4,q:Q.lonC,text:"On the Strand by the river and Covent Garden, home of the American Bar.",perks:"Fourth night free. Breakfast daily, $100 hotel credit, VIP welcome, upgrade on arrival when available.",canc:"Free cancellation until Sept 8, 2027.",rooms:[["Superior Room, queen",2900],["Deluxe Room, king",2990],["Luxury Room, king",3410],["Junior Suite, king",4500]]},
+  {pending:true,name:"Waldorf Astoria London Admiralty Arch",text:"The new hotel inside Admiralty Arch, at the top of The Mall facing Buckingham Palace. Its rates aren't loading in my booking system yet, so I'm requesting September pricing directly."}]},
+ {id:"dublin",lab:"Sept 13 to 15 · 2 nights, and Sept 20 to 21 · 1 night",name:"Dublin",alt:true,sub:"Dublin's two top luxury hotels. Prices below are for the first stay, then the one-night return after Galway.",hotels:[
+  {name:"The Merrion",tag:"First stay",cur:"€",n:2,q:Q.dub,text:"Four restored Georgian townhouses with a garden courtyard, a serious art collection and two-Michelin-star Patrick Guilbaud.",perks:"Breakfast daily, lunch or dinner for two once at The Garden Room, upgrade at check-in when available, early check-in and late check-out when available.",canc:"Free cancellation until Sept 12, 2027.",rooms:[["Merrion Queen Room",1450],["Superior King, Garden Wing",1650],["Deluxe King, Georgian main house",2300],["Junior Suite, main house",2900]]},
+  {name:"The Merrion",tag:"Return night",img:"merrion-2",cur:"€",n:1,q:Q.dub,text:"The same hotel for your last night in Dublin, if you'd like to come back to it.",perks:"Same perks as above.",canc:"Free cancellation until Sept 19, 2027.",rooms:[["Merrion Queen Room",725],["Superior King, Garden Wing",825],["Deluxe King, Georgian main house",1150],["Junior Suite, main house",1450]]},
+  {name:"The Shelbourne",tag:"Return night",cur:"€",n:1,q:Q.dub,text:"Dublin's landmark grand hotel on St Stephen's Green, with lively bars and a classic afternoon tea.",perks:"Breakfast daily, welcome amenity, upgrade when available, early check-in and late check-out when available.",canc:"Free cancellation until Sept 19, 2027.",note:"The Shelbourne isn't showing live rates for Sept 13 to 15 yet. I'm requesting those directly. The junior suite has two double beds.",rooms:[["Guest Room, king",1129],["Heritage Premium Room, king",1229],["Heritage Parkview Room, king",1339],["Heritage Junior Suite, Green view",2160]]}]},
+ {id:"beaverbrook",lab:"Sept 21 to 24 · 3 nights",name:"Beaverbrook",hotels:[
+  {pending:true,name:"Beaverbrook, Surrey",text:"Your country-estate finale with the Coach House Spa, Japanese Grill and balloon dining in the Italian Gardens. It isn't showing live rates for these dates in my booking system, so I'm requesting Main House and Garden House options directly. Perks through me include breakfast daily, a $100 food and beverage credit and an upgrade on arrival when available."}]}];
+const money=(c,v)=>c+Math.round(v).toLocaleString("en-US");
+const card=h=>h.pending?`<article class="pending"><div class="lab" style="color:var(--brass)">Requesting directly</div><h3>${h.name}</h3><p>${h.text}</p></article>`:
+ `<article class="hotel">${IMG[h.name]?`<img class="photo" src="73a7a73d2a1e122a/${h.img||IMG[h.name]}.jpg" alt="${h.name}" loading="lazy">`:""}${h.tag?`<div class="lab tag">${h.tag}</div>`:""}<h3>${h.name}</h3><p>${h.text}</p>
+ <div class="scroll"><table><thead><tr><th>Room</th><th class="n">${h.n}-night total</th><th class="n">Per night</th></tr></thead><tbody>
+ ${h.rooms.map((r,i)=>`<tr><td><span class="tier">${T[i]}</span>${r[0]}${SZ[h.name]&&SZ[h.name][i]?`<span class="sz">${SZ[h.name][i]}</span>`:""}</td><td class="n">${money(h.cur,r[1])}</td><td class="n">${money(h.cur,r[1]/h.n)}</td></tr>`).join("")}
+ </tbody></table></div><p class="fine"><b>Perks:</b> ${h.perks}</p><p class="fine">${h.canc}${h.note?" "+h.note:""}</p>
+ <div class="go"><a class="btn" href="${h.q}">View live quote</a></div></article>`;
+document.getElementById("stops").innerHTML=stops.map(s=>`<section class="band ${s.alt?"alt":""}" id="${s.id}"><div class="wrap"><div class="stop-head"><h2>${s.name}</h2><span class="lab">${s.lab}</span></div>${s.sub?`<p class="muted" style="margin:-8px 0 22px;max-width:760px">${s.sub}</p>`:""}<div class="hotels">${s.hotels.map(card).join("")}</div></div></section>`).join("");
+}
+</script>
+
+</body>
+</html>
