@@ -99,6 +99,24 @@ const reviewSchema = h.review && JSON.stringify({
   </div>
 </section>
 
+{h.rooms_gallery && (
+<section class="section" style="padding-top:0;">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow" set:html={h.rooms_gallery.eyebrow ?? 'The rooms'} />
+      <h2 class="display-l" set:html={h.rooms_gallery.heading} />
+    </div>
+    {h.rooms_gallery.intro && <p class="reveal" style="max-width:62ch; margin-bottom:28px;" set:html={h.rooms_gallery.intro} />}
+    <div class="photos">
+      {h.rooms_gallery.photos.map((g) => (
+        <figure><img src={g.src} alt={g.alt} width={g.w} height={g.h} loading="lazy" decoding="async" />{g.caption && <figcaption set:html={g.caption} />}</figure>
+      ))}
+    </div>
+    {h.rooms_gallery.credit && <p class="body-2" style="margin-top:14px; font-size:.85rem; color:var(--ash);" set:html={h.rooms_gallery.credit} />}
+  </div>
+</section>
+)}
+
 {h.floor_plan && (
 <section class="section" style="padding-top:0;">
   <div class="container">

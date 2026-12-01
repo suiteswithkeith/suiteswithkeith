@@ -11820,8 +11820,12 @@
     "t": "Complimentary for hotel and residence guests within a mile of the hotel."
    },
    {
-    "b": "Privacy.",
-    "t": "Only seven to nine rooms per floor, and the feel of a much smaller hotel."
+    "b": "Hand-painted walls.",
+    "t": "Every wallpaper on the hotel side is painted by hand: magnolia and blossom in the suites, with blossom woven into the carpets to match."
+   },
+   {
+    "b": "Fifty rooms.",
+    "t": "The biggest selling point. With only 50 rooms and seven to nine per floor, it&rsquo;s in the same small league as <a href=\"45-park-lane-london.html\">45 Park Lane</a> and <a href=\"the-emory-london.html\">The Emory</a> in London, and the attention to detail and service shows it."
    },
    {
     "b": "The residences.",
@@ -11957,7 +11961,42 @@
     "h": 1400,
     "caption": "Apartment-style living"
    }
-  ]
+  ],
+  "rooms_gallery": {
+   "heading": "The hotel rooms and suites",
+   "intro": "The hotel side, from the ground to the fifth floor, is the ornate half of the building: blue-and-gold upholstered walls, hand-painted magnolia and blossom on the wallpaper, and blossom woven into the carpets. Here&rsquo;s what the rooms and suites look like.",
+   "credit": "Room photos courtesy of Mandarin Oriental. Everything else on this page is mine.",
+   "photos": [
+    {
+     "src": "/images/hotels/mandarin-oriental-mayfair/rooms/deluxe-suite.jpg",
+     "alt": "A Deluxe Suite at Mandarin Oriental Mayfair with a blue upholstered headboard wall, hand-painted blossom and a fringed sofa",
+     "w": 1400,
+     "h": 990,
+     "caption": "A Deluxe Suite"
+    },
+    {
+     "src": "/images/hotels/mandarin-oriental-mayfair/rooms/suite-living-room.jpg",
+     "alt": "A suite living room at Mandarin Oriental Mayfair with hand-painted blue magnolia branches across the walls",
+     "w": 1400,
+     "h": 921,
+     "caption": "Hand-painted magnolia across the walls"
+    },
+    {
+     "src": "/images/hotels/mandarin-oriental-mayfair/rooms/suite-bedroom.jpg",
+     "alt": "A suite bedroom at Mandarin Oriental Mayfair with a blue headboard wall and blossom carpet",
+     "w": 1400,
+     "h": 990,
+     "caption": "The suite bedroom"
+    },
+    {
+     "src": "/images/hotels/mandarin-oriental-mayfair/rooms/bathroom.jpg",
+     "alt": "A marble bathroom at Mandarin Oriental Mayfair with a double vanity and deep tub",
+     "w": 1400,
+     "h": 934,
+     "caption": "Marble, a double vanity and a deep tub"
+    }
+   ]
+  }
  },
  {
   "island": "London",
