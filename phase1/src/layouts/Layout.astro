@@ -16,6 +16,8 @@ const canonicalPath = canonical === 'index.html' ? '' : canonical;
 {canonical && <meta property="og:url" content={'https://suiteswithkeith.com/' + canonicalPath} />}
 <meta property="og:title" content={title} />
 {description && <meta property="og:description" content={description} />}
+{preload && <meta property="og:image" content={(preload.startsWith('http') ? '' : 'https://suiteswithkeith.com') + preload} />}
+<meta name="twitter:card" content={preload ? 'summary_large_image' : 'summary'} />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
