@@ -94,11 +94,11 @@ const kv = [
   </div>
 </section>
 
-<section class="section band on-shadow">
+<section class="section plans-sec">
   <div class="container" style="max-width:1100px;">
     <span class="eyebrow reveal" style="display:block; margin-bottom:16px;">The six Houses</span>
     <h2 class="display-l reveal">Sizes and floor plans</h2>
-    <p class="body-2 reveal" style="margin-top:16px; max-width:60ch; color:var(--band-ash);">Rooftop Houses first. Tap a plan to see it full size.</p>
+    <p class="body-2 reveal" style="margin-top:16px; max-width:60ch;">Rooftop Houses first. Tap a plan to see it full size.</p>
     <div class="houses">
       {houses.map((h) => (
         <article class="house">
@@ -110,7 +110,7 @@ const kv = [
         </article>
       ))}
     </div>
-    <p class="body-2" style="margin-top:28px; font-size:.85rem; color:var(--band-ash);">Floor plans courtesy of The Chancery Rosewood.</p>
+    <p class="body-2" style="margin-top:28px; font-size:.85rem; color:var(--ash);">Floor plans courtesy of The Chancery Rosewood.</p>
   </div>
 </section>
 
@@ -192,8 +192,10 @@ const kv = [
   .houses { display: grid; gap: 36px; grid-template-columns: 1fr; margin-top: 36px; }
   @media (min-width: 760px) { .houses { grid-template-columns: 1fr 1fr; gap: 44px; } }
   @media (min-width: 1100px) { .houses { grid-template-columns: 1fr 1fr 1fr; } }
-  .house img { display: block; width: 100%; aspect-ratio: 4/3; object-fit: contain; background: #E0D9D3; }
-  .house .kicker { display: block; margin-top: 18px; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--brass-on-dark, #BE975A); }
+  .house a { display: block; background: #FBFAF6; border: 1px solid var(--hairline, rgba(131,98,41,.25)); padding: 14px; }
+  .house img { display: block; width: 100%; aspect-ratio: 1/1; object-fit: contain; }
+  .house .kicker { display: block; margin-top: 18px; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--brass, #836229); }
   .house h3 { margin: 8px 0 0; font-family: 'Instrument Serif', Didot, Georgia, serif; font-weight: 400; font-size: 1.6rem; }
-  .house .size { margin: 4px 0 10px; font-style: italic; color: var(--band-ash); }
+  .house .size { margin: 4px 0 10px; font-style: italic; color: var(--ash); }
+  .plans-sec { border-top: 1px solid var(--hairline, rgba(0,0,0,.08)); }
 </style>

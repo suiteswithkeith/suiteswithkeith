@@ -12089,9 +12089,9 @@
   "name": "The Connaught",
   "plain_name": "The Connaught",
   "short_name": "The Connaught",
-  "img_dir": "destinations",
-  "hero_img": "connaught.jpg",
-  "img2": "connaught.jpg",
+  "img_dir": "hotels/the-connaught",
+  "hero_img": "exterior-christmas.jpg",
+  "img2": "exterior-christmas.jpg",
   "hide_hero_in_gallery": true,
   "tagline": "Mayfair&rsquo;s quiet, clubby classic: freshly refurbished, a butler for every suite, Hélène Darroze downstairs and the Connaught Bar&rsquo;s martini trolley.",
   "meta_desc": "Keith's Connaught review from a November 2026 site visit: the freshly refurbished rooms and suites, the Grosvenor Suite for families, The Apartment, its signature suite, Hélène Darroze and the bars, the Aman Spa, and the Maybourne perks of booking through him.",
@@ -12179,6 +12179,92 @@
    "A hotel credit of &pound;100 to &pound;250 per stay",
    "A VIP seasonal welcome amenity",
    "An upgrade, early check-in and late check-out, subject to availability"
+  ],
+  "gallery": [
+   {
+    "src": "/images/hotels/the-connaught/entrance-christmas.jpg",
+    "alt": "The Connaught entrance on Carlos Place, garlanded for Christmas with a tree above the canopy",
+    "w": 1400,
+    "h": 934,
+    "caption": "The entrance at Christmas"
+   },
+   {
+    "src": "/images/hotels/the-connaught/suite-living-room.jpg",
+    "alt": "A classic suite living room at The Connaught in pale blue, with a crystal chandelier and a Delft-tiled fireplace",
+    "w": 1400,
+    "h": 934,
+    "caption": "A classic suite in pale blue"
+   },
+   {
+    "src": "/images/hotels/the-connaught/fireplace-tiles.jpg",
+    "alt": "Blue and white Delft tiles around a suite fireplace at The Connaught",
+    "w": 1400,
+    "h": 934,
+    "caption": "Delft tiles by the fire"
+   },
+   {
+    "src": "/images/hotels/the-connaught/bedroom.jpg",
+    "alt": "A suite bedroom at The Connaught with navy curtains and an abstract painting above the bed",
+    "w": 1400,
+    "h": 934,
+    "caption": "The bedroom"
+   },
+   {
+    "src": "/images/hotels/the-connaught/apartment-living-room.jpg",
+    "alt": "The vaulted living room of The Apartment at The Connaught, with velvet sofas and a white lantern",
+    "w": 1400,
+    "h": 934,
+    "caption": "The Apartment"
+   },
+   {
+    "src": "/images/hotels/the-connaught/apartment-detail.jpg",
+    "alt": "A white plaster lantern and tall curtains under the beamed ceiling of The Apartment at The Connaught",
+    "w": 934,
+    "h": 1400,
+    "caption": "Beamed ceilings, top floor"
+   },
+   {
+    "src": "/images/hotels/the-connaught/apartment-hallway.jpg",
+    "alt": "A long paneled hallway with skylights in The Apartment at The Connaught",
+    "w": 933,
+    "h": 1400,
+    "caption": "The hallway"
+   },
+   {
+    "src": "/images/hotels/the-connaught/apartment-bathroom.jpg",
+    "alt": "A marble bathroom with a central tub at The Connaught",
+    "w": 1400,
+    "h": 934,
+    "caption": "A marble bathroom"
+   },
+   {
+    "src": "/images/hotels/the-connaught/restaurant-booth.jpg",
+    "alt": "A leather booth with walnut lighting in a restaurant at The Connaught",
+    "w": 934,
+    "h": 1400,
+    "caption": "A booth for dinner"
+   },
+   {
+    "src": "/images/hotels/the-connaught/bar.jpg",
+    "alt": "A curved bar under a glass-and-iron canopy at The Connaught",
+    "w": 934,
+    "h": 1400,
+    "caption": "One of the bars"
+   },
+   {
+    "src": "/images/hotels/the-connaught/bar-table.jpg",
+    "alt": "A black marble table and cream banquette against burl wood at The Connaught",
+    "w": 1400,
+    "h": 934,
+    "caption": "Burl wood and marble"
+   },
+   {
+    "src": "/images/hotels/the-connaught/pool.jpg",
+    "alt": "The softly lit pool at the Aman Spa, The Connaught",
+    "w": 1400,
+    "h": 934,
+    "caption": "The Aman Spa pool"
+   }
   ]
  },
  {
