@@ -4897,7 +4897,11 @@
    {
     "eyebrow": "Choose Ham Yard",
     "h3": "If you want calm, and more on site",
-    "lead": "A village around its own courtyard: cross the street for Mayfair, stay put for Soho. It has the full spa, the best gym in the group, a rooftop for hotel guests and its own cinema, plus 24 residences."
+    "lead": "A village around its own courtyard: cross the street for Mayfair, stay put for Soho. It has the full spa, the best gym in the group, a rooftop for hotel guests and its own cinema, plus 24 residences.",
+    "img": "/images/hotels/ham-yard/library.jpg",
+    "alt": "The library at Ham Yard Hotel",
+    "w": 1400,
+    "h": 934
    }
   ],
   "rows": [
