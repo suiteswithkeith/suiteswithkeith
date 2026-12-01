@@ -99,6 +99,19 @@ const reviewSchema = h.review && JSON.stringify({
   </div>
 </section>
 
+{h.floor_plan && (
+<section class="section" style="padding-top:0;">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow" set:html={h.floor_plan.eyebrow ?? 'The layout'} />
+      <h2 class="display-l" set:html={h.floor_plan.heading} />
+    </div>
+    <a href={h.floor_plan.src} target="_blank" rel="noopener" style="display:block; background:#FBFAF6; border:1px solid rgba(131,98,41,.25); padding:clamp(12px,3vw,28px);"><img src={h.floor_plan.src} alt={h.floor_plan.alt} width={h.floor_plan.w} height={h.floor_plan.h} loading="lazy" decoding="async" style="display:block; width:100%; height:auto;" /></a>
+    {h.floor_plan.caption && <p class="body-2" style="margin-top:14px; font-size:.85rem; color:var(--ash);" set:html={h.floor_plan.caption} />}
+  </div>
+</section>
+)}
+
 <!-- what stood out -->
 <section class="section">
   <div class="container">
