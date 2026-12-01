@@ -12108,9 +12108,9 @@
   "name": "Ham Yard Hotel",
   "plain_name": "Ham Yard Hotel",
   "short_name": "Ham Yard",
-  "img_dir": "hotels",
-  "hero_img": "",
-  "img2": "",
+  "img_dir": "hotels/ham-yard",
+  "hero_img": "library.jpg",
+  "img2": "library.jpg",
   "tagline": "A Kit Kemp village on the edge of Soho and Mayfair, with a full spa, a rooftop terrace and its own cinema.",
   "meta_desc": "Keith's Ham Yard Hotel review from a November 2026 site visit: Firmdale's village-style hotel between Soho and Mayfair, the spa, gym, cinema and rooftop, the residences, and the perks of booking through him.",
   "style_label": "Kit Kemp urban village (Firmdale, Fora Reserve)",
@@ -12138,7 +12138,7 @@
    },
    {
     "b": "The cinema.",
-    "t": "Two levels, used for premieres, Q&amp;As and private screenings."
+    "t": "Two levels, used for premieres, Q&amp;As and private screenings. There&rsquo;s a bowling alley downstairs, too."
    },
    {
     "b": "The rooftop.",
@@ -12185,6 +12185,79 @@
    "A $100 food and drink credit",
    "A welcome amenity",
    "An upgrade, early check-in and late check-out, subject to availability"
+  ],
+  "hide_hero_in_gallery": true,
+  "gallery": [
+   {
+    "src": "/images/hotels/ham-yard/library-fireplace.jpg",
+    "alt": "The library at Ham Yard Hotel, with floor-to-ceiling books and a garlanded fireplace",
+    "w": 1400,
+    "h": 934,
+    "caption": "The library at Christmas"
+   },
+   {
+    "src": "/images/hotels/ham-yard/suite-sitting-room.jpg",
+    "alt": "A sitting room at Ham Yard Hotel with patterned armchairs and tall windows onto the trees",
+    "w": 1400,
+    "h": 934,
+    "caption": "Big windows onto the yard"
+   },
+   {
+    "src": "/images/hotels/ham-yard/bedroom-headboard.jpg",
+    "alt": "A bedroom at Ham Yard Hotel with an embroidered leaf headboard",
+    "w": 1400,
+    "h": 933,
+    "caption": "Kit Kemp&rsquo;s headboards, each one different"
+   },
+   {
+    "src": "/images/hotels/ham-yard/marble-bathroom.jpg",
+    "alt": "A marble bathroom at Ham Yard Hotel with a walk-in shower and double vanity",
+    "w": 1271,
+    "h": 1400,
+    "caption": "A marble bathroom"
+   },
+   {
+    "src": "/images/hotels/ham-yard/granite-bathroom.jpg",
+    "alt": "A granite bathroom at Ham Yard Hotel with a pedestal basin and a deep tub",
+    "w": 1400,
+    "h": 933,
+    "caption": "Granite and oak in another room"
+   },
+   {
+    "src": "/images/hotels/ham-yard/terrace-dining.jpg",
+    "alt": "A dining table under a globe chandelier opening onto a private terrace with views to the BT Tower at Ham Yard Hotel",
+    "w": 1400,
+    "h": 934,
+    "caption": "A private terrace with a city view"
+   },
+   {
+    "src": "/images/hotels/ham-yard/spa-relaxation.jpg",
+    "alt": "The curtained relaxation room in the spa at Ham Yard Hotel",
+    "w": 1400,
+    "h": 934,
+    "caption": "The spa"
+   },
+   {
+    "src": "/images/hotels/ham-yard/cinema.jpg",
+    "alt": "The two-level cinema at Ham Yard Hotel, with orange seats and a red curtain",
+    "w": 1400,
+    "h": 934,
+    "caption": "The cinema, from the balcony"
+   },
+   {
+    "src": "/images/hotels/ham-yard/cinema-seats.jpg",
+    "alt": "Rows of orange leather cinema seats at Ham Yard Hotel",
+    "w": 1400,
+    "h": 933,
+    "caption": "Two levels of seats"
+   },
+   {
+    "src": "/images/hotels/ham-yard/bowling.jpg",
+    "alt": "The four-lane bowling alley at Ham Yard Hotel",
+    "w": 1400,
+    "h": 934,
+    "caption": "Its own bowling alley"
+   }
   ]
  },
  {
