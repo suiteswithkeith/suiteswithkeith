@@ -12686,7 +12686,7 @@
   "hero_img": "",
   "img2": "",
   "tagline": "A hotel inside Admiralty Arch itself, facing Buckingham Palace down The Mall, opening in early 2027.",
-  "meta_desc": "Keith's preview of Waldorf Astoria London Admiralty Arch from a November 2026 site visit before opening: the history of the arch, which rooms to book, the Royal Suite above the arch, connecting rooms for families, the rooftop, and the perks of booking through him.",
+  "meta_desc": "A first look at Waldorf Astoria London Admiralty Arch from Keith's hard-hat tour before opening in 2027: the history of the arch, which rooms to book, the Royal Suite above the arch, connecting rooms for families, the rooftop, and guaranteed 8am check-in and upgrade through him.",
   "style_label": "Historic landmark, opening 2027 (Waldorf Astoria)",
   "perfect_for": "Families who need connecting rooms, royal-occasion trips, travelers who want history with St. James&rsquo;s Park on the doorstep",
   "region_html": "The Mall, St. James&rsquo;s, London",
@@ -12698,7 +12698,7 @@
   "cta_line": "Opening in early 2027. Tell me your dates and I&rsquo;ll get you on the books, and into the right room.",
   "intro": [
    "Admiralty Arch was commissioned by King Edward VII in memory of Queen Victoria, and it still stands at the head of The Mall facing Buckingham Palace. Royal processions pass through it, and the central gate only opens for the sovereign. For most of its life it was a government building, home to senior figures of the Royal Navy, and Winston Churchill had an office here.",
-   "Now it&rsquo;s becoming a Waldorf Astoria, opening in early 2027 after more than a decade in development. I toured it in a hard hat. There are 114 keys, 85 rooms and 29 suites, across six floors in two wings, and every room faces outward. Triple glazing means you won&rsquo;t hear the street.",
+   "Now it&rsquo;s becoming a Waldorf Astoria, opening in early 2027 after more than a decade in development. I toured it in a hard hat before it opened, so this is a first look; I&rsquo;ll update it with a full review once it&rsquo;s open. There are 114 keys, 85 rooms and 29 suites, across six floors in two wings, and every room faces outward. Triple glazing means you won&rsquo;t hear the street.",
    "Standard rooms are classically British; the Signature Suites each have a distinct, bolder style; and the residences lean contemporary, which is more my personal taste."
   ],
   "stood_out": [
@@ -12749,13 +12749,17 @@
     "t": "See <a href=\"/waldorf-astoria-admiralty-arch-vs-raffles-london-owo.html\">my comparison</a> with Raffles at The OWO, five minutes away."
    },
    {
+    "b": "Compare it.",
+    "t": "See my first-look comparisons with <a href=\"/waldorf-astoria-admiralty-arch-vs-cambridge-house.html\">Cambridge House</a>, <a href=\"/waldorf-astoria-admiralty-arch-vs-corinthia-london.html\">Corinthia</a>, <a href=\"/waldorf-astoria-admiralty-arch-vs-the-connaught.html\">The Connaught</a> and <a href=\"/waldorf-astoria-admiralty-arch-vs-the-goring.html\">The Goring</a>."
+   },
+   {
     "b": "Compare the rest of London.",
     "t": "My <a href=\"/london.html\">London guide</a> puts every hotel I&rsquo;ve seen side by side."
    }
   ],
   "verdict": "History you can sleep inside, facing the palace. The opening I&rsquo;m most excited to send families to.",
-  "perks_html": "Book through me and you get daily breakfast for two, a $100 hotel credit, an upgrade subject to availability, and 8am check-in, guaranteed. I&rsquo;m also your direct line to the team while you&rsquo;re there. Rates are identical to booking direct.",
-  "seo_title": "Waldorf Astoria London Admiralty Arch Preview: Rooms, Royal Suite and Opening (2027)",
+  "perks_html": "Book through me and you get 8am check-in, guaranteed, an upgrade guaranteed at booking when you book Grand Deluxe or above, daily breakfast for two and a $100 hotel credit. I&rsquo;m also your direct line to the team while you&rsquo;re there. Rates are identical to booking direct.",
+  "seo_title": "Waldorf Astoria London Admiralty Arch: A First Look Before Opening (2027)",
   "review": {
    "stamp": "Hard-hat tour, November 2026",
    "date": "2026-12-01",
@@ -12765,9 +12769,9 @@
   },
   "perks_list": [
    "<b>8am check-in, guaranteed</b>",
+   "<b>An upgrade, guaranteed at booking</b> when you book Grand Deluxe or above",
    "Daily breakfast for two",
-   "A $100 hotel credit per stay",
-   "An upgrade, subject to availability"
+   "A $100 hotel credit per stay"
   ]
  },
  {
@@ -12800,11 +12804,15 @@
   "stat2_label": "Square Feet Of Spa",
   "cta_line": "History, a big spa and a butler for every room. Tell me your dates and I&rsquo;ll match you to the right suite.",
   "intro": [
-   "The OWO is the Old War Office, purpose-built on Whitehall in 1906, where Churchill once worked. After a restoration by the Hinduja family, its first hotel, it opened as Raffles in September 2023.",
+   "The OWO is the Old War Office, purpose-built on Whitehall in 1906 as the headquarters of the British Army. Churchill, Lloyd George and Kitchener all worked here, and in 1909 it became the birthplace of the Secret Service Bureau, the forerunner of MI5 and MI6. After a restoration by the Hinduja family, their first hotel, it opened as Raffles in September 2023.",
    "It&rsquo;s a whole world inside: 120 rooms and suites, nine restaurants, three bars, a ballroom and a 27,000-square-foot spa across three floors. Butler service comes with every room, not just the suites, and an in-room iPad runs the blinds, the TV and a WhatsApp line to the team.",
    "The history is part of the stay: in-house guests get a 45-minute history tour every morning at 10:30, and there are bedtime history stories in the rooms."
   ],
   "stood_out": [
+   {
+    "b": "The history.",
+    "t": "You&rsquo;re sleeping in the building where Britain ran two world wars and where its secret service was born. The restoration keeps the grand staircases, marble and offices, and turns them into suites, bars and dining rooms, which is what makes it so unique. Take the daily history tour on your first morning."
+   },
    {
     "b": "A butler for every room.",
     "t": "Standard across every room and suite, as it is at Raffles everywhere."
@@ -14185,7 +14193,7 @@
   "hero_img": "piano-nobile-suite.jpg",
   "img2": "piano-nobile-suite.jpg",
   "tagline": "A Grade I listed Piccadilly mansion reborn as a hotel that feels like a private residence, opening February 2027.",
-  "meta_desc": "Keith's preview of Cambridge House, Auberge Collection, from a November 2026 hard-hat tour: a Grade I listed mansion on Piccadilly opening in 2027 with 102 rooms, six Piano Nobile suites that connect into a 6,500 sq ft private floor, Major Food Group dining, a Roman bathhouse spa and the Reuben family's art collection.",
+  "meta_desc": "A first look at Cambridge House, Auberge Collection, from Keith's hard-hat tour before opening: a Grade I listed Piccadilly mansion opening in 2027 with 102 rooms, six Piano Nobile suites that connect into a 6,500 sq ft private floor, Major Food Group dining and a Roman bathhouse spa.",
   "style_label": "Restored Piccadilly mansion (Auberge Collection)",
   "perfect_for": "Travelers who want heritage with contemporary design, Mayfair regulars, large families and groups who want a whole floor",
   "region_label": "Neighborhood",
@@ -14243,6 +14251,10 @@
     "t": "I saw it as a construction site, so the images here are the hotel&rsquo;s own renderings and photography. I&rsquo;ll update this page with a full review, and my own photos, once it opens."
    },
    {
+    "b": "Compare it.",
+    "t": "See my first-look comparisons with <a href=\"/waldorf-astoria-admiralty-arch-vs-cambridge-house.html\">Waldorf Astoria Admiralty Arch</a>, <a href=\"/cambridge-house-vs-raffles-london-owo.html\">Raffles at The OWO</a>, <a href=\"/cambridge-house-vs-the-connaught.html\">The Connaught</a> and <a href=\"/cambridge-house-vs-claridges.html\">Claridge&rsquo;s</a>."
+   },
+   {
     "b": "Compare the rest of London.",
     "t": "My <a href=\"/london.html\">London guide</a> puts every hotel I&rsquo;ve seen side by side."
    }
@@ -14252,7 +14264,7 @@
   "cta_island_text": "My London Guide",
   "cta2_text": "All My Rankings",
   "cta2_href": "rankings.html",
-  "seo_title": "Cambridge House London Preview: Auberge on Piccadilly, Opening 2027",
+  "seo_title": "Cambridge House London: A First Look Before Opening (Auberge, 2027)",
   "review": {
    "stamp": "Hard-hat tour, November 2026",
    "date": "2026-11-27",
