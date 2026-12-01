@@ -4892,7 +4892,11 @@
    {
     "eyebrow": "Choose The Soho Hotel",
     "h3": "If you want the buzz",
-    "lead": "Surrounded by theaters and restaurants, with real Friday-night energy, yet tucked off the main street and quiet inside. The suites are the draw, up to the Circle Suite with views to the London Eye."
+    "lead": "Surrounded by theaters and restaurants, with real Friday-night energy, yet tucked off the main street and quiet inside. The suites are the draw, up to the Circle Suite with views to the London Eye.",
+    "img": "/images/hotels/the-soho-hotel/suite-living-room.jpg",
+    "alt": "A top-floor suite at The Soho Hotel",
+    "w": 1400,
+    "h": 934
    },
    {
     "eyebrow": "Choose Ham Yard",

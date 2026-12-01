@@ -12012,9 +12012,9 @@
   "name": "The Soho Hotel",
   "plain_name": "The Soho Hotel",
   "short_name": "The Soho Hotel",
-  "img_dir": "hotels",
-  "hero_img": "",
-  "img2": "",
+  "img_dir": "hotels/the-soho-hotel",
+  "hero_img": "exterior.jpg",
+  "img2": "exterior.jpg",
   "tagline": "Kit Kemp design in the middle of Soho, tucked off the main street and surprisingly quiet, with theaters and restaurants on the doorstep.",
   "meta_desc": "Keith's review of The Soho Hotel, London, from a November 2026 site visit: Firmdale's purpose-built Soho hotel, Kit Kemp's interiors, which suites to book including the Circle Suite, the spa and pool at its sister hotels, and the perks of booking through him.",
   "style_label": "Kit Kemp design hotel (Firmdale, Fora Reserve)",
@@ -12092,6 +12092,79 @@
    "Daily breakfast",
    "A welcome amenity",
    "An upgrade, early check-in and late check-out, subject to availability"
+  ],
+  "hide_hero_in_gallery": true,
+  "gallery": [
+   {
+    "src": "/images/hotels/the-soho-hotel/suite-living-room.jpg",
+    "alt": "A top-floor suite living room at The Soho Hotel with floral Chesterfields, a fireplace and steel windows onto the terrace",
+    "w": 1400,
+    "h": 934,
+    "caption": "A top-floor suite, with a terrace"
+   },
+   {
+    "src": "/images/hotels/the-soho-hotel/suite-christmas.jpg",
+    "alt": "A Christmas tree beside steel-framed windows onto a roof terrace at The Soho Hotel",
+    "w": 1400,
+    "h": 933,
+    "caption": "Christmas by the terrace doors"
+   },
+   {
+    "src": "/images/hotels/the-soho-hotel/suite-sofa.jpg",
+    "alt": "A floral Chesterfield sofa, a carved mirror and a lantern lamp at The Soho Hotel",
+    "w": 1400,
+    "h": 934,
+    "caption": "Kit Kemp&rsquo;s mix of pattern"
+   },
+   {
+    "src": "/images/hotels/the-soho-hotel/music-headboard.jpg",
+    "alt": "An appliquéd headboard of musical instruments, a sun and a moon at The Soho Hotel",
+    "w": 1400,
+    "h": 934,
+    "caption": "A headboard made for Soho"
+   },
+   {
+    "src": "/images/hotels/the-soho-hotel/living-room-windows.jpg",
+    "alt": "A suite living room with patchwork sofas and tall steel windows at The Soho Hotel",
+    "w": 1400,
+    "h": 934,
+    "caption": "Big windows over the rooftops"
+   },
+   {
+    "src": "/images/hotels/the-soho-hotel/living-room-library.jpg",
+    "alt": "A suite living room at The Soho Hotel with bookshelves around the fireplace",
+    "w": 1400,
+    "h": 934,
+    "caption": "Bookshelves and a fireplace"
+   },
+   {
+    "src": "/images/hotels/the-soho-hotel/canopy-bed.jpg",
+    "alt": "A canopied bed with a palm-print headboard in a blue bedroom at The Soho Hotel",
+    "w": 1400,
+    "h": 934,
+    "caption": "A canopy bed in blue"
+   },
+   {
+    "src": "/images/hotels/the-soho-hotel/leaf-headboard.jpg",
+    "alt": "A bed with a bright leaf-print headboard at The Soho Hotel",
+    "w": 1400,
+    "h": 933,
+    "caption": "Every headboard is different"
+   },
+   {
+    "src": "/images/hotels/the-soho-hotel/marble-bathroom.jpg",
+    "alt": "A marble bathroom with a freestanding tub and walk-in shower at The Soho Hotel",
+    "w": 1400,
+    "h": 933,
+    "caption": "Marble and a freestanding tub"
+   },
+   {
+    "src": "/images/hotels/the-soho-hotel/marble-shower.jpg",
+    "alt": "A walk-in shower in veined marble at The Soho Hotel",
+    "w": 933,
+    "h": 1400,
+    "caption": "The shower"
+   }
   ]
  },
  {
