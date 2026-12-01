@@ -12682,9 +12682,9 @@
   "name": "Waldorf Astoria London Admiralty Arch",
   "plain_name": "Waldorf Astoria London Admiralty Arch",
   "short_name": "Waldorf Astoria Admiralty Arch",
-  "img_dir": "hotels",
-  "hero_img": "",
-  "img2": "",
+  "img_dir": "hotels/waldorf-astoria-admiralty-arch",
+  "hero_img": "residence-terrace.jpg",
+  "img2": "residence-terrace.jpg",
   "tagline": "A hotel inside Admiralty Arch itself, facing Buckingham Palace down The Mall, opening in early 2027.",
   "meta_desc": "A first look at Waldorf Astoria London Admiralty Arch from Keith's hard-hat tour before opening in 2027: the history of the arch, which rooms to book, the Royal Suite above the arch, connecting rooms for families, the rooftop, and guaranteed 8am check-in and upgrade through him.",
   "style_label": "Historic landmark, opening 2027 (Waldorf Astoria)",
@@ -12708,7 +12708,7 @@
    },
    {
     "b": "The residences.",
-    "t": "Signature Suites with full kitchens in the north wing, with their own entrance, private staircase and lift. They lean contemporary, which is more my taste. The smaller residence starts around &pound;8,500 a night; the largest, in Churchill&rsquo;s former meeting room, is about 220 m&sup2; and connects to three more bedrooms. Two- and three-night stays are possible."
+    "t": "I toured two of them: the Admiral Residence and the Victory Residence. They&rsquo;re Signature Suites with full kitchens in the north wing, with their own entrance, private staircase and lift, and terraces looking out over the rooftops toward the London Eye. They lean contemporary, which is more my taste. The smaller residence starts around &pound;8,500 a night; the largest, in Churchill&rsquo;s former meeting room, is about 220 m&sup2; and connects to three more bedrooms. Two- and three-night stays are possible."
    },
    {
     "b": "Families, done properly.",
@@ -12749,6 +12749,10 @@
     "t": "See <a href=\"/waldorf-astoria-admiralty-arch-vs-raffles-london-owo.html\">my comparison</a> with Raffles at The OWO, five minutes away."
    },
    {
+    "b": "Images are renderings.",
+    "t": "Interior photography is embargoed until opening, so the images here are the hotel&rsquo;s renderings. I&rsquo;ll add my own photos once it opens."
+   },
+   {
     "b": "Compare it.",
     "t": "See my first-look comparisons with <a href=\"/waldorf-astoria-admiralty-arch-vs-cambridge-house.html\">Cambridge House</a>, <a href=\"/waldorf-astoria-admiralty-arch-vs-corinthia-london.html\">Corinthia</a>, <a href=\"/waldorf-astoria-admiralty-arch-vs-the-connaught.html\">The Connaught</a> and <a href=\"/waldorf-astoria-admiralty-arch-vs-the-goring.html\">The Goring</a>."
    },
@@ -12772,6 +12776,30 @@
    "<b>An upgrade, guaranteed at booking</b> when you book Grand Deluxe or above",
    "Daily breakfast for two",
    "A $100 hotel credit per stay"
+  ],
+  "hide_hero_in_gallery": true,
+  "gallery": [
+   {
+    "src": "/images/hotels/waldorf-astoria-admiralty-arch/residence-terrace.jpg",
+    "alt": "Rendering of a residence terrace at Waldorf Astoria London Admiralty Arch, with the London Eye at sunset",
+    "w": 1600,
+    "h": 900,
+    "caption": "A residence terrace, with the London Eye (rendering)"
+   },
+   {
+    "src": "/images/hotels/waldorf-astoria-admiralty-arch/signature-bedroom.jpg",
+    "alt": "Rendering of a classical bedroom with a painted coffered ceiling and a hand-painted screen at Waldorf Astoria London Admiralty Arch",
+    "w": 1600,
+    "h": 1600,
+    "caption": "Classic British grandeur (rendering)"
+   },
+   {
+    "src": "/images/hotels/waldorf-astoria-admiralty-arch/residence-bedroom.jpg",
+    "alt": "Rendering of a contemporary residence bedroom with a fireplace at Waldorf Astoria London Admiralty Arch",
+    "w": 1600,
+    "h": 1016,
+    "caption": "A contemporary residence (rendering)"
+   }
   ]
  },
  {
@@ -12928,7 +12956,7 @@
    },
    {
     "b": "The Trafalgar Suite.",
-    "t": "Recently redone, at the back of the building: a living room in the curve of the building with a round dining table, a bedroom with a desk, and a bathroom with a freestanding tub and double vanity. I toured it."
+    "t": "Recently redone, at the back of the building: a living room in the curve of the building with a round dining table, a bedroom with a desk, and a bathroom with a freestanding tub and double vanity, with a second bedroom that connects to make it a two-bedroom. I toured it."
    }
   ],
   "know": [
@@ -12970,7 +12998,7 @@
   "floor_plan": {
    "eyebrow": "The layouts",
    "heading": "The Royal Penthouse and the Trafalgar Suite",
-   "intro": "The Royal Penthouse spreads over two levels with a terrace, a spa suite and connecting bedrooms; the Trafalgar Suite is the newly redone one-bedroom at the back of the building. Tap a plan to see it full size.",
+   "intro": "The Royal Penthouse spreads over two levels with a terrace, a spa suite and connecting bedrooms; the Trafalgar Suite is newly redone at the back of the building, with a second bedroom that connects. Tap a plan to see it full size.",
    "src": "/images/hotels/corinthia-london/plans/royal-penthouse.jpg",
    "w": 1024,
    "h": 1425,
