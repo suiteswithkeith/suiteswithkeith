@@ -11795,9 +11795,9 @@
   "name": "Mandarin Oriental Mayfair",
   "plain_name": "Mandarin Oriental Mayfair",
   "short_name": "Mandarin Oriental Mayfair",
-  "img_dir": "hotels",
-  "hero_img": "",
-  "img2": "",
+  "img_dir": "hotels/mandarin-oriental-mayfair",
+  "hero_img": "hanover-bar-lounge.jpg",
+  "img2": "hanover-bar-lounge.jpg",
   "tagline": "A 50-room boutique hotel on Hanover Square, the first purpose-built hotel in Mayfair in a decade, with residences up to a four-bedroom penthouse.",
   "meta_desc": "Keith's Mandarin Oriental Mayfair review from a November 2026 site visit: the 50-room boutique hotel on Hanover Square, which rooms and residences to book, the four-bedroom penthouse and its New Year's Eve package, the Rolls-Royce house car, and the perks of booking through him.",
   "style_label": "Boutique, Oriental meets British (Mandarin Oriental, Fora Reserve)",
@@ -11884,6 +11884,79 @@
    "A $100 food and drink or spa credit per stay; in suites, $100 for each",
    "A personalized welcome amenity and card from hotel leadership",
    "An upgrade, early check-in and late check-out, subject to availability"
+  ],
+  "hide_hero_in_gallery": true,
+  "gallery": [
+   {
+    "src": "/images/hotels/mandarin-oriental-mayfair/atrium.jpg",
+    "alt": "The glass-roofed Atrium Restaurant at Mandarin Oriental Mayfair, with a wooden ribbon sculpture and a Christmas tree",
+    "w": 934,
+    "h": 1400,
+    "caption": "The Atrium, under a glass roof"
+   },
+   {
+    "src": "/images/hotels/mandarin-oriental-mayfair/staircase.jpg",
+    "alt": "A spiral staircase in dark marble with a gold light installation at Mandarin Oriental Mayfair",
+    "w": 933,
+    "h": 1400,
+    "caption": "The staircase"
+   },
+   {
+    "src": "/images/hotels/mandarin-oriental-mayfair/hanover-bar.jpg",
+    "alt": "The marble and mirrored back bar at Hanover Bar, Mandarin Oriental Mayfair",
+    "w": 1400,
+    "h": 934,
+    "caption": "Hanover Bar"
+   },
+   {
+    "src": "/images/hotels/mandarin-oriental-mayfair/bedroom.jpg",
+    "alt": "A hotel bedroom at Mandarin Oriental Mayfair with hand-painted wallpaper and globe pendant lights",
+    "w": 1400,
+    "h": 934,
+    "caption": "A hotel room, with hand-painted wallpaper"
+   },
+   {
+    "src": "/images/hotels/mandarin-oriental-mayfair/corridor.jpg",
+    "alt": "A softly lit guest corridor with a slatted ceiling at Mandarin Oriental Mayfair",
+    "w": 934,
+    "h": 1400,
+    "caption": "Only seven to nine rooms per floor"
+   },
+   {
+    "src": "/images/hotels/mandarin-oriental-mayfair/residence-living-room.jpg",
+    "alt": "The living room of a residence at Mandarin Oriental Mayfair",
+    "w": 1400,
+    "h": 933,
+    "caption": "A residence living room"
+   },
+   {
+    "src": "/images/hotels/mandarin-oriental-mayfair/residence-art.jpg",
+    "alt": "A cream sofa beneath two abstract paintings in a residence at Mandarin Oriental Mayfair",
+    "w": 1400,
+    "h": 934,
+    "caption": "Calm, Japanese-influenced residences"
+   },
+   {
+    "src": "/images/hotels/mandarin-oriental-mayfair/residence-kitchen.jpg",
+    "alt": "A marble kitchen and dining table in a residence at Mandarin Oriental Mayfair",
+    "w": 1400,
+    "h": 934,
+    "caption": "A full kitchen"
+   },
+   {
+    "src": "/images/hotels/mandarin-oriental-mayfair/residence-bedroom.jpg",
+    "alt": "A residence bedroom at Mandarin Oriental Mayfair with a marble bathroom beyond",
+    "w": 1400,
+    "h": 934,
+    "caption": "The residence bedroom"
+   },
+   {
+    "src": "/images/hotels/mandarin-oriental-mayfair/residence-hallway.jpg",
+    "alt": "A hallway leading to a bedroom in a residence at Mandarin Oriental Mayfair",
+    "w": 934,
+    "h": 1400,
+    "caption": "Apartment-style living"
+   }
   ]
  },
  {
@@ -12107,6 +12180,7 @@
   "intro": [
    "The Connaught began in the 1800s as the Coburg, and was renamed for the Duke of Connaught to drop its German name. The hound you see around the hotel is a nod to the Duke&rsquo;s favorite animal.",
    "Today it&rsquo;s 116 bedrooms, three bars and three restaurants on Carlos Place, and it&rsquo;s quieter and clubbier than its sister <a href=\"claridges-london.html\">Claridge&rsquo;s</a>. A soft refurbishment finished last year touched every room, and the classic suites now come in light blue or sage green.",
+   "It feels like a private members&rsquo; club: so many hidden little corners, and an exclusive, private atmosphere. I spotted two famous faces while I was there, which tells you a lot about who it&rsquo;s for.",
    "Every suite comes with a butler, and the details are right: Dyson hair tools, TOTO toilets in nearly every room, and a minibar where the soft drinks, teas and coffees are complimentary."
   ],
   "stood_out": [
@@ -12158,7 +12232,7 @@
    },
    {
     "b": "Claridge&rsquo;s or The Connaught?",
-    "t": "Both are Maybourne and Mayfair. The Connaught is quieter and more discreet; <a href=\"claridges-london.html\">Claridge&rsquo;s</a> has more buzz."
+    "t": "Both are Maybourne and Mayfair. The Connaught feels like a private members&rsquo; club, all hidden corners and discretion; <a href=\"claridges-london.html\">Claridge&rsquo;s</a> is livelier, with rooms I slightly prefer and a bigger spa. See <a href=\"/claridges-vs-the-connaught.html\">my comparison</a>."
    },
    {
     "b": "Compare the rest of London.",
@@ -13909,7 +13983,7 @@
    },
    {
     "b": "Claridge&rsquo;s or The Connaught?",
-    "t": "Both are Maybourne and Mayfair. <a href=\"connaught-london.html\">The Connaught</a> is quieter and clubbier; Claridge&rsquo;s has more buzz."
+    "t": "Both are Maybourne and Mayfair. Claridge&rsquo;s is livelier, and I actually prefer its rooms, and the spa is bigger and more impressive. <a href=\"connaught-london.html\">The Connaught</a> feels like a private members&rsquo; club. See <a href=\"/claridges-vs-the-connaught.html\">my comparison</a>."
    },
    {
     "b": "Compare the rest of London.",
