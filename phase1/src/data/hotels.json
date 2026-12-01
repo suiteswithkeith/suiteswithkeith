@@ -11625,6 +11625,99 @@
   "cta_island_text": "My London Guide",
   "cta2_text": "All My Rankings",
   "cta2_href": "rankings.html",
+  "slug": "mandarin-oriental-hyde-park-london",
+  "name": "Mandarin Oriental Hyde Park",
+  "plain_name": "Mandarin Oriental Hyde Park",
+  "short_name": "Mandarin Oriental Hyde Park",
+  "img_dir": "hotels",
+  "hero_img": "",
+  "img2": "",
+  "tagline": "Right on Hyde Park, with Harrods and Harvey Nichols on the doorstep: traditional with a modern touch, and service that notices the little things.",
+  "meta_desc": "Keith's Mandarin Oriental Hyde Park review from a November 2026 stay: the Hyde Park and Knightsbridge location, which floors and suites to book, the spa and pool, the Heston Blumenthal changes coming in 2027, and the perks of booking through him.",
+  "style_label": "Traditional with a modern touch (Mandarin Oriental, Fora Reserve)",
+  "perfect_for": "Shoppers, park lovers, families, anyone who wants Knightsbridge on the doorstep",
+  "region_html": "Knightsbridge, on Hyde Park, London",
+  "rank_text": "My pick for Hyde Park and shopping &middot; London guide",
+  "stat1_num": "181",
+  "stat1_label": "Rooms And Suites On Hyde Park",
+  "stat2_num": "13",
+  "stat2_label": "Treatment Rooms, Plus A Pool",
+  "cta_line": "Park view, shopping, or a suite for the family? Tell me your dates and I&rsquo;ll pick the right floor.",
+  "intro": [
+   "Mandarin Oriental Hyde Park sits right on Hyde Park, with Harrods and Harvey Nichols a few minutes&rsquo; walk away. For shopping, or for anyone who wants to be on the park, it&rsquo;s a fantastic location. There are two entrances: the hotel side on the park, and one opposite Harvey Nichols.",
+   "The style is traditional with a modern touch, a step warmer and more classic than the sleek contemporary hotels around it, across nine floors and 181 rooms and suites.",
+   "What stayed with me was the service in the small moments. Someone went out of their way to press the lift button for me, and at turndown there was an Oskia London cleansing gel waiting next to the bed."
+  ],
+  "stood_out": [
+   {
+    "b": "The location.",
+    "t": "On Hyde Park, with Harrods and Harvey Nichols on the doorstep. Shopping and the park, both on foot."
+   },
+   {
+    "b": "The service.",
+    "t": "Warm and attentive in the small things, from the lift button to the turndown."
+   },
+   {
+    "b": "The spa.",
+    "t": "Thirteen treatment rooms and a swimming pool, plus a 24-hour gym."
+   },
+   {
+    "b": "Dining on the park.",
+    "t": "Hyde Park Garden for alfresco dining from March to September, and Aubrey, the Japanese restaurant, with live music Thursday to Saturday. On a Monday, you can usually walk in."
+   },
+   {
+    "b": "Knightsbridge Suites.",
+    "t": "Eight of them, and some can be set up with two bedrooms, which makes them a good family option."
+   }
+  ],
+  "know": [
+   {
+    "b": "Go high.",
+    "t": "The higher floors have the better landmark views. I&rsquo;ll request one."
+   },
+   {
+    "b": "Heston is leaving.",
+    "t": "Dinner by Heston Blumenthal and the bar close at the end of March 2027 for a full renovation. Heston departs after 14 years, and a new chef arrives in the new year. Aubrey isn&rsquo;t affected."
+   },
+   {
+    "b": "For privacy.",
+    "t": "The Royal Suite corridor can be closed off entirely for security and privacy."
+   },
+   {
+    "b": "Room categories.",
+    "t": "Superior, Deluxe, Junior Suite, then the suites. Ask me to compare a junior suite against a Knightsbridge Suite for your trip."
+   },
+   {
+    "b": "Compare the rest of London.",
+    "t": "My <a href=\"/london.html\">London guide</a> puts every hotel I&rsquo;ve seen side by side."
+   }
+  ],
+  "verdict": "Hyde Park and Knightsbridge on the doorstep, with service that notices the little things.",
+  "perks_html": "Book through me and you get daily breakfast for two, a $100 food and drink or spa credit per stay (in suites, $100 for each), a personalized welcome amenity and card from hotel leadership, and an upgrade, early check-in and late check-out, subject to availability. I&rsquo;m also your direct line to the team while you&rsquo;re there. Rates are identical to booking direct.",
+  "seo_title": "Mandarin Oriental Hyde Park Review, London: Location, Suites and Spa (2026)",
+  "review": {
+   "stamp": "Stayed November 2026",
+   "date": "2026-12-01",
+   "city": "London",
+   "country": "GB"
+  },
+  "perks_list": [
+   "Daily breakfast for two",
+   "A $100 food and drink or spa credit per stay; in suites, $100 for each",
+   "A personalized welcome amenity and card from hotel leadership",
+   "An upgrade, early check-in and late check-out, subject to availability"
+  ]
+ },
+ {
+  "island": "London",
+  "island_page": "london.html",
+  "locale": "London, England",
+  "region_label": "Neighborhood",
+  "rank_href": "london.html",
+  "know_heading": "The Fine Print, From Your Advisor",
+  "cta_island_text": "My London Guide",
+  "cta2_text": "All My Rankings",
+  "cta2_href": "rankings.html",
   "slug": "the-peninsula-london",
   "name": "The Peninsula London",
   "plain_name": "The Peninsula London",
