@@ -12911,8 +12911,12 @@
     "t": "Seven penthouses at the top of the building, each named and each completely different. The <b>Hamilton</b> has a hot tub looking over Trafalgar Square; the <b>Writers</b> has a terrace over St. James&rsquo;s Park; the <b>Musicians</b> and the <b>Royal</b> round out the set; and one penthouse has a full, uninterrupted river view, from about $25,000 a night. All seven are butler suites, and staying and hosting friends is welcome (they aren&rsquo;t rented as party venues). Over New Year&rsquo;s Eve there&rsquo;s a minimum stay; in January, rates flex with the length of stay."
    },
    {
-    "b": "Butler suites.",
-    "t": "The penthouses and select suites come with a dedicated butler, round-trip transfers, afternoon tea for a day, five items pressed and soft drinks in the minibar."
+    "b": "The Royal Penthouse.",
+    "t": "Two levels joined by a spiral staircase and a private lift. Upstairs: an entrance hall, a dining room for ten, a butler&rsquo;s kitchen and wine cellar, a lounge in the curve of the building and a study, with two connecting bedrooms. Downstairs: a living room with a balcony, a main bedroom with a walk-in wardrobe, a main bathroom, its own spa suite, a second bedroom and bathroom, and a wraparound terrace."
+   },
+   {
+    "b": "Penthouse inclusions.",
+    "t": "The penthouses and butler suites come with check-in and check-out times at your convenience, round-trip airport transfers, a complimentary minibar of soft drinks and snacks, a Champagne afternoon tea in the Crystal Moon Lounge, five items pressed on arrival and a dedicated butler."
    },
    {
     "b": "Biome.",
@@ -12924,7 +12928,7 @@
    },
    {
     "b": "The Trafalgar Suite.",
-    "t": "Recently redone, with two bedrooms, at the back of the building."
+    "t": "Recently redone, at the back of the building: a living room in the curve of the building with a round dining table, a bedroom with a desk, and a bathroom with a freestanding tub and double vanity. I toured it."
    }
   ],
   "know": [
@@ -12962,7 +12966,21 @@
    "Daily breakfast for two",
    "A $100 food and drink credit once per stay",
    "An upgrade, early check-in and late check-out, subject to availability"
-  ]
+  ],
+  "floor_plan": {
+   "eyebrow": "The layouts",
+   "heading": "The Royal Penthouse and the Trafalgar Suite",
+   "intro": "The Royal Penthouse spreads over two levels with a terrace, a spa suite and connecting bedrooms; the Trafalgar Suite is the newly redone one-bedroom at the back of the building. Tap a plan to see it full size.",
+   "src": "/images/hotels/corinthia-london/plans/royal-penthouse.jpg",
+   "w": 1024,
+   "h": 1425,
+   "alt": "Floor plan of the Royal Penthouse at Corinthia London over two levels: dining room, butler&rsquo;s kitchen, wine cellar, lounge, study, living room, spa suite, two bedrooms and a terrace",
+   "src2": "/images/hotels/corinthia-london/plans/trafalgar-suite.jpg",
+   "w2": 1024,
+   "h2": 1440,
+   "alt2": "Floor plan of the Trafalgar Suite at Corinthia London: living room, bathroom with freestanding tub and bedroom",
+   "caption": "Floor plans courtesy of Corinthia London."
+  }
  },
  {
   "island": "London",
