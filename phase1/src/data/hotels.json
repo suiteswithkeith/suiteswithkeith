@@ -13095,8 +13095,8 @@
   "plain_name": "Corinthia London",
   "short_name": "Corinthia",
   "img_dir": "hotels/corinthia-london",
-  "hero_img": "view-skyline.jpg",
-  "img2": "view-skyline.jpg",
+  "hero_img": "kerridges.jpg",
+  "img2": "kerridges.jpg",
   "tagline": "A grand 1885 building between the Thames and Trafalgar Square, with seven penthouses, butler suites and a four-floor spa.",
   "meta_desc": "Keith's Corinthia London review: seven penthouses including the Royal Penthouse, butler suites, the four-floor Biome spa and Thames views. Perks inside.",
   "style_label": "Grand Victorian on the river (Corinthia, Fora Reserve)",
@@ -13192,6 +13192,13 @@
   "hide_hero_in_gallery": true,
   "gallery": [
    {
+    "src": "/images/hotels/corinthia-london/view-skyline.jpg",
+    "alt": "The view from the top of Corinthia London over the Thames toward St Paul&rsquo;s and the City",
+    "w": 1400,
+    "h": 933,
+    "caption": "The view from the top, over the river to the City"
+   },
+   {
     "src": "/images/hotels/corinthia-london/view-london-eye.jpg",
     "alt": "The London Eye across the Thames from the top of Corinthia London",
     "w": 933,
@@ -13267,13 +13274,6 @@
     "w": 1245,
     "h": 830,
     "caption": "The bar at Christmas"
-   },
-   {
-    "src": "/images/hotels/corinthia-london/kerridges.jpg",
-    "alt": "Kerridge&rsquo;s Bar &amp; Grill at Corinthia London: a dark round dining room with white columns, leather chairs and a Christmas tree",
-    "w": 1400,
-    "h": 934,
-    "caption": "Kerridge&rsquo;s Bar &amp; Grill"
    }
   ]
  },
