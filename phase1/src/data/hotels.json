@@ -12683,8 +12683,8 @@
   "plain_name": "Waldorf Astoria London Admiralty Arch",
   "short_name": "Waldorf Astoria Admiralty Arch",
   "img_dir": "hotels/waldorf-astoria-admiralty-arch",
-  "hero_img": "residence-terrace.jpg",
-  "img2": "residence-terrace.jpg",
+  "hero_img": "exterior-rendering.jpg",
+  "img2": "exterior-rendering.jpg",
   "tagline": "A hotel inside Admiralty Arch itself, facing Buckingham Palace down The Mall, opening in early 2027.",
   "meta_desc": "A first look at Waldorf Astoria London Admiralty Arch from Keith's hard-hat tour before opening in 2027: the history of the arch, which rooms to book, the Royal Suite above the arch, connecting rooms for families, the rooftop, and guaranteed 8am check-in and upgrade through him.",
   "style_label": "Historic landmark, opening 2027 (Waldorf Astoria)",
@@ -12749,8 +12749,8 @@
     "t": "See <a href=\"/waldorf-astoria-admiralty-arch-vs-raffles-london-owo.html\">my comparison</a> with Raffles at The OWO, five minutes away."
    },
    {
-    "b": "Images are renderings.",
-    "t": "Interior photography is embargoed until opening, so the images here are the hotel&rsquo;s renderings. I&rsquo;ll add my own photos once it opens."
+    "b": "Photos and renderings.",
+    "t": "The exterior shots and the view down The Mall are mine from my hard-hat tour; interior photography is embargoed until opening, so the rooms shown are the hotel&rsquo;s renderings. I&rsquo;ll add my own interior photos once it opens."
    },
    {
     "b": "Compare it.",
@@ -12780,25 +12780,81 @@
   "hide_hero_in_gallery": true,
   "gallery": [
    {
+    "src": "/images/hotels/waldorf-astoria-admiralty-arch/keith-at-the-arch.jpg",
+    "alt": "Keith in front of Admiralty Arch during his hard-hat tour, November 2026",
+    "w": 1600,
+    "h": 1067,
+    "caption": "Me at the arch, before opening"
+   },
+   {
+    "src": "/images/hotels/waldorf-astoria-admiralty-arch/view-down-the-mall.jpg",
+    "alt": "The view from a window inside Admiralty Arch straight down The Mall toward Buckingham Palace",
+    "w": 1600,
+    "h": 1067,
+    "caption": "From inside: straight down The Mall to the palace"
+   },
+   {
+    "src": "/images/hotels/waldorf-astoria-admiralty-arch/arch-at-dusk.jpg",
+    "alt": "Admiralty Arch at dusk in the rain, with its Latin inscription lit",
+    "w": 1600,
+    "h": 1066,
+    "caption": "The arch at dusk"
+   },
+   {
+    "src": "/images/hotels/waldorf-astoria-admiralty-arch/historic-1910s.jpg",
+    "alt": "Historic aerial photograph of Admiralty Arch and The Mall in the 1910s",
+    "w": 1600,
+    "h": 900,
+    "caption": "Admiralty Arch in the 1910s (Historic England Archive)"
+   },
+   {
+    "src": "/images/hotels/waldorf-astoria-admiralty-arch/trafalgar-terrace.jpg",
+    "alt": "Rendering of the Trafalgar terrace at Waldorf Astoria London Admiralty Arch at sunset",
+    "w": 1600,
+    "h": 1534,
+    "caption": "The Trafalgar terrace (rendering)"
+   },
+   {
     "src": "/images/hotels/waldorf-astoria-admiralty-arch/residence-terrace.jpg",
-    "alt": "Rendering of a residence terrace at Waldorf Astoria London Admiralty Arch, with the London Eye at sunset",
+    "alt": "Rendering of a residence terrace with the London Eye at sunset",
     "w": 1600,
     "h": 900,
     "caption": "A residence terrace, with the London Eye (rendering)"
    },
    {
+    "src": "/images/hotels/waldorf-astoria-admiralty-arch/buckingham-suite-bedroom.jpg",
+    "alt": "Rendering of the Buckingham Suite bedroom with a tapestry above the bed",
+    "w": 1600,
+    "h": 716,
+    "caption": "The Buckingham Suite (rendering)"
+   },
+   {
     "src": "/images/hotels/waldorf-astoria-admiralty-arch/signature-bedroom.jpg",
-    "alt": "Rendering of a classical bedroom with a painted coffered ceiling and a hand-painted screen at Waldorf Astoria London Admiralty Arch",
+    "alt": "Rendering of a classical bedroom with a painted coffered ceiling and a hand-painted screen",
     "w": 1600,
     "h": 1600,
     "caption": "Classic British grandeur (rendering)"
    },
    {
     "src": "/images/hotels/waldorf-astoria-admiralty-arch/residence-bedroom.jpg",
-    "alt": "Rendering of a contemporary residence bedroom with a fireplace at Waldorf Astoria London Admiralty Arch",
+    "alt": "Rendering of a contemporary north-wing residence bedroom with a fireplace",
     "w": 1600,
     "h": 1016,
     "caption": "A contemporary residence (rendering)"
+   },
+   {
+    "src": "/images/hotels/waldorf-astoria-admiralty-arch/mansard-bedroom.jpg",
+    "alt": "Rendering of a mansard bedroom with fern wallpaper and a velvet bed",
+    "w": 1600,
+    "h": 716,
+    "caption": "A mansard room under the roof (rendering)"
+   },
+   {
+    "src": "/images/hotels/waldorf-astoria-admiralty-arch/spa-corridor.jpg",
+    "alt": "Rendering of the arched arrival corridor of the spa",
+    "w": 1600,
+    "h": 1240,
+    "caption": "The spa arrival (rendering)"
    }
   ]
  },
