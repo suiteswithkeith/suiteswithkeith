@@ -4636,7 +4636,33 @@
    "sleeps": "2",
    "best_for": "Couples who want outdoor space by the sea",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Junior Suite",
+    "size": null,
+    "f": "Couples or a small family wanting a separate sitting area and sea view at the entry suite level.",
+    "top": false
+   },
+   {
+    "name": "Romantic Junior Suite",
+    "size": null,
+    "f": "Couples who want the junior suite space with a more romantic, couples-only setup.",
+    "top": false
+   },
+   {
+    "name": "Suite",
+    "size": "About 45 m² (484 sq ft)",
+    "f": "Couples wanting a large sea-view terrace for long breakfasts above Amalfi.",
+    "top": false
+   },
+   {
+    "name": "Executive Suite",
+    "size": "About 60 m² (646 sq ft)",
+    "f": "Couples wanting a private lawn terrace over the sea and swim platforms; the property&rsquo;s top suite.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "le-sirenuse-positano",
@@ -4728,7 +4754,33 @@
    "sleeps": "2",
    "best_for": "Couples who want the classic Positano view",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Junior Suite Sea View",
+    "size": "About 43 m² (463 sq ft)",
+    "f": "Couples wanting the Li Galli view with a sitting area, at the first suite level.",
+    "top": false
+   },
+   {
+    "name": "Junior Suite Superior Sea View",
+    "size": null,
+    "f": "Couples who want a little more room and a better perch than the standard junior suite.",
+    "top": false
+   },
+   {
+    "name": "One Bedroom Suite Sea View",
+    "size": "75 to 83 m² (807 to 893 sq ft)",
+    "f": "Couples wanting a separate living room on the upper floors with the classic Positano panorama.",
+    "top": false
+   },
+   {
+    "name": "Two Bedroom Suite Sea View",
+    "size": "About 110 m² (1,184 sq ft)",
+    "f": "Families or two couples who want two bedrooms and a large sea-view balcony in town.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "hotel-cap-estel-eze",
@@ -4962,7 +5014,27 @@
    "sleeps": "2",
    "best_for": "Honeymooners wanting the property's most famous room",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Prestige Room",
+    "size": "From 70 m² (753 sq ft) including terrace",
+    "f": "Couples who want suite-sized space and a big furnished terrace over the sea without a named suite rate.",
+    "top": false
+   },
+   {
+    "name": "Carlino&rsquo;s Prestige Room",
+    "size": "92 m² (990 sq ft)",
+    "f": "Couples wanting the largest of the prestige rooms, with extra terrace and living space.",
+    "top": false
+   },
+   {
+    "name": "The Virginia Suite (Suite 59)",
+    "size": "120 m² (1,292 sq ft)",
+    "f": "Honeymooners wanting the most famous room on the coast: a whole floor with its own lift.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "hotel-cipriani-venice",
@@ -5044,7 +5116,33 @@
    "sleeps": "2",
    "best_for": "Couples wanting Venice's ultimate view suite",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Junior Suite Garden View with Balcony",
+    "size": "40 to 50 m² (430 to 538 sq ft)",
+    "f": "Couples wanting a sitting area and a balcony over the Giudecca gardens at the entry suite level.",
+    "top": false
+   },
+   {
+    "name": "Junior Suite Lagoon View with Balcony",
+    "size": null,
+    "f": "Couples who want the lagoon outside rather than the garden; worth the step up for the view.",
+    "top": false
+   },
+   {
+    "name": "Dogaressa Suite",
+    "size": "125 m² (1,345 sq ft)",
+    "f": "Couples wanting a classic suite with views across to St. Mark&rsquo;s Square and the Doge&rsquo;s Palace.",
+    "top": false
+   },
+   {
+    "name": "Palladio Suite",
+    "size": "105 m² (1,130 sq ft)",
+    "f": "Couples wanting the 180-degree lagoon view, private terrace and plunge pool; the hotel&rsquo;s most coveted suite.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "burgenstock-resort-lake-lucerne",
@@ -5267,7 +5365,39 @@
    "sleeps": "2",
    "best_for": "Couples who want to wake up beside the water",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Junior Suite in the Villa with Lake View",
+    "size": null,
+    "f": "Couples who want to sleep in the 18th-century villa itself, with the lake beyond the gardens.",
+    "top": false
+   },
+   {
+    "name": "Junior Suite al Lago with Lake View",
+    "size": "About 60 m² (650 sq ft)",
+    "f": "Couples wanting to open the door straight toward the water; the lakeside pick for milestone trips.",
+    "top": false
+   },
+   {
+    "name": "Grand Junior Suite in the Villa with Lake View",
+    "size": "About 85 m² (900 sq ft)",
+    "f": "Couples wanting more space and grander villa rooms without going to a full named suite.",
+    "top": false
+   },
+   {
+    "name": "Suite Norma in the Villa with Lake View",
+    "size": "About 120 m² (1,300 sq ft)",
+    "f": "Anniversaries and honeymoons that want a named villa suite with period interiors and lake views.",
+    "top": false
+   },
+   {
+    "name": "Suite Bellini in the Villa with Lake View",
+    "size": "About 250 m² (2,690 sq ft)",
+    "f": "Once-in-a-lifetime stays wanting the villa&rsquo;s grandest suite, in a 24-room hotel.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "villa-d-este-lake-como",
@@ -5364,7 +5494,39 @@
    "size": "108 m² (1,163 sq ft)",
    "best_for": "Couples wanting classic Como grandeur",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Junior Suite Lake View Deluxe",
+    "size": "45 to 60 m² (484 to 646 sq ft)",
+    "f": "Couples wanting a lake-front view and balcony in the Cardinal Building at the entry suite level.",
+    "top": false
+   },
+   {
+    "name": "Executive Suite",
+    "size": "About 70 m² (753 sq ft)",
+    "f": "Couples wanting a separate living room with antiques and a full lake view.",
+    "top": false
+   },
+   {
+    "name": "Presidential Suite",
+    "size": "80 to 95 m² (861 to 1,023 sq ft)",
+    "f": "Families of up to four wanting lake and garden views in one larger suite.",
+    "top": false
+   },
+   {
+    "name": "Cardinal Suite",
+    "size": "108 m² (1,163 sq ft)",
+    "f": "Couples wanting classic Como grandeur, a lake panorama and a big terrace over the gardens.",
+    "top": false
+   },
+   {
+    "name": "Villa Cima",
+    "size": null,
+    "f": "Families or friends of up to eight wanting a private villa on the water&rsquo;s edge.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "gstaad-palace",
@@ -5853,7 +6015,33 @@
    "sleeps": "2",
    "best_for": "Couples who want the best sea view on the Riviera",
    "note": "I saw this suite on my visit."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Junior Suite Cottage",
+    "size": "34 m² (366 sq ft)",
+    "f": "Families of three or four who want a garden annex hideaway away from the main building.",
+    "top": false
+   },
+   {
+    "name": "Junior Suite Park View",
+    "size": "38 m² (409 sq ft)",
+    "f": "Couples or small families wanting a first-floor terrace over the century-old gardens and the sea.",
+    "top": false
+   },
+   {
+    "name": "Signature Suite Levante",
+    "size": null,
+    "f": "Couples wanting a wraparound balcony and panoramic terrace over the Gulf of Tigullio.",
+    "top": false
+   },
+   {
+    "name": "Signature Suite Miramare",
+    "size": null,
+    "f": "Couples wanting the top-floor signature suite and the widest view in Santa Margherita.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "borgo-egnazia-puglia",
@@ -6018,7 +6206,33 @@
    "sleeps": "up to 4",
    "best_for": "Families or two couples wanting the Etna view",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Superior Sea View Junior Suite",
+    "size": null,
+    "f": "Couples wanting a sea-view balcony and Sicilian baroque styling at the entry suite level.",
+    "top": false
+   },
+   {
+    "name": "Greek Theatre Suite",
+    "size": null,
+    "f": "Couples who want to look onto the ancient theater next door from their own suite.",
+    "top": false
+   },
+   {
+    "name": "Trevelyan Suite",
+    "size": "71 m² (764 sq ft)",
+    "f": "Couples wanting a signature suite in the main building, named for the gardener behind the grounds.",
+    "top": false
+   },
+   {
+    "name": "Floresta Suite",
+    "size": "98 m² (1,055 sq ft)",
+    "f": "Families or two couples wanting two bedrooms and a huge terrace with Etna and sea views.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "belmond-villa-san-michele-florence",
@@ -6180,7 +6394,33 @@
    "sleeps": "2",
    "best_for": "Couples who want privacy above Florence",
    "note": "I saw this suite on my visit."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Garden Junior Suite",
+    "size": "From 38 m² (409 sq ft)",
+    "f": "Couples wanting a garden suite above Florence; ask for one above the main lawn for privacy.",
+    "top": false
+   },
+   {
+    "name": "Chapel Room",
+    "size": null,
+    "f": "Couples who want the most private room on the property, inside the former chapel.",
+    "top": false
+   },
+   {
+    "name": "Suite",
+    "size": "From 49 m² (527 sq ft)",
+    "f": "Couples or longer stays wanting a separate living area inside the former monastery.",
+    "top": false
+   },
+   {
+    "name": "Limonaia Suite",
+    "size": "From 109 m² (1,173 sq ft)",
+    "f": "Families or two couples wanting the old orangery, which can connect to a Garden Suite.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "four-seasons-hotel-firenze",
@@ -6321,7 +6561,39 @@
    "why": "A historic suite inside the Palazzo della Gherardesca, wrapped in 19th-century Chinese silk wallpaper painted with exotic birds and finished with a gilded headboard, a one-of-a-kind room in Florence&rsquo;s grandest garden property.",
    "best_for": "Couples who love historic interiors",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Four Seasons Junior Suite",
+    "size": null,
+    "f": "Couples or a parent and child wanting a sitting area in the palazzo at the entry suite level.",
+    "top": false
+   },
+   {
+    "name": "Duomo View Executive Suite",
+    "size": null,
+    "f": "Couples who want the Duomo in the window and a separate living room.",
+    "top": false
+   },
+   {
+    "name": "Volterrano Suite",
+    "size": "58 to 62 m² (624 to 667 sq ft)",
+    "f": "Couples who love historic interiors, with 19th-century Chinese silk wallpaper of exotic birds.",
+    "top": false
+   },
+   {
+    "name": "Garden Suite",
+    "size": null,
+    "f": "Couples wanting a private corner of the park and a calm resort feel in the city.",
+    "top": false
+   },
+   {
+    "name": "Royal Suite",
+    "size": null,
+    "f": "Families or celebrations wanting Baroque frescoes and the hotel&rsquo;s grandest historic suite.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "collegio-alla-querce-florence",
@@ -6481,7 +6753,33 @@
    "size": "213 m² (2,292 sq ft) plus about 125 m² (1,345 sq ft) of terrace",
    "best_for": "Splurge stays and special celebrations",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Junior Suite",
+    "size": null,
+    "f": "Couples wanting extra lounging space and a city or garden view at the entry suite level.",
+    "top": false
+   },
+   {
+    "name": "Grand Suite",
+    "size": null,
+    "f": "Couples wanting terrace, garden or Florence views and more room for a longer stay.",
+    "top": false
+   },
+   {
+    "name": "Two-Bedroom Collegio Suite",
+    "size": "148 m² (1,593 sq ft)",
+    "f": "Families wanting two bedrooms under one door in the hills above Florence.",
+    "top": false
+   },
+   {
+    "name": "Quercia Suite",
+    "size": "213 m² (2,292 sq ft) plus about 125 m² (1,345 sq ft) of terrace",
+    "f": "Splurges and celebrations: a split-level suite with a private rooftop, plunge pool and 360-degree views.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "borgo-pignano-florence",
@@ -6603,7 +6901,33 @@
    "sleeps": "up to 10",
    "best_for": "Families and groups in Florence",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Garden Junior Suite",
+    "size": null,
+    "f": "Couples wanting garden access and extra space on the largest hotel grounds in Florence.",
+    "top": false
+   },
+   {
+    "name": "Grand Junior Suite",
+    "size": null,
+    "f": "Couples who want a roomier junior suite with high-end marble finishes in the main building.",
+    "top": false
+   },
+   {
+    "name": "Garden Suite",
+    "size": "50 to 57 m² (538 to 614 sq ft)",
+    "f": "Couples or a family of three wanting a separate sitting area and a sofa bed.",
+    "top": false
+   },
+   {
+    "name": "Villa La Sosta",
+    "size": null,
+    "f": "Families or groups of up to ten taking a five-bedroom villa with its own pool and garden.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "hotel-lungarno-florence",
@@ -6691,7 +7015,39 @@
    "sleeps": "2",
    "best_for": "Art-loving couples who want the river",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Studio Suite River View",
+    "size": "35 m² (377 sq ft)",
+    "f": "Couples wanting the Arno outside the window in a compact studio-style suite.",
+    "top": false
+   },
+   {
+    "name": "Suite Picasso River View",
+    "size": "42 m² (452 sq ft)",
+    "f": "Art-loving couples who want a terrace right on the Arno, steps from the Ponte Vecchio.",
+    "top": false
+   },
+   {
+    "name": "Two-bedroom Suite River View",
+    "size": "63 m² (678 sq ft)",
+    "f": "Families wanting two bedrooms and river views in the middle of Florence.",
+    "top": false
+   },
+   {
+    "name": "Rooftop Terrace Suite River View",
+    "size": "100 m² (1,076 sq ft)",
+    "f": "Couples wanting a big rooftop terrace with Ponte Vecchio and river views.",
+    "top": false
+   },
+   {
+    "name": "Designer Suite River View",
+    "size": "150 m² (1,615 sq ft)",
+    "f": "Splurge stays wanting the hotel&rsquo;s largest suite over the Arno.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "hotel-de-russie-rome",
@@ -6890,7 +7246,39 @@
    "size": "100 m² (1,076 sq ft)",
    "best_for": "Couples wanting a terrace over a Roman piazza",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Junior Suite Deluxe",
+    "size": null,
+    "f": "Couples wanting a sitting area and the renovated lemon or orange ceilings at the entry suite level.",
+    "top": false
+   },
+   {
+    "name": "Superior Suite",
+    "size": null,
+    "f": "Couples or longer stays wanting a separate living room near Piazza del Popolo.",
+    "top": false
+   },
+   {
+    "name": "Garden Suite",
+    "size": null,
+    "f": "Couples who want to look onto the hotel&rsquo;s famous garden and courtyard.",
+    "top": false
+   },
+   {
+    "name": "Popolo Suite with Terrace",
+    "size": "100 m² (1,076 sq ft)",
+    "f": "Couples wanting a wraparound terrace over Piazza del Popolo and its obelisk.",
+    "top": false
+   },
+   {
+    "name": "Nijinsky Suite",
+    "size": "172 m² (1,851 sq ft) plus a terrace of about 240 m²",
+    "f": "Families or VIPs wanting a vast terrace over Villa Borghese; the hotel&rsquo;s grandest suite.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "hotel-eden-rome",
@@ -7061,7 +7449,33 @@
    "size": "202 m² (2,174 sq ft)",
    "best_for": "Splurge stays and entertaining",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Junior Suite",
+    "size": null,
+    "f": "Couples wanting a sitting area and high ceilings on a quiet street above the Spanish Steps.",
+    "top": false
+   },
+   {
+    "name": "Prestige Suite",
+    "size": null,
+    "f": "Couples or longer stays wanting a full living room and rooftop views.",
+    "top": false
+   },
+   {
+    "name": "Aurora Terrace Suite",
+    "size": "About 86 m² (926 sq ft)",
+    "f": "Couples or hosts wanting a terrace with dining for up to ten over Rome.",
+    "top": false
+   },
+   {
+    "name": "Bellavista Penthouse Suite",
+    "size": "202 m² (2,174 sq ft)",
+    "f": "Splurge stays and entertaining, with a study, dining for eight and sweeping sixth-floor views.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "orient-express-la-minerva-rome",
@@ -7196,7 +7610,39 @@
    "sleeps": "2",
    "best_for": "Couples who want outdoor space by the Pantheon",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Junior Suite",
+    "size": "About 48 m² (517 sq ft)",
+    "f": "Couples wanting a sitting area by the Pantheon; ask for a Piazza della Minerva view.",
+    "top": false
+   },
+   {
+    "name": "Junior Suite with Terrace",
+    "size": null,
+    "f": "Couples who want a private terrace over the centro storico rooftops.",
+    "top": false
+   },
+   {
+    "name": "Stendhal Suite",
+    "size": "About 90 m² (969 sq ft)",
+    "f": "Couples wanting a signature suite with a literary story in a real Roman neighborhood.",
+    "top": false
+   },
+   {
+    "name": "Grand Terrace Suite",
+    "size": "About 160 m² (1,722 sq ft) including a 63 m² (678 sq ft) terrace",
+    "f": "Couples who want a big open-air terrace, a separate living room and Art Deco styling.",
+    "top": false
+   },
+   {
+    "name": "Orient Express Suite",
+    "size": null,
+    "f": "Families who can join it to a deluxe room for a 235 m² two-bedroom apartment.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "corinthia-rome",
@@ -7319,7 +7765,39 @@
    "sleeps": "up to 4",
    "best_for": "Families or two couples in central Rome",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Junior Suite",
+    "size": "About 35 to 43 m² (377 to 463 sq ft)",
+    "f": "Couples wanting extra room in the rare large-room hotel across from parliament.",
+    "top": false
+   },
+   {
+    "name": "Deluxe Suite",
+    "size": null,
+    "f": "Couples or longer stays wanting a separate living room in a quiet central base.",
+    "top": false
+   },
+   {
+    "name": "Chigi Suite",
+    "size": null,
+    "f": "Couples wanting a fifth-floor suite with its own rooftop terrace.",
+    "top": false
+   },
+   {
+    "name": "Aurea Penthouse",
+    "size": "105 m² (1,130 sq ft)",
+    "f": "Families or two couples wanting two bedrooms and a private terrace over Rome&rsquo;s rooftops.",
+    "top": false
+   },
+   {
+    "name": "Theodoli Heritage Suite",
+    "size": "About 150 m² (1,615 sq ft)",
+    "f": "VIPs and celebrations wanting the restored palazzo&rsquo;s grandest historic suite.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "bulgari-hotel-rome",
@@ -7486,7 +7964,39 @@
    "size": "about 300 m² (3,200 sq ft)",
    "best_for": "Ultra-luxury splurges and VIP stays",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Junior Suite",
+    "size": "51 m² (549 sq ft)",
+    "f": "Couples who want more space than the already large base rooms, over Piazza Augusto Imperatore.",
+    "top": false
+   },
+   {
+    "name": "Superior Suite",
+    "size": "58 m² (624 sq ft)",
+    "f": "Couples wanting a separate living area at a small step up in price.",
+    "top": false
+   },
+   {
+    "name": "Deluxe Suite",
+    "size": "81 m² (872 sq ft)",
+    "f": "Longer stays or a parent and child wanting a true one-bedroom suite.",
+    "top": false
+   },
+   {
+    "name": "Premium Suite",
+    "size": "133 m² (1,432 sq ft)",
+    "f": "Couples or hosts wanting big entertaining space over the Mausoleum of Augustus.",
+    "top": false
+   },
+   {
+    "name": "The Bulgari Suite",
+    "size": "About 300 m² (3,230 sq ft)",
+    "f": "Ultra-luxury splurges and VIP stays wanting the hotel&rsquo;s grand residence.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "hassler-roma",
@@ -7619,7 +8129,39 @@
    "why": "On the seventh floor above the Spanish Steps, this penthouse has a huge private terrace and windows over the gardens of Villa Borghese, the kind of Roman view the Hassler is famous for.",
    "best_for": "Couples wanting a terrace above the Spanish Steps",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Junior Suite",
+    "size": null,
+    "f": "Couples wanting a sitting area right at the top of the Spanish Steps.",
+    "top": false
+   },
+   {
+    "name": "Classic Suite",
+    "size": "About 50 m² (538 sq ft)",
+    "f": "Couples wanting a separate living room in Rome&rsquo;s most traditional grand hotel.",
+    "top": false
+   },
+   {
+    "name": "Trinita dei Monti Presidential Suite",
+    "size": null,
+    "f": "VIPs or families wanting a presidential suite over the church and the Steps.",
+    "top": false
+   },
+   {
+    "name": "Villa Medici Penthouse",
+    "size": null,
+    "f": "Couples wanting a seventh-floor penthouse with a huge terrace over Villa Borghese.",
+    "top": false
+   },
+   {
+    "name": "Hassler Penthouse",
+    "size": "About 330 m² (3,552 sq ft)",
+    "f": "Families or celebrations wanting the full eighth-floor penthouse with views across Rome.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "hotel-de-la-ville-rome",
@@ -7751,7 +8293,39 @@
    "size": "103 m² (1,109 sq ft) plus terraces of 65 m² and 111 m²",
    "best_for": "Couples or families wanting outdoor space in Rome",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Duplex Junior Suite",
+    "size": null,
+    "f": "Couples who like a split-level layout with sleeping and sitting on separate floors.",
+    "top": false
+   },
+   {
+    "name": "Deluxe Suite",
+    "size": null,
+    "f": "Couples wanting a separate living room in the colorful Tommaso Ziffer style.",
+    "top": false
+   },
+   {
+    "name": "Grand Suite with Terrace",
+    "size": null,
+    "f": "Couples wanting outdoor space above Via Sistina at a step below the top suites.",
+    "top": false
+   },
+   {
+    "name": "Suite de la Ville with Terrace",
+    "size": "103 m² (1,109 sq ft) plus terraces of 65 m² and 111 m²",
+    "f": "Couples or families wanting two terraces with panoramic views across Rome&rsquo;s domes.",
+    "top": false
+   },
+   {
+    "name": "Penthouse Suite",
+    "size": null,
+    "f": "Families or groups taking the full seventh and eighth floors, joining three terrace suites.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "casa-monti-rome",
@@ -7998,7 +8572,33 @@
    "size": "307 m² (3,299 sq ft)",
    "best_for": "VIP stays and entertaining",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "St. Regis Suite",
+    "size": "55 m² (592 sq ft)",
+    "f": "Couples wanting butler service and a sitting area at the entry suite level.",
+    "top": false
+   },
+   {
+    "name": "Astor Suite",
+    "size": "80 m² (861 sq ft)",
+    "f": "Couples wanting a corner suite with city views and room to entertain.",
+    "top": false
+   },
+   {
+    "name": "Ambassador Suite",
+    "size": "About 80 m² (860 sq ft)",
+    "f": "Celebrations that want a grander Belle Epoque apartment feel.",
+    "top": false
+   },
+   {
+    "name": "Royal Suite",
+    "size": "307 m² (3,299 sq ft)",
+    "f": "VIP stays and entertaining, with a private elevator, grand piano and Aubusson carpet.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "six-senses-rome",
@@ -8139,7 +8739,33 @@
    "sleeps": "2",
    "best_for": "Wellness-minded couples",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Deluxe Junior Suite",
+    "size": "About 55 m² (592 sq ft)",
+    "f": "Couples wanting courtyard or city views and extra space near the Pantheon.",
+    "top": false
+   },
+   {
+    "name": "Terrace Junior Suite",
+    "size": "About 77 m² (829 sq ft)",
+    "f": "Couples who want their own terrace for unwinding after a day on foot.",
+    "top": false
+   },
+   {
+    "name": "Salviati Suite",
+    "size": null,
+    "f": "Wellness-minded couples wanting a one-bedroom suite with separate living and dining.",
+    "top": false
+   },
+   {
+    "name": "Two-Bedroom Mellini Suite",
+    "size": null,
+    "f": "Families wanting two king bedrooms, a library, kitchenette and terrace.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "rosewood-castiglion-del-bosco-tuscany",
@@ -8222,7 +8848,39 @@
    "sleeps": "up to 5",
    "best_for": "Families or two couples",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Junior Suite",
+    "size": "About 70 m² (759 sq ft)",
+    "f": "Couples wanting a bright sitting corner and a big bathroom on the Brunello estate.",
+    "top": false
+   },
+   {
+    "name": "Superior Suite",
+    "size": "About 103 m² (1,108 sq ft)",
+    "f": "Couples or a small family wanting a full suite for a multi-night stay.",
+    "top": false
+   },
+   {
+    "name": "Castiglion del Bosco Suite",
+    "size": "About 103 to 137 m² (1,109 to 1,475 sq ft)",
+    "f": "Couples wanting a large living room and master bedroom in the medieval borgo.",
+    "top": false
+   },
+   {
+    "name": "Casa del Vescovo",
+    "size": "About 200 m² (2,150 sq ft)",
+    "f": "Families or two couples wanting a former bishop&rsquo;s home with two bedrooms and valley views.",
+    "top": false
+   },
+   {
+    "name": "Casa del Fiume (villa)",
+    "size": "About 511 m² (5,500 sq ft)",
+    "f": "Families or groups wanting four bedrooms and a private villa on 5,000 acres.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "belmond-castello-di-casole-tuscany",
@@ -8327,6 +8985,32 @@
    "A hotel credit of $90 per room or $200 per suite, per stay",
    "VIP welcome treats and a letter from the General Manager",
    "An upgrade, subject to availability at check-in"
+  ],
+  "suite_ladder": [
+   {
+    "name": "Junior Suite",
+    "size": "37 to 66 m² (398 to 710 sq ft)",
+    "f": "Couples wanting exposed stone and a mosaic bathroom at the entry suite level.",
+    "top": false
+   },
+   {
+    "name": "Suite",
+    "size": "61 to 149 m² (657 to 1,604 sq ft)",
+    "f": "Couples or families of up to four wanting a separate living room in the castle grounds.",
+    "top": false
+   },
+   {
+    "name": "Castello di Casole Suite",
+    "size": null,
+    "f": "Couples wanting to sleep in the castle itself, with a big terrace over the hills.",
+    "top": false
+   },
+   {
+    "name": "Signature Villa (Usil or Thesan)",
+    "size": "250 m² (2,691 sq ft)",
+    "f": "Families or groups of up to seven wanting a private villa with a jasmine-covered pergola.",
+    "top": true
+   }
   ]
  },
  {
@@ -8434,7 +9118,33 @@
    "sleeps": "up to 3",
    "best_for": "Couples who love history",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Loft Suite",
+    "size": "55 to 81 m² (592 to 872 sq ft)",
+    "f": "Couples wanting a modern split-level suite as a base for day trips.",
+    "top": false
+   },
+   {
+    "name": "Heritage Suite",
+    "size": "70 to 77 m² (753 to 829 sq ft)",
+    "f": "Couples who love history, with frescoed walls and fireplaces inside the 12th-century castle.",
+    "top": false
+   },
+   {
+    "name": "COMO Terrace Suite",
+    "size": "90 m² (969 sq ft)",
+    "f": "Couples or a small family wanting a private terrace over the Chianti hills.",
+    "top": false
+   },
+   {
+    "name": "San Luigi Villa",
+    "size": "652 m² (7,018 sq ft)",
+    "f": "Families or groups of up to ten adults and two children wanting a private estate villa.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "borgo-pignano-volterra-tuscany",
@@ -8691,6 +9401,38 @@
    "Daily breakfast for up to two guests per bedroom, served in the restaurant",
    "$100 equivalent Hotel Credit, applicable towards wine tours, wine tastings, and Spa treatments",
    "Early Check-In / Late Check-Out, subject to availability"
+  ],
+  "suite_ladder": [
+   {
+    "name": "Junior Suite Borgo",
+    "size": "30 to 60 m² (323 to 646 sq ft)",
+    "f": "Honeymooners wanting a fireplace and cobbled lanes right outside, inside the medieval village.",
+    "top": false
+   },
+   {
+    "name": "Deluxe Suite Borgo",
+    "size": null,
+    "f": "Couples wanting more space while staying in the original borgo, steps from dinner.",
+    "top": false
+   },
+   {
+    "name": "Prestige Suite (Aie del Borro)",
+    "size": null,
+    "f": "Families wanting a bright, modern suite with a living room near the newer pool.",
+    "top": false
+   },
+   {
+    "name": "Family Suite 2 Bedrooms Borgo, Casa Marta",
+    "size": "82 m² (883 sq ft)",
+    "f": "Families of four wanting two bedrooms while still sleeping inside the village.",
+    "top": false
+   },
+   {
+    "name": "Villa Il Borro",
+    "size": null,
+    "f": "Large groups wanting the Ferragamo family&rsquo;s historic manor with a heated indoor pool.",
+    "top": true
+   }
   ]
  },
  {
@@ -8818,7 +9560,33 @@
    "sleeps": "up to 4",
    "best_for": "Families or two couples",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Suite La Pieve",
+    "size": "75 m² (807 sq ft)",
+    "f": "Couples wanting a suite inside the restored hamlet at the entry suite level.",
+    "top": false
+   },
+   {
+    "name": "Suite Legnaia",
+    "size": "90 m² (969 sq ft)",
+    "f": "Couples wanting two levels, a private garden and a pergola of their own.",
+    "top": false
+   },
+   {
+    "name": "Signature Suite Le Erbe",
+    "size": "100 m² (1,076 sq ft)",
+    "f": "Families or two couples wanting two bedrooms in the heart of the borgo.",
+    "top": false
+   },
+   {
+    "name": "Signature Suite L&rsquo;Uliveta",
+    "size": "About 100 m² (1,076 sq ft)",
+    "f": "Families or two couples wanting two bedrooms, a living room and terrace among vineyards.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "il-sereno-lake-como",
@@ -9822,7 +10590,39 @@
    "sleeps": "2",
    "best_for": "Couples who want room to spread out",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Junior Suite",
+    "size": null,
+    "f": "Couples wanting garden views and open-plan living; the realistic entry point here.",
+    "top": false
+   },
+   {
+    "name": "Duplex Suite",
+    "size": "About 66 m² (710 sq ft)",
+    "f": "Couples wanting two levels in historic Villa Roccabruna, about twice the junior suite.",
+    "top": false
+   },
+   {
+    "name": "Vista Lago Duplex Suite",
+    "size": "About 78 m² (840 sq ft)",
+    "f": "Couples who want the duplex layout with a fuller lake view.",
+    "top": false
+   },
+   {
+    "name": "Two Bedroom Vista Lago Suite",
+    "size": null,
+    "f": "Families wanting two bedrooms and lake views on the most family-friendly estate on Como.",
+    "top": false
+   },
+   {
+    "name": "La Residenza",
+    "size": null,
+    "f": "Families or groups wanting a private residence on the estate with resort facilities.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "le-meurice-paris",
