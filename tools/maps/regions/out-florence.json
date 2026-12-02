@@ -1,0 +1,388 @@
+{
+ "region": "florence",
+ "title_hint": "Florence and the Fiesole hills",
+ "mode": "drive",
+ "notes": "belmond-villa-san-michele-florence: known_coords [43.803, 11.288] were ~850 m west of the hotel (closer to Villa San Girolamo); replaced with 43.8028, 11.2983 (Wikipedia infobox via search, matches Sygic for Via Doccia 4). mode is drive because the two hill hotels are 3-4 km uphill from the center.",
+ "hotels": {
+  "four-seasons-hotel-firenze": {
+   "lat": 43.779,
+   "lng": 11.265,
+   "label": "Four Seasons Hotel Firenze",
+   "source": "known_coords (Borgo Pinti 99, Giardino della Gherardesca)"
+  },
+  "collegio-alla-querce-florence": {
+   "lat": 43.788,
+   "lng": 11.27,
+   "label": "Collegio alla Querce",
+   "source": "known_coords (Via delle Forbici 21/B)"
+  },
+  "belmond-villa-san-michele-florence": {
+   "lat": 43.8028,
+   "lng": 11.2983,
+   "label": "Belmond Villa San Michele",
+   "source": "https://en.wikipedia.org/wiki/Belmond_Villa_San_Michele"
+  }
+ },
+ "water": [
+  {
+   "name": "Arno",
+   "kind": "river",
+   "width_m": 110,
+   "line": [
+    [
+     43.7766,
+     11.2335
+    ],
+    [
+     43.7745,
+     11.238
+    ],
+    [
+     43.7728,
+     11.2418
+    ],
+    [
+     43.7714,
+     11.246
+    ],
+    [
+     43.7697,
+     11.2502
+    ],
+    [
+     43.768,
+     11.2531
+    ],
+    [
+     43.7668,
+     11.2555
+    ],
+    [
+     43.7657,
+     11.258
+    ],
+    [
+     43.7637,
+     11.2625
+    ],
+    [
+     43.7623,
+     11.2667
+    ],
+    [
+     43.7626,
+     11.272
+    ]
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "name": "Boboli Gardens",
+   "polygon": [
+    [
+     43.7652,
+     11.2488
+    ],
+    [
+     43.7642,
+     11.253
+    ],
+    [
+     43.7622,
+     11.2542
+    ],
+    [
+     43.7592,
+     11.252
+    ],
+    [
+     43.76,
+     11.2462
+    ],
+    [
+     43.763,
+     11.2455
+    ],
+    [
+     43.765,
+     11.247
+    ]
+   ]
+  }
+ ],
+ "roads": [
+  {
+   "name": "Viali di Circonvallazione",
+   "line": [
+    [
+     43.78,
+     11.249
+    ],
+    [
+     43.7845,
+     11.2583
+    ],
+    [
+     43.7777,
+     11.2665
+    ],
+    [
+     43.7712,
+     11.2692
+    ],
+    [
+     43.766,
+     11.268
+    ]
+   ],
+   "label": true,
+   "major": true
+  },
+  {
+   "name": "Via San Domenico (to Fiesole)",
+   "line": [
+    [
+     43.788,
+     11.269
+    ],
+    [
+     43.7905,
+     11.272
+    ],
+    [
+     43.7945,
+     11.278
+    ],
+    [
+     43.7975,
+     11.2833
+    ],
+    [
+     43.801,
+     11.288
+    ],
+    [
+     43.804,
+     11.2905
+    ],
+    [
+     43.8064,
+     11.2925
+    ]
+   ],
+   "label": true,
+   "major": true
+  },
+  {
+   "name": "Borgo Pinti",
+   "line": [
+    [
+     43.7703,
+     11.26
+    ],
+    [
+     43.7735,
+     11.2617
+    ],
+    [
+     43.7765,
+     11.2645
+    ]
+   ],
+   "label": true,
+   "major": false
+  },
+  {
+   "name": "Via Cavour",
+   "line": [
+    [
+     43.774,
+     11.2565
+    ],
+    [
+     43.7778,
+     11.259
+    ],
+    [
+     43.784,
+     11.258
+    ]
+   ],
+   "label": true,
+   "major": false
+  },
+  {
+   "name": "Via dei Calzaiuoli",
+   "line": [
+    [
+     43.7728,
+     11.2554
+    ],
+    [
+     43.7712,
+     11.2555
+    ],
+    [
+     43.7697,
+     11.2556
+    ]
+   ],
+   "label": true,
+   "major": false
+  }
+ ],
+ "landmarks": [
+  {
+   "name": "Duomo",
+   "lat": 43.7731,
+   "lng": 11.256,
+   "icon": "dome",
+   "importance": 1
+  },
+  {
+   "name": "Ponte Vecchio",
+   "lat": 43.768,
+   "lng": 11.2531,
+   "icon": "bridge",
+   "importance": 1
+  },
+  {
+   "name": "Palazzo Vecchio",
+   "lat": 43.7694,
+   "lng": 11.2558,
+   "icon": "palace",
+   "importance": 1
+  },
+  {
+   "name": "Uffizi",
+   "lat": 43.7678,
+   "lng": 11.2553,
+   "icon": "museum",
+   "importance": 1
+  },
+  {
+   "name": "Accademia (David)",
+   "lat": 43.7768,
+   "lng": 11.2587,
+   "icon": "museum",
+   "importance": 2
+  },
+  {
+   "name": "Santa Croce",
+   "lat": 43.7686,
+   "lng": 11.2622,
+   "icon": "church",
+   "importance": 2
+  },
+  {
+   "name": "Piazzale Michelangelo",
+   "lat": 43.7629,
+   "lng": 11.265,
+   "icon": "viewpoint",
+   "importance": 1
+  },
+  {
+   "name": "San Miniato al Monte",
+   "lat": 43.7595,
+   "lng": 11.265,
+   "icon": "church",
+   "importance": 3
+  },
+  {
+   "name": "Palazzo Pitti",
+   "lat": 43.7651,
+   "lng": 11.25,
+   "icon": "palace",
+   "importance": 2
+  },
+  {
+   "name": "Santa Maria Novella",
+   "lat": 43.7746,
+   "lng": 11.2494,
+   "icon": "church",
+   "importance": 2
+  },
+  {
+   "name": "San Lorenzo",
+   "lat": 43.7747,
+   "lng": 11.2537,
+   "icon": "church",
+   "importance": 3
+  },
+  {
+   "name": "Mercato Centrale",
+   "lat": 43.7764,
+   "lng": 11.2533,
+   "icon": "market",
+   "importance": 3
+  },
+  {
+   "name": "Piazza Santissima Annunziata",
+   "lat": 43.7765,
+   "lng": 11.2604,
+   "icon": "column",
+   "importance": 3
+  },
+  {
+   "name": "English Cemetery",
+   "lat": 43.7773,
+   "lng": 11.2667,
+   "icon": "monument",
+   "importance": 3
+  },
+  {
+   "name": "Fiesole Cathedral",
+   "lat": 43.8069,
+   "lng": 11.2939,
+   "icon": "church",
+   "importance": 1
+  },
+  {
+   "name": "Fiesole Roman Theatre",
+   "lat": 43.8075,
+   "lng": 11.2932,
+   "icon": "ruin",
+   "importance": 2
+  },
+  {
+   "name": "San Domenico di Fiesole",
+   "lat": 43.7972,
+   "lng": 11.2831,
+   "icon": "church",
+   "importance": 3
+  }
+ ],
+ "areas": [
+  {
+   "name": "Centro Storico",
+   "lat": 43.7718,
+   "lng": 11.254
+  },
+  {
+   "name": "Oltrarno",
+   "lat": 43.766,
+   "lng": 11.247
+  },
+  {
+   "name": "Santa Croce",
+   "lat": 43.77,
+   "lng": 11.2645
+  },
+  {
+   "name": "Le Cure",
+   "lat": 43.787,
+   "lng": 11.2675
+  },
+  {
+   "name": "San Domenico",
+   "lat": 43.796,
+   "lng": 11.282
+  },
+  {
+   "name": "Fiesole",
+   "lat": 43.8075,
+   "lng": 11.2965
+  }
+ ]
+}

@@ -1,0 +1,917 @@
+{
+ "region": "london",
+ "mode": "walk",
+ "hotels": {
+  "45-park-lane-london": {
+   "lat": 51.5062,
+   "lng": -0.1519,
+   "label": "45 Park Lane"
+  },
+  "the-dorchester-london": {
+   "lat": 51.5073,
+   "lng": -0.1522,
+   "label": "The Dorchester"
+  },
+  "the-emory-london": {
+   "lat": 51.5016,
+   "lng": -0.1559,
+   "label": "The Emory"
+  },
+  "broadwick-soho-london": {
+   "lat": 51.5135,
+   "lng": -0.1363,
+   "label": "Broadwick Soho"
+  },
+  "the-soho-hotel-london": {
+   "lat": 51.5146,
+   "lng": -0.1336,
+   "label": "The Soho Hotel"
+  },
+  "cambridge-house-london": {
+   "lat": 51.5058,
+   "lng": -0.1452,
+   "label": "Cambridge House"
+  },
+  "claridges-london": {
+   "lat": 51.5125,
+   "lng": -0.1478,
+   "label": "Claridge\u2019s"
+  },
+  "raffles-london-owo": {
+   "lat": 51.5044,
+   "lng": -0.1259,
+   "label": "Raffles at The OWO"
+  },
+  "connaught-london": {
+   "lat": 51.5101,
+   "lng": -0.1497,
+   "label": "The Connaught"
+  },
+  "the-chancery-rosewood-london": {
+   "lat": 51.5114,
+   "lng": -0.1534,
+   "label": "The Chancery Rosewood"
+  },
+  "the-savoy-london": {
+   "lat": 51.5104,
+   "lng": -0.1203,
+   "label": "The Savoy"
+  },
+  "corinthia-london": {
+   "lat": 51.5066,
+   "lng": -0.1243,
+   "label": "Corinthia"
+  },
+  "mandarin-oriental-hyde-park-london": {
+   "lat": 51.5023,
+   "lng": -0.1601,
+   "label": "Mandarin Oriental Hyde Park"
+  },
+  "mandarin-oriental-mayfair-london": {
+   "lat": 51.5137,
+   "lng": -0.1432,
+   "label": "Mandarin Oriental Mayfair"
+  },
+  "rosewood-london": {
+   "lat": 51.5176,
+   "lng": -0.1175,
+   "label": "Rosewood London"
+  },
+  "st-clement-london": {
+   "lat": 51.5118,
+   "lng": -0.1143,
+   "label": "St. Clement"
+  },
+  "ham-yard-hotel-london": {
+   "lat": 51.5107,
+   "lng": -0.1349,
+   "label": "Ham Yard"
+  },
+  "the-berkeley-london": {
+   "lat": 51.5017,
+   "lng": -0.1567,
+   "label": "The Berkeley"
+  },
+  "the-goring-london": {
+   "lat": 51.4975,
+   "lng": -0.1452,
+   "label": "The Goring"
+  },
+  "lanesborough-london": {
+   "lat": 51.5026,
+   "lng": -0.1527,
+   "label": "The Lanesborough"
+  },
+  "the-peninsula-london": {
+   "lat": 51.5014,
+   "lng": -0.1505,
+   "label": "The Peninsula"
+  },
+  "waldorf-astoria-london-admiralty-arch": {
+   "lat": 51.5066,
+   "lng": -0.1282,
+   "label": "Admiralty Arch"
+  }
+ },
+ "water": [
+  {
+   "name": "River Thames",
+   "kind": "river",
+   "width_m": 230,
+   "line": [
+    [
+     51.487,
+     -0.1275
+    ],
+    [
+     51.4946,
+     -0.1232
+    ],
+    [
+     51.5008,
+     -0.1222
+    ],
+    [
+     51.5045,
+     -0.1213
+    ],
+    [
+     51.5068,
+     -0.12
+    ],
+    [
+     51.5085,
+     -0.1166
+    ],
+    [
+     51.5097,
+     -0.112
+    ],
+    [
+     51.5096,
+     -0.108
+    ],
+    [
+     51.5097,
+     -0.1043
+    ],
+    [
+     51.5087,
+     -0.096
+    ],
+    [
+     51.508,
+     -0.0877
+    ],
+    [
+     51.506,
+     -0.077
+    ]
+   ]
+  },
+  {
+   "name": "The Serpentine",
+   "kind": "lakeline",
+   "width_m": 90,
+   "line": [
+    [
+     51.5086,
+     -0.172
+    ],
+    [
+     51.507,
+     -0.168
+    ],
+    [
+     51.5052,
+     -0.164
+    ],
+    [
+     51.5047,
+     -0.1615
+    ]
+   ]
+  },
+  {
+   "name": "St James's Park Lake",
+   "kind": "lakeline",
+   "width_m": 45,
+   "line": [
+    [
+     51.5025,
+     -0.137
+    ],
+    [
+     51.5032,
+     -0.133
+    ],
+    [
+     51.5037,
+     -0.13
+    ]
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "name": "Hyde Park",
+   "polygon": [
+    [
+     51.513,
+     -0.1588
+    ],
+    [
+     51.5112,
+     -0.188
+    ],
+    [
+     51.5022,
+     -0.188
+    ],
+    [
+     51.5024,
+     -0.17
+    ],
+    [
+     51.503,
+     -0.1532
+    ]
+   ]
+  },
+  {
+   "name": "Green Park",
+   "polygon": [
+    [
+     51.5047,
+     -0.15
+    ],
+    [
+     51.5072,
+     -0.1408
+    ],
+    [
+     51.5047,
+     -0.1393
+    ],
+    [
+     51.5022,
+     -0.1413
+    ],
+    [
+     51.503,
+     -0.1494
+    ]
+   ]
+  },
+  {
+   "name": "St James's Park",
+   "polygon": [
+    [
+     51.5021,
+     -0.1398
+    ],
+    [
+     51.5049,
+     -0.1303
+    ],
+    [
+     51.5038,
+     -0.1282
+    ],
+    [
+     51.5005,
+     -0.1325
+    ],
+    [
+     51.5004,
+     -0.1392
+    ]
+   ]
+  },
+  {
+   "name": "Grosvenor Square",
+   "polygon": [
+    [
+     51.512,
+     -0.153
+    ],
+    [
+     51.5121,
+     -0.1505
+    ],
+    [
+     51.5106,
+     -0.1503
+    ],
+    [
+     51.5105,
+     -0.1528
+    ]
+   ]
+  },
+  {
+   "name": "Berkeley Square",
+   "polygon": [
+    [
+     51.5103,
+     -0.1468
+    ],
+    [
+     51.5104,
+     -0.1452
+    ],
+    [
+     51.509,
+     -0.145
+    ],
+    [
+     51.5089,
+     -0.1466
+    ]
+   ]
+  },
+  {
+   "name": "Victoria Embankment Gardens",
+   "polygon": [
+    [
+     51.509,
+     -0.123
+    ],
+    [
+     51.5101,
+     -0.1195
+    ],
+    [
+     51.5097,
+     -0.119
+    ],
+    [
+     51.5083,
+     -0.1225
+    ]
+   ]
+  }
+ ],
+ "roads": [
+  {
+   "name": "Oxford Street",
+   "line": [
+    [
+     51.5135,
+     -0.1585
+    ],
+    [
+     51.5149,
+     -0.15
+    ],
+    [
+     51.5154,
+     -0.1418
+    ],
+    [
+     51.5163,
+     -0.131
+    ]
+   ],
+   "label": true,
+   "major": true
+  },
+  {
+   "name": "Piccadilly",
+   "line": [
+    [
+     51.503,
+     -0.1515
+    ],
+    [
+     51.5056,
+     -0.145
+    ],
+    [
+     51.5078,
+     -0.14
+    ],
+    [
+     51.5099,
+     -0.1348
+    ]
+   ],
+   "label": true,
+   "major": true
+  },
+  {
+   "name": "Park Lane",
+   "line": [
+    [
+     51.513,
+     -0.1585
+    ],
+    [
+     51.51,
+     -0.1555
+    ],
+    [
+     51.507,
+     -0.153
+    ],
+    [
+     51.503,
+     -0.1515
+    ]
+   ],
+   "label": true,
+   "major": true
+  },
+  {
+   "name": "Regent Street",
+   "line": [
+    [
+     51.5099,
+     -0.1348
+    ],
+    [
+     51.5115,
+     -0.1385
+    ],
+    [
+     51.5135,
+     -0.141
+    ],
+    [
+     51.5153,
+     -0.1418
+    ]
+   ],
+   "label": true,
+   "major": true
+  },
+  {
+   "name": "The Strand",
+   "line": [
+    [
+     51.508,
+     -0.1271
+    ],
+    [
+     51.5095,
+     -0.1225
+    ],
+    [
+     51.5112,
+     -0.117
+    ],
+    [
+     51.513,
+     -0.1135
+    ]
+   ],
+   "label": true,
+   "major": true
+  },
+  {
+   "name": "Knightsbridge",
+   "line": [
+    [
+     51.5028,
+     -0.1525
+    ],
+    [
+     51.502,
+     -0.158
+    ],
+    [
+     51.5012,
+     -0.163
+    ]
+   ],
+   "label": true,
+   "major": true
+  },
+  {
+   "name": "Brompton Road",
+   "line": [
+    [
+     51.5012,
+     -0.163
+    ],
+    [
+     51.4994,
+     -0.164
+    ],
+    [
+     51.4972,
+     -0.168
+    ]
+   ],
+   "label": false,
+   "major": false
+  },
+  {
+   "name": "Sloane Street",
+   "line": [
+    [
+     51.5012,
+     -0.16
+    ],
+    [
+     51.497,
+     -0.159
+    ],
+    [
+     51.4925,
+     -0.1565
+    ]
+   ],
+   "label": true,
+   "major": false
+  },
+  {
+   "name": "Whitehall",
+   "line": [
+    [
+     51.5076,
+     -0.1276
+    ],
+    [
+     51.504,
+     -0.1265
+    ],
+    [
+     51.501,
+     -0.1258
+    ]
+   ],
+   "label": true,
+   "major": true
+  },
+  {
+   "name": "The Mall",
+   "line": [
+    [
+     51.5064,
+     -0.1293
+    ],
+    [
+     51.504,
+     -0.135
+    ],
+    [
+     51.5022,
+     -0.1405
+    ]
+   ],
+   "label": true,
+   "major": true
+  },
+  {
+   "name": "Shaftesbury Avenue",
+   "line": [
+    [
+     51.51,
+     -0.1343
+    ],
+    [
+     51.5118,
+     -0.131
+    ],
+    [
+     51.514,
+     -0.1275
+    ]
+   ],
+   "label": false,
+   "major": false
+  },
+  {
+   "name": "High Holborn",
+   "line": [
+    [
+     51.5168,
+     -0.1265
+    ],
+    [
+     51.5175,
+     -0.12
+    ],
+    [
+     51.518,
+     -0.113
+    ]
+   ],
+   "label": true,
+   "major": false
+  },
+  {
+   "name": "Kingsway",
+   "line": [
+    [
+     51.5175,
+     -0.1205
+    ],
+    [
+     51.5135,
+     -0.118
+    ]
+   ],
+   "label": false,
+   "major": false
+  },
+  {
+   "name": "Bond Street",
+   "line": [
+    [
+     51.5148,
+     -0.149
+    ],
+    [
+     51.512,
+     -0.146
+    ],
+    [
+     51.5085,
+     -0.1405
+    ]
+   ],
+   "label": true,
+   "major": false
+  },
+  {
+   "name": "Grosvenor Place",
+   "line": [
+    [
+     51.503,
+     -0.1513
+    ],
+    [
+     51.499,
+     -0.147
+    ],
+    [
+     51.4965,
+     -0.144
+    ]
+   ],
+   "label": false,
+   "major": false
+  },
+  {
+   "name": "Victoria Embankment",
+   "line": [
+    [
+     51.501,
+     -0.1232
+    ],
+    [
+     51.5065,
+     -0.1218
+    ],
+    [
+     51.5098,
+     -0.115
+    ],
+    [
+     51.5102,
+     -0.106
+    ]
+   ],
+   "label": false,
+   "major": false
+  }
+ ],
+ "landmarks": [
+  {
+   "name": "Buckingham Palace",
+   "lat": 51.5014,
+   "lng": -0.1419,
+   "icon": "palace",
+   "importance": 1
+  },
+  {
+   "name": "Big Ben",
+   "lat": 51.5007,
+   "lng": -0.1246,
+   "icon": "tower",
+   "importance": 1
+  },
+  {
+   "name": "London Eye",
+   "lat": 51.5033,
+   "lng": -0.1196,
+   "icon": "wheel",
+   "importance": 1
+  },
+  {
+   "name": "Trafalgar Square",
+   "lat": 51.508,
+   "lng": -0.1281,
+   "icon": "column",
+   "importance": 1
+  },
+  {
+   "name": "Covent Garden",
+   "lat": 51.5117,
+   "lng": -0.124,
+   "icon": "market",
+   "importance": 1
+  },
+  {
+   "name": "Harrods",
+   "lat": 51.4994,
+   "lng": -0.1633,
+   "icon": "shop",
+   "importance": 1
+  },
+  {
+   "name": "Marble Arch",
+   "lat": 51.5131,
+   "lng": -0.1589,
+   "icon": "arch",
+   "importance": 2
+  },
+  {
+   "name": "Piccadilly Circus",
+   "lat": 51.51,
+   "lng": -0.1347,
+   "icon": "fountain",
+   "importance": 1
+  },
+  {
+   "name": "Somerset House",
+   "lat": 51.511,
+   "lng": -0.1172,
+   "icon": "palace",
+   "importance": 2
+  },
+  {
+   "name": "St Paul's Cathedral",
+   "lat": 51.5138,
+   "lng": -0.0984,
+   "icon": "dome",
+   "importance": 1
+  },
+  {
+   "name": "Royal Albert Hall",
+   "lat": 51.501,
+   "lng": -0.1774,
+   "icon": "theater",
+   "importance": 2
+  },
+  {
+   "name": "British Museum",
+   "lat": 51.5194,
+   "lng": -0.127,
+   "icon": "museum",
+   "importance": 2
+  },
+  {
+   "name": "Wellington Arch",
+   "lat": 51.5025,
+   "lng": -0.1508,
+   "icon": "arch",
+   "importance": 2
+  },
+  {
+   "name": "Fortnum & Mason",
+   "lat": 51.5086,
+   "lng": -0.138,
+   "icon": "shop",
+   "importance": 2
+  },
+  {
+   "name": "Royal Academy",
+   "lat": 51.5092,
+   "lng": -0.1394,
+   "icon": "museum",
+   "importance": 2
+  },
+  {
+   "name": "Selfridges",
+   "lat": 51.5145,
+   "lng": -0.1527,
+   "icon": "shop",
+   "importance": 2
+  },
+  {
+   "name": "Westminster Abbey",
+   "lat": 51.4993,
+   "lng": -0.1273,
+   "icon": "church",
+   "importance": 2
+  },
+  {
+   "name": "National Gallery",
+   "lat": 51.5089,
+   "lng": -0.1283,
+   "icon": "museum",
+   "importance": 2
+  },
+  {
+   "name": "West End theaters",
+   "lat": 51.5117,
+   "lng": -0.131,
+   "icon": "theater",
+   "importance": 2
+  },
+  {
+   "name": "Sloane Square",
+   "lat": 51.4925,
+   "lng": -0.1565,
+   "icon": "fountain",
+   "importance": 3
+  },
+  {
+   "name": "Harvey Nichols",
+   "lat": 51.5017,
+   "lng": -0.1592,
+   "icon": "shop",
+   "importance": 3
+  },
+  {
+   "name": "OXO Tower",
+   "lat": 51.5081,
+   "lng": -0.1088,
+   "icon": "tower",
+   "importance": 2
+  },
+  {
+   "name": "Southbank Centre",
+   "lat": 51.5059,
+   "lng": -0.1165,
+   "icon": "theater",
+   "importance": 3
+  },
+  {
+   "name": "Liberty",
+   "lat": 51.514,
+   "lng": -0.14,
+   "icon": "shop",
+   "importance": 3
+  },
+  {
+   "name": "St Clement Danes",
+   "lat": 51.5131,
+   "lng": -0.1138,
+   "icon": "church",
+   "importance": 3
+  },
+  {
+   "name": "Victoria Station",
+   "lat": 51.4952,
+   "lng": -0.1441,
+   "icon": "monument",
+   "importance": 3
+  }
+ ],
+ "areas": [
+  {
+   "name": "Mayfair",
+   "lat": 51.51,
+   "lng": -0.147
+  },
+  {
+   "name": "Soho",
+   "lat": 51.5136,
+   "lng": -0.1325
+  },
+  {
+   "name": "Knightsbridge",
+   "lat": 51.4995,
+   "lng": -0.16
+  },
+  {
+   "name": "Belgravia",
+   "lat": 51.497,
+   "lng": -0.152
+  },
+  {
+   "name": "St James's",
+   "lat": 51.5065,
+   "lng": -0.137
+  },
+  {
+   "name": "Westminster",
+   "lat": 51.4985,
+   "lng": -0.133
+  },
+  {
+   "name": "Covent Garden",
+   "lat": 51.513,
+   "lng": -0.1225
+  },
+  {
+   "name": "Fitzrovia",
+   "lat": 51.5185,
+   "lng": -0.137
+  },
+  {
+   "name": "Holborn",
+   "lat": 51.519,
+   "lng": -0.1185
+  },
+  {
+   "name": "South Bank",
+   "lat": 51.5045,
+   "lng": -0.112
+  }
+ ]
+}

@@ -1,0 +1,470 @@
+{
+ "region": "dolomites",
+ "title_hint": "South Tyrol's Dolomites, Merano to Alta Badia",
+ "mode": "drive",
+ "notes": "One file for all five Dolomites hotels (Merano/Hafling, Seiser Alm, Ortisei, Plose above Brixen, San Cassiano); the map spans ~60 km east-west. miramonti-merano moved from known 46.655,11.205 to the hotel's own published GPS 46.6497,11.2089 (Hafling/Avelengo, St. Kathrein Str. 14; ~600 m off). Other hotels keep known_coords (forestis known_coords have only 3 decimals; position at Palmschoss is plausible but unverified). Road and river lines are approximate valley courses.",
+ "hotels": {
+  "aman-rosa-alpina-dolomites": {
+   "lat": 46.572,
+   "lng": 11.933,
+   "label": "Aman Rosa Alpina",
+   "source": "known_coords"
+  },
+  "como-alpina-dolomites": {
+   "lat": 46.543,
+   "lng": 11.62,
+   "label": "COMO Alpina Dolomites",
+   "source": "known_coords"
+  },
+  "gardena-grodnerhof-ortisei": {
+   "lat": 46.575,
+   "lng": 11.67,
+   "label": "Gardena Grodnerhof",
+   "source": "known_coords"
+  },
+  "miramonti-merano": {
+   "lat": 46.6497,
+   "lng": 11.2089,
+   "label": "Miramonti Boutique Hotel",
+   "source": "https://www.hotel-miramonti.com/en/mm-culture/location-and-arrival/"
+  },
+  "forestis-dolomites": {
+   "lat": 46.695,
+   "lng": 11.728,
+   "label": "Forestis",
+   "source": "known_coords"
+  }
+ },
+ "water": [
+  {
+   "name": "Isarco (Eisack)",
+   "kind": "river",
+   "width_m": 50,
+   "line": [
+    [
+     46.713,
+     11.656
+    ],
+    [
+     46.68,
+     11.615
+    ],
+    [
+     46.639,
+     11.567
+    ],
+    [
+     46.598,
+     11.53
+    ],
+    [
+     46.56,
+     11.49
+    ],
+    [
+     46.515,
+     11.425
+    ],
+    [
+     46.49,
+     11.36
+    ]
+   ]
+  },
+  {
+   "name": "Adige (Etsch)",
+   "kind": "river",
+   "width_m": 60,
+   "line": [
+    [
+     46.668,
+     11.155
+    ],
+    [
+     46.615,
+     11.165
+    ],
+    [
+     46.58,
+     11.2
+    ],
+    [
+     46.535,
+     11.245
+    ],
+    [
+     46.5,
+     11.295
+    ],
+    [
+     46.475,
+     11.315
+    ]
+   ]
+  }
+ ],
+ "parks": [],
+ "roads": [
+  {
+   "name": "A22 Brenner motorway",
+   "line": [
+    [
+     46.498,
+     11.34
+    ],
+    [
+     46.515,
+     11.426
+    ],
+    [
+     46.56,
+     11.487
+    ],
+    [
+     46.597,
+     11.532
+    ],
+    [
+     46.64,
+     11.565
+    ],
+    [
+     46.68,
+     11.615
+    ],
+    [
+     46.715,
+     11.645
+    ],
+    [
+     46.755,
+     11.64
+    ]
+   ],
+   "label": true,
+   "major": true
+  },
+  {
+   "name": "MeBo Bolzano-Merano",
+   "line": [
+    [
+     46.498,
+     11.34
+    ],
+    [
+     46.533,
+     11.247
+    ],
+    [
+     46.556,
+     11.223
+    ],
+    [
+     46.585,
+     11.2
+    ],
+    [
+     46.61,
+     11.17
+    ],
+    [
+     46.665,
+     11.16
+    ]
+   ],
+   "label": true,
+   "major": true
+  },
+  {
+   "name": "Val Gardena road",
+   "line": [
+    [
+     46.597,
+     11.532
+    ],
+    [
+     46.59,
+     11.57
+    ],
+    [
+     46.58,
+     11.63
+    ],
+    [
+     46.575,
+     11.672
+    ],
+    [
+     46.56,
+     11.72
+    ],
+    [
+     46.555,
+     11.76
+    ],
+    [
+     46.55,
+     11.811
+    ],
+    [
+     46.555,
+     11.855
+    ],
+    [
+     46.55,
+     11.873
+    ]
+   ],
+   "label": true,
+   "major": true
+  },
+  {
+   "name": "Sella Pass road",
+   "line": [
+    [
+     46.555,
+     11.76
+    ],
+    [
+     46.533,
+     11.772
+    ],
+    [
+     46.508,
+     11.76
+    ]
+   ],
+   "label": true,
+   "major": false
+  },
+  {
+   "name": "Alta Badia road",
+   "line": [
+    [
+     46.55,
+     11.873
+    ],
+    [
+     46.587,
+     11.901
+    ],
+    [
+     46.5716,
+     11.933
+    ],
+    [
+     46.532,
+     11.99
+    ]
+   ],
+   "label": true,
+   "major": true
+  },
+  {
+   "name": "Seiser Alm road",
+   "line": [
+    [
+     46.567,
+     11.56
+    ],
+    [
+     46.545,
+     11.565
+    ],
+    [
+     46.543,
+     11.617
+    ]
+   ],
+   "label": true,
+   "major": false
+  },
+  {
+   "name": "Plose road",
+   "line": [
+    [
+     46.715,
+     11.657
+    ],
+    [
+     46.707,
+     11.69
+    ],
+    [
+     46.695,
+     11.728
+    ]
+   ],
+   "label": true,
+   "major": false
+  }
+ ],
+ "landmarks": [
+  {
+   "name": "Sassolungo (Langkofel)",
+   "lat": 46.5228,
+   "lng": 11.735,
+   "icon": "mountain",
+   "importance": 1
+  },
+  {
+   "name": "Sciliar (Schlern)",
+   "lat": 46.502,
+   "lng": 11.585,
+   "icon": "mountain",
+   "importance": 1
+  },
+  {
+   "name": "Seceda",
+   "lat": 46.6,
+   "lng": 11.723,
+   "icon": "viewpoint",
+   "importance": 1
+  },
+  {
+   "name": "Odle peaks (Sass Rigais)",
+   "lat": 46.614,
+   "lng": 11.756,
+   "icon": "mountain",
+   "importance": 2
+  },
+  {
+   "name": "Sella group (Piz Boe)",
+   "lat": 46.5089,
+   "lng": 11.8283,
+   "icon": "mountain",
+   "importance": 1
+  },
+  {
+   "name": "Sella Pass",
+   "lat": 46.508,
+   "lng": 11.76,
+   "icon": "mountain",
+   "importance": 2
+  },
+  {
+   "name": "Gardena Pass",
+   "lat": 46.55,
+   "lng": 11.811,
+   "icon": "mountain",
+   "importance": 1
+  },
+  {
+   "name": "Campolongo Pass",
+   "lat": 46.5193,
+   "lng": 11.873,
+   "icon": "mountain",
+   "importance": 3
+  },
+  {
+   "name": "Valparola Pass",
+   "lat": 46.532,
+   "lng": 11.99,
+   "icon": "mountain",
+   "importance": 2
+  },
+  {
+   "name": "Lagazuoi",
+   "lat": 46.528,
+   "lng": 12.008,
+   "icon": "mountain",
+   "importance": 2
+  },
+  {
+   "name": "St. Johann in Ranui",
+   "lat": 46.6332,
+   "lng": 11.7623,
+   "icon": "church",
+   "importance": 3
+  },
+  {
+   "name": "Brixen Cathedral",
+   "lat": 46.7155,
+   "lng": 11.6567,
+   "icon": "church",
+   "importance": 1
+  },
+  {
+   "name": "Trauttmansdorff Gardens",
+   "lat": 46.66,
+   "lng": 11.193,
+   "icon": "garden",
+   "importance": 2
+  },
+  {
+   "name": "Merano",
+   "lat": 46.671,
+   "lng": 11.16,
+   "icon": "village",
+   "importance": 1
+  },
+  {
+   "name": "Bolzano",
+   "lat": 46.498,
+   "lng": 11.355,
+   "icon": "village",
+   "importance": 2
+  },
+  {
+   "name": "Castelrotto",
+   "lat": 46.567,
+   "lng": 11.56,
+   "icon": "village",
+   "importance": 3
+  },
+  {
+   "name": "Corvara",
+   "lat": 46.55,
+   "lng": 11.874,
+   "icon": "village",
+   "importance": 2
+  }
+ ],
+ "areas": [
+  {
+   "name": "Val Gardena",
+   "lat": 46.565,
+   "lng": 11.7
+  },
+  {
+   "name": "Alpe di Siusi",
+   "lat": 46.54,
+   "lng": 11.64
+  },
+  {
+   "name": "Alta Badia",
+   "lat": 46.58,
+   "lng": 11.91
+  },
+  {
+   "name": "Isarco Valley",
+   "lat": 46.63,
+   "lng": 11.57
+  },
+  {
+   "name": "Ortisei",
+   "lat": 46.5745,
+   "lng": 11.6726
+  },
+  {
+   "name": "Selva",
+   "lat": 46.555,
+   "lng": 11.76
+  },
+  {
+   "name": "San Cassiano",
+   "lat": 46.5716,
+   "lng": 11.933
+  },
+  {
+   "name": "Hafling",
+   "lat": 46.651,
+   "lng": 11.225
+  },
+  {
+   "name": "Brixen",
+   "lat": 46.716,
+   "lng": 11.657
+  }
+ ]
+}

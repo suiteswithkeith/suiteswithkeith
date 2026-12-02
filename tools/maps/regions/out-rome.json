@@ -1,0 +1,516 @@
+{
+ "region": "rome",
+ "title_hint": "Rome's historic center",
+ "mode": "walk",
+ "notes": "hotel-de-russie-rome: known_coords [41.91, 12.4765] put the pin west of Via del Babuino (towards Via di Ripetta); replaced with the Via del Babuino 9 point 41.9099, 12.4774 (Turismo Roma / italia-italy.org). bulgari-hotel-rome refined to Piazza Augusto Imperatore 10 per Turismo Roma (west side of the square, not the mausoleum itself).",
+ "hotels": {
+  "bulgari-hotel-rome": {
+   "lat": 41.9067,
+   "lng": 12.4762,
+   "label": "Bulgari Hotel Roma",
+   "source": "https://www.turismoroma.it/en/hospitality/bulgari-hotel-roma-0"
+  },
+  "casa-monti-rome": {
+   "lat": 41.8955,
+   "lng": 12.493,
+   "label": "Casa Monti",
+   "source": "known_coords (Via Panisperna 210, https://guide.michelin.com/en/hotels-stays/rome/casa-monti-roma-14018)"
+  },
+  "corinthia-rome": {
+   "lat": 41.902,
+   "lng": 12.4785,
+   "label": "Corinthia Rome",
+   "source": "known_coords"
+  },
+  "hotel-de-la-ville-rome": {
+   "lat": 41.9056,
+   "lng": 12.484,
+   "label": "Hotel de la Ville",
+   "source": "known_coords"
+  },
+  "hassler-roma": {
+   "lat": 41.9061,
+   "lng": 12.4833,
+   "label": "Hotel Hassler Roma",
+   "source": "known_coords"
+  },
+  "hotel-de-russie-rome": {
+   "lat": 41.9099,
+   "lng": 12.4774,
+   "label": "Hotel de Russie",
+   "source": "https://turismoroma.it/en/hospitality/hotel-de-russie-0"
+  },
+  "hotel-eden-rome": {
+   "lat": 41.907,
+   "lng": 12.4875,
+   "label": "Hotel Eden",
+   "source": "known_coords"
+  },
+  "orient-express-la-minerva-rome": {
+   "lat": 41.8983,
+   "lng": 12.4775,
+   "label": "Orient Express La Minerva",
+   "source": "known_coords"
+  }
+ },
+ "water": [
+  {
+   "name": "Tiber",
+   "kind": "river",
+   "width_m": 100,
+   "line": [
+    [
+     41.9188,
+     12.4683
+    ],
+    [
+     41.915,
+     12.47
+    ],
+    [
+     41.9115,
+     12.4712
+    ],
+    [
+     41.908,
+     12.4722
+    ],
+    [
+     41.9047,
+     12.4727
+    ],
+    [
+     41.903,
+     12.4705
+    ],
+    [
+     41.9016,
+     12.4663
+    ],
+    [
+     41.9007,
+     12.4651
+    ],
+    [
+     41.8985,
+     12.464
+    ],
+    [
+     41.896,
+     12.466
+    ],
+    [
+     41.894,
+     12.4685
+    ],
+    [
+     41.8924,
+     12.4708
+    ],
+    [
+     41.8915,
+     12.4735
+    ],
+    [
+     41.8908,
+     12.476
+    ],
+    [
+     41.8905,
+     12.4775
+    ],
+    [
+     41.8887,
+     12.4797
+    ]
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "name": "Villa Borghese",
+   "polygon": [
+    [
+     41.9108,
+     12.4778
+    ],
+    [
+     41.9125,
+     12.4762
+    ],
+    [
+     41.917,
+     12.478
+    ],
+    [
+     41.9182,
+     12.484
+    ],
+    [
+     41.916,
+     12.4925
+    ],
+    [
+     41.914,
+     12.4935
+    ],
+    [
+     41.9102,
+     12.4886
+    ],
+    [
+     41.9092,
+     12.482
+    ]
+   ]
+  }
+ ],
+ "roads": [
+  {
+   "name": "Via del Corso",
+   "line": [
+    [
+     41.9104,
+     12.4767
+    ],
+    [
+     41.908,
+     12.4778
+    ],
+    [
+     41.9055,
+     12.479
+    ],
+    [
+     41.901,
+     12.4805
+    ],
+    [
+     41.8975,
+     12.4818
+    ],
+    [
+     41.896,
+     12.4824
+    ]
+   ],
+   "label": true,
+   "major": true
+  },
+  {
+   "name": "Via del Babuino",
+   "line": [
+    [
+     41.9101,
+     12.4771
+    ],
+    [
+     41.908,
+     12.4797
+    ],
+    [
+     41.906,
+     12.4819
+    ]
+   ],
+   "label": true,
+   "major": false
+  },
+  {
+   "name": "Via di Ripetta",
+   "line": [
+    [
+     41.9101,
+     12.4759
+    ],
+    [
+     41.9075,
+     12.4754
+    ],
+    [
+     41.9045,
+     12.4745
+    ]
+   ],
+   "label": true,
+   "major": false
+  },
+  {
+   "name": "Via Condotti",
+   "line": [
+    [
+     41.9057,
+     12.4817
+    ],
+    [
+     41.9053,
+     12.4805
+    ],
+    [
+     41.9049,
+     12.4794
+    ]
+   ],
+   "label": true,
+   "major": false
+  },
+  {
+   "name": "Via Sistina",
+   "line": [
+    [
+     41.9061,
+     12.484
+    ],
+    [
+     41.9048,
+     12.4862
+    ],
+    [
+     41.9037,
+     12.4884
+    ]
+   ],
+   "label": true,
+   "major": false
+  },
+  {
+   "name": "Via Veneto",
+   "line": [
+    [
+     41.904,
+     12.4888
+    ],
+    [
+     41.9058,
+     12.4893
+    ],
+    [
+     41.9075,
+     12.4905
+    ],
+    [
+     41.909,
+     12.4895
+    ],
+    [
+     41.9101,
+     12.4884
+    ]
+   ],
+   "label": true,
+   "major": false
+  },
+  {
+   "name": "Via Nazionale",
+   "line": [
+    [
+     41.9024,
+     12.4948
+    ],
+    [
+     41.8996,
+     12.4908
+    ],
+    [
+     41.8968,
+     12.4862
+    ]
+   ],
+   "label": true,
+   "major": true
+  },
+  {
+   "name": "Via dei Fori Imperiali",
+   "line": [
+    [
+     41.8957,
+     12.483
+    ],
+    [
+     41.8932,
+     12.4872
+    ],
+    [
+     41.8912,
+     12.4903
+    ]
+   ],
+   "label": true,
+   "major": true
+  }
+ ],
+ "landmarks": [
+  {
+   "name": "Pantheon",
+   "lat": 41.8986,
+   "lng": 12.4769,
+   "icon": "dome",
+   "importance": 1
+  },
+  {
+   "name": "Trevi Fountain",
+   "lat": 41.9009,
+   "lng": 12.4833,
+   "icon": "fountain",
+   "importance": 1
+  },
+  {
+   "name": "Spanish Steps",
+   "lat": 41.906,
+   "lng": 12.4828,
+   "icon": "steps",
+   "importance": 1
+  },
+  {
+   "name": "Trinità dei Monti",
+   "lat": 41.9063,
+   "lng": 12.4835,
+   "icon": "church",
+   "importance": 2
+  },
+  {
+   "name": "Piazza del Popolo",
+   "lat": 41.9108,
+   "lng": 12.4763,
+   "icon": "column",
+   "importance": 1
+  },
+  {
+   "name": "Piazza Navona",
+   "lat": 41.8992,
+   "lng": 12.4731,
+   "icon": "fountain",
+   "importance": 1
+  },
+  {
+   "name": "Colosseum",
+   "lat": 41.8902,
+   "lng": 12.4922,
+   "icon": "ruin",
+   "importance": 1
+  },
+  {
+   "name": "Roman Forum",
+   "lat": 41.8925,
+   "lng": 12.4853,
+   "icon": "ruin",
+   "importance": 1
+  },
+  {
+   "name": "Vittoriano",
+   "lat": 41.8946,
+   "lng": 12.4831,
+   "icon": "monument",
+   "importance": 2
+  },
+  {
+   "name": "Mausoleum of Augustus",
+   "lat": 41.906,
+   "lng": 12.4764,
+   "icon": "ruin",
+   "importance": 2
+  },
+  {
+   "name": "Ara Pacis",
+   "lat": 41.9063,
+   "lng": 12.4753,
+   "icon": "museum",
+   "importance": 3
+  },
+  {
+   "name": "Galleria Borghese",
+   "lat": 41.9142,
+   "lng": 12.4921,
+   "icon": "museum",
+   "importance": 2
+  },
+  {
+   "name": "Pincio Terrace",
+   "lat": 41.9113,
+   "lng": 12.479,
+   "icon": "viewpoint",
+   "importance": 2
+  },
+  {
+   "name": "Column of Marcus Aurelius",
+   "lat": 41.9008,
+   "lng": 12.48,
+   "icon": "column",
+   "importance": 3
+  },
+  {
+   "name": "Castel Sant'Angelo",
+   "lat": 41.9031,
+   "lng": 12.4663,
+   "icon": "castle",
+   "importance": 2
+  },
+  {
+   "name": "Santa Maria Maggiore",
+   "lat": 41.8976,
+   "lng": 12.4984,
+   "icon": "church",
+   "importance": 2
+  },
+  {
+   "name": "Campo de' Fiori",
+   "lat": 41.8956,
+   "lng": 12.4722,
+   "icon": "market",
+   "importance": 2
+  },
+  {
+   "name": "Trajan's Column",
+   "lat": 41.8958,
+   "lng": 12.4843,
+   "icon": "column",
+   "importance": 3
+  },
+  {
+   "name": "Piazza Barberini",
+   "lat": 41.9038,
+   "lng": 12.4886,
+   "icon": "fountain",
+   "importance": 3
+  },
+  {
+   "name": "Quirinale",
+   "lat": 41.9,
+   "lng": 12.487,
+   "icon": "palace",
+   "importance": 3
+  }
+ ],
+ "areas": [
+  {
+   "name": "Tridente",
+   "lat": 41.908,
+   "lng": 12.479
+  },
+  {
+   "name": "Campo Marzio",
+   "lat": 41.903,
+   "lng": 12.4765
+  },
+  {
+   "name": "Trevi",
+   "lat": 41.9015,
+   "lng": 12.4855
+  },
+  {
+   "name": "Ludovisi",
+   "lat": 41.9075,
+   "lng": 12.489
+  },
+  {
+   "name": "Monti",
+   "lat": 41.894,
+   "lng": 12.4935
+  },
+  {
+   "name": "Parione",
+   "lat": 41.8975,
+   "lng": 12.4715
+  }
+ ]
+}
