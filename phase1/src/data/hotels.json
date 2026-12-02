@@ -12831,11 +12831,46 @@
     "caption": "My room, with a full sitting area"
    },
    {
+    "src": "/images/hotels/st-clement/bed.jpg",
+    "alt": "The bed at St. Clement with a curved upholstered headboard, white linens with a taupe border and a framed map of the Thames",
+    "w": 1400,
+    "h": 934,
+    "caption": "The bed, under an old map of the Thames"
+   },
+   {
+    "src": "/images/hotels/st-clement/bedside.jpg",
+    "alt": "A bedside table at St. Clement with a reading lamp, pillow spray and a linen headboard",
+    "w": 1400,
+    "h": 934,
+    "caption": "Bedside, with a pillow spray"
+   },
+   {
+    "src": "/images/hotels/st-clement/curtains.jpg",
+    "alt": "A floor lamp glowing against sheer and velvet curtains in a room at St. Clement",
+    "w": 1400,
+    "h": 934,
+    "caption": "Sheers and velvet at dusk"
+   },
+   {
+    "src": "/images/hotels/st-clement/bathroom-tub.jpg",
+    "alt": "A St. Clement bathroom with a freestanding tub, travertine walls, brass taps, an arched shelf and an antique map of London",
+    "w": 1400,
+    "h": 933,
+    "caption": "The bathroom, with a freestanding tub"
+   },
+   {
     "src": "/images/hotels/st-clement/bathroom.jpg",
     "alt": "A travertine walk-in shower with brass fittings at St. Clement, with two monogrammed robes on a hook",
     "w": 1400,
     "h": 934,
     "caption": "Travertine, brass and the robes"
+   },
+   {
+    "src": "/images/hotels/st-clement/vanity-kit.jpg",
+    "alt": "A lit bathroom cabinet at St. Clement stocked with a complimentary vanity kit of full-size products, a razor and shaving cream",
+    "w": 1400,
+    "h": 934,
+    "caption": "The complimentary vanity kit"
    },
    {
     "src": "/images/hotels/st-clement/lounge-view.jpg",
