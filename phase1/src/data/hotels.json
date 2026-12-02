@@ -12744,6 +12744,94 @@
   "cta_island_text": "My London Guide",
   "cta2_text": "All My Rankings",
   "cta2_href": "rankings.html",
+  "slug": "st-clement-london",
+  "name": "St. Clement",
+  "plain_name": "St. Clement London",
+  "short_name": "St. Clement",
+  "img_dir": "hotels",
+  "hero_img": "",
+  "img2": "",
+  "tagline": "Nick Jones&rsquo;s new hotel on the Thames: 90 rooms with river views, warm and refined service, and more included in the rate than anywhere else I&rsquo;ve stayed in London.",
+  "meta_desc": "Keith's St. Clement review from his stay: Nick Jones's new Thames-side hotel, the most included of any London hotel he's seen, Bobbi's Bar and the river views.",
+  "seo_title": "St. Clement London Review: My Stay (2026)",
+  "style_label": "New design hotel on the Thames (Nick Jones)",
+  "perfect_for": "Value seekers, couples, theater lovers, runners, anyone who wants a central base with river views",
+  "region_html": "180 The Strand, Temple, London",
+  "rank_text": "My pick for value &middot; London guide",
+  "stat1_num": "90",
+  "stat1_label": "Rooms Over The Thames",
+  "stat2_num": "25+",
+  "stat2_label": "London Hotels Seen, Best Value",
+  "cta_line": "A river view, a studio or a suite? Tell me your dates and I&rsquo;ll set it up.",
+  "intro": [
+   "St. Clement is Nick Jones&rsquo;s first hotel since Soho House, on the Thames in Temple. Going in, I half expected the service to be a little too cool. It wasn&rsquo;t. I was whisked inside the moment I arrived and immediately felt welcomed: warm, kind and proactive, with personality but refined. That&rsquo;s very hard to teach, and it&rsquo;s no surprise that so many of the team came from the Maybourne group.",
+   "New hotels almost always have service kinks in their first months. I didn&rsquo;t find any here.",
+   "What sets it apart is how much is included. The non-alcoholic minibar and snacks are complimentary in every room, with even more in the studios and suites, plus coffee in the morning, laundry and pressing, and a full vanity kit, which I&rsquo;ve never seen included before. After visiting more than 25 hotels across London, I&rsquo;m hard pressed to name another that offers this much value."
+  ],
+  "stood_out": [
+   {
+    "b": "The most included in London.",
+    "t": "Complimentary snacks and non-alcoholic drinks in every room, morning coffee, laundry and pressing, and a full vanity kit."
+   },
+   {
+    "b": "The small luxuries.",
+    "t": "The plushest bath mats and slippers I&rsquo;ve ever had, a robe that&rsquo;s nothing like terry cloth, a drawer of Dyson hair tools and a drawer of games."
+   },
+   {
+    "b": "The Thames.",
+    "t": "River views toward the London Eye and Westminster, and a walk or run along the river right outside."
+   },
+   {
+    "b": "Bobbi&rsquo;s Bar.",
+    "t": "A fun vibe, with wonderful snacks, drinks and service."
+   },
+   {
+    "b": "The location.",
+    "t": "Genuinely central: walk to the West End theaters, Covent Garden and the river."
+   }
+  ],
+  "know": [
+   {
+    "b": "A health club is coming.",
+    "t": "A large, light-filled club opens in early 2027, with a 25-meter pool and a gym comparable in size to Corinthia&rsquo;s, all above ground with Thames views."
+   },
+   {
+    "b": "A small, river-facing restaurant.",
+    "t": "The dining room seats around 30, with tables turned toward the river."
+   },
+   {
+    "b": "No house car yet.",
+    "t": "An easy fix, and I&rsquo;m happy to arrange a car for you. Toilets aren&rsquo;t Toto, if that matters to you."
+   },
+   {
+    "b": "Compare the rest of London.",
+    "t": "My <a href=\"/london.html\">London guide</a> puts every hotel I&rsquo;ve seen side by side."
+   }
+  ],
+  "verdict": "The best value in luxury London, with service far more polished than a hotel this new has any right to have.",
+  "perks_html": "Book through me and you get daily full breakfast for two per bedroom, a $100 food and drink credit, and an upgrade, early check-in and late check-out, subject to availability. I&rsquo;m also your direct line to the team while you&rsquo;re there. Rates are identical to booking direct.",
+  "perks_list": [
+   "Daily full breakfast for two per bedroom",
+   "A $100 food and drink credit",
+   "An upgrade, early check-in and late check-out, subject to availability"
+  ],
+  "review": {
+   "stamp": "Stayed December 2026",
+   "date": "2026-12-02",
+   "city": "London",
+   "country": "GB"
+  }
+ },
+ {
+  "island": "London",
+  "island_page": "london.html",
+  "locale": "London, England",
+  "region_label": "Neighborhood",
+  "rank_href": "london.html",
+  "know_heading": "The Fine Print, From Your Advisor",
+  "cta_island_text": "My London Guide",
+  "cta2_text": "All My Rankings",
+  "cta2_href": "rankings.html",
   "slug": "waldorf-astoria-london-admiralty-arch",
   "name": "Waldorf Astoria London Admiralty Arch",
   "plain_name": "Waldorf Astoria London Admiralty Arch",
