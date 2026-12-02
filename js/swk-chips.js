@@ -8,10 +8,11 @@
     + '.swk-chips button[aria-pressed="true"]{background:#4A5040;border-color:#4A5040;color:#F2EFE6}'
     + '.swk-chips-label{display:block;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--brass,#836229)}'
     + '.swk-vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}'
-    + '@media(max-width:700px){.swk-chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-20px;padding-right:20px}.swk-chips::-webkit-scrollbar{display:none}}';
+    + '.swk-chips.center{justify-content:center}@media(max-width:700px){.swk-chips{gap:7px}.swk-chips button{padding:8px 12px;font-size:10.5px}}';
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
   [].forEach.call(document.querySelectorAll('select[data-chips]'), function (sel) {
-    var row = document.createElement('div'); row.className = 'swk-chips'; row.setAttribute('role', 'group');
+    var row = document.createElement('div'); row.className = 'swk-chips';
+    var host = sel.closest('.villa-filter'); if (host && getComputedStyle(host).textAlign === 'center') row.className += ' center'; row.setAttribute('role', 'group');
     var lab = sel.id && document.querySelector('label[for="' + sel.id + '"]');
     if (lab) row.setAttribute('aria-label', lab.textContent);
     [].forEach.call(sel.options, function (o) {
