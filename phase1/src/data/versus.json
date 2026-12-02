@@ -7340,8 +7340,8 @@
   "choose": [
    {
     "eyebrow": "Choose Corinthia London",
-    "h3": "If you want penthouses and wellness",
-    "lead": "Seven penthouses including one with a full river view, butler suites with transfers and afternoon tea, and Biome: 17 treatment rooms and a serious gym.",
+    "h3": "If you want the rooms and penthouses",
+    "lead": "I prefer the rooms here: light and fresh, plus seven penthouses including one with a full river view, and Biome, 17 treatment rooms and a serious gym.",
     "img": "/images/hotels/corinthia-london/penthouse-living-room.jpg",
     "alt": "A penthouse living room at Corinthia London",
     "w": 1400,
@@ -7349,8 +7349,8 @@
    },
    {
     "eyebrow": "Choose Raffles at The OWO",
-    "h3": "If you want history and a butler for all",
-    "lead": "The Old War Office, with a butler for every room, nine restaurants, a 20-meter pool and daily history tours.",
+    "h3": "If you want the public spaces and history",
+    "lead": "The Old War Office, with a butler for every room, nine restaurants, the bigger pool at 20 meters and daily history tours.",
     "img": "/images/hotels/raffles-london-owo/grand-staircase.jpg",
     "alt": "The grand staircase at Raffles London at The OWO",
     "w": 1400,
@@ -7379,6 +7379,11 @@
     "27,000 sq ft over four floors, 20-meter pool"
    ],
    [
+    "Gym and pool",
+    "An incredible gym; a smaller pool",
+    "An incredible gym; the bigger, 20-meter pool"
+   ],
+   [
     "Best for",
     "Couples, wellness, safari routing",
     "History lovers, families, first-timers"
@@ -7391,10 +7396,12 @@
   ],
   "footnote": "Both are bookable through me at the same rate as booking direct, with the perks below.",
   "verdict": {
-   "h2": "Wellness, or history?",
+   "h2": "Rooms, or public spaces?",
+   "pick": "Corinthia for the rooms, Raffles for everything outside them",
    "paras": [
-    "Corinthia is the stronger wellness hotel, with Biome&rsquo;s classes and recovery tech, and its penthouses are some of the best in London. It&rsquo;s also the easy answer for safari travelers who want to leave bags in London.",
-    "Raffles is the more immersive building, with history tours, a butler for every room and somewhere to eat for every mood. For a first trip or a family, Raffles; for wellness and a penthouse, Corinthia."
+    "I prefer the rooms at Corinthia. They feel light and fresh, and the penthouses are some of the best in London. The room I saw at Raffles had darker wood, which reads a little more traditional than a hotel that only opened in 2023.",
+    "Raffles wins on the public spaces and the feel. Both buildings are remarkable, but The OWO has a sense of occasion that&rsquo;s hard to match, with nine restaurants and three bars, history tours and somewhere to eat for every mood. If you&rsquo;ll spend your time out and about in the hotel, Raffles; if your room is your sanctuary, Corinthia.",
+    "For wellness, it&rsquo;s close. Both spas are excellent and the gyms are comparable, both genuinely incredible. If swimming matters, Raffles has the bigger pool."
    ]
   },
   "subject": "Corinthia London vs Raffles at The OWO Inquiry",
