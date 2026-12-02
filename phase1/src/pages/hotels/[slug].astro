@@ -168,44 +168,6 @@ const reviewSchema = h.review && JSON.stringify({
   </div>
 </section>
 
-{h.signature_suite && (
-<!-- signature suite -->
-<section class="section" id="signature-suite" style="padding-top:0; scroll-margin-top:70px;">
-  <div class="container" style="max-width:980px;">
-    <div class="reveal" style="border:1px solid var(--brass, #BE975A); padding:clamp(24px,5vw,44px); background:var(--paper, #FBFAF6);">
-      <span class="eyebrow" set:html={h.signature_suite.eyebrow ?? 'The signature suite'} />
-      <h2 class="display-l" style="margin-top:10px;" set:html={h.signature_suite.name} />
-      <p class="deck" style="margin-top:14px; max-width:60ch;" set:html={h.signature_suite.why} />
-      {(h.signature_suite.size || h.signature_suite.sleeps || h.signature_suite.best_for) && (
-        <dl class="kv" style="margin-top:22px;">
-          {h.signature_suite.size && <div class="kv-row"><dt>Size</dt><dd set:html={h.signature_suite.size} /></div>}
-          {h.signature_suite.sleeps && <div class="kv-row"><dt>Sleeps</dt><dd set:html={h.signature_suite.sleeps} /></div>}
-          {h.signature_suite.best_for && <div class="kv-row"><dt>Best for</dt><dd set:html={h.signature_suite.best_for} /></div>}
-        </dl>
-      )}
-      {h.signature_suite.note && <p class="body-2" style="margin-top:16px; font-size:.88rem; color:var(--ash);" set:html={h.signature_suite.note} />}
-      <p style="margin-top:22px;"><a class="btn" href="#inquire" data-gtag-label="signature_suite" data-gtag-location="hotel">{h.signature_suite.cta ?? 'Ask me about this suite'}</a></p>
-    </div>
-  </div>
-</section>
-)}
-
-{h.suite_ladder && (
-<section class="section" id="suite-ladder" style="padding-top:0; scroll-margin-top:70px;">
-  <style is:inline set:html={'.sl-list{list-style:none;margin:26px 0 0;padding:0;border-top:1px solid var(--hairline,rgba(0,0,0,.12))}.sl-list li{display:grid;grid-template-columns:34px 1fr;gap:4px 14px;padding:16px 0;border-bottom:1px solid var(--hairline,rgba(0,0,0,.12))}@media(min-width:760px){.sl-list li{grid-template-columns:34px 1.1fr 1.6fr}}.sl-n{font-family:var(--display);color:var(--brass);font-size:1.15rem}.sl-name{font-family:var(--display);font-size:1.3rem;line-height:1.2}.sl-size{display:block;font-family:var(--body);font-size:.85rem;color:var(--ash);margin-top:3px}.sl-for{line-height:1.55;grid-column:2}@media(min-width:760px){.sl-for{grid-column:3}}.sl-top .sl-name:after{content:"Top suite";margin-left:10px;font-family:var(--body);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--brass);border:1px solid var(--brass);padding:2px 7px;vertical-align:4px}'} />
-  <div class="container" style="max-width:980px;">
-    <div class="sec-head"><span class="eyebrow">The suites</span><h2 class="display-l">From the first suite to the top</h2>
-      <p class="deck" style="margin-top:14px; max-width:58ch;">Most people book the suites in between. Here&rsquo;s how they step up, and who each one suits.</p></div>
-    <ol class="sl-list">
-      {h.suite_ladder.map((r, i) => (
-        <li class={r.top ? 'sl-top' : ''}><span class="sl-n">{String(i + 1).padStart(2, '0')}</span><span class="sl-name"><Fragment set:html={r.name} />{r.size && <span class="sl-size" set:html={r.size} />}</span><span class="sl-for" set:html={r.f} /></li>
-      ))}
-    </ol>
-    <p class="body-2" style="margin-top:14px; font-size:.85rem; color:var(--ash);">Sizes from the hotel where published. Ask me which one fits your dates and party; upgrades through me often land a rung higher.</p>
-  </div>
-</section>
-)}
-
 {h.compare && (
 <!-- side by side -->
 <section class="section">
