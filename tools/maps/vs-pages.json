@@ -1,0 +1,584 @@
+{
+ "45-park-lane-vs-the-dorchester": [
+  "45-park-lane-london",
+  "the-dorchester-london"
+ ],
+ "45-park-lane-vs-the-emory": [
+  "45-park-lane-london",
+  "the-emory-london"
+ ],
+ "acro-suites-vs-minos-palace-crete": [
+  "acro-suites-crete",
+  "minos-palace-crete"
+ ],
+ "airelles-palladio-vs-danieli-four-seasons": [
+  "airelles-palladio-venice",
+  "danieli-four-seasons-venice"
+ ],
+ "airelles-palladio-vs-orient-express-venice": [
+  "airelles-palladio-venice",
+  "orient-express-venice"
+ ],
+ "aman-rosa-alpina-vs-como-alpina": [
+  "aman-rosa-alpina-dolomites",
+  "como-alpina-dolomites"
+ ],
+ "aman-rosa-alpina-vs-gardena-grodnerhof": [
+  "gardena-grodnerhof-ortisei",
+  "aman-rosa-alpina-dolomites"
+ ],
+ "aman-rosa-alpina-vs-miramonti": [
+  "aman-rosa-alpina-dolomites",
+  "miramonti-merano"
+ ],
+ "aman-venice-vs-airelles-palladio": [
+  "aman-venice",
+  "airelles-palladio-venice"
+ ],
+ "aman-venice-vs-danieli-four-seasons": [
+  "aman-venice",
+  "danieli-four-seasons-venice"
+ ],
+ "aman-venice-vs-orient-express-venice": [
+  "aman-venice",
+  "orient-express-venice"
+ ],
+ "andronis-arcadia-vs-canaves-epitome": [
+  "andronis-arcadia-santorini",
+  "canaves-epitome-santorini"
+ ],
+ "andronis-boutique-vs-andronis-luxury-suites": [
+  "andronis-boutique-santorini",
+  "andronis-luxury-suites-santorini"
+ ],
+ "andronis-boutique-vs-canaves-oia-suites": [
+  "andronis-boutique-santorini",
+  "canaves-oia-suites-santorini"
+ ],
+ "andronis-luxury-suites-vs-canaves-ena": [
+  "andronis-luxury-suites-santorini",
+  "canaves-ena-santorini"
+ ],
+ "auberge-du-soleil-vs-meadowood": [
+  "auberge-du-soleil-napa",
+  "meadowood-napa-valley"
+ ],
+ "auberge-du-soleil-vs-montage-healdsburg": [
+  "auberge-du-soleil-napa",
+  "montage-healdsburg"
+ ],
+ "bill-and-coo-suites-vs-coast-mykonos": [
+  "bill-and-coo-suites-mykonos",
+  "bill-and-coo-coast-mykonos"
+ ],
+ "borgo-pignano-vs-il-borro": [
+  "borgo-pignano-volterra-tuscany",
+  "il-borro-tuscany"
+ ],
+ "borgo-san-felice-vs-borgo-pignano": [
+  "borgo-san-felice-tuscany",
+  "borgo-pignano-volterra-tuscany"
+ ],
+ "borgo-san-felice-vs-il-borro": [
+  "borgo-san-felice-tuscany",
+  "il-borro-tuscany"
+ ],
+ "broadwick-soho-vs-the-soho-hotel": [
+  "broadwick-soho-london",
+  "the-soho-hotel-london"
+ ],
+ "bulgari-rome-vs-casa-monti": [
+  "bulgari-hotel-rome",
+  "casa-monti-rome"
+ ],
+ "bulgari-rome-vs-corinthia-rome": [
+  "bulgari-hotel-rome",
+  "corinthia-rome"
+ ],
+ "bulgari-rome-vs-hotel-de-la-ville": [
+  "bulgari-hotel-rome",
+  "hotel-de-la-ville-rome"
+ ],
+ "cambridge-house-vs-claridges": [
+  "cambridge-house-london",
+  "claridges-london"
+ ],
+ "cambridge-house-vs-raffles-london-owo": [
+  "cambridge-house-london",
+  "raffles-london-owo"
+ ],
+ "cambridge-house-vs-the-connaught": [
+  "cambridge-house-london",
+  "connaught-london"
+ ],
+ "canaves-ena-vs-canaves-oia-suites": [
+  "canaves-ena-santorini",
+  "canaves-oia-suites-santorini"
+ ],
+ "canaves-oia-suites-vs-canaves-epitome": [
+  "canaves-oia-suites-santorini",
+  "canaves-epitome-santorini"
+ ],
+ "canaves-vs-andronis": [],
+ "carneros-resort-vs-stanly-ranch": [
+  "carneros-resort-napa",
+  "stanly-ranch-napa"
+ ],
+ "claridges-vs-the-chancery-rosewood": [
+  "claridges-london",
+  "the-chancery-rosewood-london"
+ ],
+ "claridges-vs-the-connaught": [
+  "claridges-london",
+  "connaught-london"
+ ],
+ "claridges-vs-the-dorchester": [
+  "claridges-london",
+  "the-dorchester-london"
+ ],
+ "claridges-vs-the-savoy": [
+  "claridges-london",
+  "the-savoy-london"
+ ],
+ "collegio-alla-querce-vs-villa-san-michele": [
+  "collegio-alla-querce-florence",
+  "belmond-villa-san-michele-florence"
+ ],
+ "como-alpina-vs-gardena-grodnerhof": [
+  "gardena-grodnerhof-ortisei",
+  "como-alpina-dolomites"
+ ],
+ "como-alpina-vs-miramonti": [
+  "como-alpina-dolomites",
+  "miramonti-merano"
+ ],
+ "corinthia-london-vs-raffles-london-owo": [
+  "corinthia-london",
+  "raffles-london-owo"
+ ],
+ "corinthia-london-vs-the-savoy": [
+  "corinthia-london",
+  "the-savoy-london"
+ ],
+ "corinthia-rome-vs-casa-monti": [
+  "corinthia-rome",
+  "casa-monti-rome"
+ ],
+ "corinthia-rome-vs-hotel-de-la-ville": [
+  "corinthia-rome",
+  "hotel-de-la-ville-rome"
+ ],
+ "cosme-vs-parilio-paros": [
+  "cosme-paros",
+  "parilio-paros"
+ ],
+ "forestis-vs-aman-rosa-alpina": [
+  "forestis-dolomites",
+  "aman-rosa-alpina-dolomites"
+ ],
+ "forestis-vs-como-alpina": [
+  "forestis-dolomites",
+  "como-alpina-dolomites"
+ ],
+ "forestis-vs-gardena-grodnerhof": [
+  "forestis-dolomites",
+  "gardena-grodnerhof-ortisei"
+ ],
+ "forestis-vs-miramonti": [
+  "forestis-dolomites",
+  "miramonti-merano"
+ ],
+ "fouquets-vs-bill-and-coo-coast-mykonos": [
+  "fouquets-mykonos",
+  "bill-and-coo-coast-mykonos"
+ ],
+ "four-seasons-astir-palace-vs-one-and-only-aesthesis": [
+  "four-seasons-astir-palace-athens",
+  "one-and-only-aesthesis-athens"
+ ],
+ "four-seasons-firenze-vs-collegio-alla-querce": [
+  "four-seasons-hotel-firenze",
+  "collegio-alla-querce-florence"
+ ],
+ "four-seasons-firenze-vs-villa-san-michele": [
+  "four-seasons-hotel-firenze",
+  "belmond-villa-san-michele-florence"
+ ],
+ "four-seasons-napa-valley-vs-montage-healdsburg": [
+  "four-seasons-napa-valley",
+  "montage-healdsburg"
+ ],
+ "gardena-grodnerhof-vs-miramonti": [
+  "gardena-grodnerhof-ortisei",
+  "miramonti-merano"
+ ],
+ "grace-vs-katikies-santorini": [
+  "grace-santorini",
+  "katikies-santorini"
+ ],
+ "grand-hotel-tremezzo-vs-il-sereno": [
+  "grand-hotel-tremezzo-lake-como",
+  "il-sereno-lake-como"
+ ],
+ "grand-hotel-tremezzo-vs-lake-como-edition": [
+  "grand-hotel-tremezzo-lake-como",
+  "lake-como-edition"
+ ],
+ "grand-hotel-tremezzo-vs-passalacqua": [
+  "grand-hotel-tremezzo-lake-como",
+  "passalacqua-lake-como"
+ ],
+ "grand-hotel-tremezzo-vs-villa-d-este": [
+  "grand-hotel-tremezzo-lake-como",
+  "villa-d-este-lake-como"
+ ],
+ "grand-hotel-tremezzo-vs-villa-serbelloni": [
+  "grand-hotel-tremezzo-lake-como",
+  "villa-serbelloni-bellagio"
+ ],
+ "hassler-roma-vs-bulgari-rome": [
+  "hassler-roma",
+  "bulgari-hotel-rome"
+ ],
+ "hassler-roma-vs-casa-monti": [
+  "hassler-roma",
+  "casa-monti-rome"
+ ],
+ "hassler-roma-vs-corinthia-rome": [
+  "hassler-roma",
+  "corinthia-rome"
+ ],
+ "hassler-roma-vs-hotel-de-la-ville": [
+  "hassler-roma",
+  "hotel-de-la-ville-rome"
+ ],
+ "hotel-cipriani-vs-airelles-palladio": [
+  "airelles-palladio-venice",
+  "hotel-cipriani-venice"
+ ],
+ "hotel-de-la-ville-vs-casa-monti": [
+  "hotel-de-la-ville-rome",
+  "casa-monti-rome"
+ ],
+ "hotel-de-russie-vs-bulgari-rome": [
+  "hotel-de-russie-rome",
+  "bulgari-hotel-rome"
+ ],
+ "hotel-de-russie-vs-casa-monti": [
+  "hotel-de-russie-rome",
+  "casa-monti-rome"
+ ],
+ "hotel-de-russie-vs-corinthia-rome": [
+  "hotel-de-russie-rome",
+  "corinthia-rome"
+ ],
+ "hotel-de-russie-vs-hassler-roma": [
+  "hotel-de-russie-rome",
+  "hassler-roma"
+ ],
+ "hotel-de-russie-vs-hotel-de-la-ville": [
+  "hotel-de-russie-rome",
+  "hotel-de-la-ville-rome"
+ ],
+ "hotel-eden-vs-bulgari-rome": [
+  "hotel-eden-rome",
+  "bulgari-hotel-rome"
+ ],
+ "hotel-eden-vs-casa-monti": [
+  "hotel-eden-rome",
+  "casa-monti-rome"
+ ],
+ "hotel-eden-vs-corinthia-rome": [
+  "hotel-eden-rome",
+  "corinthia-rome"
+ ],
+ "hotel-eden-vs-hassler-roma": [
+  "hotel-eden-rome",
+  "hassler-roma"
+ ],
+ "hotel-eden-vs-hotel-de-la-ville": [
+  "hotel-eden-rome",
+  "hotel-de-la-ville-rome"
+ ],
+ "hotel-eden-vs-hotel-de-russie": [
+  "hotel-eden-rome",
+  "hotel-de-russie-rome"
+ ],
+ "hotel-eden-vs-la-minerva": [
+  "hotel-eden-rome",
+  "orient-express-la-minerva-rome"
+ ],
+ "il-san-pietro-vs-borgo-santandrea": [
+  "il-san-pietro-di-positano",
+  "borgo-santandrea-amalfi"
+ ],
+ "il-san-pietro-vs-le-sirenuse": [
+  "il-san-pietro-di-positano",
+  "le-sirenuse-positano"
+ ],
+ "il-san-pietro-vs-santa-caterina": [
+  "il-san-pietro-di-positano",
+  "hotel-santa-caterina-amalfi"
+ ],
+ "il-san-pietro-vs-villa-treville": [
+  "il-san-pietro-di-positano",
+  "villa-treville-positano"
+ ],
+ "il-sereno-vs-passalacqua": [
+  "il-sereno-lake-como",
+  "passalacqua-lake-como"
+ ],
+ "il-sereno-vs-villa-d-este": [
+  "il-sereno-lake-como",
+  "villa-d-este-lake-como"
+ ],
+ "il-sereno-vs-villa-serbelloni": [
+  "il-sereno-lake-como",
+  "villa-serbelloni-bellagio"
+ ],
+ "kalesma-vs-cali-mykonos": [
+  "kalesma-mykonos",
+  "cali-mykonos"
+ ],
+ "katikies-vs-canaves-oia-suites": [
+  "katikies-santorini",
+  "canaves-oia-suites-santorini"
+ ],
+ "katikies-vs-mystique-santorini": [
+  "katikies-santorini",
+  "mystique-santorini"
+ ],
+ "la-minerva-vs-bulgari-rome": [
+  "orient-express-la-minerva-rome",
+  "bulgari-hotel-rome"
+ ],
+ "la-minerva-vs-casa-monti": [
+  "orient-express-la-minerva-rome",
+  "casa-monti-rome"
+ ],
+ "la-minerva-vs-corinthia-rome": [
+  "orient-express-la-minerva-rome",
+  "corinthia-rome"
+ ],
+ "la-minerva-vs-hassler-roma": [
+  "orient-express-la-minerva-rome",
+  "hassler-roma"
+ ],
+ "la-minerva-vs-hotel-de-la-ville": [
+  "orient-express-la-minerva-rome",
+  "hotel-de-la-ville-rome"
+ ],
+ "la-minerva-vs-hotel-de-russie": [
+  "orient-express-la-minerva-rome",
+  "hotel-de-russie-rome"
+ ],
+ "lake-como-edition-vs-il-sereno": [
+  "lake-como-edition",
+  "il-sereno-lake-como"
+ ],
+ "lake-como-edition-vs-passalacqua": [
+  "passalacqua-lake-como",
+  "lake-como-edition"
+ ],
+ "lake-como-edition-vs-villa-d-este": [
+  "villa-d-este-lake-como",
+  "lake-como-edition"
+ ],
+ "lake-como-edition-vs-villa-serbelloni": [
+  "lake-como-edition",
+  "villa-serbelloni-bellagio"
+ ],
+ "le-sirenuse-vs-borgo-santandrea": [
+  "le-sirenuse-positano",
+  "borgo-santandrea-amalfi"
+ ],
+ "le-sirenuse-vs-santa-caterina": [
+  "le-sirenuse-positano",
+  "hotel-santa-caterina-amalfi"
+ ],
+ "le-sirenuse-vs-villa-treville": [
+  "villa-treville-positano",
+  "le-sirenuse-positano"
+ ],
+ "mandarin-oriental-hyde-park-vs-mandarin-oriental-mayfair": [
+  "mandarin-oriental-hyde-park-london",
+  "mandarin-oriental-mayfair-london"
+ ],
+ "mandarin-oriental-hyde-park-vs-the-emory": [
+  "mandarin-oriental-hyde-park-london",
+  "the-emory-london"
+ ],
+ "mandarin-oriental-mayfair-vs-45-park-lane": [
+  "mandarin-oriental-mayfair-london",
+  "45-park-lane-london"
+ ],
+ "meadowood-vs-four-seasons-napa-valley": [
+  "meadowood-napa-valley",
+  "four-seasons-napa-valley"
+ ],
+ "meadowood-vs-stanly-ranch": [
+  "meadowood-napa-valley",
+  "stanly-ranch-napa"
+ ],
+ "milos-vs-sifnos": [],
+ "minos-beach-vs-minos-palace-crete": [
+  "minos-beach-art-hotel-crete",
+  "minos-palace-crete"
+ ],
+ "napa-vs-sonoma": [],
+ "one-and-only-kea-vs-aesthesis": [
+  "one-and-only-kea",
+  "one-and-only-aesthesis-athens"
+ ],
+ "orient-express-venice-vs-danieli-four-seasons": [
+  "orient-express-venice",
+  "danieli-four-seasons-venice"
+ ],
+ "paros-vs-milos": [],
+ "paros-vs-mykonos": [],
+ "passalacqua-vs-villa-d-este": [
+  "passalacqua-lake-como",
+  "villa-d-este-lake-como"
+ ],
+ "passalacqua-vs-villa-serbelloni": [
+  "passalacqua-lake-como",
+  "villa-serbelloni-bellagio"
+ ],
+ "rosewood-blue-palace-vs-fouquets-mykonos": [
+  "rosewood-blue-palace-crete",
+  "fouquets-mykonos"
+ ],
+ "rosewood-blue-palace-vs-four-seasons-astir-palace": [
+  "rosewood-blue-palace-crete",
+  "four-seasons-astir-palace-athens"
+ ],
+ "rosewood-blue-palace-vs-four-seasons-mykonos": [
+  "rosewood-blue-palace-crete",
+  "four-seasons-mykonos"
+ ],
+ "rosewood-blue-palace-vs-one-and-only-aesthesis": [
+  "rosewood-blue-palace-crete",
+  "one-and-only-aesthesis-athens"
+ ],
+ "rosewood-blue-palace-vs-one-and-only-kea": [
+  "rosewood-blue-palace-crete",
+  "one-and-only-kea"
+ ],
+ "rosewood-london-vs-the-chancery-rosewood": [
+  "rosewood-london",
+  "the-chancery-rosewood-london"
+ ],
+ "rosewood-london-vs-the-savoy": [
+  "rosewood-london",
+  "the-savoy-london"
+ ],
+ "santa-caterina-vs-borgo-santandrea": [
+  "hotel-santa-caterina-amalfi",
+  "borgo-santandrea-amalfi"
+ ],
+ "santorini-vs-mykonos": [],
+ "solage-vs-four-seasons-napa-valley": [
+  "solage-calistoga",
+  "four-seasons-napa-valley"
+ ],
+ "st-clement-vs-corinthia-london": [
+  "st-clement-london",
+  "corinthia-london"
+ ],
+ "st-clement-vs-ham-yard-hotel": [
+  "st-clement-london",
+  "ham-yard-hotel-london"
+ ],
+ "st-clement-vs-raffles-london-owo": [
+  "st-clement-london",
+  "raffles-london-owo"
+ ],
+ "st-clement-vs-rosewood-london": [
+  "st-clement-london",
+  "rosewood-london"
+ ],
+ "st-clement-vs-the-savoy": [
+  "st-clement-london",
+  "the-savoy-london"
+ ],
+ "the-berkeley-vs-mandarin-oriental-hyde-park": [
+  "the-berkeley-london",
+  "mandarin-oriental-hyde-park-london"
+ ],
+ "the-connaught-vs-45-park-lane": [
+  "connaught-london",
+  "45-park-lane-london"
+ ],
+ "the-connaught-vs-the-dorchester": [
+  "connaught-london",
+  "the-dorchester-london"
+ ],
+ "the-emory-vs-the-berkeley": [
+  "the-emory-london",
+  "the-berkeley-london"
+ ],
+ "the-emory-vs-the-chancery-rosewood": [
+  "the-emory-london",
+  "the-chancery-rosewood-london"
+ ],
+ "the-goring-vs-the-connaught": [
+  "the-goring-london",
+  "connaught-london"
+ ],
+ "the-goring-vs-the-lanesborough": [
+  "the-goring-london",
+  "lanesborough-london"
+ ],
+ "the-lanesborough-vs-the-dorchester": [
+  "lanesborough-london",
+  "the-dorchester-london"
+ ],
+ "the-lanesborough-vs-the-peninsula-london": [
+  "lanesborough-london",
+  "the-peninsula-london"
+ ],
+ "the-peninsula-london-vs-the-emory": [
+  "the-peninsula-london",
+  "the-emory-london"
+ ],
+ "the-savoy-vs-the-dorchester": [
+  "the-savoy-london",
+  "the-dorchester-london"
+ ],
+ "the-soho-hotel-vs-ham-yard-hotel": [
+  "the-soho-hotel-london",
+  "ham-yard-hotel-london"
+ ],
+ "villa-d-este-vs-villa-serbelloni": [
+  "villa-d-este-lake-como",
+  "villa-serbelloni-bellagio"
+ ],
+ "villa-treville-vs-borgo-santandrea": [
+  "villa-treville-positano",
+  "borgo-santandrea-amalfi"
+ ],
+ "villa-treville-vs-santa-caterina": [
+  "villa-treville-positano",
+  "hotel-santa-caterina-amalfi"
+ ],
+ "waldorf-astoria-admiralty-arch-vs-cambridge-house": [
+  "waldorf-astoria-london-admiralty-arch",
+  "cambridge-house-london"
+ ],
+ "waldorf-astoria-admiralty-arch-vs-corinthia-london": [
+  "waldorf-astoria-london-admiralty-arch",
+  "corinthia-london"
+ ],
+ "waldorf-astoria-admiralty-arch-vs-raffles-london-owo": [
+  "waldorf-astoria-london-admiralty-arch",
+  "raffles-london-owo"
+ ],
+ "waldorf-astoria-admiralty-arch-vs-the-connaught": [
+  "waldorf-astoria-london-admiralty-arch",
+  "connaught-london"
+ ],
+ "waldorf-astoria-admiralty-arch-vs-the-goring": [
+  "waldorf-astoria-london-admiralty-arch",
+  "the-goring-london"
+ ]
+}

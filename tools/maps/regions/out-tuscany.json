@@ -1,0 +1,381 @@
+{
+ "region": "tuscany",
+ "title_hint": "Tuscany, from Volterra through Chianti to the Valdarno",
+ "mode": "drive",
+ "notes": "One file for the three Tuscan hotels (Volterra hills, Chianti near Siena, Valdarno); the map spans ~70 km and reaches Florence. All hotels keep known_coords (consistent with knowledge). Road and Arno lines are approximate town-to-town courses.",
+ "hotels": {
+  "borgo-pignano-volterra-tuscany": {
+   "lat": 43.456,
+   "lng": 10.975,
+   "label": "Borgo Pignano",
+   "source": "known_coords"
+  },
+  "il-borro-tuscany": {
+   "lat": 43.548,
+   "lng": 11.719,
+   "label": "Il Borro",
+   "source": "known_coords"
+  },
+  "borgo-san-felice-tuscany": {
+   "lat": 43.399,
+   "lng": 11.441,
+   "label": "Borgo San Felice",
+   "source": "known_coords"
+  }
+ },
+ "water": [
+  {
+   "name": "Arno",
+   "kind": "river",
+   "width_m": 80,
+   "line": [
+    [
+     43.768,
+     11.2531
+    ],
+    [
+     43.77,
+     11.31
+    ],
+    [
+     43.775,
+     11.438
+    ],
+    [
+     43.724,
+     11.452
+    ],
+    [
+     43.656,
+     11.45
+    ],
+    [
+     43.62,
+     11.47
+    ],
+    [
+     43.564,
+     11.53
+    ],
+    [
+     43.523,
+     11.565
+    ],
+    [
+     43.505,
+     11.62
+    ],
+    [
+     43.506,
+     11.714
+    ],
+    [
+     43.495,
+     11.806
+    ],
+    [
+     43.51,
+     11.83
+    ]
+   ]
+  }
+ ],
+ "parks": [],
+ "roads": [
+  {
+   "name": "A1 Autostrada del Sole",
+   "line": [
+    [
+     43.755,
+     11.318
+    ],
+    [
+     43.705,
+     11.4
+    ],
+    [
+     43.656,
+     11.46
+    ],
+    [
+     43.6,
+     11.51
+    ],
+    [
+     43.55,
+     11.59
+    ],
+    [
+     43.51,
+     11.68
+    ],
+    [
+     43.47,
+     11.77
+    ],
+    [
+     43.44,
+     11.82
+    ]
+   ],
+   "label": true,
+   "major": true
+  },
+  {
+   "name": "Firenze-Siena highway",
+   "line": [
+    [
+     43.74,
+     11.225
+    ],
+    [
+     43.68,
+     11.215
+    ],
+    [
+     43.615,
+     11.225
+    ],
+    [
+     43.56,
+     11.19
+    ],
+    [
+     43.495,
+     11.15
+    ],
+    [
+     43.44,
+     11.165
+    ],
+    [
+     43.395,
+     11.215
+    ],
+    [
+     43.345,
+     11.29
+    ],
+    [
+     43.325,
+     11.315
+    ]
+   ],
+   "label": true,
+   "major": true
+  },
+  {
+   "name": "SR222 Chiantigiana",
+   "line": [
+    [
+     43.76,
+     11.28
+    ],
+    [
+     43.66,
+     11.295
+    ],
+    [
+     43.584,
+     11.317
+    ],
+    [
+     43.545,
+     11.315
+    ],
+    [
+     43.471,
+     11.287
+    ],
+    [
+     43.33,
+     11.32
+    ]
+   ],
+   "label": true,
+   "major": true
+  },
+  {
+   "name": "SS68 Volterra road",
+   "line": [
+    [
+     43.401,
+     10.865
+    ],
+    [
+     43.41,
+     10.93
+    ],
+    [
+     43.415,
+     11.0
+    ],
+    [
+     43.422,
+     11.127
+    ]
+   ],
+   "label": true,
+   "major": false
+  },
+  {
+   "name": "SS408",
+   "line": [
+    [
+     43.32,
+     11.35
+    ],
+    [
+     43.365,
+     11.405
+    ],
+    [
+     43.466,
+     11.435
+    ],
+    [
+     43.524,
+     11.57
+    ]
+   ],
+   "label": true,
+   "major": false
+  }
+ ],
+ "landmarks": [
+  {
+   "name": "Volterra",
+   "lat": 43.401,
+   "lng": 10.861,
+   "icon": "village",
+   "importance": 1
+  },
+  {
+   "name": "San Gimignano",
+   "lat": 43.4677,
+   "lng": 11.0432,
+   "icon": "tower",
+   "importance": 1
+  },
+  {
+   "name": "Siena, Piazza del Campo",
+   "lat": 43.3184,
+   "lng": 11.3316,
+   "icon": "tower",
+   "importance": 1
+  },
+  {
+   "name": "Florence Duomo",
+   "lat": 43.7731,
+   "lng": 11.256,
+   "icon": "dome",
+   "importance": 1
+  },
+  {
+   "name": "Arezzo",
+   "lat": 43.4633,
+   "lng": 11.8796,
+   "icon": "village",
+   "importance": 2
+  },
+  {
+   "name": "Monteriggioni",
+   "lat": 43.39,
+   "lng": 11.223,
+   "icon": "castle",
+   "importance": 2
+  },
+  {
+   "name": "Castello di Brolio",
+   "lat": 43.418,
+   "lng": 11.457,
+   "icon": "castle",
+   "importance": 1
+  },
+  {
+   "name": "Badia a Coltibuono",
+   "lat": 43.472,
+   "lng": 11.48,
+   "icon": "vineyard",
+   "importance": 2
+  },
+  {
+   "name": "Antinori nel Chianti Classico",
+   "lat": 43.6153,
+   "lng": 11.234,
+   "icon": "vineyard",
+   "importance": 2
+  },
+  {
+   "name": "Castellina in Chianti",
+   "lat": 43.471,
+   "lng": 11.287,
+   "icon": "village",
+   "importance": 2
+  },
+  {
+   "name": "Radda in Chianti",
+   "lat": 43.487,
+   "lng": 11.373,
+   "icon": "village",
+   "importance": 2
+  },
+  {
+   "name": "Gaiole in Chianti",
+   "lat": 43.466,
+   "lng": 11.435,
+   "icon": "village",
+   "importance": 3
+  },
+  {
+   "name": "Greve in Chianti",
+   "lat": 43.584,
+   "lng": 11.317,
+   "icon": "village",
+   "importance": 2
+  },
+  {
+   "name": "Colle di Val d'Elsa",
+   "lat": 43.422,
+   "lng": 11.127,
+   "icon": "village",
+   "importance": 3
+  },
+  {
+   "name": "Ponte Buriano",
+   "lat": 43.495,
+   "lng": 11.806,
+   "icon": "bridge",
+   "importance": 3
+  },
+  {
+   "name": "Montevarchi",
+   "lat": 43.524,
+   "lng": 11.57,
+   "icon": "village",
+   "importance": 3
+  }
+ ],
+ "areas": [
+  {
+   "name": "Chianti Classico",
+   "lat": 43.49,
+   "lng": 11.35
+  },
+  {
+   "name": "Valdarno",
+   "lat": 43.56,
+   "lng": 11.6
+  },
+  {
+   "name": "Val d'Elsa",
+   "lat": 43.48,
+   "lng": 11.1
+  },
+  {
+   "name": "Pratomagno",
+   "lat": 43.65,
+   "lng": 11.65
+  }
+ ]
+}
