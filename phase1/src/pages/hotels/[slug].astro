@@ -135,7 +135,7 @@ const reviewSchema = h.review && JSON.stringify({
 
 {h.room_book && (
 <section class="section" style="padding-top:0;">
-  <style is:inline set:html={'.rbook{background:#FBF8F1;border:1px solid rgba(131,98,41,.2);border-left:14px solid var(--spine);padding:clamp(24px,5vw,48px);box-shadow:0 14px 40px -24px rgba(40,30,10,.35)}.rbook-title{font-family:var(--display);text-transform:uppercase;letter-spacing:.18em;font-size:clamp(1rem,2.2vw,1.2rem);text-align:center;margin:0 0 30px}.rbook-grid{display:grid;gap:22px 40px;grid-template-columns:1fr;margin:0}@media(min-width:760px){.rbook-grid{grid-template-columns:1fr 1fr}}.rbook-grid dt{font-weight:600;margin-bottom:4px}.rbook-grid dd{margin:0;line-height:1.55;color:var(--ink-2,#3c3a33)}.rbook-foot{margin:30px auto 0;max-width:56ch;text-align:center;font-size:.92rem;color:var(--ash)}'} />
+  <style is:inline set:html={'.rbook{background:#FBF8F1;border:1px solid rgba(131,98,41,.2);border-left:14px solid var(--spine);padding:clamp(24px,5vw,48px);box-shadow:0 14px 40px -24px rgba(40,30,10,.35)}.rbook-title{font-family:var(--display);text-transform:uppercase;letter-spacing:.18em;font-size:clamp(1rem,2.2vw,1.2rem);text-align:center;margin:0 0 30px}.rbook-grid{display:grid;gap:22px 40px;grid-template-columns:1fr;margin:0}@media(min-width:760px){.rbook-grid{grid-template-columns:1fr 1fr}}.rbook-grid dt{font-weight:600;margin-bottom:4px}.rbook-grid dd{margin:0;line-height:1.55;color:var(--ink-2,#3c3a33)}.rbook-grid .has-ic{display:grid;grid-template-columns:56px 1fr;grid-template-rows:auto 1fr;column-gap:16px}.rbook-grid .has-ic .rbook-ic{grid-row:span 2;align-self:start}.rbook-grid .has-ic dt,.rbook-grid .has-ic dd{grid-column:2}.rbook-foot{margin:30px auto 0;max-width:56ch;text-align:center;font-size:.92rem;color:var(--ash)}'} />
   <div class="container" style="max-width:980px;">
     <div class="sec-head reveal">
       <span class="eyebrow" set:html={h.room_book.eyebrow ?? 'In the room'} />
@@ -145,7 +145,7 @@ const reviewSchema = h.review && JSON.stringify({
     <div class="reveal rbook" style={`--spine:${h.room_book.color ?? '#D8642B'};`}>
       <p class="rbook-title" set:html={h.room_book.title ?? 'A guide to your room'} />
       <dl class="rbook-grid">
-        {h.room_book.items.map((i) => (<div><dt set:html={i.b} /><dd set:html={i.t} /></div>))}
+        {h.room_book.items.map((i) => (<div class={i.icon ? "has-ic" : ""}>{i.icon && <span class="rbook-ic" set:html={i.icon} />}<dt set:html={i.b} /><dd set:html={i.t} /></div>))}
       </dl>
       {h.room_book.footnote && <p class="rbook-foot" set:html={h.room_book.footnote} />}
     </div>
