@@ -12748,9 +12748,9 @@
   "name": "St. Clement",
   "plain_name": "St. Clement London",
   "short_name": "St. Clement",
-  "img_dir": "hotels",
-  "hero_img": "",
-  "img2": "",
+  "img_dir": "hotels/st-clement",
+  "hero_img": "lounge-fireplace.jpg",
+  "img2": "lounge-fireplace.jpg",
   "tagline": "Nick Jones&rsquo;s new hotel on the Thames: 90 rooms with river views, warm and refined service, and more included in the rate than anywhere else I&rsquo;ve stayed in London.",
   "meta_desc": "Keith's St. Clement review from his stay: Nick Jones's new Thames-side hotel, the most included of any London hotel he's seen, Bobbi's Bar and the river views.",
   "seo_title": "St. Clement London Review: My Stay (2026)",
@@ -12820,7 +12820,66 @@
    "date": "2026-12-02",
    "city": "London",
    "country": "GB"
-  }
+  },
+  "hide_hero_in_gallery": true,
+  "gallery": [
+   {
+    "src": "/images/hotels/st-clement/room.jpg",
+    "alt": "A room at St. Clement with herringbone floors, cream sofas, a drinks trolley and windows onto the city at dusk",
+    "w": 1400,
+    "h": 934,
+    "caption": "My room, with a full sitting area"
+   },
+   {
+    "src": "/images/hotels/st-clement/bathroom.jpg",
+    "alt": "A travertine walk-in shower with brass fittings at St. Clement, with two monogrammed robes on a hook",
+    "w": 1400,
+    "h": 934,
+    "caption": "Travertine, brass and the robes"
+   },
+   {
+    "src": "/images/hotels/st-clement/lounge-view.jpg",
+    "alt": "Cream armchairs and art books by floor-to-ceiling windows at St. Clement, looking over London at dusk",
+    "w": 1400,
+    "h": 934,
+    "caption": "A lounge over the rooftops"
+   },
+   {
+    "src": "/images/hotels/st-clement/lobby.jpg",
+    "alt": "The lobby at St. Clement at night, with a garland of lights along the staircase",
+    "w": 1400,
+    "h": 933,
+    "caption": "The lobby at Christmas"
+   },
+   {
+    "src": "/images/hotels/st-clement/dining-room.jpg",
+    "alt": "The dining room at St. Clement with leather banquettes, white tablecloths and glowing table lamps",
+    "w": 1400,
+    "h": 933,
+    "caption": "The dining room"
+   },
+   {
+    "src": "/images/hotels/st-clement/bar.jpg",
+    "alt": "The bar at St. Clement with marble tables, bell-shaped lamps and backlit bottles",
+    "w": 1400,
+    "h": 933,
+    "caption": "The bar"
+   },
+   {
+    "src": "/images/hotels/st-clement/gym-weights.jpg",
+    "alt": "Benches and a long rack of dumbbells in the gym at St. Clement",
+    "w": 1400,
+    "h": 934,
+    "caption": "The gym, with branded cream equipment"
+   },
+   {
+    "src": "/images/hotels/st-clement/gym-racks.jpg",
+    "alt": "Squat racks and cable machines in the gym at St. Clement",
+    "w": 1400,
+    "h": 934,
+    "caption": "Racks and cable machines"
+   }
+  ]
  },
  {
   "island": "London",
