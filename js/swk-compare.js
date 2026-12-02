@@ -13,13 +13,15 @@
     + '.hl-cmp input{appearance:none;-webkit-appearance:none;width:20px;height:20px;border:1.5px solid var(--brass,#836229);background:#FBFAF6;margin:0;cursor:pointer;display:grid;place-content:center}'
     + '.hl-cmp input:checked{background:#1f1d19;border-color:#1f1d19}.hl-cmp input:checked:after{content:"";width:6px;height:11px;border:solid #FBFAF6;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}'
     + '.hl-cmp input:disabled{opacity:.35;cursor:not-allowed}'
-    + '.cmp-tray{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#F2EFE6;border-top:1px solid rgba(0,0,0,.15);box-shadow:0 -12px 30px -20px rgba(0,0,0,.4);padding:12px 16px calc(12px + env(safe-area-inset-bottom));transform:translateY(110%);transition:transform .25s ease}'
-    + '.cmp-tray.on{transform:none}.cmp-in{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px;align-items:center}'
-    + '.cmp-lab{font-size:.9rem;color:#4a4436;margin-right:4px}.cmp-chips{display:flex;gap:8px;overflow-x:auto;flex:1 1 300px;scrollbar-width:none}'
-    + '.cmp-chip{flex:0 0 auto;border:1px solid #1f1d19;border-radius:999px;padding:7px 12px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:#FBFAF6;display:flex;gap:8px;align-items:center}'
-    + '.cmp-chip button{border:0;background:none;font-size:15px;line-height:1;cursor:pointer;padding:0;color:#1f1d19}'
-    + '.cmp-go{background:#1f1d19;color:#FBFAF6;border:0;border-radius:999px;padding:11px 22px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;cursor:pointer}.cmp-go:disabled{opacity:.4;cursor:not-allowed}'
-    + '.cmp-clear{background:none;border:0;text-decoration:underline;font-size:11px;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;color:#4a4436}'
+    + '.cmp-tray{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(251,250,246,.97);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-top:1px solid rgba(131,98,41,.25);box-shadow:0 -14px 34px -24px rgba(0,0,0,.45);padding:10px 16px calc(10px + env(safe-area-inset-bottom));transform:translateY(110%);transition:transform .25s ease}'
+    + '.cmp-tray.on{transform:none}.cmp-in{max-width:1180px;margin:0 auto;display:flex;gap:14px;align-items:center}'
+    + '.cmp-slots{display:flex;gap:8px}.cmp-slot{position:relative;width:44px;height:44px;border-radius:50%;border:1px dashed rgba(131,98,41,.5);background:#F2EFE6;flex:0 0 44px}'
+    + '.cmp-slot.f{border:1.5px solid #836229;background:#ddd center/cover no-repeat}'
+    + '.cmp-slot button{position:absolute;top:-4px;right:-4px;width:18px;height:18px;border-radius:50%;border:0;background:#1f1d19;color:#FBFAF6;font-size:12px;line-height:18px;padding:0;cursor:pointer}'
+    + '.cmp-txt{flex:1;min-width:0;line-height:1.25}.cmp-lab{display:block;font-family:var(--display);font-size:1.05rem;color:#1f1d19;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}'
+    + '.cmp-sub{display:block;white-space:nowrap;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#836229;margin-top:3px}.cmp-clear{background:none;border:0;padding:0;font:inherit;letter-spacing:inherit;text-transform:inherit;color:#6b675c;text-decoration:underline;cursor:pointer;margin-left:8px}'
+    + '.cmp-go{flex:0 0 auto;background:#1f1d19;color:#FBFAF6;border:0;border-radius:999px;padding:12px 20px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;cursor:pointer}.cmp-go:disabled{background:transparent;color:#836229;border:1px solid rgba(131,98,41,.45);cursor:default}'
+    + '@media(max-width:520px){.cmp-in{gap:10px}.cmp-slots{gap:5px}.cmp-slot{width:36px;height:36px;flex-basis:36px}.cmp-lab{display:none}.cmp-sub{margin:0;font-size:10px}.cmp-clear{display:block;margin:4px 0 0}.cmp-go{padding:11px 16px}}'
     + '.cmp-ov{position:fixed;inset:0;z-index:80;background:#1b1a17;display:none;flex-direction:column}.cmp-ov.on{display:flex}'
     + '.cmp-hd{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;color:#F2EFE6}.cmp-hd h2{font-family:var(--display);font-weight:400;font-size:clamp(1.5rem,4vw,2.1rem);margin:0;color:#F2EFE6}'
     + '.cmp-x{background:none;border:0;color:#F2EFE6;font-size:12px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;display:flex;gap:8px;align-items:center}.cmp-x span{font-size:26px;line-height:1}'
@@ -34,7 +36,7 @@
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
   var tray = document.createElement('div'); tray.className = 'cmp-tray'; tray.setAttribute('role', 'region'); tray.setAttribute('aria-label', 'Compare hotels');
-  tray.innerHTML = '<div class="cmp-in"><span class="cmp-lab">Select 2&ndash;4 to compare</span><div class="cmp-chips"></div><button type="button" class="cmp-clear">Clear all</button><button type="button" class="cmp-go">Compare</button></div>';
+  tray.innerHTML = '<div class="cmp-in"><div class="cmp-slots"></div><div class="cmp-txt"><span class="cmp-lab"></span><span class="cmp-sub"><span class="cmp-hint"></span><button type="button" class="cmp-clear">Clear</button></span></div><button type="button" class="cmp-go">Compare</button></div>';
   document.body.appendChild(tray);
   var ov = document.createElement('div'); ov.className = 'cmp-ov'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true');
   ov.innerHTML = '<div class="cmp-hd"><h2>Compare hotels</h2><button type="button" class="cmp-x" aria-label="Close comparison"><span>&times;</span>Close</button></div><div class="cmp-cols"></div>';
@@ -44,11 +46,16 @@
   function sync() {
     boxes.forEach(function (b) { b.checked = sel.indexOf(b.value) >= 0; b.disabled = !b.checked && sel.length >= MAX; });
     tray.classList.toggle('on', sel.length > 0);
-    tray.querySelector('.cmp-lab').innerHTML = sel.length < 2 ? 'Select 2&ndash;4 to compare' : 'Compare (' + sel.length + '/' + MAX + ')';
+    var names = sel.map(function (s) { return D[s].name; });
+    tray.querySelector('.cmp-lab').textContent = sel.length === 1 ? names[0] : names.join(' · ');
+    tray.querySelector('.cmp-hint').textContent = sel.length < 2 ? 'Add 1 more' : sel.length + ' of ' + MAX;
     tray.querySelector('.cmp-go').disabled = sel.length < 2;
-    tray.querySelector('.cmp-chips').innerHTML = sel.map(function (s) {
-      return '<span class="cmp-chip">' + esc(D[s].name) + '<button type="button" aria-label="Remove ' + esc(D[s].name) + '" data-s="' + s + '">&times;</button></span>';
-    }).join('');
+    var slots = '';
+    for (var i = 0; i < MAX; i++) {
+      var s = sel[i];
+      slots += s ? '<span class="cmp-slot f" style="background-image:url(\'' + (D[s].img || '') + '\')"><button type="button" aria-label="Remove ' + esc(D[s].name) + '" data-s="' + s + '">&times;</button></span>' : '<span class="cmp-slot" aria-hidden="true"></span>';
+    }
+    tray.querySelector('.cmp-slots').innerHTML = slots;
     var sticky = document.querySelector('.swk-sticky, .sticky-cta, [data-sticky-cta]');
     if (sticky) sticky.style.visibility = sel.length ? 'hidden' : '';
   }
