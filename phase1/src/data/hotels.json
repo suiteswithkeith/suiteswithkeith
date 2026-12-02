@@ -2307,7 +2307,39 @@
    "sleeps": "8",
    "best_for": "Families and friends traveling together",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Vineyard One Bedroom Suite",
+    "size": "960 sq ft (89 m²)",
+    "f": "Couples wanting a two-level suite looking straight onto the resort&rsquo;s working vineyard.",
+    "top": false
+   },
+   {
+    "name": "Vineyard and Palisades Mountain One Bedroom Suite",
+    "size": null,
+    "f": "Couples who want vines in front and the Palisades behind, with a separate living room.",
+    "top": false
+   },
+   {
+    "name": "Vineyard Two Bedroom Suite",
+    "size": "1,440 sq ft (134 m²)",
+    "f": "Families of four or two couples who want suite space without a full villa.",
+    "top": false
+   },
+   {
+    "name": "Two Bedroom Residential Villa",
+    "size": "2,300 sq ft (214 m²)",
+    "f": "Families wanting a private home with kitchen and living room inside the resort.",
+    "top": false
+   },
+   {
+    "name": "The Estate Villa",
+    "size": "3,395 sq ft (315 m²)",
+    "f": "Families or friends up to eight wanting a private pool at the edge of the vines.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "montage-healdsburg",
@@ -2389,7 +2421,33 @@
    "sleeps": "6",
    "best_for": "Multigenerational families or two couples",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Deluxe Forest One Bedroom Suite",
+    "size": null,
+    "f": "Couples wanting a separate living room among the oaks at a lower rate than vineyard views.",
+    "top": false
+   },
+   {
+    "name": "Deluxe Vineyard One Bedroom Suite",
+    "size": null,
+    "f": "Couples who want the vineyard view and fire pit that make this property special.",
+    "top": false
+   },
+   {
+    "name": "Deluxe Forest Two Bedroom Suite",
+    "size": null,
+    "f": "Families or two couples wanting two bedrooms under one roof without taking the whole Guest House.",
+    "top": false
+   },
+   {
+    "name": "Guest House",
+    "size": "4,635 sq ft (431 m²)",
+    "f": "Multigenerational families or friends wanting three bedrooms, a kitchen and hot tub on a knoll.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "solage-calistoga",
@@ -2472,7 +2530,27 @@
    "sleeps": "6",
    "best_for": "Small groups and families wanting a spa-town base",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Silverado Suite",
+    "size": "1,215 sq ft (113 m²) indoor and outdoor",
+    "f": "Couples wanting suite space and a private patio at a strong price for the valley.",
+    "top": false
+   },
+   {
+    "name": "Orchard Suite",
+    "size": "1,750 sq ft (163 m²)",
+    "f": "Couples wanting more outdoor living; it can gate through to an Estate Suite for groups.",
+    "top": false
+   },
+   {
+    "name": "Two Bedroom Estate Suite",
+    "size": "1,900 sq ft (177 m²) indoor and outdoor",
+    "f": "Small groups or families up to six wanting two king bedrooms and a jetted hot tub.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "macarthur-place-sonoma",
@@ -2631,7 +2709,27 @@
    "size": "2,928 sq ft (272 m²)",
    "best_for": "Groups and celebrations",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Rambler One Bedroom King Suite",
+    "size": "976 sq ft (91 m²)",
+    "f": "Couples wanting a living room and fire-pit terrace with extra room to spread out.",
+    "top": false
+   },
+   {
+    "name": "Rambler Two Bedroom Suite",
+    "size": "1,464 sq ft (136 m²)",
+    "f": "Families or two couples who want two king bedrooms off one shared living space.",
+    "top": false
+   },
+   {
+    "name": "Three Bedroom Palomino House",
+    "size": "2,928 sq ft (272 m²)",
+    "f": "Groups and celebrations wanting the ranch&rsquo;s presidential suite with outdoor dining for eight.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "madrona-manor-healdsburg",
@@ -2787,7 +2885,27 @@
    "sleeps": "6",
    "best_for": "Families and friends sharing a home base",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Carneros Two-Bedroom Residence",
+    "size": "1,700 sq ft (158 m²)",
+    "f": "Families or two couples; the two-bedroom residences are the strongest product on the property.",
+    "top": false
+   },
+   {
+    "name": "Two-Bedroom Courtyard Home",
+    "size": null,
+    "f": "Families wanting a home built around its own courtyard with outdoor dining.",
+    "top": false
+   },
+   {
+    "name": "Three-Bedroom Courtyard Home",
+    "size": "2,400 sq ft (223 m²) interior",
+    "f": "Groups of six wanting a full wine-country home with fire pit and courtyard dining.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "alila-napa-valley",
@@ -4286,7 +4404,27 @@
    "size": "125 m² (1,345 sq ft)",
    "best_for": "Couples or families wanting space and easy access",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Miločer Garden View Suite",
+    "size": "70 m² (753 sq ft)",
+    "f": "Couples wanting garden views and a Juliet balcony on the calm mainland side.",
+    "top": false
+   },
+   {
+    "name": "Miločer Sea View Suite",
+    "size": null,
+    "f": "Couples wanting sea views and traditional furnishings with an easy, flat walk to the beach.",
+    "top": false
+   },
+   {
+    "name": "Queen Marija Suite",
+    "size": "125 m² (1,345 sq ft)",
+    "f": "Couples or families wanting the most space, a fireplace living room and a freestanding tub.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "mamula-island-montenegro",
@@ -4368,7 +4506,27 @@
    "size": "94 m² (1,012 sq ft)",
    "best_for": "History lovers and couples wanting the fortress at its most atmospheric",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Junior Suite",
+    "size": "69 m² (742 sq ft)",
+    "f": "History lovers wanting a sea-view suite inside the fortress at the entry suite rate.",
+    "top": false
+   },
+   {
+    "name": "Panoramic Suite",
+    "size": null,
+    "f": "Couples wanting wider sea views from the fortress walls.",
+    "top": false
+   },
+   {
+    "name": "Sky Suite",
+    "size": "94 m² (1,012 sq ft)",
+    "f": "Couples wanting original stone and windows high in the fortress; two can join with a private spa.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "one-and-only-portonovi-montenegro",
@@ -4517,7 +4675,33 @@
    "sleeps": "2",
    "best_for": "Couples",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Soukana Terrace Junior Suite",
+    "size": null,
+    "f": "Couples wanting a warmer, residential feel in the quiet gardens near the pine groves.",
+    "top": false
+   },
+   {
+    "name": "Delos Pavilion Suite",
+    "size": null,
+    "f": "Couples who want arched windows straight onto the sea and water on both sides.",
+    "top": false
+   },
+   {
+    "name": "Soukana Two-Bedroom Suite",
+    "size": null,
+    "f": "Families up to five wanting two bedrooms in the quieter garden village.",
+    "top": false
+   },
+   {
+    "name": "The Delos Suite",
+    "size": null,
+    "f": "Couples wanting the island&rsquo;s most private terrace and an outdoor tub under the lemon trees.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "miramalfi-amalfi",
@@ -4920,7 +5104,39 @@
    "size": "100 m² (1,076 sq ft) plus 200 m² (2,153 sq ft) rooftop terrace",
    "best_for": "Couples wanting the ultimate Riviera terrace",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Junior Suite",
+    "size": "45 to 50 m² (484 to 538 sq ft)",
+    "f": "Couples wanting garden views in the historic main building at the entry suite rate.",
+    "top": false
+   },
+   {
+    "name": "Eden-Roc Junior Suite",
+    "size": "49 m² (527 sq ft)",
+    "f": "Couples wanting sea views and a private terrace in the Eden-Roc Pavilion by the pool.",
+    "top": false
+   },
+   {
+    "name": "Deluxe Suite",
+    "size": "80 m² (860 sq ft)",
+    "f": "Couples wanting a full one-bedroom with sea views in the main building.",
+    "top": false
+   },
+   {
+    "name": "Villa Eleana",
+    "size": "120 m² (1,292 sq ft)",
+    "f": "Families up to six wanting their own villa within the gardens.",
+    "top": false
+   },
+   {
+    "name": "Eden-Roc Suite",
+    "size": "100 m² (1,076 sq ft) plus 200 m² (2,153 sq ft) rooftop terrace",
+    "f": "Anniversaries and honeymoons wanting the penthouse terrace over the Mediterranean.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "il-san-pietro-di-positano",
@@ -5219,7 +5435,33 @@
    "sleeps": "4",
    "best_for": "Celebrations and travelers who like to entertain",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Lake View Suite",
+    "size": "73 m² (786 sq ft)",
+    "f": "Couples wanting a one-bedroom with Lake Lucerne views at the entry suite rate.",
+    "top": false
+   },
+   {
+    "name": "Lake View Spa Suite",
+    "size": "89 m² (958 sq ft)",
+    "f": "Wellness travelers wanting a private sauna and massage room in the suite.",
+    "top": false
+   },
+   {
+    "name": "Contemporary Lake View Premium Suite",
+    "size": null,
+    "f": "Couples wanting more space and a contemporary design high above the lake.",
+    "top": false
+   },
+   {
+    "name": "Contemporary Lake View Royal Suite",
+    "size": "308 m² (3,315 sq ft)",
+    "f": "Celebrations and hosts wanting a 14-seat dining table, sauna and wraparound terrace.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "passalacqua-lake-como",
@@ -5603,7 +5845,39 @@
    "size": "240 m² (2,583 sq ft) plus 150 m² roof terrace",
    "best_for": "Families and groups for a ski or summer holiday",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Tower Junior Suite Mountain View",
+    "size": "from 43 m² (463 sq ft)",
+    "f": "Couples wanting a characterful tower suite with Alpine views at the entry level.",
+    "top": false
+   },
+   {
+    "name": "Deluxe Junior Suite Mountain View",
+    "size": "from 55 m² (592 sq ft)",
+    "f": "Couples wanting more space and a sitting area with mountain views.",
+    "top": false
+   },
+   {
+    "name": "Deluxe Suite Mountain View",
+    "size": "90 m² (969 sq ft)",
+    "f": "Couples or a small family wanting a separate living room for a longer ski stay.",
+    "top": false
+   },
+   {
+    "name": "Tower Two Bedroom Suite",
+    "size": "190 m² (2,045 sq ft)",
+    "f": "Families wanting two bedrooms in the castle&rsquo;s tower.",
+    "top": false
+   },
+   {
+    "name": "Penthouse Suite",
+    "size": "240 m² (2,583 sq ft) plus roof terrace",
+    "f": "Families or groups wanting three bedrooms, private elevator, sauna and a panoramic roof terrace.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "splendido-portofino",
@@ -10698,7 +10972,39 @@
    "size": "620 m² (6,674 sq ft) including 300 m² terrace",
    "best_for": "Milestone celebrations",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Deluxe Junior Suite",
+    "size": "55 m² (590 sq ft)",
+    "f": "Couples wanting a sitting area and palace style at the entry suite rate.",
+    "top": false
+   },
+   {
+    "name": "Executive Junior Suite",
+    "size": null,
+    "f": "Couples wanting a larger junior suite for a longer Paris stay.",
+    "top": false
+   },
+   {
+    "name": "Prestige Suite, Eiffel View",
+    "size": "95 m² (1,025 sq ft)",
+    "f": "Couples wanting a full suite with the Eiffel Tower in the window.",
+    "top": false
+   },
+   {
+    "name": "Presidential Suite",
+    "size": null,
+    "f": "Families or hosts wanting a first-floor suite with sweeping Tuileries views.",
+    "top": false
+   },
+   {
+    "name": "Belle Etoile Suite",
+    "size": "620 m² (6,674 sq ft) including 300 m² terrace",
+    "f": "Milestone celebrations wanting the seventh-floor penthouse with a 360-degree terrace over Paris.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "the-peninsula-paris",
@@ -10776,7 +11082,39 @@
    "size": "185 m² (1,990 sq ft) plus 260 m² rooftop garden",
    "best_for": "Couples or families who want private outdoor space in Paris",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Junior Suite",
+    "size": "50 m² (538 sq ft)",
+    "f": "Couples wanting a generous, south-facing entry suite; the smart entry point here.",
+    "top": false
+   },
+   {
+    "name": "Superior Suite",
+    "size": "71 m² (764 sq ft)",
+    "f": "Couples wanting a separate living room for a longer Paris stay.",
+    "top": false
+   },
+   {
+    "name": "Rooftop Eiffel Suite",
+    "size": "116 m² (1,249 sq ft)",
+    "f": "Couples wanting rooftop outdoor space and Eiffel Tower views at a step below the Katara.",
+    "top": false
+   },
+   {
+    "name": "Katara Suite",
+    "size": "185 m² (1,990 sq ft) plus rooftop garden",
+    "f": "Couples or families wanting a private rooftop garden facing the Eiffel Tower.",
+    "top": false
+   },
+   {
+    "name": "The Peninsula Suite",
+    "size": "318 m² (3,423 sq ft)",
+    "f": "Families or hosts wanting the largest suite, a true Haussmannian residence.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "hotel-barriere-fouquets-paris",
@@ -10854,7 +11192,33 @@
    "size": "200 m² (2,152 sq ft)",
    "best_for": "Film and fashion lovers who want an apartment feel",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Superior Suite",
+    "size": "76 m² (818 sq ft)",
+    "f": "Couples wanting suite space over the hidden garden or Avenue George V.",
+    "top": false
+   },
+   {
+    "name": "Paris Suite",
+    "size": "131 m² (1,410 sq ft)",
+    "f": "Couples or small families wanting an apartment-style suite near the Champs-Élysées.",
+    "top": false
+   },
+   {
+    "name": "George V Signature Suite",
+    "size": "135 m² (1,450 sq ft)",
+    "f": "Guests wanting Haussmannian style and Arc de Triomphe outlook on the fourth floor.",
+    "top": false
+   },
+   {
+    "name": "Harcourt Paris Suite",
+    "size": "200 m² (2,152 sq ft)",
+    "f": "Film and fashion lovers wanting the flagship with private terrace and photo studio.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "hotel-de-crillon-paris",
@@ -10936,7 +11300,39 @@
    "sleeps": "6 (combined three-bedroom)",
    "best_for": "Design lovers and families",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Junior Suite",
+    "size": "45 m² (484 sq ft)",
+    "f": "Couples wanting a step above the base room, which compounds any confirmed upgrade.",
+    "top": false
+   },
+   {
+    "name": "Deluxe Suite",
+    "size": null,
+    "f": "Couples or a small family up to three wanting a separate living room.",
+    "top": false
+   },
+   {
+    "name": "Premier Suite",
+    "size": null,
+    "f": "Couples wanting a larger suite for longer stays or entertaining.",
+    "top": false
+   },
+   {
+    "name": "Suite Bernstein",
+    "size": "about 232 m² (2,500 sq ft) plus terrace",
+    "f": "Couples wanting a sixth-floor signature suite with a large terrace over the rooftops.",
+    "top": false
+   },
+   {
+    "name": "Les Grands Appartements",
+    "size": null,
+    "f": "Design lovers and families wanting Karl Lagerfeld&rsquo;s suites overlooking Place de la Concorde.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "amangiri-utah",
@@ -11014,7 +11410,39 @@
    "sleeps": "2",
    "best_for": "Couples seeking a once-in-a-lifetime desert escape",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Desert Suite",
+    "size": "93 m² (1,000 sq ft)",
+    "f": "Couples wanting the open desert view from the bed at Amangiri&rsquo;s entry level.",
+    "top": false
+   },
+   {
+    "name": "Mesa Suite",
+    "size": "93 m² (1,000 sq ft)",
+    "f": "Couples who prefer views to the mesa ridge and its changing light.",
+    "top": false
+   },
+   {
+    "name": "Desert Pool Suite",
+    "size": "150 m² (1,614 sq ft)",
+    "f": "Couples wanting a private plunge pool facing the open desert.",
+    "top": false
+   },
+   {
+    "name": "Mesa Pool Suite",
+    "size": "146 m² (1,572 sq ft)",
+    "f": "Couples wanting a pool set against the rock face, with a larger plunge pool.",
+    "top": false
+   },
+   {
+    "name": "Girijaala Suite",
+    "size": "347 m² (3,734 sq ft)",
+    "f": "Couples wanting the 46-foot lap pool, sky lounge and full stargazing terrace.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "six-senses-ibiza",
@@ -11092,7 +11520,33 @@
    "sleeps": "2",
    "best_for": "Couples",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Sea View Cave Suite",
+    "size": "89 m² (958 sq ft)",
+    "f": "Couples wanting a cliff-carved suite with a terrace running to the water&rsquo;s edge.",
+    "top": false
+   },
+   {
+    "name": "Sea View One Bedroom Suite",
+    "size": null,
+    "f": "Couples wanting a separate living room and a private sea-view terrace.",
+    "top": false
+   },
+   {
+    "name": "Cave Royale",
+    "size": null,
+    "f": "Couples wanting the statement cave suite and its larger private outdoor space.",
+    "top": false
+   },
+   {
+    "name": "Five Bedroom Mansion",
+    "size": null,
+    "f": "Large families or groups wanting a full private home within the resort.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "cheval-blanc-randheli-maldives",
@@ -11163,7 +11617,39 @@
    "size": "over 2,200 m² (23,680 sq ft) indoor and outdoor",
    "best_for": "Families and groups wanting total privacy",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Water Villa",
+    "size": "220 m² (2,368 sq ft)",
+    "f": "Couples wanting an overwater villa with ocean views and Cheval Blanc&rsquo;s art-filled design.",
+    "top": false
+   },
+   {
+    "name": "Garden Water Villa",
+    "size": "220 m² (2,368 sq ft)",
+    "f": "Couples wanting an overwater villa with its own garden and pool for extra privacy.",
+    "top": false
+   },
+   {
+    "name": "Island Villa",
+    "size": "240 m² (2,583 sq ft)",
+    "f": "Couples wanting a beach villa with garden, dining pergola and 12.5-meter infinity pool.",
+    "top": false
+   },
+   {
+    "name": "2-Bedroom Island Villa",
+    "size": "315 m² (3,391 sq ft)",
+    "f": "Families of four wanting beach access, two bedrooms and a long infinity pool.",
+    "top": false
+   },
+   {
+    "name": "Private Island",
+    "size": null,
+    "f": "Families and groups wanting a four-bedroom villa on its own island with dedicated staff.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "bawah-reserve-indonesia",
@@ -11233,7 +11719,33 @@
    "why": "Bamboo-built bungalows on stilts over a clear marine-protected lagoon in the remote Anambas Islands, with all meals, drinks and spa treatments included, so the reef and the quiet are the whole agenda.",
    "best_for": "Couples",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Tented Garden Suite",
+    "size": "70 m² (753 sq ft)",
+    "f": "Couples wanting the all-inclusive island at its best value, set in the forest.",
+    "top": false
+   },
+   {
+    "name": "Tented Oceanfront Suite",
+    "size": "70 m² (753 sq ft)",
+    "f": "Couples wanting direct beach access on the quieter southern coast.",
+    "top": false
+   },
+   {
+    "name": "Tented Beach Suite",
+    "size": "70 m² (753 sq ft)",
+    "f": "Couples wanting a bamboo tent right on the main beach and lagoon.",
+    "top": false
+   },
+   {
+    "name": "Overwater Bungalow",
+    "size": "105 m² (1,130 sq ft)",
+    "f": "Couples wanting to sleep over the protected lagoon with the reef below.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "mauna-kea-beach-hotel-hawaii",
@@ -11311,7 +11823,33 @@
    "size": "1,610 sq ft (150 m²) including lanai",
    "best_for": "Couples or small families wanting classic Hawaii",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Hualalai Suite",
+    "size": "1,252 sq ft (116 m²)",
+    "f": "Golfers and couples wanting golf and ocean views with a full separate living room.",
+    "top": false
+   },
+   {
+    "name": "Beachfront Suite",
+    "size": "1,268 sq ft (118 m²)",
+    "f": "Couples who want to step from the Beachfront Wing straight toward Kauna&rsquo;oa Bay.",
+    "top": false
+   },
+   {
+    "name": "Beachfront Deluxe Suite",
+    "size": "1,562 sq ft (145 m²) including lanai",
+    "f": "Families wanting two bedrooms by the beach with a pull-out sofa for extra kids.",
+    "top": false
+   },
+   {
+    "name": "Mauna Kea Suite",
+    "size": "1,610 sq ft (148 m²) including lanai",
+    "f": "Couples or small families wanting the top-floor presidential suite with a big bay-view lanai.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "soneva-jani-maldives",
@@ -11386,7 +11924,33 @@
    "why": "An overwater villa with a water slide from the rooftop deck into the lagoon and a retractable roof over the bed for stargazing, playful and unforgettable in equal measure.",
    "best_for": "Couples and families with older kids",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "1 Bedroom Water Retreat with Slide",
+    "size": "411 m² (4,424 sq ft)",
+    "f": "Couples or families with older kids wanting the slide and retractable roof over the bed.",
+    "top": false
+   },
+   {
+    "name": "2 Bedroom Water Retreat with Slide",
+    "size": "520 m² (5,597 sq ft)",
+    "f": "Families wanting a second bedroom with the same slide-into-the-lagoon fun.",
+    "top": false
+   },
+   {
+    "name": "2 Bedroom Water Reserve with Slide",
+    "size": "772 m² (8,310 sq ft)",
+    "f": "Families wanting far more deck and pool space in the newer Chapter Two villas.",
+    "top": false
+   },
+   {
+    "name": "3 Bedroom Island Reserve with Slide",
+    "size": "1,956 m² (21,054 sq ft)",
+    "f": "Multigenerational groups wanting a beach estate with every Soneva extra.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "joali-being-maldives",
@@ -11532,7 +12096,33 @@
    "size": "1,367 sq ft (127 m²)",
    "best_for": "Couples or families wanting a private pool by the beach",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Superior Suite, Prime Ocean View",
+    "size": "1,050 sq ft (98 m²)",
+    "f": "Couples wanting a separate living room and full ocean view at the entry suite level.",
+    "top": false
+   },
+   {
+    "name": "Kahuwai Suite",
+    "size": "1,367 sq ft (127 m²)",
+    "f": "Couples or families wanting an oceanfront lanai with its own infinity-edge pool.",
+    "top": false
+   },
+   {
+    "name": "Kou Suite",
+    "size": null,
+    "f": "Families who want a larger oceanfront suite with an expansive wooden terrace.",
+    "top": false
+   },
+   {
+    "name": "Hawaii Loa Presidential Villa",
+    "size": null,
+    "f": "Milestone trips wanting the resort&rsquo;s presidential stay with the most privacy on the coast.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "four-seasons-lanai-hawaii",
@@ -11609,7 +12199,27 @@
    "size": "3,984 sq ft (370 m²)",
    "best_for": "Celebrations and island explorers",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Four Seasons Ocean View Suite",
+    "size": "1,052 to 1,138 sq ft (98 to 106 m²) including lanai",
+    "f": "Couples wanting a one-bedroom with ocean views over Hulopoe Bay and room to relax.",
+    "top": false
+   },
+   {
+    "name": "Ohana Suite",
+    "size": null,
+    "f": "Families who need two full bathrooms and more space than the Four Seasons Suites.",
+    "top": false
+   },
+   {
+    "name": "Alii Royal Suite",
+    "size": "3,984 sq ft (370 m²)",
+    "f": "Celebrations wanting the resort&rsquo;s largest suite with a Japanese wood soaking tub.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "auberge-du-soleil-napa",
@@ -11687,7 +12297,27 @@
    "size": "1,800 sq ft (167 m²) indoor and outdoor",
    "best_for": "Two couples or a family",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Classic Valley View Suite",
+    "size": null,
+    "f": "Couples wanting a fireplace suite and terrace over the valley at the entry suite rate.",
+    "top": false
+   },
+   {
+    "name": "Deluxe Valley View Suite",
+    "size": "1,254 sq ft (116 m²)",
+    "f": "Honeymooners wanting more room, a separate living room with fireplace and the classic Rutherford view.",
+    "top": false
+   },
+   {
+    "name": "Private Maison",
+    "size": "1,800 sq ft (167 m²) indoor and outdoor",
+    "f": "Two couples or a family wanting a free-standing two-bedroom retreat on the olive-studded hillside.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "aman-kyoto",
@@ -11844,7 +12474,33 @@
    "sleeps": "6",
    "best_for": "Families or couples who want space in Gion",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Junior Corner Suite",
+    "size": "58 m² (624 sq ft)",
+    "f": "Couples wanting corner views over Miyagawacho at the entry suite rate.",
+    "top": false
+   },
+   {
+    "name": "Onsen Suite",
+    "size": "71 m² (764 sq ft)",
+    "f": "Couples wanting a private natural hot-spring bath, the property&rsquo;s defining ritual.",
+    "top": false
+   },
+   {
+    "name": "Gion Suite",
+    "size": "148 m² (1,593 sq ft)",
+    "f": "Couples wanting a large one-bedroom suite for a longer stay in the geisha district.",
+    "top": false
+   },
+   {
+    "name": "Capella Suite",
+    "size": "206 m² (2,217 sq ft)",
+    "f": "Families or couples wanting two bedrooms, tatami dining and views over Kenninji Temple.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "ritz-carlton-kyoto",
@@ -11922,7 +12578,33 @@
    "size": "212 m² (2,281 sq ft)",
    "best_for": "Couples and special occasions",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Garden Terrace Suite",
+    "size": null,
+    "f": "Couples wanting a private terrace with mountain views at the entry suite level.",
+    "top": false
+   },
+   {
+    "name": "Suite Kamogawa",
+    "size": "126 m² (1,356 sq ft)",
+    "f": "Couples wanting a one-bedroom suite facing the Kamo River.",
+    "top": false
+   },
+   {
+    "name": "Suite Tsukimi",
+    "size": "140 m² (1,506 sq ft)",
+    "f": "Couples wanting mountain views and connecting rooms for family nearby.",
+    "top": false
+   },
+   {
+    "name": "The Ritz-Carlton Suite",
+    "size": "212 m² (2,281 sq ft)",
+    "f": "Special occasions wanting the largest suite, with fireplace and balcony over the river.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "aman-tokyo",
@@ -11999,7 +12681,27 @@
    "size": "157 m² (1,690 sq ft)",
    "best_for": "Couples and business travelers who entertain",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Corner Suite",
+    "size": "121 to 139 m² (1,302 to 1,496 sq ft)",
+    "f": "Couples wanting corner panoramas over the city from high above Otemachi.",
+    "top": false
+   },
+   {
+    "name": "Suite",
+    "size": "141 to 146 m² (1,517 to 1,572 sq ft)",
+    "f": "Couples or business travelers wanting a full separate living room for longer stays.",
+    "top": false
+   },
+   {
+    "name": "Aman Suite",
+    "size": "157 m² (1,689 sq ft)",
+    "f": "Couples or hosts wanting the largest suite, with palace garden views and dining for six.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "mandarin-oriental-tokyo",
@@ -12077,7 +12779,27 @@
    "size": "250 m² (2,691 sq ft)",
    "best_for": "Entertaining and longer city stays",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Mandarin Suite",
+    "size": "100 m² (1,076 sq ft)",
+    "f": "Couples wanting a skyline suite with lounge and powder room on floors 30 to 32.",
+    "top": false
+   },
+   {
+    "name": "Presidential Suite",
+    "size": "250 m² (2,691 sq ft)",
+    "f": "Hosts wanting Fuji and Tokyo Bay views with a study and dining room for eight.",
+    "top": false
+   },
+   {
+    "name": "Two-Bedroom Presidential Suite",
+    "size": "300 m² (3,229 sq ft)",
+    "f": "Families wanting the Presidential setup with a second bedroom on the 36th floor.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "peninsula-tokyo",
@@ -12156,7 +12878,39 @@
    "sleeps": "3 adults (up to 5 with children)",
    "best_for": "Families and milestone stays",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Deluxe Suite",
+    "size": "116 m² (1,249 sq ft)",
+    "f": "Couples wanting a corner suite over Hibiya Park with room to host four.",
+    "top": false
+   },
+   {
+    "name": "Executive Suite",
+    "size": null,
+    "f": "Business travelers wanting a larger suite for meetings or longer stays.",
+    "top": false
+   },
+   {
+    "name": "Grand Premier Suite",
+    "size": null,
+    "f": "Couples wanting a suite on the hotel&rsquo;s highest floors.",
+    "top": false
+   },
+   {
+    "name": "The Marunouchi Suite",
+    "size": null,
+    "f": "Families or hosts wanting a named signature suite below the top suite.",
+    "top": false
+   },
+   {
+    "name": "The Peninsula Suite",
+    "size": "347 m² (3,730 sq ft)",
+    "f": "Families and milestone stays wanting one of Tokyo&rsquo;s largest suites over the palace gardens.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "four-seasons-safari-lodge-serengeti",
@@ -12303,7 +13057,33 @@
    "size": "over 100 m² (1,076 sq ft) including deck",
    "best_for": "Couples and first-time safari travelers",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Tented Suite",
+    "size": "70 m² (750 sq ft) plus 35 m² (375 sq ft) deck",
+    "f": "Couples and first-time safari travelers wanting the glass wall over the Mara.",
+    "top": false
+   },
+   {
+    "name": "Patty&rsquo;s Tent",
+    "size": null,
+    "f": "Guests with mobility needs wanting a fully accessible suite with the same view.",
+    "top": false
+   },
+   {
+    "name": "Interconnected Family Suites",
+    "size": null,
+    "f": "Families wanting two Tented Suites joined by an enclosed walkway.",
+    "top": false
+   },
+   {
+    "name": "Angama Safari Camp",
+    "size": null,
+    "f": "Families or friends up to eight wanting an exclusive-use tented camp deep in the Mara.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "sanctuary-olonana-kenya",
@@ -12373,7 +13153,27 @@
    "why": "Named for A&K&rsquo;s founder, it sits on a private stretch of the Mara River with glass walls, a wraparound deck and a heated infinity pool, plus its own chef, vehicle and guide.",
    "best_for": "Families or small groups wanting a private safari",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Suite",
+    "size": "about 130 to 142 m² (1,400 to 1,528 sq ft)",
+    "f": "Couples wanting a glass-fronted suite directly on the Mara River.",
+    "top": false
+   },
+   {
+    "name": "Family Suite",
+    "size": null,
+    "f": "Families wanting the river suite with an extra bedroom for children.",
+    "top": false
+   },
+   {
+    "name": "Geoffrey Kent Suite",
+    "size": "478 m² (5,145 sq ft)",
+    "f": "Families or small groups wanting a private infinity pool, chef, vehicle and guide.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "montage-los-cabos",
@@ -12450,7 +13250,33 @@
    "sleeps": "6",
    "best_for": "Families or couples who want beachfront privacy",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Ocean View One Bedroom Suite with Pool",
+    "size": "1,645 sq ft (153 m²)",
+    "f": "Couples wanting a private pool and daybed terrace at the entry suite level.",
+    "top": false
+   },
+   {
+    "name": "Baja Beach Front One Bedroom Suite with Pool",
+    "size": null,
+    "f": "Couples who want to be right on swimmable Santa Maria Bay with a long private pool.",
+    "top": false
+   },
+   {
+    "name": "Marea Two Bedroom Suite with Private Pool",
+    "size": "3,315 sq ft (308 m²)",
+    "f": "Families wanting two bedrooms and two private pools with ocean views.",
+    "top": false
+   },
+   {
+    "name": "Beach Front Presidential Two Bedroom Suite",
+    "size": null,
+    "f": "Families or celebrating couples wanting the top beachfront suite with pool and outdoor spa bath.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "oneandonly-palmilla-los-cabos",
@@ -12531,7 +13357,39 @@
    "sleeps": "10",
    "best_for": "Milestone celebrations and large families",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Ocean View Junior Suite",
+    "size": "70 m² (770 sq ft)",
+    "f": "Couples or a small family wanting ocean views at the resort&rsquo;s entry suite level.",
+    "top": false
+   },
+   {
+    "name": "Oceanfront Casita Junior Suite with Pool",
+    "size": null,
+    "f": "Couples wanting a private plunge pool right on the water.",
+    "top": false
+   },
+   {
+    "name": "Oceanfront Suite",
+    "size": "110 m² (1,165 sq ft)",
+    "f": "Couples wanting a full one-bedroom with separate living room on the oceanfront.",
+    "top": false
+   },
+   {
+    "name": "Villa Cortez",
+    "size": "975 m² (10,500 sq ft)",
+    "f": "Large families up to ten wanting a four-bedroom villa with full resort access.",
+    "top": false
+   },
+   {
+    "name": "Villa One",
+    "size": "1,390 m² (14,950 sq ft)",
+    "f": "Milestone groups wanting a two-story estate with infinity pool, butler and personal chef.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "chileno-bay-los-cabos",
@@ -12608,7 +13466,33 @@
    "sleeps": "6",
    "best_for": "Families and friends seeking a residence-style stay",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Wellness Suite",
+    "size": "2,100 sq ft (195 m²) indoor and outdoor",
+    "f": "Wellness-focused couples wanting suite space and in-room wellbeing features above the bay.",
+    "top": false
+   },
+   {
+    "name": "Three Bedroom Sky Villa",
+    "size": "5,700 sq ft (530 m²)",
+    "f": "Families or friends up to six wanting a rooftop pool, fireplace and butler.",
+    "top": false
+   },
+   {
+    "name": "Four Bedroom Sky Villa",
+    "size": "6,300 sq ft (585 m²)",
+    "f": "Larger families up to eight wanting a fourth bedroom with the same rooftop setup.",
+    "top": false
+   },
+   {
+    "name": "Five Bedroom Signature Sky Villa",
+    "size": null,
+    "f": "Big celebrations wanting the resort&rsquo;s largest penthouse residence with full butler service.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "las-ventanas-los-cabos",
@@ -12686,7 +13570,39 @@
    "size": "28,000 sq ft (2,601 m²)",
    "best_for": "Once-in-a-lifetime celebrations",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Gardenview Junior Suite",
+    "size": "89 m² (960 sq ft)",
+    "f": "Couples wanting the resort&rsquo;s style and service at its most accessible rate.",
+    "top": false
+   },
+   {
+    "name": "Oceanfront Rooftop Terrace Junior Suite",
+    "size": "130 m² (1,400 sq ft)",
+    "f": "Couples wanting a private rooftop terrace for sunsets and stargazing over the Sea of Cortez.",
+    "top": false
+   },
+   {
+    "name": "Two-Bedroom Oceanview Suite",
+    "size": "362 m² (3,900 sq ft)",
+    "f": "Families wanting two bedrooms, ocean views and dedicated butler service.",
+    "top": false
+   },
+   {
+    "name": "Three-Bedroom Swimming Pool Signature Residence",
+    "size": "571 m² (6,145 sq ft)",
+    "f": "Groups wanting a residence with an infinity-edge plunge pool and indoor-outdoor entertaining.",
+    "top": false
+   },
+   {
+    "name": "Ty Warner Mansion",
+    "size": "2,601 m² (28,000 sq ft)",
+    "f": "Once-in-a-lifetime celebrations wanting a clifftop estate with two ocean-view master suites.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "oneandonly-mandarina",
@@ -12761,7 +13677,39 @@
    "why": "Lifted high into the rainforest canopy, each treehouse has a private terrace and plunge pool among the trees and volcanic rock. There is nothing else quite like it on Mexico&rsquo;s Pacific coast.",
    "best_for": "Couples seeking a romantic, nature-immersed stay",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Treehouse",
+    "size": null,
+    "f": "Couples wanting a canopy hideaway with plunge pool, the property&rsquo;s signature experience.",
+    "top": false
+   },
+   {
+    "name": "Cliff Villa",
+    "size": null,
+    "f": "Couples wanting cliffside ocean views with more ground-level space than a treehouse.",
+    "top": false
+   },
+   {
+    "name": "Villa Cumaru",
+    "size": "218 m² (2,341 sq ft)",
+    "f": "Couples wanting a one-bedroom Grand Villa with full privacy and space.",
+    "top": false
+   },
+   {
+    "name": "Villa Pacifico",
+    "size": "342 m² (3,681 sq ft)",
+    "f": "Families or two couples wanting a two-bedroom Grand Villa on the Pacific.",
+    "top": false
+   },
+   {
+    "name": "Villa One",
+    "size": "1,027 m² (11,055 sq ft)",
+    "f": "Large groups wanting the resort&rsquo;s flagship estate and every bit of privacy.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "four-seasons-punta-mita",
@@ -12838,7 +13786,39 @@
    "size": "1,625 sq ft (151 m²) indoor and outdoor",
    "best_for": "Couples wanting oceanfront privacy",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Garden Plunge Pool Suite",
+    "size": "151 m² (1,625 sq ft)",
+    "f": "Couples wanting a private plunge pool among tropical gardens at the entry suite rate.",
+    "top": false
+   },
+   {
+    "name": "Oceanfront Plunge Pool Suite",
+    "size": "151 m² (1,625 sq ft)",
+    "f": "Couples wanting the same pool suite looking straight out to the Pacific.",
+    "top": false
+   },
+   {
+    "name": "Ocean Plunge Pool Suite (Two Bedroom)",
+    "size": "211 m² (2,270 sq ft)",
+    "f": "Families wanting two bedrooms and a plunge pool with ocean views.",
+    "top": false
+   },
+   {
+    "name": "Presidential Villa",
+    "size": null,
+    "f": "Families and groups wanting a four-bedroom villa with resort service on the peninsula.",
+    "top": false
+   },
+   {
+    "name": "Sol Oceanfront Villa",
+    "size": "903 m² (9,721 sq ft)",
+    "f": "Large families wanting five bedrooms on the oceanfront, the resort&rsquo;s headline villa.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "patina-maldives",
@@ -12914,7 +13894,33 @@
    "why": "A two-story, three-bedroom residence with a rooftop terrace and a 21-meter pool in its private garden, described by Patina as the most exclusive three-bedroom residence in the Maldives.",
    "best_for": "Families and groups",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Fari Studio",
+    "size": "60 m² (646 sq ft)",
+    "f": "Couples wanting a stylish base to start a two-resort trip before a pool villa.",
+    "top": false
+   },
+   {
+    "name": "One Bedroom Water Pool Villa",
+    "size": "170 m² (1,830 sq ft) total",
+    "f": "Couples wanting an overwater villa with private pool.",
+    "top": false
+   },
+   {
+    "name": "One Bedroom Beach Pool Villa",
+    "size": "240 m² (2,583 sq ft) total",
+    "f": "Couples or a small family wanting a beach villa with pool and more outdoor space.",
+    "top": false
+   },
+   {
+    "name": "The Beach House",
+    "size": null,
+    "f": "Families and groups wanting three bedrooms, a rooftop terrace and a 21-meter pool.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "six-senses-kanuhura-maldives",
@@ -13062,7 +14068,33 @@
    "size": "262 m² (2,820 sq ft) interior plus 214 m² (2,303 sq ft) exterior",
    "best_for": "Families and multigenerational groups",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Beach Pavilion with Pool",
+    "size": null,
+    "f": "Couples wanting a garden pavilion with free-form pool at the entry level.",
+    "top": false
+   },
+   {
+    "name": "Sunrise Water Villa with Pool",
+    "size": null,
+    "f": "Couples wanting an overwater villa with pool and morning light over the lagoon.",
+    "top": false
+   },
+   {
+    "name": "Beach Villa with Pool",
+    "size": "70 m² (753 sq ft) plus 285 m² (3,068 sq ft) outdoor",
+    "f": "Couples or families wanting the newly reimagined beach villas with large gardens.",
+    "top": false
+   },
+   {
+    "name": "Three-Bedroom Kuda Estate",
+    "size": "262 m² (2,820 sq ft) plus 214 m² (2,303 sq ft) outdoor",
+    "f": "Families and multigenerational groups wanting the renovated estate around its central pool.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "four-seasons-landaa-giraavaru-maldives",
@@ -13138,7 +14170,39 @@
    "why": "Renovated in 2025 as the resort&rsquo;s largest accommodation, with five bedrooms across pavilions, 80 meters of private beach and a 20-meter lap pool in the Baa Atoll UNESCO Biosphere Reserve.",
    "best_for": "Large families and groups",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Water Villa with Pool",
+    "size": "90 m² (969 sq ft) plus 183 m² (1,970 sq ft) outdoor",
+    "f": "Couples wanting an overwater villa with pool in the Baa Atoll biosphere reserve.",
+    "top": false
+   },
+   {
+    "name": "Beach Villa with Pool",
+    "size": "137 m² (1,474 sq ft) plus 260 m² (2,799 sq ft) outdoor",
+    "f": "Couples or small families wanting beachfront space and a private pool.",
+    "top": false
+   },
+   {
+    "name": "Sunrise Family Water Villa with Pool",
+    "size": null,
+    "f": "Families wanting an overwater villa sized for children.",
+    "top": false
+   },
+   {
+    "name": "Two-Bedroom Royal Beach Villa",
+    "size": "310 m² (3,337 sq ft) plus 890 m² (9,580 sq ft) outdoor",
+    "f": "Families up to six adults wanting a large beach villa with full privacy.",
+    "top": false
+   },
+   {
+    "name": "Four-Bedroom Landaa Estate",
+    "size": "800 m² (8,611 sq ft) plus 2,000 m² (21,528 sq ft) outdoor",
+    "f": "Large families and groups wanting 80 meters of private beach and a lap pool.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "banyan-tree-vabbinfaru-maldives",
@@ -13217,7 +14281,33 @@
    "sleeps": "5",
    "best_for": "Families or couples wanting extra space",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Oceanview Pool Villa",
+    "size": "110 m² (1,184 sq ft)",
+    "f": "Couples wanting a pool villa with ocean views at the entry level.",
+    "top": false
+   },
+   {
+    "name": "Beachfront Sunset View Pool Villa",
+    "size": "110 m² (1,184 sq ft)",
+    "f": "Couples wanting beachfront sunsets and steps from one of the Maldives&rsquo; finest reefs.",
+    "top": false
+   },
+   {
+    "name": "Wellbeing Sanctuary Pool Villa",
+    "size": "120 m² (1,292 sq ft)",
+    "f": "Wellness-focused couples wanting direct beach access and a calmer, spa-led stay.",
+    "top": false
+   },
+   {
+    "name": "Grand Beachfront Pool Villa",
+    "size": "132 m² (1,420 sq ft)",
+    "f": "Families up to five or couples wanting the largest villa on the island.",
+    "top": true
+   }
+  ]
  },
  {
   "island": "London",
