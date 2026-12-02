@@ -168,6 +168,28 @@ const reviewSchema = h.review && JSON.stringify({
   </div>
 </section>
 
+{h.signature_suite && (
+<!-- signature suite -->
+<section class="section" id="signature-suite" style="padding-top:0; scroll-margin-top:70px;">
+  <div class="container" style="max-width:980px;">
+    <div class="reveal" style="border:1px solid var(--brass, #BE975A); padding:clamp(24px,5vw,44px); background:var(--paper, #FBFAF6);">
+      <span class="eyebrow" set:html={h.signature_suite.eyebrow ?? 'The signature suite'} />
+      <h2 class="display-l" style="margin-top:10px;" set:html={h.signature_suite.name} />
+      <p class="deck" style="margin-top:14px; max-width:60ch;" set:html={h.signature_suite.why} />
+      {(h.signature_suite.size || h.signature_suite.sleeps || h.signature_suite.best_for) && (
+        <dl class="kv" style="margin-top:22px;">
+          {h.signature_suite.size && <div class="kv-row"><dt>Size</dt><dd set:html={h.signature_suite.size} /></div>}
+          {h.signature_suite.sleeps && <div class="kv-row"><dt>Sleeps</dt><dd set:html={h.signature_suite.sleeps} /></div>}
+          {h.signature_suite.best_for && <div class="kv-row"><dt>Best for</dt><dd set:html={h.signature_suite.best_for} /></div>}
+        </dl>
+      )}
+      {h.signature_suite.note && <p class="body-2" style="margin-top:16px; font-size:.88rem; color:var(--ash);" set:html={h.signature_suite.note} />}
+      <p style="margin-top:22px;"><a class="btn" href="#inquire" data-gtag-label="signature_suite" data-gtag-location="hotel">{h.signature_suite.cta ?? 'Ask me about this suite'}</a></p>
+    </div>
+  </div>
+</section>
+)}
+
 {h.compare && (
 <!-- side by side -->
 <section class="section">
