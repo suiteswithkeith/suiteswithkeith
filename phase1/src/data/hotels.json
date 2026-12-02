@@ -12751,22 +12751,22 @@
   "img_dir": "hotels/st-clement",
   "hero_img": "lounge-fireplace.jpg",
   "img2": "lounge-fireplace.jpg",
-  "tagline": "Nick Jones&rsquo;s new hotel on the Thames: 90 rooms with river views, warm and refined service, and more included in the rate than anywhere else I&rsquo;ve stayed in London.",
+  "tagline": "Nick Jones&rsquo;s new hotel on the Thames: bedrooms, studios and River Lofts with river views, warm and refined service, and more included in the rate than anywhere else I&rsquo;ve stayed in London.",
   "meta_desc": "Keith's St. Clement review from his stay: Nick Jones's new Thames-side hotel, the most included of any London hotel he's seen, Bobbi's Bar and the river views.",
   "seo_title": "St. Clement London Review: My Stay (2026)",
   "style_label": "New design hotel on the Thames (Nick Jones)",
   "perfect_for": "Value seekers, couples, theater lovers, runners, anyone who wants a central base with river views",
   "region_html": "180 The Strand, Temple, London",
   "rank_text": "My pick for value &middot; London guide",
-  "stat1_num": "90",
-  "stat1_label": "Rooms Over The Thames",
+  "stat1_num": "123",
+  "stat1_label": "Bedrooms, Studios And River Lofts",
   "stat2_num": "25+",
   "stat2_label": "London Hotels Seen, Best Value",
   "cta_line": "A river view, a studio or a suite? Tell me your dates and I&rsquo;ll set it up.",
   "intro": [
    "St. Clement is Nick Jones&rsquo;s first hotel since Soho House, on the Thames in Temple. Going in, I half expected the service to be a little too cool. It wasn&rsquo;t. I was whisked inside the moment I arrived and immediately felt welcomed: warm, kind and proactive, with personality but refined. That&rsquo;s very hard to teach, and it&rsquo;s no surprise that so many of the team came from the Maybourne group.",
    "New hotels almost always have service kinks in their first months. I didn&rsquo;t find any here.",
-   "What sets it apart is how much is included. The non-alcoholic minibar and snacks are complimentary in every room, with even more in the studios and suites, plus coffee in the morning, laundry and pressing, and a full vanity kit, which I&rsquo;ve never seen included before. After visiting more than 25 hotels across London, I&rsquo;m hard pressed to name another that offers this much value."
+   "What sets it apart is how much is included. The non-alcoholic minibar and snacks are complimentary in every room, and in the Studios and River Lofts the alcohol is included too, plus coffee in the morning, laundry and pressing, and a full vanity kit, which I&rsquo;ve never seen included before. After visiting more than 25 hotels across London, I&rsquo;m hard pressed to name another that offers this much value."
   ],
   "stood_out": [
    {
@@ -12873,6 +12873,13 @@
     "caption": "The complimentary vanity kit"
    },
    {
+    "src": "/images/hotels/st-clement/games-drawer.jpg",
+    "alt": "The in-room drawer at St. Clement with board games, glasses, wine and a red snack box",
+    "w": 1050,
+    "h": 1400,
+    "caption": "The games and snack drawer"
+   },
+   {
     "src": "/images/hotels/st-clement/lounge-view.jpg",
     "alt": "Cream armchairs and art books by floor-to-ceiling windows at St. Clement, looking over London at dusk",
     "w": 1400,
@@ -12914,7 +12921,91 @@
     "h": 934,
     "caption": "Racks and cable machines"
    }
-  ]
+  ],
+  "rooms_gallery": {
+   "eyebrow": "The top of the building",
+   "heading": "The River Lofts",
+   "intro": "Above the bedrooms and studios are 14 River Lofts and the River Penthouse, with glass on three sides looking across the Thames to the South Bank and the OXO Tower. Think oak shelving, a record player and room to spread out, with the drinks included.",
+   "photos": [
+    {
+     "src": "/images/hotels/st-clement/loft-living.jpg",
+     "alt": "A top-floor suite living room at St. Clement with shearling armchairs, a velvet sofa and floor-to-ceiling windows over the Thames at night",
+     "w": 1400,
+     "h": 934,
+     "caption": "The South Bank lit up across the river"
+    },
+    {
+     "src": "/images/hotels/st-clement/loft-library.jpg",
+     "alt": "A suite living room at St. Clement with oak shelving, a record player, cream sofas and tulips, with the OXO Tower beyond",
+     "w": 1400,
+     "h": 933,
+     "caption": "Oak shelves, a record player and the OXO Tower"
+    },
+    {
+     "src": "/images/hotels/st-clement/loft-view.jpg",
+     "alt": "Floor-to-ceiling windows in a St. Clement suite looking across the Thames at night",
+     "w": 1400,
+     "h": 934,
+     "caption": "Glass on three sides"
+    },
+    {
+     "src": "/images/hotels/st-clement/loft-bedroom.jpg",
+     "alt": "A suite bedroom at St. Clement with an oak headboard wall, white linens and tulips",
+     "w": 1400,
+     "h": 934,
+     "caption": "The bedroom"
+    }
+   ]
+  },
+  "room_book": {
+   "eyebrow": "The orange book",
+   "heading": "What&rsquo;s included, room by room",
+   "intro": "Every room has an orange guidebook that explains what&rsquo;s on the house. This is the short version.",
+   "title": "A guide to your room",
+   "items": [
+    {
+     "b": "Snacks and soft drinks",
+     "t": "Complimentary in every room. Alcohol is complimentary too in the Studios and River Lofts; in the Bedrooms it&rsquo;s beer &pound;7, wine &pound;25 and champagne &pound;47."
+    },
+    {
+     "b": "Tea and coffee",
+     "t": "Complimentary, delivered to your room, or ask for a coffee machine or kettle."
+    },
+    {
+     "b": "Laundry and pressing",
+     "t": "Free: fill the bag in the cupboard and it comes back cleaned and pressed. There&rsquo;s a steamer too. Dry cleaning is charged."
+    },
+    {
+     "b": "Shoe cleaning",
+     "t": "Leave your shoes by the door and send a WhatsApp."
+    },
+    {
+     "b": "The medicine cabinet",
+     "t": "British brands to try, on the house: Dr Harris shaving cream, Charlotte Tilbury mascara, Laro toothpaste, Daba SPF, Reome serum, Akt deodorant and more."
+    },
+    {
+     "b": "Dyson tools",
+     "t": "A Dyson hairdryer and Airwrap in the vanity drawer."
+    },
+    {
+     "b": "The stretch box",
+     "t": "Light weights and stretching kit in the box at the foot of the bed."
+    },
+    {
+     "b": "Games and snacks",
+     "t": "A drawer of board games next to the snack box."
+    },
+    {
+     "b": "Sound and screen",
+     "t": "A Bang &amp; Olufsen speaker that charges your phone, wireless chargers by the bed, and a TV hidden behind sliding mirrors."
+    },
+    {
+     "b": "Everything else",
+     "t": "WhatsApp the team. Wi-Fi needs no password."
+    }
+   ],
+   "footnote": "The hotel is named after St. Clement Danes, the church on the Strand that claims the &ldquo;bells of St. Clement&rsquo;s&rdquo; from <i>Oranges and Lemons</i>. Hence the orange."
+  }
  },
  {
   "island": "London",
