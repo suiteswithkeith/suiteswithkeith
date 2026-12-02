@@ -191,7 +191,14 @@
    "Complimentary breakfast",
    "Wine and fruit upon arrival",
    "Upgrade subject to availability"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Two Bedroom Pool Suite",
+   "why": "My favorite at Epitome: two bedrooms on separate floors, volcanic-stone arches, a sunken lounge and a private pool behind its own walls, so two couples or a family get real privacy above Ammoudi Bay.",
+   "sleeps": "Up to 5 (official); one listing says 4",
+   "best_for": "Families and two couples",
+   "note": "I saw this suite on my visit."
+  }
  },
  {
   "slug": "gundari-folegandros",
@@ -366,7 +373,15 @@
    "Complimentary breakfast",
    "Wine and fruit upon arrival",
    "Upgrade subject to availability"
-  ]
+  ],
+  "signature_suite": {
+   "name": "River Pool Suite",
+   "why": "My single favorite suite in Greece: a one-of-a-kind, river-shaped plunge pool with a Jacuzzi winds across a private veranda over the caldera, the volcano and the Aegean. Built for two.",
+   "size": "50 m² (538 sq ft)",
+   "sleeps": "2",
+   "best_for": "Honeymoons",
+   "note": "I saw this suite on my visit."
+  }
  },
  {
   "slug": "parilio-paros",
@@ -454,7 +469,14 @@
    "Stays of 7+ nights will receive an additional $200 food and drink credit (for a total of $300 during stay)",
    "Early Check-In, Late Check-out, subject to availability",
    "Welcome local amenities"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Sun Suite",
+   "why": "Ask for the Sun Suite up at the new hilltop villas: ocean views and a private pool big enough for real laps, pairing Parilio&rsquo;s design story with villa-level space and privacy.",
+   "sleeps": "2",
+   "best_for": "Couples",
+   "note": "I saw this suite on my visit."
+  }
  },
  {
   "slug": "andronis-boutique-santorini",
@@ -542,7 +564,15 @@
    "Welcome amenities",
    "Daily breakfast",
    "Early check-in and late check-out (subject to availability)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Eternal Suite",
+   "why": "One of the most unique suites on the island: a two-level cave-style suite in Oia with the bedroom upstairs, living space below, and a private outdoor hot tub and pool facing the sea.",
+   "size": "50 m² (538 sq ft)",
+   "sleeps": "2",
+   "best_for": "Honeymoons",
+   "note": "I saw this suite on my visit."
+  }
  },
  {
   "slug": "bill-and-coo-coast-mykonos",
@@ -629,7 +659,15 @@
    "Daily Breakfast for 2 for duration of their stay",
    "Room upgrade on arrival, subject to availability",
    "Early check-in late check-out subject to availability"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Coast Grand Suite with Pool",
+   "why": "Adults-only and right on a protected bay, the Grand Suite pairs generous space with a private pool and real seclusion, which is the Coast&rsquo;s edge over its in-town sibling.",
+   "size": "50 m² (538 sq ft)",
+   "sleeps": "2",
+   "best_for": "Couples",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "kalesma-mykonos",
@@ -717,7 +755,15 @@
    "Welcome bottle of wine and fruits (upon arrival in the room)",
    "Complimentary parking",
    "Stays of 5+ nights will also receive a complimentary 4-course dinner for up to two guests per room, once per stay"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Kalesma Suite with Private Pool",
+   "why": "Kalesma&rsquo;s signature one-bedroom suite opens onto a huge private outdoor area with its own heated infinity pool and outdoor kitchen, a villa-like setup above Ornos Bay at suite pricing.",
+   "size": "Outdoor area 140 to 180 m² (1,500 to 1,900 sq ft)",
+   "sleeps": "2",
+   "best_for": "Couples",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "cali-mykonos",
@@ -805,7 +851,15 @@
    "Daily complimentary à la carte breakfast in the restaurant",
    "Welcome amenity: Bottle of wine &amp; fruits upon arrival",
    "Early Check-In / Late Check-Out, subject to availability"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Cali Suite",
+   "why": "The namesake suite pairs a roomy interior with a large terrace and a heated saltwater pool looking out to sea, every bit the Mykonos beach-club fantasy with a private corner of its own.",
+   "size": "65 m² (700 sq ft) interior, 75 m² terrace",
+   "sleeps": "2",
+   "best_for": "Couples",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "cosme-paros",
@@ -886,7 +940,13 @@
    "A $100 hotel credit, once per stay",
    "Early check-in and late check-out (when available)",
    "Complimentary upgrade (if available at check-in)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Enastro Suite",
+   "why": "My pick over the showier Cosmos Suite, for privacy: a wide terrace wraps a private pool that blends into the Paros landscape, steps from the property&rsquo;s beach.",
+   "best_for": "Couples who value privacy",
+   "note": "I saw this suite on my visit."
+  }
  },
  {
   "slug": "stamna-sifnos",
@@ -974,7 +1034,15 @@
    "Daily breakfast for two",
    "Room upgrade, early check-in, and late check-out (subject to availability)",
    "For rooms"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Suite Private Pool Sea View",
+   "why": "Stamna&rsquo;s top suite trades a simple room for an infinity pool and a private garden facing the Aegean, a rare bit of personal outdoor space at this small, crafted Sifnos property.",
+   "size": "40 to 42 m² (430 to 450 sq ft), plus 80 m² garden",
+   "sleeps": "Up to 4",
+   "best_for": "Couples",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "andronis-luxury-suites-santorini",
@@ -1062,7 +1130,15 @@
    "Welcome amenities",
    "Daily breakfast",
    "Early check-in and late check-out (subject to availability)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Sunset Villas (Aristotelis and Socrates)",
+   "why": "The twin Sunset Villas each have a heated infinity pool aimed squarely at the Oia sunset over the caldera, with Lycabettus, the island&rsquo;s famous cliffside restaurant, just steps away.",
+   "size": "60 m² (645 sq ft)",
+   "sleeps": "2",
+   "best_for": "Honeymoons and anniversaries",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "andronis-concept-santorini",
@@ -1242,7 +1318,15 @@
    "Welcome amenities",
    "Daily breakfast",
    "Early check in and late check out subject to availability"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Eden Villa",
+   "why": "The largest villa on Santorini: six bedrooms over three floors with its own mini-spa, fitness center, private kitchen with chef and two pools, a full private estate inside a resort.",
+   "size": "About 600 m² (6,437 sq ft)",
+   "sleeps": "Up to 12",
+   "best_for": "Large families and groups",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "canaves-ena-santorini",
@@ -1331,7 +1415,15 @@
    "Complimentary breakfast",
    "Wine and fruit upon arrival",
    "Upgrade subject to availability"
-  ]
+  ],
+  "signature_suite": {
+   "name": "River Pool Suite",
+   "why": "Carved from 17th-century wine caves, it has a sinuous river-shaped plunge pool with Jacuzzi, half cave and half open sky, flowing onto a caldera-view veranda you can step into straight from the bathroom.",
+   "size": "50 m² (538 sq ft)",
+   "sleeps": "2",
+   "best_for": "Honeymoons",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "canaves-sunday-santorini",
@@ -1422,7 +1514,13 @@
    "Daily American breakfast (via room service or à la carte)",
    "Signature welcome amenity upon arrival",
    "For stays of 7+ nights: an additional $200 food and drink credit (totaling $300 per stay)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Ten-Bedroom Villa (whole-property buyout)",
+   "why": "Take the villa plus all eight standalone suites and you have an eighteen-bedroom private compound in the heart of Oia, with Canaves staffing at roughly three staff per guest and the Master Suite&rsquo;s private infinity pool.",
+   "best_for": "Large groups and buyouts",
+   "note": "I saw this suite on my visit."
+  }
  },
  {
   "slug": "grace-santorini",
@@ -1509,7 +1607,15 @@
    "Daily breakfast for two",
    "One category upgrade based upon availability at check-in",
    "Early check-in, late check-out (based on availability)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Grace Suite with Plunge Pool",
+   "why": "The property&rsquo;s namesake suite has two heated plunge pools, one indoors with a steam bath and one on an extended terrace with sun loungers, perched above the caldera in quiet Imerovigli.",
+   "size": "63 m² (678 sq ft) interior, 33 m² (355 sq ft) terrace",
+   "sleeps": "2, or up to 5 with connecting bedroom",
+   "best_for": "Honeymoons",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "mystique-santorini",
@@ -1597,7 +1703,15 @@
    "A $100 hotel credit, once per stay",
    "Early check-in and late check-out (when available)",
    "Complimentary upgrade (if available at check-in)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Holistic Villa",
+   "why": "Set at the highest point of Mystique, this two-bedroom villa gives sweeping caldera views from a hydromassage infinity pool and outdoor Jacuzzi, the most private perch at this cliffside Oia property.",
+   "size": "95 m² (1,020 sq ft)",
+   "sleeps": "Up to 4",
+   "best_for": "Two couples or families",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "katikies-santorini",
@@ -1761,7 +1875,15 @@
    "Daily Full breakfast for up to two guests per bedroom, served in the restaurant and via in-room dining",
    "Early Check-In / Late Check-Out, subject to availability",
    "Napa Valley welcome amenity"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Hill House",
+   "why": "A one-bedroom hideaway on the wooded hillside beside the spa, with a fireplace, a deck with fire pit, and a terrace soaking tub and outdoor shower. It captures Meadowood&rsquo;s quiet, forest-retreat character better than any other room.",
+   "size": "1,745 sq ft (162 m²) indoor and outdoor",
+   "sleeps": "2",
+   "best_for": "Couples seeking a private spa retreat",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "four-seasons-napa-valley",
@@ -1837,7 +1959,15 @@
    "A $100 hotel credit ($200 in suites)",
    "Room upgrade to next category (subject to availability)",
    "Early check-in, late check-out (subject to availability)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "The Estate Villa",
+   "why": "A three-bedroom villa tucked at the edge of the resort&rsquo;s own working vineyard, with a private pool and indoor-outdoor living and dining. Few Napa stays let a family wake up among the vines with this much space.",
+   "size": "3,395 sq ft (315 m²)",
+   "sleeps": "8",
+   "best_for": "Families and friends traveling together",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "montage-healdsburg",
@@ -1911,7 +2041,15 @@
    "Room upgrade at the time of check in, based on availability",
    "Early check in/late check out, based on availability",
    "Food and drink Credit of $100 or equivalent, valid once per stay"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Guest House",
+   "why": "The resort&rsquo;s largest accommodation, a three-bedroom retreat on a knoll with views of Mount St. Helena and the Alexander Valley, with a kitchen and outdoor hot tub. It feels like a private Sonoma home with full resort service.",
+   "size": "4,635 sq ft (431 m²)",
+   "sleeps": "6",
+   "best_for": "Multigenerational families or two couples",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "solage-calistoga",
@@ -1986,7 +2124,15 @@
    "Welcome amenity",
    "Late check-out, early check-in (subject to availability)",
    "Upgrade (subject to availability on arrival)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Two Bedroom Estate Suite",
+   "why": "Two king bedrooms, indoor-outdoor living, and a six-person jetted hot tub make this the most generous way to enjoy Solage&rsquo;s relaxed Calistoga style. A gate can connect it to an Orchard Suite for larger groups.",
+   "size": "1,900 sq ft (177 m²) indoor and outdoor",
+   "sleeps": "6",
+   "best_for": "Small groups and families wanting a spa-town base",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "macarthur-place-sonoma",
@@ -2138,7 +2284,14 @@
    "Welcome amenity",
    "Late check-out, early check-in (subject to availability)",
    "Upgrade (subject to availability on arrival)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Three Bedroom Palomino House",
+   "why": "The ranch&rsquo;s largest accommodation and its presidential suite, with three bedrooms each opening to a private terrace, a fireplace living room, and outdoor lounge and dining for eight. It suits groups who want a ranch-house feel in Carneros.",
+   "size": "2,928 sq ft (272 m²)",
+   "best_for": "Groups and celebrations",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "madrona-manor-healdsburg",
@@ -2286,7 +2439,15 @@
    "$150 resort credit",
    "Early check-in, late check-out (based on availability)",
    "Room upgrade (based on availability)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Three-Bedroom Courtyard Home",
+   "why": "A private home built around its own courtyard with outdoor dining and a fire pit, plus over 1,400 square feet of outdoor living. It turns the resort&rsquo;s farmhouse-cottage style into a true wine-country home for six.",
+   "size": "2,400 sq ft (223 m²) interior",
+   "sleeps": "6",
+   "best_for": "Families and friends sharing a home base",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "alila-napa-valley",
@@ -2361,7 +2522,14 @@
    "Daily complimentary full breakfast at a hotel restaurant for up to two guests",
    "Property credit (value varies by property)",
    "Priority for room upgrade (response within 24 hours of booking, subject to forecasted occupancy)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Vineyard View Suite",
+   "why": "A one-bedroom suite with vineyard and mountain views, a soaking tub, and an outdoor living room with fire pit. It is the largest and most scenic way to enjoy this adults-oriented St. Helena retreat.",
+   "size": "1,464 to 1,494 sq ft (136 to 139 m²)",
+   "best_for": "Couples on a wine-focused escape",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "the-dolli-athens",
@@ -2442,7 +2610,14 @@
    "Stays of 4+ nights will receive an additional $100 credit (for a total of $200 during stay)",
    "Early check-in / late check-out subject to availability",
    "Room upgrade subject to availability"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Acropolis Junior Suite",
+   "why": "A junior suite with a separate sitting area framing a direct view of the Acropolis, so the Parthenon is the first thing you see in the morning.",
+   "sleeps": "2",
+   "best_for": "Couples and first-time Athens visitors",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "four-seasons-astir-palace-athens",
@@ -2522,7 +2697,15 @@
    "A $100 hotel credit ($200 in suites)",
    "Room upgrade to next category (subject to availability)",
    "Early check-in, late check-out (subject to availability)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Sea-View Bungalow Suite with Pool",
+   "why": "A separate living room and bedroom open onto a private infinity pool overlooking the Aegean, giving you a private seaside retreat on the Athens Riviera.",
+   "size": "80 m² (861 sq ft)",
+   "sleeps": "2 adults, plus up to 2 children on sofa bed",
+   "best_for": "Couples and young families",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "skinopi-lodge-milos",
@@ -2596,6 +2779,13 @@
    "date": "2026-08-09",
    "city": "Milos",
    "country": "GR"
+  },
+  "signature_suite": {
+   "name": "Villa Almyra",
+   "why": "One of only seven hand-built stone villas near Klima, with privacy, Aegean views and a quietly rustic Milos feel that a conventional hotel can&rsquo;t match.",
+   "sleeps": "2, plus 1 extra bed",
+   "best_for": "Couples",
+   "note": "Details from the hotel. Ask me for current photos and rates."
   }
  },
  {
@@ -2681,7 +2871,15 @@
    "Daily breakfast for two",
    "A special amenity or local experience worth a minimum of &euro;50 per stay on guestrooms and &euro;100 per stay on suites",
    "Room upgrade/early check-in/late check-out (subject to availability)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Horizon Suite with Private Pool",
+   "why": "The king bedroom and living area open onto a private terrace and pool facing the sea, wrapping Erēma&rsquo;s contemporary Cycladic architecture around your own slice of the Milos horizon.",
+   "size": "45 m² (484 sq ft)",
+   "sleeps": "2",
+   "best_for": "Couples",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "white-pebble-suites-milos",
@@ -2925,7 +3123,15 @@
    "Welcome amenities",
    "Daily breakfast",
    "Early check in and late check out subject to availability"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Minois Blu Suite Sea View",
+   "why": "A two-bedroom suite with a private veranda and infinity pool facing the sea, giving families or two couples generous space at this quiet property near Parasporos, away from the busiest villages.",
+   "size": "70 m² (753 sq ft)",
+   "sleeps": "Up to 4",
+   "best_for": "Families and two couples",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "vione-paros",
@@ -3009,7 +3215,15 @@
    "Early check-in and late check-out (subject to availability)",
    "Complimentary upgrade (subject to availability)",
    "Complimentary breakfast (included in the rates)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Junior Suite with Private Pool & Sea View",
+   "why": "The sneaky value on Paros: a junior suite with its own private pool and sunloungers on a sea-view terrace, the private-pool experience without a full suite rate.",
+   "size": "32 m² (344 sq ft)",
+   "sleeps": "2",
+   "best_for": "Couples on a value-conscious splurge",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "jupiter-villa-paros",
@@ -3086,7 +3300,14 @@
    "Stays of 7+ nights will receive an additional $200 food and drink credit (for a total of $300 during stay)",
    "Early Check-In, Late Check-out, subject to availability",
    "Welcome local amenities"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Jupiter Villa",
+   "why": "Five bedrooms, a private infinity pool and an open-air lounge, with Parilio&rsquo;s team, restaurant and service on hand, so the whole group gets a private villa with real hospitality.",
+   "sleeps": "5 bedrooms; occupancy not confirmed",
+   "best_for": "Families, groups and villa buyouts",
+   "note": "I saw this suite on my visit."
+  }
  },
  {
   "slug": "fouquets-mykonos",
@@ -3174,7 +3395,15 @@
    "Complimentary daily breakfast for up to two guests per bedroom",
    "For stays of two nights or more: Complimentary one-way airport transfer",
    "Complimentary minibar offering a selection of non-alcoholic drinks and snacks"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Aegean Suite Private Pool, Sea View",
+   "why": "A vast private pool that seems to merge into the Aegean below, paired with Parisian polish. My pick for a couple&rsquo;s Mykonos stay.",
+   "size": "50 m² (538 sq ft)",
+   "sleeps": "2",
+   "best_for": "Couples",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "four-seasons-mykonos",
@@ -3292,7 +3521,15 @@
    "A $100 hotel credit ($200 in suites)",
    "Room upgrade to next category (subject to availability)",
    "Early check-in, late check-out (subject to availability)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Three-Bedroom Villa",
+   "why": "My pick for families: three bedrooms, an outdoor living room and bar, and a private infinity pool above Kalo Livadi Bay, with full Four Seasons service behind it.",
+   "size": "177 m² (1,905 sq ft)",
+   "sleeps": "Up to 6",
+   "best_for": "Families and groups",
+   "note": "I saw this suite on my visit."
+  }
  },
  {
   "slug": "bill-and-coo-suites-mykonos",
@@ -3454,7 +3691,15 @@
    "Upgrade on arrival, subject to availability",
    "Daily breakfast for up to two guests per bedroom",
    "Early Check-In / Late Check-Out, subject to availability"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Aesthesis Bungalow With Pool",
+   "why": "A restored beachfront bungalow on the Athens Riviera with its own private pool steps from the sea, capturing the property&rsquo;s retro-glamour spirit in a stay for two.",
+   "size": "41 m² (441 sq ft)",
+   "sleeps": "2",
+   "best_for": "Couples",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "aman-sveti-stefan-montenegro",
@@ -3526,7 +3771,14 @@
   "perks_html": "Work with me and you get two things: Fora perks, and someone who knows Aman Sveti Stefan personally. As a Fora X advisor, my clients receive a space-available upgrade, daily breakfast, and a hotel credit. I know the property and the team, so I personalize your stay, from the room I request to what&rsquo;s arranged before you arrive, and I&rsquo;m your direct line to them while you&rsquo;re there. Rates are identical to booking direct.",
   "cta_island_text": "My Montenegro Guide",
   "cta2_text": "Montenegro, Hotel By Hotel",
-  "cta2_href": "montenegro.html"
+  "cta2_href": "montenegro.html",
+  "signature_suite": {
+   "name": "Queen Marija Suite",
+   "why": "Named for the Yugoslav queen whose 1930s summer residence Villa Miločer was, these are the villa&rsquo;s most spacious suites, set among pine gardens on the quiet mainland side, with an easy, flat walk to the beach.",
+   "size": "125 m² (1,345 sq ft)",
+   "best_for": "Couples or families wanting space and easy access",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "mamula-island-montenegro",
@@ -3601,7 +3853,14 @@
    "$100 credit to be spent on property",
    "Early check-in &amp; late check-out (upon availability)",
    "Upgrade at time of check-in (upon availability)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Sky Suite",
+   "why": "Set high in the walls of the 19th-century Austro-Hungarian fortress, with original stone and windows; two Sky Suites can join into a two-bedroom suite with its own spa, sauna and jacuzzi between them.",
+   "size": "94 m² (1,012 sq ft)",
+   "best_for": "History lovers and couples wanting the fortress at its most atmospheric",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "one-and-only-portonovi-montenegro",
@@ -3743,7 +4002,14 @@
    "Upgrade on arrival (subject to availability)",
    "Daily breakfast for up to two guests per bedroom, served in the restaurant",
    "Early check-in / Late check-out (subject to availability)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Delos Pavilion Suite",
+   "why": "Arched windows open straight onto the sea in the mid-century Delos wing, and its private garden pavilion makes it the island&rsquo;s most romantic way to wake up surrounded by water.",
+   "sleeps": "2",
+   "best_for": "Couples",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "miramalfi-amalfi",
@@ -3854,7 +4120,15 @@
    "Daily Continental breakfast for two people",
    "Room upgrade to next room category, subject to availability at the time of check-in",
    "Early check-in, subject to availability at the time of check-in"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Executive Suite",
+   "why": "A rare thing on the Amalfi Coast: a suite whose large terrace is laid with grass, set right above the sea and the property&rsquo;s swim platforms, so you get a private lawn with a Mediterranean view.",
+   "size": "about 60 m² (646 sq ft)",
+   "sleeps": "2",
+   "best_for": "Couples who want outdoor space by the sea",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "le-sirenuse-positano",
@@ -3938,7 +4212,15 @@
    "Early check in/late check out, based on availability",
    "Hotel Credit of $100 or equivalent, valid once per stay and applicable only for the SPA",
    "The following enhanced amenities/benefits (e.g. welcome amenity): Complimentary bottle of Spumante on arrival"
-  ]
+  ],
+  "signature_suite": {
+   "name": "One Bedroom Suite Sea View",
+   "why": "Set on the property&rsquo;s highest floors, these suites look out over Positano, the Mediterranean and the Li Galli islands from a private terrace, the classic Le Sirenuse view at its most expansive.",
+   "size": "75 to 83 m² (807 to 893 sq ft)",
+   "sleeps": "2",
+   "best_for": "Couples who want the classic Positano view",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "hotel-cap-estel-eze",
@@ -4071,7 +4353,14 @@
    "Daily full breakfast for two per bedroom",
    "A &euro;100 food and drink or spa credit, &euro;200 for stays of two nights or more",
    "Priority access to the courtesy car, where available"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Eden-Roc Suite",
+   "why": "The property&rsquo;s penthouse, with a rooftop terrace twice the size of the interior looking over the Mediterranean and the Eden-Roc pavilion, a legendary Riviera address for movie stars since the 1930s.",
+   "size": "100 m² (1,076 sq ft) plus 200 m² (2,153 sq ft) rooftop terrace",
+   "best_for": "Couples wanting the ultimate Riviera terrace",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "il-san-pietro-di-positano",
@@ -4158,7 +4447,14 @@
    "Daily Buffet breakfast for up to two guests per bedroom, served in the restaurant",
    "Early Check-In / Late Check-Out, subject to availability",
    "Bottle of homemade limoncello"
-  ]
+  ],
+  "signature_suite": {
+   "name": "The Virginia Suite (Suite 59)",
+   "why": "One of the most photographed rooms on the Amalfi Coast, the Virginia Suite fills an entire floor of the cliffside property, with its own lift access, a privileged entrance to the pool and sweeping sea views.",
+   "sleeps": "2",
+   "best_for": "Honeymooners wanting the property's most famous room",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "hotel-cipriani-venice",
@@ -4232,7 +4528,15 @@
    "A hotel credit of $90 per room or $200 per suite, per stay",
    "VIP welcome treats and a letter from the General Manager",
    "An upgrade, subject to availability at check-in"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Palladio Suite",
+   "why": "On the tip of Giudecca, the Palladio Suite takes in 180-degree views across the Venetian lagoon, with a secluded private terrace and plunge pool, a rare luxury in Venice.",
+   "size": "105 m² (1,130 sq ft)",
+   "sleeps": "2",
+   "best_for": "Couples wanting Venice's ultimate view suite",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "burgenstock-resort-lake-lucerne",
@@ -4301,7 +4605,15 @@
    "Upgrade on arrival, subject to availability",
    "Daily breakfast for up to two guests per bedroom, served in the restaurant (included in the room rate)",
    "Early check-in and late check-out, subject to availability"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Contemporary Lake View Royal Suite",
+   "why": "A penthouse-style suite high above Lake Lucerne with sweeping lake and Alpine views, a 14-seat dining table, a private sauna and a Steinway piano, ideal for hosting in a cliffside retreat.",
+   "size": "308 m² (3,315 sq ft)",
+   "sleeps": "4",
+   "best_for": "Celebrations and travelers who like to entertain",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "passalacqua-lake-como",
@@ -4439,7 +4751,15 @@
    "Upgrade on arrival, subject to availability",
    "Daily breakfast for up to two guests per bedroom, served in the restaurant",
    "Early Check-In / Late Check-Out, subject to availability"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Junior Suite al Lago with Lake View",
+   "why": "Set at lake level below the 18th-century villa, this suite opens straight toward the water through its own lake-view patio, giving you Passalacqua&rsquo;s gardens and Lake Como right outside the door.",
+   "size": "about 60 m² (650 sq ft)",
+   "sleeps": "2",
+   "best_for": "Couples who want to wake up beside the water",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "villa-d-este-lake-como",
@@ -4529,7 +4849,14 @@
    "Early check-in / late check-out, based on availability",
    "Hotel or Resort Credit of $100 or equivalent, valid once per stay",
    "Bookings in Suites will receive welcome amenities including premium champagne, fruit bowl, flowers, and friandises"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Cardinal Suite",
+   "why": "Set on the first floor of the 16th-century Cardinal Building, named for the villa&rsquo;s founder, the Cardinal Suite pairs period grandeur with a lake panorama and a generous terrace over Villa d&rsquo;Este&rsquo;s famous gardens.",
+   "size": "108 m² (1,163 sq ft)",
+   "best_for": "Couples wanting classic Como grandeur",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "gstaad-palace",
@@ -4599,7 +4926,14 @@
    "CHF 100 hotel credit per room, per stay (2 night minimum)",
    "<b>Guaranteed 2pm late check-out</b>",
    "Welcome treat in room on arrival"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Penthouse Suite",
+   "why": "Reached by private elevator at the top of the fairy-tale castle, with three bedrooms, a roof terrace with panoramic Alpine views, and a whirlpool and private sauna in the tower.",
+   "size": "240 m² (2,583 sq ft) plus 150 m² roof terrace",
+   "best_for": "Families and groups for a ski or summer holiday",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "splendido-portofino",
@@ -4683,7 +5017,14 @@
    "A hotel credit of $90 per room or $200 per suite, per stay",
    "VIP welcome treats and a letter from the General Manager",
    "An upgrade, subject to availability at check-in"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Baronessa Suite",
+   "why": "Belmond calls it Splendido&rsquo;s crown jewel: a suite with its own private-entrance garden leading directly to the panoramic pool, plus a large terrace over the Gulf of Portofino.",
+   "sleeps": "2",
+   "best_for": "Couples who want garden privacy above Portofino",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "grand-hotel-miramare-santa-margherita",
@@ -4996,7 +5337,15 @@
    "Daily Buffet breakfast for up to two guests per bedroom, served in the restaurant",
    "Stays of 7+ nights will receive an additional $200 food and drink credit (for a total of $300 during stay)",
    "Early Check-In / Late Check-Out, subject to availability"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Signature Suite Levante",
+   "why": "One of only a handful of signature suites, with a wraparound balcony and a panoramic terrace over the Gulf of Tigullio. I stayed in a top-floor signature suite, one of the most relaxing rooms I&rsquo;ve had.",
+   "size": "42 m² (452 sq ft)",
+   "sleeps": "2",
+   "best_for": "Couples who want the best sea view on the Riviera",
+   "note": "I saw this suite on my visit."
+  }
  },
  {
   "slug": "borgo-egnazia-puglia",
@@ -5153,7 +5502,15 @@
    "A hotel credit of $90 per room or $200 per suite, per stay",
    "VIP welcome treats and a letter from the General Manager",
    "An upgrade, subject to availability at check-in"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Floresta Suite",
+   "why": "Two king bedrooms open onto a vast private terrace with its own Jacuzzi and a 180-degree panorama from Mount Etna and the Ionian Sea to the ancient Greek Theatre next door.",
+   "size": "98 m² (1,055 sq ft)",
+   "sleeps": "up to 4",
+   "best_for": "Families or two couples wanting the Etna view",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "belmond-villa-san-michele-florence",
@@ -5307,7 +5664,15 @@
    "A hotel credit of $90 per room or $200 per suite, per stay",
    "VIP welcome treats and a letter from the General Manager",
    "An upgrade, subject to availability at check-in"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Garden Junior Suite",
+   "why": "Suites tucked into the former monastery&rsquo;s gardens, with sunbeds, botanical motifs and Florence spread below. I walked through one and would choose a Garden Junior Suite above the main lawn for its privacy.",
+   "size": "from 38 m² (409 sq ft)",
+   "sleeps": "2",
+   "best_for": "Couples who want privacy above Florence",
+   "note": "I saw this suite on my visit."
+  }
  },
  {
   "slug": "four-seasons-hotel-firenze",
@@ -5442,7 +5807,13 @@
    "A $100 hotel credit ($200 in suites)",
    "Room upgrade to next category (subject to availability)",
    "Early check-in, late check-out (subject to availability)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Volterrano Suite",
+   "why": "A historic suite inside the Palazzo della Gherardesca, wrapped in 19th-century Chinese silk wallpaper painted with exotic birds and finished with a gilded headboard, a one-of-a-kind room in Florence&rsquo;s grandest garden property.",
+   "best_for": "Couples who love historic interiors",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "collegio-alla-querce-florence",
@@ -5595,7 +5966,14 @@
    "Early Check-In / Late Check-Out, subject to availability",
    "Daily breakfast for 2",
    "$100 credit"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Quercia Suite",
+   "why": "The former school&rsquo;s showstopper, a split-level suite reached by private entrance and elevator, topped by the property&rsquo;s only rooftop terrace, with a plunge pool and 360-degree views over Florence.",
+   "size": "213 m² (2,292 sq ft) plus about 125 m² (1,345 sq ft) of terrace",
+   "best_for": "Splurge stays and special celebrations",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "borgo-pignano-florence",
@@ -5710,7 +6088,14 @@
    "Bookings in our Villas with pool will receive an additional $100 Resort or Hotel credit (for a total of $200 during stay)",
    "Fresh Fruit, Flowers, a bottle of Borgo Pignano Red Wine in the room upon arrival",
    "Early check-in/late check-out, subject to availability"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Villa La Sosta",
+   "why": "A standalone residence on the Montughi hill with five en-suite bedrooms, its own pool and garden, letting a family or group have a private Florentine villa while staying minutes from the Duomo.",
+   "sleeps": "up to 10",
+   "best_for": "Families and groups in Florence",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "hotel-lungarno-florence",
@@ -5790,7 +6175,15 @@
    "Complimentary buffet breakfast",
    "$100 food and drink credit",
    "Early check-in/late check out based on availability"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Suite Picasso",
+   "why": "A suite with its own terrace right on the Arno, steps from the Ponte Vecchio, giving you the kind of river view few Florence hotels can offer.",
+   "size": "42 m² (452 sq ft)",
+   "sleeps": "2",
+   "best_for": "Art-loving couples who want the river",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "hotel-de-russie-rome",
@@ -5982,7 +6375,14 @@
    "Daily breakfast for two",
    "$100 food and drink credit",
    "Room upgrade, based on availability at check in"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Popolo Suite with Terrace",
+   "why": "A wraparound terrace looks out over Piazza del Popolo and its obelisk toward the domes of Rome, and the suite shares the property&rsquo;s famous secret garden below.",
+   "size": "100 m² (1,076 sq ft)",
+   "best_for": "Couples wanting a terrace over a Roman piazza",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "hotel-eden-rome",
@@ -6146,7 +6546,14 @@
    "<b>A one-category upgrade, guaranteed at booking</b> (rooms up to the Junior Suite category)</b>",
    "Daily breakfast for two",
    "A &euro;100 hotel credit (&euro;100 a day per bedroom in suites)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Bellavista Penthouse Suite",
+   "why": "Crowning the property&rsquo;s sixth floor, the Bellavista has floor-to-ceiling windows that open fully to sweeping Rome views, plus a study, living room and dining room for eight, a true penthouse residence near Villa Borghese.",
+   "size": "202 m² (2,174 sq ft)",
+   "best_for": "Splurge stays and entertaining",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "orient-express-la-minerva-rome",
@@ -6273,7 +6680,15 @@
    "$100 credit to be spent on property",
    "Early check-in &amp; late check-out (upon availability)",
    "Upgrade at time of check-in (upon availability)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Grand Terrace Suite",
+   "why": "Among La Minerva&rsquo;s new signature suites, this one adds a large private open-air terrace to a separate bedroom and living room, with Art Deco styling steps from the Pantheon.",
+   "size": "about 160 m² (1,722 sq ft) including a 63 m² (678 sq ft) terrace",
+   "sleeps": "2",
+   "best_for": "Couples who want outdoor space by the Pantheon",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "corinthia-rome",
@@ -6388,7 +6803,15 @@
    "Room upgrade at the time of check-in, based on availability",
    "Early check-in/late check-out, based on availability",
    "Food and drink Credit of $100 or equivalent, valid once per stay"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Aurea Penthouse",
+   "why": "Inspired by Nero&rsquo;s golden Domus Aurea, this two-bedroom residence crowns the restored palazzo on Piazza del Parlamento with an expansive private terrace over Rome&rsquo;s rooftops.",
+   "size": "105 m² (1,130 sq ft)",
+   "sleeps": "up to 4",
+   "best_for": "Families or two couples in central Rome",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "bulgari-hotel-rome",
@@ -6548,7 +6971,14 @@
    "A $100 hotel credit, once per stay",
    "Early check-in and late check-out (when available)",
    "Complimentary upgrade (if available at check-in)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "The Bulgari Suite",
+   "why": "The property&rsquo;s grand suite looks directly onto the Mausoleum of Augustus, wrapping you in Bulgari&rsquo;s marble, mosaics and Roman craftsmanship on a scale few city suites can match.",
+   "size": "about 300 m² (3,200 sq ft)",
+   "best_for": "Ultra-luxury splurges and VIP stays",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "hassler-roma",
@@ -6675,7 +7105,13 @@
    "Early check-in upon availability",
    "Sunset aperitivo",
    "Room upgrade at check-in subject to availability"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Villa Medici Penthouse",
+   "why": "On the seventh floor above the Spanish Steps, this penthouse has a huge private terrace and windows over the gardens of Villa Borghese, the kind of Roman view the Hassler is famous for.",
+   "best_for": "Couples wanting a terrace above the Spanish Steps",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "hotel-de-la-ville-rome",
@@ -6800,7 +7236,14 @@
    "Daily breakfast for two",
    "$100 food and drink credit",
    "Room upgrade, based on availability at check in"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Suite de la Ville with Terrace",
+   "why": "Atop the property near the Spanish Steps, this suite opens onto two private terraces with panoramic views across Rome&rsquo;s domes, and can join the Canova and Roma suites to form a full-floor penthouse.",
+   "size": "103 m² (1,109 sq ft) plus terraces of 65 m² and 111 m²",
+   "best_for": "Couples or families wanting outdoor space in Rome",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "casa-monti-rome",
@@ -7040,7 +7483,14 @@
    "A $100 hotel credit, once per stay",
    "Early check-in and late check-out (when available)",
    "Complimentary upgrade (if available at check-in)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Royal Suite",
+   "why": "The property&rsquo;s grandest suite, reached by private elevator, has a grand antique piano, a genuine Aubusson carpet and walls dressed in silk, travertine and bronze, a full expression of St. Regis Belle Epoque glamour.",
+   "size": "307 m² (3,299 sq ft)",
+   "best_for": "VIP stays and entertaining",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "six-senses-rome",
@@ -7173,7 +7623,15 @@
    "Complimentary room upgrade (subject to availability)",
    "Local welcome amenity",
    "Personalized welcome note"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Salviati Suite",
+   "why": "Named for the historic Palazzo Salviati Cesi Mellini, this one-bedroom suite adds a leafy outdoor terrace above the courtyard, pairing calm contemporary design with a quiet place to unwind steps from the Pantheon.",
+   "size": "77 m² (829 sq ft)",
+   "sleeps": "2",
+   "best_for": "Wellness-minded couples",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "rosewood-castiglion-del-bosco-tuscany",
@@ -7248,7 +7706,15 @@
    "Complimentary one-category upgrade at booking or upon arrival (varies by hotel)",
    "Personalized welcome",
    "Pre-registration prior to arrival"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Casa del Vescovo",
+   "why": "Once a bishop&rsquo;s home, this historic two-bedroom suite with Florentine furnishings overlooks the medieval borgo and the Val d&rsquo;Orcia, with breakfast delivered each morning, a private-home feel within the Brunello estate.",
+   "size": "about 200 m² (2,150 sq ft)",
+   "sleeps": "up to 5",
+   "best_for": "Families or two couples",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "belmond-castello-di-casole-tuscany",
@@ -7452,7 +7918,15 @@
    "Complimentary room upgrade (subject to availability)",
    "Early check-in / late check-out (subject to availability)",
    "Complimentary roundtrip private airport transfers to Peretola Airport for bookings at Villa San Luigi"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Heritage Suite",
+   "why": "Inside the 12th-century castle itself, these suites keep original frescoed walls and ceilings and historic fireplaces, so you sleep among centuries of Chianti history with COMO&rsquo;s calm, modern comfort.",
+   "size": "70 to 77 m² (753 to 829 sq ft)",
+   "sleeps": "up to 3",
+   "best_for": "Couples who love history",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "borgo-pignano-volterra-tuscany",
@@ -7828,7 +8302,15 @@
    "Daily breakfast for up to two guests per bedroom, served in the restaurant",
    "$100 equivalent hotel/resort credit in local currency, to be used during the stay",
    "Early check-in and late check-out, subject to availability"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Signature Suite L&rsquo;Uliveta",
+   "why": "A two-bedroom signature suite inside the medieval Chianti hamlet, with a separate living room and a terrace, giving families or two couples room to settle in among the vineyards and olive groves.",
+   "size": "about 100 m² (1,076 sq ft)",
+   "sleeps": "up to 4",
+   "best_for": "Families or two couples",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "il-sereno-lake-como",
@@ -7953,7 +8435,15 @@
    "Early check-in, late check-out upon availability",
    "Upgrade upon availability",
    "$25 credit at the bar per room per stay"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Grand Suite Lago",
+   "why": "Patricia Urquiola&rsquo;s walnut, stone and glass frame a head-on view of the lake, with a furnished private terrace right above the water. This is where Il Sereno&rsquo;s magic starts.",
+   "size": "about 65 to 85 m² (700 to 914 sq ft) including terrace",
+   "sleeps": "2",
+   "best_for": "Couples who want a modern lakefront suite",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "grand-hotel-tremezzo-lake-como",
@@ -8076,7 +8566,15 @@
    "Daily breakfast for up to 2 guests per bedroom, served in the restaurant",
    "$100 resort or hotel credit to use during the stay",
    "Early check-in and late check-out, subject to availability"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Rooftop Front Suite",
+   "why": "Up on the rooftop, the private terrace has its own Jacuzzi mini-pool facing straight across the lake to Bellagio, the dreamiest version of the Tremezzo view everyone comes to photograph.",
+   "size": "terrace about 300 sq ft (28 m²)",
+   "sleeps": "2",
+   "best_for": "Couples wanting the iconic Bellagio view",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "villa-serbelloni-bellagio",
@@ -8355,7 +8853,15 @@
    "Room upgrade to the next room category, subject to availability at the time of check-in",
    "Early check-in, subject to availability at the time of check-in",
    "Late check-out, subject to availability"
-  ]
+  ],
+  "signature_suite": {
+   "name": "The Forestis Villa",
+   "why": "A 1912 sanatorium building turned five-bedroom private villa, with its own 400 m² spa, a heated indoor-outdoor pool and a dedicated team, all facing the Odle peaks in complete privacy.",
+   "size": "about 1,200 m² (12,900 sq ft)",
+   "sleeps": "up to 10",
+   "best_for": "Families and groups wanting total privacy",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "belmond-hotel-caruso-ravello",
@@ -8594,7 +9100,15 @@
    "Welcome bottle of Mar-a-viglia, the white wine produced at Palazzo Avino&rsquo;s La Cascinetta vineyard",
    "USD 100 (&euro;80) spa credit to be used during the stay; not applicable toward other charges",
    "Departure gift"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Infinito Suite",
+   "why": "Redesigned in 2023 by Giuliano Andrea Dell&rsquo;Uva, this two-level suite sits at the property&rsquo;s highest point, with a private terrace and outdoor Jacuzzi looking out over the Amalfi Coast.",
+   "size": "about 100 m² (1,076 sq ft)",
+   "sleeps": "2",
+   "best_for": "Couples wanting a top-of-the-property hideaway",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "lake-como-edition",
@@ -8711,7 +9225,13 @@
    "A $100 hotel credit, once per stay",
    "Early check-in and late check-out (when available)",
    "Complimentary upgrade (if available at check-in)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Penthouse 1",
+   "why": "I loved the arches and light in this top-floor penthouse, which runs along the restored lakeside villa with a generous terrace facing the lake.",
+   "best_for": "Design-loving couples",
+   "note": "I saw this suite on my visit."
+  }
  },
  {
   "slug": "mandarin-oriental-lago-di-como",
@@ -8786,7 +9306,15 @@
    "$100 food and drink and $100 Spa credit for guests staying in suites per hotel stay (credit per suite)",
    "$500 concierge credit per mandarin oriental exceptional home stay",
    "Personalised welcome amenity"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Duplex Suite",
+   "why": "Set inside the historic Villa Roccabruna, these suites spread across two levels with original Italian marble bathrooms and partial lake views, giving you about twice the space of a Junior Suite.",
+   "size": "about 66 m² (710 sq ft)",
+   "sleeps": "2",
+   "best_for": "Couples who want room to spread out",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "le-meurice-paris",
@@ -8855,7 +9383,14 @@
    "<b>A one-category upgrade, guaranteed at booking</b> (rooms up to the Junior Suite category)</b>",
    "Daily breakfast for two",
    "A &euro;100 hotel credit (&euro;100 a day per bedroom in suites)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Belle Etoile Suite",
+   "why": "A seventh-floor penthouse crowning the property, with a terrace wrapping 360 degrees over the Tuileries, the Eiffel Tower and the rooftops of Paris; few hotel suites anywhere offer this view.",
+   "size": "620 m² (6,674 sq ft) including 300 m² terrace",
+   "best_for": "Milestone celebrations",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "the-peninsula-paris",
@@ -8926,7 +9461,14 @@
    "<b>Guaranteed room upgrade</b>",
    "&ldquo;Peninsula Time&rdquo; flexible check-in and check-out programme",
    "Complimentary daily breakfast for up to two persons"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Katara Suite",
+   "why": "Its own rooftop garden looks straight across the Paris skyline to the Eiffel Tower, with a balcony over Avenue Kléber too, an outdoor living room in the sky that sets it apart from every other suite in the city.",
+   "size": "185 m² (1,990 sq ft) plus 260 m² rooftop garden",
+   "best_for": "Couples or families who want private outdoor space in Paris",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "hotel-barriere-fouquets-paris",
@@ -8997,7 +9539,14 @@
    "Complimentary daily breakfast for up to two guests per bedroom",
    "For stays of two nights or more: Complimentary one-way airport transfer",
    "Complimentary minibar offering a selection of non-alcoholic drinks and snacks"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Harcourt Paris Suite",
+   "why": "The property&rsquo;s flagship, styled after the legendary Studio Harcourt portrait studio, with gray and gold tones, a dining room, a large lounge and a private terrace above the inner courtyard, steps from the Champs-Élysées.",
+   "size": "200 m² (2,152 sq ft)",
+   "best_for": "Film and fashion lovers who want an apartment feel",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "hotel-de-crillon-paris",
@@ -9072,7 +9621,14 @@
    "Complimentary one-category upgrade at booking or upon arrival (varies by hotel)",
    "Personalized welcome",
    "Pre-registration prior to arrival"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Les Grands Appartements",
+   "why": "Designed by Karl Lagerfeld on the fourth floor, these two suites overlook Place de la Concorde and the Eiffel Tower and can join with an adjoining bedroom into a three-bedroom Paris apartment.",
+   "sleeps": "6 (combined three-bedroom)",
+   "best_for": "Design lovers and families",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "amangiri-utah",
@@ -9142,7 +9698,15 @@
    "Full breakfast for two",
    "Room upgrade subject to availability on check in",
    "Early check-in and late check-out, subject to availability"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Girijaala Suite",
+   "why": "Set against the mesa ridge, this suite has a 46-foot private pool, a sky lounge and a terrace made for desert stargazing. It is the purest expression of Amangiri&rsquo;s architecture-meets-canyon drama.",
+   "size": "3,734 sq ft (347 m²)",
+   "sleeps": "2",
+   "best_for": "Couples seeking a once-in-a-lifetime desert escape",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "six-senses-ibiza",
@@ -9213,7 +9777,14 @@
    "Complimentary room upgrade (subject to availability)",
    "Local welcome amenity",
    "Personalized welcome note"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Sea View Cave Suite",
+   "why": "Built into the cliff, it has a large terrace leading out to the water&rsquo;s edge with sweeping sea views, a natural, elemental hideaway unique on the island.",
+   "sleeps": "2",
+   "best_for": "Couples",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "cheval-blanc-randheli-maldives",
@@ -9277,7 +9848,14 @@
   "perks_html": "Work with me and you get two things: Fora perks, and someone who knows Cheval Blanc Randheli personally. As a Fora X advisor, my clients receive a space-available upgrade, daily breakfast, and a hotel credit. I know the property and the team, so I personalize your stay, from the room I request to what&rsquo;s arranged before you arrive, and I&rsquo;m your direct line to them while you&rsquo;re there. Rates are identical to booking direct.",
   "cta_island_text": "The Fifteen",
   "cta2_text": "My Hotel Tennis Ranking",
-  "cta2_href": "top-hotel-tennis-courts.html"
+  "cta2_href": "top-hotel-tennis-courts.html",
+  "signature_suite": {
+   "name": "Private Island",
+   "why": "A four-bedroom villa on its own island within the Randheli lagoon, with dedicated staff and Cheval Blanc&rsquo;s art-filled design, the most complete form of privacy at a resort already known for it.",
+   "size": "over 2,200 m² (23,680 sq ft) indoor and outdoor",
+   "best_for": "Families and groups wanting total privacy",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "bawah-reserve-indonesia",
@@ -9341,7 +9919,13 @@
   "perks_html": "Work with me and you get two things: Fora perks, and someone who knows Bawah personally. As a Fora X advisor, my clients receive a space-available upgrade, daily breakfast, and a hotel credit. I know the property and the team, so I personalize your stay, from the room I request to what&rsquo;s arranged before you arrive, and I&rsquo;m your direct line to them while you&rsquo;re there. Rates are identical to booking direct.",
   "cta_island_text": "My Hotel Tennis Ranking",
   "cta2_text": "All Hotel Guides",
-  "cta2_href": "hotel-guides.html"
+  "cta2_href": "hotel-guides.html",
+  "signature_suite": {
+   "name": "Overwater Bungalow",
+   "why": "Bamboo-built bungalows on stilts over a clear marine-protected lagoon in the remote Anambas Islands, with all meals, drinks and spa treatments included, so the reef and the quiet are the whole agenda.",
+   "best_for": "Couples",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "mauna-kea-beach-hotel-hawaii",
@@ -9412,7 +9996,14 @@
    "Early check-in and late check-out (when available)",
    "Complimentary upgrade (if available at check-in)",
    "Personalized welcome note from GM"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Mauna Kea Suite",
+   "why": "Perched on the top floor of the main tower, this suite has a separate living room, dining room and bedroom, plus a large walk-out lanai over Kauna&rsquo;oa Bay. It is the grand way to experience Laurance Rockefeller&rsquo;s landmark resort.",
+   "size": "1,610 sq ft (150 m²) including lanai",
+   "best_for": "Couples or small families wanting classic Hawaii",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "soneva-jani-maldives",
@@ -9481,7 +10072,13 @@
    "Upgrade on arrival, subject to availability",
    "Daily full breakfast for up to two guests per bedroom, served in the hotel restaurant",
    "Early Check-In / Late Check-Out, subject to availability"
-  ]
+  ],
+  "signature_suite": {
+   "name": "1 Bedroom Water Retreat with Slide",
+   "why": "An overwater villa with a water slide from the rooftop deck into the lagoon and a retractable roof over the bed for stargazing, playful and unforgettable in equal measure.",
+   "best_for": "Couples and families with older kids",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "joali-being-maldives",
@@ -9620,7 +10217,14 @@
    "A $100 hotel credit ($200 in suites)",
    "Room upgrade to next category (subject to availability)",
    "Early check-in, late check-out (subject to availability)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Kahuwai Suite",
+   "why": "An oceanfront suite with an extended lanai and its own infinity-edge pool overlooking Kumukea Beach. It delivers Hualalai&rsquo;s barefoot luxury with complete privacy steps from the sand.",
+   "size": "1,367 sq ft (127 m²)",
+   "best_for": "Couples or families wanting a private pool by the beach",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "four-seasons-lanai-hawaii",
@@ -9690,7 +10294,14 @@
    "A $100 hotel credit ($200 in suites)",
    "Room upgrade to next category (subject to availability)",
    "Early check-in, late check-out (subject to availability)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Alii Royal Suite",
+   "why": "The resort&rsquo;s largest suite, with bespoke Hawaiian furnishings, an open-concept living and dining space, and a Japanese wood soaking tub. Guests also receive a complimentary Jeep or Tesla to explore the island.",
+   "size": "3,984 sq ft (370 m²)",
+   "best_for": "Celebrations and island explorers",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "auberge-du-soleil-napa",
@@ -9761,7 +10372,14 @@
    "One category upgrade at time of booking, subject to availability",
    "Early check-in on arrival, subject to availability",
    "Late check-out,, subject to availability on day of departure"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Private Maison",
+   "why": "A free-standing two-bedroom maison on the olive-studded hillside, with more than 1,800 square feet of indoor-outdoor space overlooking the valley. It is the most private way to enjoy the property&rsquo;s famous Rutherford views.",
+   "size": "1,800 sq ft (167 m²) indoor and outdoor",
+   "best_for": "Two couples or a family",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "aman-kyoto",
@@ -9831,7 +10449,14 @@
    "Daily Japanese or Western set breakfast for two per room at Living Pavilion",
    "Room upgrade subject to availability on check in",
    "Early check-in and late check-out, subject to availability"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Washigamine Pavilion",
+   "why": "The property&rsquo;s largest accommodation, a standalone pavilion facing east for sunrise over the moss garden, with a forest trail leading from the door, in Aman&rsquo;s hidden garden below Hidari Daimonji.",
+   "size": "241 m² (2,594 sq ft)",
+   "best_for": "Families or couples wanting a private retreat",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "capella-kyoto",
@@ -9903,7 +10528,15 @@
    "Room upgrade at check-in (subject to availability)",
    "Early check-in &amp; late check-out (subject to availability)",
    "USD 100 hotel or resort credit (once per stay)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Capella Suite",
+   "why": "The top-floor two-bedroom suite looks over Kenninji Temple in Miyagawacho, with a tatami dining area and Capella Curates experiences, onsen time and an arrival massage included.",
+   "size": "206 m² (2,217 sq ft)",
+   "sleeps": "6",
+   "best_for": "Families or couples who want space in Gion",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "ritz-carlton-kyoto",
@@ -9974,7 +10607,14 @@
    "A $100 hotel credit, once per stay",
    "Early check-in and late check-out (when available)",
    "Complimentary upgrade (if available at check-in)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "The Ritz-Carlton Suite",
+   "why": "The largest suite overlooks the Kamo River toward the Higashiyama mountains, with a fireplace, balcony and spacious living room, classic Kyoto views from a calm riverside base.",
+   "size": "212 m² (2,281 sq ft)",
+   "best_for": "Couples and special occasions",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "aman-tokyo",
@@ -10044,7 +10684,14 @@
    "Daily full breakfast for two at Arva (Japanese or American breakfast)",
    "Room upgrade subject to availability on check in",
    "Early check-in and late check-out, subject to availability"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Aman Suite",
+   "why": "High above Otemachi, the property&rsquo;s largest suite takes in the Imperial Palace gardens, Shinjuku and, on clear days, Mount Fuji, with a stone furo tub and a dining table for six.",
+   "size": "157 m² (1,690 sq ft)",
+   "best_for": "Couples and business travelers who entertain",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "mandarin-oriental-tokyo",
@@ -10115,7 +10762,14 @@
    "$100 food and drink and $100 Spa credit for guests staying in suites per hotel stay (credit per suite)",
    "$500 concierge credit per mandarin oriental exceptional home stay",
    "Personalised welcome amenity"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Presidential Suite",
+   "why": "High in Nihonbashi with views of Mount Fuji and Tokyo Bay, it has a separate study, walk-in wardrobe and dining room for eight, perfect for hosting in Tokyo.",
+   "size": "250 m² (2,691 sq ft)",
+   "best_for": "Entertaining and longer city stays",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "peninsula-tokyo",
@@ -10186,7 +10840,15 @@
    "&ldquo;Peninsula Time&rdquo; flexible check-in and check-out programme",
    "Complimentary daily breakfast for up to two persons",
    "Upgraded welcome amenity"
-  ]
+  ],
+  "signature_suite": {
+   "name": "The Peninsula Suite",
+   "why": "On the 23rd floor overlooking Hibiya Park and the Imperial Palace Gardens, styled in contemporary Japanese minimalism, it is one of the largest suites in Tokyo.",
+   "size": "347 m² (3,730 sq ft)",
+   "sleeps": "3 adults (up to 5 with children)",
+   "best_for": "Families and milestone stays",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "four-seasons-safari-lodge-serengeti",
@@ -10256,7 +10918,13 @@
    "A $100 hotel credit ($200 in suites)",
    "Room upgrade to next category (subject to availability)",
    "Early check-in, late check-out (subject to availability)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Presidential Villa",
+   "why": "A three-bedroom villa with an infinity-edge pool and its own private watering hole, so elephants and other wildlife can come to you between game drives.",
+   "best_for": "Families and safari groups",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "angama-mara-kenya",
@@ -10320,7 +10988,14 @@
   "perks_html": "Work with me and you get two things: Fora perks, and someone who knows Angama Mara personally. As a Fora X advisor, my clients receive a space-available upgrade, daily breakfast, and a hotel credit. I know the property and the team, so I personalize your stay, from the room I request to what&rsquo;s arranged before you arrive, and I&rsquo;m your direct line to them while you&rsquo;re there. Rates are identical to booking direct.",
   "cta_island_text": "My Featured Destinations",
   "cta2_text": "All Hotel Guides",
-  "cta2_href": "hotel-guides.html"
+  "cta2_href": "hotel-guides.html",
+  "signature_suite": {
+   "name": "Tented Suite",
+   "why": "Perched on the edge of the Great Rift Valley escarpment, each suite has an 11-meter wall of floor-to-ceiling glass looking straight down over the Maasai Mara, a view you wake up to and never forget.",
+   "size": "over 100 m² (1,076 sq ft) including deck",
+   "best_for": "Couples and first-time safari travelers",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "sanctuary-olonana-kenya",
@@ -10384,7 +11059,13 @@
   "perks_html": "Work with me and you get two things: Fora perks, and someone who knows Olonana personally. As a Fora X advisor, my clients receive a space-available upgrade, daily breakfast, and a hotel credit. I know the property and the team, so I personalize your stay, from the room I request to what&rsquo;s arranged before you arrive, and I&rsquo;m your direct line to them while you&rsquo;re there. Rates are identical to booking direct.",
   "cta_island_text": "My Featured Destinations",
   "cta2_text": "All Hotel Guides",
-  "cta2_href": "hotel-guides.html"
+  "cta2_href": "hotel-guides.html",
+  "signature_suite": {
+   "name": "Geoffrey Kent Suite",
+   "why": "Named for A&K&rsquo;s founder, it sits on a private stretch of the Mara River with glass walls, a wraparound deck and a heated infinity pool, plus its own chef, vehicle and guide.",
+   "best_for": "Families or small groups wanting a private safari",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "montage-los-cabos",
@@ -10454,7 +11135,14 @@
    "Room upgrade at the time of check in, based on availability",
    "Early check in/late check out, based on availability",
    "Food and drink Credit of $100 or equivalent, valid once per stay"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Beach Front Presidential Two Bedroom Suite",
+   "why": "Steps from the swimmable sands of Santa Maria Bay, this suite opens to a patio with its own pool and outdoor spa bath, plus full ocean views. It is the resort&rsquo;s top suite and a true beach-house experience.",
+   "sleeps": "6",
+   "best_for": "Families or couples who want beachfront privacy",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "oneandonly-palmilla-los-cabos",
@@ -10527,7 +11215,15 @@
    "Upgrade on arrival, subject to availability",
    "Daily Full Breakfast for up to two guests per bedroom, served in the restaurant",
    "Early Check-In / Late Check-Out, subject to availability"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Villa One",
+   "why": "A two-story, four-bedroom villa with a private infinity pool, 24-hour butler and personal chef, set within one of Los Cabos&rsquo; most storied resorts. It is the ultimate private estate stay with full resort access.",
+   "size": "14,950 sq ft (1,390 m²)",
+   "sleeps": "10",
+   "best_for": "Milestone celebrations and large families",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "chileno-bay-los-cabos",
@@ -10596,7 +11292,15 @@
    "Upgrade on arrival, subject to availability",
    "Daily breakfast credit per person, for up to two guests per room",
    "Early Check-In / Late Check-Out, subject to availability"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Three Bedroom Sky Villa",
+   "why": "A top-floor penthouse with a private rooftop pool, fireplace, outdoor bar and grill, and panoramic views of the Sea of Cortez, with dedicated butler service. It feels like owning the best home on the bay.",
+   "size": "5,700 sq ft (530 m²)",
+   "sleeps": "6",
+   "best_for": "Families and friends seeking a residence-style stay",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "las-ventanas-los-cabos",
@@ -10667,7 +11371,14 @@
    "Daily breakfast for up to two people per bedroom",
    "Complimentary one-category upgrade at booking or upon arrival (varies by hotel)",
    "Personalized welcome"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Ty Warner Mansion",
+   "why": "A 28,000-square-foot clifftop estate with two ocean-view master suites opening onto a sweeping pool deck and nearly 7,000 square feet of outdoor space. It is one of the most exclusive stays in Mexico.",
+   "size": "28,000 sq ft (2,601 m²)",
+   "best_for": "Once-in-a-lifetime celebrations",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "oneandonly-mandarina",
@@ -10736,7 +11447,13 @@
    "Upgrade on arrival, subject to availability",
    "Daily Full breakfast for two guests per bedroom, served in Alma Restaurant",
    "Early Check-In / Late Check-Out, subject to availability"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Treehouse",
+   "why": "Lifted high into the rainforest canopy, each treehouse has a private terrace and plunge pool among the trees and volcanic rock. There is nothing else quite like it on Mexico&rsquo;s Pacific coast.",
+   "best_for": "Couples seeking a romantic, nature-immersed stay",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "four-seasons-punta-mita",
@@ -10806,7 +11523,14 @@
    "A $100 hotel credit ($200 in suites)",
    "Room upgrade to next category (subject to availability)",
    "Early check-in, late check-out (subject to availability)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Oceanfront Plunge Pool Suite",
+   "why": "A one-bedroom suite whose private terrace and plunge pool look straight out to white-sand beaches and the Pacific. It captures Punta Mita&rsquo;s peninsula setting with privacy that standard rooms cannot match.",
+   "size": "1,625 sq ft (151 m²) indoor and outdoor",
+   "best_for": "Couples wanting oceanfront privacy",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "patina-maldives",
@@ -10876,7 +11600,13 @@
    "Room upgrade at check-in, subject to availability",
    "Early check-in and late check-out, subject to availability",
    "USD 100 hotel or resort credit, once per stay"
-  ]
+  ],
+  "signature_suite": {
+   "name": "The Beach House",
+   "why": "A two-story, three-bedroom residence with a rooftop terrace and a 21-meter pool in its private garden, described by Patina as the most exclusive three-bedroom residence in the Maldives.",
+   "best_for": "Families and groups",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "six-senses-kanuhura-maldives",
@@ -11017,7 +11747,14 @@
    "A $100 hotel credit ($200 in suites)",
    "Room upgrade to next category (subject to availability)",
    "Early check-in, late check-out (subject to availability)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Three-Bedroom Kuda Estate",
+   "why": "The reimagined former Royal Villa, fully renovated in 2025, set around a central pool on its own stretch of beach, with a private treehouse, now with three bedrooms for families.",
+   "size": "262 m² (2,820 sq ft) interior plus 214 m² (2,303 sq ft) exterior",
+   "best_for": "Families and multigenerational groups",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "four-seasons-landaa-giraavaru-maldives",
@@ -11087,7 +11824,13 @@
    "A $100 hotel credit ($200 in suites)",
    "Room upgrade to next category (subject to availability)",
    "Early check-in, late check-out (subject to availability)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Landaa Estate",
+   "why": "Renovated in 2025 as the resort&rsquo;s largest accommodation, with five bedrooms across pavilions, 80 meters of private beach and a 20-meter lap pool in the Baa Atoll UNESCO Biosphere Reserve.",
+   "best_for": "Large families and groups",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "slug": "banyan-tree-vabbinfaru-maldives",
@@ -11158,7 +11901,15 @@
    "$100 credit to be spent on property",
    "Early check-in &amp; late check-out (upon availability)",
    "Upgrade at time of check-in (upon availability)"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Grand Beachfront Pool Villa",
+   "why": "The largest villa on this small, reef-ringed island, with a private pool on the sand, giving barefoot Maldives charm with room for a family.",
+   "size": "132 m² (1,420 sq ft)",
+   "sleeps": "5",
+   "best_for": "Families or couples wanting extra space",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "island": "London",
@@ -11239,7 +11990,15 @@
    "A hotel credit of $90 per room or $200 per suite",
    "VIP welcome treats and a letter from the General Manager",
    "An upgrade, subject to availability"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Penthouse Suite",
+   "why": "The top-floor suite on the fifth floor, with private terrace space and views over leafy Cadogan Place, and the option to open it into a two-bedroom apartment or take the whole floor.",
+   "size": "104 m² (1,119 sq ft)",
+   "sleeps": "2, or up to seven bedrooms with the full floor",
+   "best_for": "Couples who want a Chelsea home base; families taking the floor",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "island": "London",
@@ -11321,7 +12080,15 @@
    "Daily breakfast for two per bedroom",
    "An &pound;85 food and drink or spa credit",
    "A note and amenity from the Managing Director"
-  ]
+  ],
+  "signature_suite": {
+   "name": "Grand Manor House Wing",
+   "why": "A single-level, 585 m² wing of the Edwardian building with its own private entrance, lift and even its own postcode, WC1V 7EN, said to be the only hotel suite in the world with one.",
+   "size": "585 m² (6,295 sq ft)",
+   "sleeps": "Up to seven bedrooms with connecting rooms",
+   "best_for": "Multi-generational families, VIP privacy",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "island": "London",
@@ -11398,7 +12165,14 @@
    "A personalized welcome amenity",
    "On refundable rates: daily breakfast for two and a &pound;20 credit per day"
   ],
-  "hide_hero_in_gallery": true
+  "hide_hero_in_gallery": true,
+  "signature_suite": {
+   "name": "The Penthouse",
+   "why": "Martin Brudnizki&rsquo;s most exuberant room, with Murano glass chandeliers, velvet walls and Pierre Frey fabrics, plus a private terrace looking out over the Soho skyline and a marble bathroom with a freestanding tub.",
+   "size": "89 m² (958 sq ft)",
+   "best_for": "Couples celebrating in Soho",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "island": "London",
@@ -11613,7 +12387,15 @@
     "h": 765,
     "caption": "Newman Street, Fitzrovia"
    }
-  ]
+  ],
+  "signature_suite": {
+   "name": "The Penthouse",
+   "why": "A rooftop suite over Fitzrovia with a 130 m² private terrace set up for entertaining: dining for eight, a full-size private sauna and a cold plunge, a short walk from Soho.",
+   "size": "110 m² (1,184 sq ft), plus a 130 m² (1,399 sq ft) terrace",
+   "sleeps": "2, or the whole four-bedroom top floor",
+   "best_for": "Couples, or friends taking the top floor",
+   "note": "I saw this suite on my visit."
+  }
  },
  {
   "island": "London",
@@ -11779,7 +12561,15 @@
     "h": 934,
     "caption": "The park side"
    }
-  ]
+  ],
+  "signature_suite": {
+   "name": "Royal Suite",
+   "why": "The property&rsquo;s largest suite, with three en-suite bedrooms, dining for ten and a balcony running the length of the suite over Hyde Park; the corridor can be closed off for complete privacy.",
+   "size": "242 m² (2,605 sq ft)",
+   "sleeps": "Up to 6 in three bedrooms",
+   "best_for": "Families and VIPs who want park views and privacy",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "island": "London",
@@ -11996,6 +12786,14 @@
      "caption": "Marble, a double vanity and a deep tub"
     }
    ]
+  },
+  "signature_suite": {
+   "name": "The Mayfair Penthouse",
+   "why": "A four-bedroom home on top of Mayfair, wrapped in a planted terrace with a spiral stair to a roof deck, every bedroom finished differently in hand-painted blossom, mother-of-pearl or ginkgo leaves.",
+   "size": "506 m² (5,444 sq ft), plus 232 m² (2,500 sq ft) of terraces",
+   "sleeps": "Four bedrooms",
+   "best_for": "Families, New Year's Eve celebrations",
+   "note": "I saw this suite on my visit."
   }
  },
  {
@@ -12574,6 +13372,14 @@
    "heading": "The Apartment, room by room",
    "alt": "Floor plan of The Apartment at The Connaught: main bedroom, dressing room, bathroom, living room, dining room, kitchen, two terraces and the connecting Deluxe Room 601",
    "caption": "Floor plan courtesy of The Connaught. Tap to see it full size."
+  },
+  "signature_suite": {
+   "name": "The Apartment",
+   "why": "The Connaught&rsquo;s signature suite on the top floor, with a living room and dining room for eight each opening onto its own teak terrace, and lower ceilings that make it feel like a cozy Mayfair loft.",
+   "size": "285 m² (3,068 sq ft)",
+   "sleeps": "2, or 4 with the connecting room",
+   "best_for": "Long stays, hosting dinner in Mayfair",
+   "note": "I saw this suite on my visit."
   }
  },
  {
@@ -12732,7 +13538,13 @@
     "h": 1400,
     "caption": "The Garden Bar at Christmas"
    }
-  ]
+  ],
+  "signature_suite": {
+   "name": "Royal Suite",
+   "why": "The suite where Catherine Middleton spent the night before her 2011 royal wedding, with French windows onto a balcony overlooking the property&rsquo;s private garden.",
+   "best_for": "Royal-wedding romantics, anniversaries",
+   "note": "Details from the hotel. Ask me for current photos and rates."
+  }
  },
  {
   "island": "London",
@@ -13210,7 +14022,14 @@
     "h": 1240,
     "caption": "The spa arrival (rendering)"
    }
-  ]
+  ],
+  "signature_suite": {
+   "name": "Royal Suite",
+   "why": "The suite inside the arch itself, on the central fourth-floor bridge, its windows aligned with the ceremonial balcony and looking straight down The Mall to Buckingham Palace. For a royal procession, nothing compares.",
+   "best_for": "Royal occasions, once-in-a-lifetime celebrations",
+   "note": "I saw it on my hard-hat tour, November 2026. Opening 2027; ask me to get on the list.",
+   "eyebrow": "The signature suite"
+  }
  },
  {
   "island": "London",
@@ -13563,7 +14382,14 @@
     "h": 830,
     "caption": "The bar at Christmas"
    }
-  ]
+  ],
+  "signature_suite": {
+   "name": "The Royal Penthouse",
+   "why": "A London townhouse on the roof: two levels joined by a spiral staircase and private lift, dining for ten, its own spa suite with a fireplace and round tub, and a wraparound terrace over the Thames.",
+   "sleeps": "Up to four bedrooms",
+   "best_for": "Multi-generational families, milestone celebrations",
+   "note": "I saw this suite on my visit."
+  }
  },
  {
   "island": "London",
@@ -14023,7 +14849,13 @@
    "A hotel credit of &pound;100 to &pound;250 per stay",
    "A VIP seasonal welcome amenity",
    "Early check-in and late check-out, subject to availability"
-  ]
+  ],
+  "signature_suite": {
+   "name": "The Corner Park Suite",
+   "why": "The standout suite in an all-suite Richard Rogers building, on the corner facing Hyde Park and big enough for a proper dining table.",
+   "best_for": "Couples or a small family wanting park views",
+   "note": "I saw this suite on my visit."
+  }
  },
  {
   "island": "London",
