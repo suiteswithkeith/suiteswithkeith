@@ -12758,20 +12758,20 @@
   "perfect_for": "Value seekers, couples, theater lovers, runners, anyone who wants a central base with river views",
   "region_html": "180 The Strand, Temple, London",
   "rank_text": "London&rsquo;s newest opening, and my pick for value &middot; London guide",
-  "stat1_num": "123",
-  "stat1_label": "Bedrooms, Studios And River Lofts",
+  "stat1_num": "105",
+  "stat1_label": "Keys, Including 15 River Lofts",
   "stat2_num": "25+",
   "stat2_label": "London Hotels Seen, Best Value",
   "cta_line": "A river view, a studio or a suite? Tell me your dates and I&rsquo;ll set it up.",
   "intro": [
    "St. Clement is one of London&rsquo;s newest hotels, and one of its coolest: Nick Jones&rsquo;s first hotel since founding Soho House, opened in 2026 on the Thames in Temple. Going in, I half expected the service to be a little too cool. It wasn&rsquo;t. I was whisked inside the moment I arrived and immediately felt welcomed: warm, kind and proactive, with personality but refined. That&rsquo;s very hard to teach, and it&rsquo;s no surprise that so many of the team came from the Maybourne group.",
    "New hotels almost always have service kinks in their first months. I didn&rsquo;t find any here.",
-   "What sets it apart is how much is included. The non-alcoholic minibar and snacks are complimentary in every room, and in the Studios and River Lofts the alcohol is included too, plus coffee in the morning, laundry and pressing, and a full vanity kit, which I&rsquo;ve never seen included before. After visiting more than 25 hotels across London, I&rsquo;m hard pressed to name another that offers this much value."
+   "What sets it apart is how much is included. The non-alcoholic minibar and snacks are complimentary in every room, and in the Studios and River Lofts the alcohol is included too, plus tea and coffee whenever you like, laundry and pressing, and a full vanity kit, which I&rsquo;ve never seen included before. After visiting more than 25 hotels across London, I&rsquo;m hard pressed to name another that offers this much value."
   ],
   "stood_out": [
    {
     "b": "The most included in London.",
-    "t": "Complimentary snacks and non-alcoholic drinks in every room, morning coffee, laundry and pressing, and a full vanity kit."
+    "t": "Complimentary snacks and non-alcoholic drinks in every room, tea and coffee, laundry and pressing, and a full vanity kit."
    },
    {
     "b": "The small luxuries.",
@@ -12801,7 +12801,7 @@
    },
    {
     "b": "No house car yet.",
-    "t": "An easy fix, and I&rsquo;m happy to arrange a car for you. Toilets aren&rsquo;t Toto, if that matters to you."
+    "t": "An easy fix, and I&rsquo;m happy to arrange a car for you. If you care about Toto toilets, book a River Loft: they all have them, as do some of the Studios."
    },
    {
     "b": "Compare the rest of London.",
@@ -12925,7 +12925,7 @@
   "rooms_gallery": {
    "eyebrow": "The top of the building",
    "heading": "The River Lofts",
-   "intro": "Above the bedrooms and studios are 14 River Lofts and the River Penthouse, with glass on three sides looking across the Thames to the South Bank and the OXO Tower. Think oak shelving, a record player and room to spread out, with the drinks included.",
+   "intro": "There are 105 keys: 90 bedrooms and studios, plus 15 River Lofts, including the River Penthouse. The Lofts have glass on three sides looking across the Thames to the South Bank and the OXO Tower. Think oak shelving, a record player and room to spread out, with the drinks included.",
    "photos": [
     {
      "src": "/images/hotels/st-clement/loft-living.jpg",
