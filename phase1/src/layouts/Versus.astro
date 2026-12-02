@@ -99,6 +99,7 @@ const richCss = `.vs-guide{display:grid;gap:44px;grid-template-columns:1fr}@medi
   <div class="container" style="max-width:860px;">
     <span class="eyebrow reveal" style="display:block; margin-bottom:16px;">The question behind the question</span>
     <h2 class="display-l reveal" set:html={g.verdict.h2} />
+    {g.verdict.pick && <p class="reveal vs-pick" style="margin-top:20px; display:inline-block; border:1px solid var(--brass-on-dark, #BE975A); padding:10px 16px; font-size:13px; letter-spacing:.2em; text-transform:uppercase; color:var(--brass-on-dark, #BE975A);" set:html={'My pick: ' + g.verdict.pick} />}
     {g.verdict.paras.map((p) => (
       <p class="body-2 reveal" style="margin-top:22px; max-width:56ch;" set:html={p} />
     ))}
