@@ -11998,7 +11998,33 @@
    "sleeps": "2, or up to seven bedrooms with the full floor",
    "best_for": "Couples who want a Chelsea home base; families taking the floor",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Junior Suite",
+    "size": "39–48 m² (420–517 sq ft)",
+    "f": "Couples who want suite space, since the few entry and superior rooms sell out first.",
+    "top": false
+   },
+   {
+    "name": "Deluxe Junior Suite",
+    "size": null,
+    "f": "Couples after the hotel&rsquo;s most characterful layout, on the fifth floor; note three steps inside.",
+    "top": false
+   },
+   {
+    "name": "Suite",
+    "size": "51–155 m² (549–1,668 sq ft)",
+    "f": "Longer stays or anyone wanting a separate living room with views over Pont Street.",
+    "top": false
+   },
+   {
+    "name": "Penthouse Suite",
+    "size": "104 m² (1,119 sq ft)",
+    "f": "Couples wanting terrace space over Cadogan Place, or families taking the whole top floor.",
+    "top": true
+   }
+  ]
  },
  {
   "island": "London",
@@ -12088,7 +12114,39 @@
    "sleeps": "Up to seven bedrooms with connecting rooms",
    "best_for": "Multi-generational families, VIP privacy",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Junior Suite",
+    "size": "44 m² (473 sq ft)",
+    "f": "Couples or business travelers wanting extra room in an easy, central first-trip base.",
+    "top": false
+   },
+   {
+    "name": "Deluxe Suite",
+    "size": "67 m² (721 sq ft)",
+    "f": "A true one-bedroom with a separate living room and powder room, for families or hosting.",
+    "top": false
+   },
+   {
+    "name": "Grand Premier Suite",
+    "size": "85 m² (914 sq ft)",
+    "f": "Guests who want one of London&rsquo;s largest one-bedroom suites and room to spread out.",
+    "top": false
+   },
+   {
+    "name": "Manor House Suite",
+    "size": "185 m² (1,991 sq ft)",
+    "f": "VIPs wanting a private entrance on High Holborn and a home rather than a hotel room.",
+    "top": false
+   },
+   {
+    "name": "Grand Manor House Wing",
+    "size": "585 m² (6,295 sq ft)",
+    "f": "Multi-generational families taking up to seven bedrooms with their own entrance, lift and postcode.",
+    "top": true
+   }
+  ]
  },
  {
   "island": "London",
@@ -12172,7 +12230,33 @@
    "size": "89 m² (958 sq ft)",
    "best_for": "Couples celebrating in Soho",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Junior Suite",
+    "size": "38 m² (409 sq ft)",
+    "f": "Couples who want a little more space in Soho without paying for a full suite.",
+    "top": false
+   },
+   {
+    "name": "Broadwick Suite",
+    "size": "46 m² (495 sq ft)",
+    "f": "Couples wanting a generous bedroom with a proper sitting area for nights in.",
+    "top": false
+   },
+   {
+    "name": "Family Suite",
+    "size": "64 m² (689 sq ft)",
+    "f": "Parents with a child: a Junior Suite paired with a Luxury room, king plus queen.",
+    "top": false
+   },
+   {
+    "name": "The Penthouse",
+    "size": "89 m² (958 sq ft)",
+    "f": "Couples celebrating, with a private terrace over the Soho skyline and a freestanding tub.",
+    "top": true
+   }
+  ]
  },
  {
   "island": "London",
@@ -12395,7 +12479,33 @@
    "sleeps": "2, or the whole four-bedroom top floor",
    "best_for": "Couples, or friends taking the top floor",
    "note": "I saw this suite on my visit."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Studio",
+    "size": null,
+    "f": "Short solo stays; most couples are better off paying a little more for a suite.",
+    "top": false
+   },
+   {
+    "name": "One Bedroom Suite",
+    "size": "About 46 m² (500 sq ft)",
+    "f": "Couples or a small family wanting a real living room and half bath; the best-value step up.",
+    "top": false
+   },
+   {
+    "name": "One Bedroom Apartment",
+    "size": null,
+    "f": "Longer stays and business trips that want a kitchen and a residential feel.",
+    "top": false
+   },
+   {
+    "name": "The Penthouse",
+    "size": "110 m² (1,184 sq ft), plus a 130 m² (1,399 sq ft) terrace",
+    "f": "Couples or friends who want a rooftop terrace with a sauna, cold plunge and dining for eight.",
+    "top": true
+   }
+  ]
  },
  {
   "island": "London",
@@ -12569,7 +12679,39 @@
    "sleeps": "Up to 6 in three bedrooms",
    "best_for": "Families and VIPs who want park views and privacy",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Mandarin Junior Suite",
+    "size": "About 45 m² (484 sq ft)",
+    "f": "Couples wanting a sitting area with Knightsbridge or courtyard views at the entry suite level.",
+    "top": false
+   },
+   {
+    "name": "Hyde Park Junior Suite",
+    "size": "About 45 m² (484 sq ft)",
+    "f": "The same space with Hyde Park outside; book it when the view matters most.",
+    "top": false
+   },
+   {
+    "name": "Knightsbridge Suite",
+    "size": null,
+    "f": "Families: a separate living room, and some can be set up with two bedrooms.",
+    "top": false
+   },
+   {
+    "name": "Two Bedroom Imperial Suite",
+    "size": "175 m² (1,884 sq ft)",
+    "f": "Families wanting two bedrooms and park views without taking the Royal Suite.",
+    "top": false
+   },
+   {
+    "name": "Royal Suite",
+    "size": "242 m² (2,605 sq ft)",
+    "f": "Families or VIPs wanting three bedrooms, dining for ten and a corridor that closes off.",
+    "top": true
+   }
+  ]
  },
  {
   "island": "London",
@@ -12794,7 +12936,33 @@
    "sleeps": "Four bedrooms",
    "best_for": "Families, New Year's Eve celebrations",
    "note": "I saw this suite on my visit."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Studio Suite",
+    "size": null,
+    "f": "Couples who want a touch more room than the Deluxe Room in an open-plan layout.",
+    "top": false
+   },
+   {
+    "name": "Deluxe Suite",
+    "size": null,
+    "f": "Effectively a junior suite, with a living area behind a sliding divider; good for longer stays.",
+    "top": false
+   },
+   {
+    "name": "Mayfair Suite",
+    "size": "141 m² (1,517 sq ft)",
+    "f": "Couples wanting hand-painted interiors and real space to entertain in a 50-room hotel.",
+    "top": false
+   },
+   {
+    "name": "The Mayfair Penthouse",
+    "size": "506 m² (5,444 sq ft), plus 232 m² (2,500 sq ft) of terraces",
+    "f": "Families or celebrations: four bedrooms and a wraparound terrace with a roof deck above.",
+    "top": true
+   }
+  ]
  },
  {
   "island": "London",
@@ -12962,6 +13130,38 @@
     "w": 933,
     "h": 1400,
     "caption": "The shower"
+   }
+  ],
+  "suite_ladder": [
+   {
+    "name": "Luxury Junior Suite",
+    "size": null,
+    "f": "Couples wanting Kit Kemp style and a sitting area at the first suite level.",
+    "top": false
+   },
+   {
+    "name": "Deluxe Junior Suite",
+    "size": "54 m² (580 sq ft)",
+    "f": "Adds a snug behind a sliding door, handy for a child or a quiet work corner.",
+    "top": false
+   },
+   {
+    "name": "One Bedroom Soho Suite",
+    "size": "135 m² (1,455 sq ft) including two terraces",
+    "f": "Couples who want two terraces and room to host friends before a night in Soho.",
+    "top": false
+   },
+   {
+    "name": "One Bedroom Penthouse Suite",
+    "size": null,
+    "f": "Couples wanting floor-to-ceiling windows and a large terrace; connects to a Deluxe Terrace Room.",
+    "top": false
+   },
+   {
+    "name": "One Bedroom Terrace Suite",
+    "size": null,
+    "f": "The hotel&rsquo;s most premium top-floor suite, for a special occasion in the middle of Soho.",
+    "top": true
    }
   ]
  },
@@ -13171,7 +13371,39 @@
    "h2": 1063,
    "alt2": "Illustrated map of Ham Yard itself: the hotel, the bar and restaurant, the shops around the yard and the Lyric pub",
    "caption": "Maps courtesy of Firmdale Hotels. Tap to see them full size."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Luxury Junior Suite",
+    "size": "45 m² (484 sq ft)",
+    "f": "Couples wanting warehouse-style windows over the courtyard or skyline at the first suite level.",
+    "top": false
+   },
+   {
+    "name": "Deluxe Junior Snug Suite",
+    "size": null,
+    "f": "Couples or a parent and child who want a separate snug overlooking the courtyard.",
+    "top": false
+   },
+   {
+    "name": "One Bedroom Suite",
+    "size": "79 m² (850 sq ft)",
+    "f": "Small families: a full living room that takes two extra beds, sleeping up to four.",
+    "top": false
+   },
+   {
+    "name": "Two Bedroom Suite",
+    "size": null,
+    "f": "Families or friends sharing, sleeping up to five adults with a rollaway.",
+    "top": false
+   },
+   {
+    "name": "Terrace Suite",
+    "size": null,
+    "f": "Groups wanting the top-floor two-bedroom with skyline views and a private terrace.",
+    "top": true
+   }
+  ]
  },
  {
   "island": "London",
@@ -13380,7 +13612,39 @@
    "sleeps": "2, or 4 with the connecting room",
    "best_for": "Long stays, hosting dinner in Mayfair",
    "note": "I saw this suite on my visit."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Grosvenor Suite",
+    "size": "63 m² (678 sq ft)",
+    "f": "Families: sets up as one, two or three bedrooms by connecting rooms, over Mount Street.",
+    "top": false
+   },
+   {
+    "name": "Connaught Suite",
+    "size": "72 m² (775 sq ft)",
+    "f": "Couples wanting a classic one-bedroom with a butler in a quiet, clubby Mayfair hotel.",
+    "top": false
+   },
+   {
+    "name": "Sutherland Suite",
+    "size": "90 m² (969 sq ft)",
+    "f": "Couples or longer stays wanting the most space in a one-bedroom suite.",
+    "top": false
+   },
+   {
+    "name": "The Terrace Suite",
+    "size": "140 m² (1,507 sq ft)",
+    "f": "Families or friends wanting two bedrooms and outdoor space in the heart of Mayfair.",
+    "top": false
+   },
+   {
+    "name": "The Apartment",
+    "size": "285 m² (3,068 sq ft)",
+    "f": "Long stays and hosts: top-floor living and dining for eight, each with its own terrace.",
+    "top": true
+   }
+  ]
  },
  {
   "island": "London",
@@ -13544,7 +13808,39 @@
    "why": "The suite where Catherine Middleton spent the night before her 2011 royal wedding, with French windows onto a balcony overlooking the property&rsquo;s private garden.",
    "best_for": "Royal-wedding romantics, anniversaries",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Junior Suite",
+    "size": "40 m² (430 sq ft)",
+    "f": "Couples wanting an individually designed room with a sitting area, some over the garden.",
+    "top": false
+   },
+   {
+    "name": "Belgravia Suite",
+    "size": "55 m² (590 sq ft)",
+    "f": "Couples who love color: four suites in blue, green, yellow or pink, each with character.",
+    "top": false
+   },
+   {
+    "name": "Garden Suite",
+    "size": "61 m² (675 sq ft)",
+    "f": "Couples wanting a separate living room with views over one of London&rsquo;s largest private gardens.",
+    "top": false
+   },
+   {
+    "name": "Master Garden Suite",
+    "size": "90 m² (967 sq ft) including balcony",
+    "f": "Couples or a small family who want a balcony above the garden and more room.",
+    "top": false
+   },
+   {
+    "name": "Royal Suite",
+    "size": "151 m² (1,625 sq ft) including balcony",
+    "f": "Anniversaries and royal-wedding romantics, with French windows onto a balcony over the garden.",
+    "top": true
+   }
+  ]
  },
  {
   "island": "London",
@@ -13832,7 +14128,39 @@
    ],
    "footnote": "<svg viewBox=\"0 0 80 140\" width=\"70\" height=\"122\" aria-hidden=\"true\" style=\"display:block;margin:0 auto 12px;\"><path d=\"M40 6v8M37 14h6l1 10h-8zM34 24h12v14H34zM31 38h18v18H31zM28 56h24v22H28z\" fill=\"#F3E6D4\"/><path d=\"M40 6v8M37 14h6l1 10h-8zM34 24h12v14H34zM31 38h18v18H31zM28 56h24v22H28z\" stroke=\"#5B4632\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M14 132V96l12-10h28l12 10v36z\" fill=\"#F3E6D4\"/><path d=\"M14 132V96l12-10h28l12 10v36zM26 86V78h28v8\" stroke=\"#5B4632\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M36 132v-14a4 4 0 0 1 8 0v14M22 104v10M58 104v10M38 44v6M42 44v6M40 62a4 4 0 1 0 0 .1\" stroke=\"#5B4632\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 132h64\" stroke=\"#5B4632\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>The hotel is named after St. Clement Danes, the church on the Strand that claims the &ldquo;bells of St. Clement&rsquo;s&rdquo; from <i>Oranges and Lemons</i>. Hence the orange.",
    "credit": "Drawings are my own, in the spirit of the hotel&rsquo;s orange book."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Studio",
+    "size": "About 65 m² (700 sq ft)",
+    "f": "Couples wanting space and an included minibar, alcohol too, at the entry suite level.",
+    "top": false
+   },
+   {
+    "name": "River Studio",
+    "size": "About 65 m² (700 sq ft)",
+    "f": "The same studio with the Thames outside, for sightseeing from the room.",
+    "top": false
+   },
+   {
+    "name": "River Loft",
+    "size": "From about 120 m² (1,292 sq ft)",
+    "f": "Couples or families wanting glass on three sides over the river and Toto toilets throughout.",
+    "top": false
+   },
+   {
+    "name": "Central River Loft",
+    "size": "About 200 m² (2,153 sq ft)",
+    "f": "Families or friends wanting two bedrooms and the widest river views in the building.",
+    "top": false
+   },
+   {
+    "name": "River Penthouse",
+    "size": null,
+    "f": "The single top suite, for a once-in-a-lifetime stay above the Thames.",
+    "top": true
+   }
+  ]
  },
  {
   "island": "London",
@@ -14185,6 +14513,38 @@
     "h": 934,
     "caption": "The 20-meter pool"
    }
+  ],
+  "suite_ladder": [
+   {
+    "name": "Junior Suite",
+    "size": "About 51–60 m² (548–645 sq ft)",
+    "f": "Couples or families: early in the year, a suite booking adds a free connecting room.",
+    "top": false
+   },
+   {
+    "name": "Turret Suite",
+    "size": "86 m² (926 sq ft)",
+    "f": "Couples wanting a characterful one-bedroom with more room than a junior suite.",
+    "top": false
+   },
+   {
+    "name": "Raffles Suite",
+    "size": "128 m² (1,378 sq ft)",
+    "f": "Guests wanting generous space, a living room and the hotel butler at its best.",
+    "top": false
+   },
+   {
+    "name": "Haldane Suite",
+    "size": "181 m² (1,948 sq ft)",
+    "f": "History lovers: set in Lord Haldane&rsquo;s former office, with room for a family.",
+    "top": false
+   },
+   {
+    "name": "Whitehall Wing",
+    "size": "Over 500 m² (5,380 sq ft)",
+    "f": "Large families or VIPs who want a private wing of the Old War Office.",
+    "top": true
+   }
   ]
  },
  {
@@ -14389,7 +14749,39 @@
    "sleeps": "Up to four bedrooms",
    "best_for": "Multi-generational families, milestone celebrations",
    "note": "I saw this suite on my visit."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Junior Suite",
+    "size": "About 47 m² (505 sq ft)",
+    "f": "Couples or business travelers wanting a proper desk and sitting area near Trafalgar Square.",
+    "top": false
+   },
+   {
+    "name": "Trafalgar Suite",
+    "size": "85 m² (915 sq ft)",
+    "f": "Couples, or families adding the connecting second bedroom; freestanding tub and round dining table.",
+    "top": false
+   },
+   {
+    "name": "London Suite",
+    "size": "105 m² (1,130 sq ft)",
+    "f": "Guests wanting a larger one-bedroom for hosting before reaching penthouse level.",
+    "top": false
+   },
+   {
+    "name": "Hamilton Penthouse",
+    "size": "205 m² (2,207 sq ft) overall",
+    "f": "Couples celebrating, with a hot tub looking over Trafalgar Square and butler service.",
+    "top": false
+   },
+   {
+    "name": "Royal Penthouse",
+    "size": "465 m² (5,005 sq ft) overall",
+    "f": "Multi-generational families: two levels, up to four bedrooms, a private spa suite and terrace.",
+    "top": true
+   }
+  ]
  },
  {
   "island": "London",
@@ -14467,6 +14859,38 @@
    "Daily breakfast for two",
    "A $100 food and drink or spa credit",
    "An upgraded welcome amenity"
+  ],
+  "suite_ladder": [
+   {
+    "name": "Junior Suite",
+    "size": null,
+    "f": "Couples wanting extra space in some of the largest standard-tier rooms in London.",
+    "top": false
+   },
+   {
+    "name": "Grand Premier Park Suite",
+    "size": "109–113 m² (1,173–1,216 sq ft)",
+    "f": "Couples wanting a full one-bedroom suite with Hyde Park outside the window.",
+    "top": false
+   },
+   {
+    "name": "The Arch Suite",
+    "size": "188 m² (2,024 sq ft)",
+    "f": "Guests who want a fireplace and Juliet balconies facing Wellington Arch.",
+    "top": false
+   },
+   {
+    "name": "The Grand Terrace Suite",
+    "size": "442 m² (4,758 sq ft)",
+    "f": "Ultra-VIPs or large families: a vast terrace over Belgravia, expandable to seven bedrooms.",
+    "top": false
+   },
+   {
+    "name": "The Peninsula Suite",
+    "size": "470 m² (5,059 sq ft)",
+    "f": "High-profile guests wanting a private gym, screening room and dedicated VIP lift.",
+    "top": true
+   }
   ]
  },
  {
@@ -14681,6 +15105,38 @@
    "<b>8am check-in and 8pm check-out</b>, guaranteed",
    "Daily breakfast for two",
    "A &pound;100 hotel credit (&pound;100 a day per bedroom in suites)"
+  ],
+  "suite_ladder": [
+   {
+    "name": "Park View Studio",
+    "size": null,
+    "f": "Couples, or families taking two interconnecting studios that sleep up to six without a suite.",
+    "top": false
+   },
+   {
+    "name": "Park Lane Balcony Suite",
+    "size": "75 m² (807 sq ft), plus a 10 m² (107 sq ft) balcony",
+    "f": "Couples wanting a private balcony over Hyde Park and connecting rooms on request.",
+    "top": false
+   },
+   {
+    "name": "Curzon Balcony Suite",
+    "size": "95–103 m² (1,023–1,109 sq ft)",
+    "f": "Couples who want the butler, a separate living room and a balcony facing the park.",
+    "top": false
+   },
+   {
+    "name": "Three Bedroom Park Lane Suite",
+    "size": "171 m² (1,803 sq ft)",
+    "f": "Families of up to eight wanting park views and butler service on one floor.",
+    "top": false
+   },
+   {
+    "name": "Penthouse Terrace Suite",
+    "size": "170 m² (1,829 sq ft)",
+    "f": "High-profile guests: the whole top floor, 360-degree views and its own private entrance.",
+    "top": true
+   }
   ]
  },
  {
@@ -14855,7 +15311,33 @@
    "why": "The standout suite in an all-suite Richard Rogers building, on the corner facing Hyde Park and big enough for a proper dining table.",
    "best_for": "Couples or a small family wanting park views",
    "note": "I saw this suite on my visit."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Park Junior Suite",
+    "size": "55 m² (592 sq ft)",
+    "f": "Couples: the park view is the point here, and booked through me the park side is guaranteed.",
+    "top": false
+   },
+   {
+    "name": "Corner Park Suite",
+    "size": "75 m² (807 sq ft)",
+    "f": "Couples or a small family wanting corner park views and a proper dining table.",
+    "top": false
+   },
+   {
+    "name": "The Emory Park Suite",
+    "size": "200 m² (2,153 sq ft)",
+    "f": "Families or friends wanting two bedrooms over Hyde Park with everything included.",
+    "top": false
+   },
+   {
+    "name": "Penthouse",
+    "size": "300 m² (3,229 sq ft)",
+    "f": "Privacy seekers wanting the whole top floor, a dining area and a private fitness space.",
+    "top": true
+   }
+  ]
  },
  {
   "island": "London",
@@ -15216,6 +15698,38 @@
    "A &pound;100 food and drink credit in suites (&pound;100 a day in the Houses)",
    "A note and amenity from the Managing Director",
    "Pre-registration before you arrive"
+  ],
+  "suite_ladder": [
+   {
+    "name": "Mayfair Junior Suite",
+    "size": null,
+    "f": "Couples: the entry category is already a junior suite, so compare it with others&rsquo; junior suites.",
+    "top": false
+   },
+   {
+    "name": "London Suite",
+    "size": null,
+    "f": "Guests wanting a one-bedroom with a butler and two-way airport transfers.",
+    "top": false
+   },
+   {
+    "name": "Chancery Suite",
+    "size": "166 m² (1,787 sq ft)",
+    "f": "Couples or longer stays wanting signature-suite space over Grosvenor Square.",
+    "top": false
+   },
+   {
+    "name": "Chancery House",
+    "size": "237 m² (2,551 sq ft)",
+    "f": "Families or long stays wanting an apartment: dining for six, a den, a full kitchen.",
+    "top": false
+   },
+   {
+    "name": "Charles House",
+    "size": "403 m² (4,337 sq ft)",
+    "f": "Families of up to eight wanting a rooftop terrace, private lift and three bedrooms.",
+    "top": true
+   }
   ]
  },
  {
@@ -15369,6 +15883,38 @@
    "A &euro;100 food and drink or spa credit, <b>&euro;200 for stays of two nights or more</b>",
    "Priority use of the hotel car",
    "A personal butler, as every guest has"
+  ],
+  "suite_ladder": [
+   {
+    "name": "Junior Suite",
+    "size": "Up to 45 m² (484 sq ft)",
+    "f": "Couples wanting a sitting area, with a personal butler included as in every room.",
+    "top": false
+   },
+   {
+    "name": "Executive Junior Suite",
+    "size": "Up to 53 m² (570 sq ft)",
+    "f": "Couples wanting a little more room in Regency style on Hyde Park Corner.",
+    "top": false
+   },
+   {
+    "name": "Grosvenor Suite",
+    "size": "Up to 73 m² (786 sq ft)",
+    "f": "Couples or longer stays wanting a full one-bedroom with a separate living room.",
+    "top": false
+   },
+   {
+    "name": "Presidential Suite",
+    "size": "363 m² (3,907 sq ft)",
+    "f": "Multi-generational families: recently renovated, configurable from one to five bedrooms.",
+    "top": false
+   },
+   {
+    "name": "Royal Suite",
+    "size": "445 m² (4,790 sq ft)",
+    "f": "Large family gatherings across an entire side of the building, up to seven bedrooms.",
+    "top": true
+   }
   ]
  },
  {
@@ -15624,6 +16170,38 @@
    "Daily breakfast for two",
    "A &pound;100 hotel credit (&pound;100 a day per bedroom in suites)",
    "Current offer: <b>fourth night free</b> through June 12, 2027"
+  ],
+  "suite_ladder": [
+   {
+    "name": "Junior Suite",
+    "size": null,
+    "f": "Couples; booked through me, the one-category upgrade covers rooms up to this level.",
+    "top": false
+   },
+   {
+    "name": "Park Suite",
+    "size": null,
+    "f": "Couples wanting a separate living room and Hyde Park views in the renovated classic style.",
+    "top": false
+   },
+   {
+    "name": "The Oliver Messel Suite",
+    "size": "133 m² (1,431 sq ft)",
+    "f": "Design lovers wanting Oliver Messel&rsquo;s theatrical 1950s interiors and London skyline views.",
+    "top": false
+   },
+   {
+    "name": "Harlequin Penthouse",
+    "size": "165 m² (1,776 sq ft)",
+    "f": "Celebrations: the largest rooftop suite, with old-Hollywood history and a private terrace.",
+    "top": false
+   },
+   {
+    "name": "The Royal Suite",
+    "size": "265–433 m² (2,852–4,660 sq ft)",
+    "f": "Families or VIPs wanting the grandest suite over Hyde Park, sized to their party.",
+    "top": true
+   }
   ]
  },
  {
@@ -15977,6 +16555,38 @@
    "A VIP welcome",
    "An upgrade, early check-in and late check-out, subject to availability",
    "Current offers: <b>stay 4, pay 3</b> or <b>stay 3, pay 2</b>, depending on dates"
+  ],
+  "suite_ladder": [
+   {
+    "name": "Junior Suite River View",
+    "size": "45 m² (484 sq ft)",
+    "f": "Couples wanting to sightsee from bed, with the Thames and London Eye outside.",
+    "top": false
+   },
+   {
+    "name": "One Bedroom River View Suite",
+    "size": "80 m² (861 sq ft)",
+    "f": "Couples wanting a separate living room; complimentary butler service starts here.",
+    "top": false
+   },
+   {
+    "name": "Grand River View Suite",
+    "size": "About 84 m² (900 sq ft)",
+    "f": "Families of up to five: a living room, guest bathroom and river views.",
+    "top": false
+   },
+   {
+    "name": "The Savoy Suite",
+    "size": "130–210 m² (1,399–2,260 sq ft)",
+    "f": "Families wanting a signature suite that can become two bedrooms over the river.",
+    "top": false
+   },
+   {
+    "name": "Royal Suite",
+    "size": "265 m² (2,852 sq ft)",
+    "f": "Milestone celebrations in The Savoy&rsquo;s grandest suite, with butler service and river views.",
+    "top": true
+   }
   ]
  },
  {
@@ -16129,6 +16739,38 @@
    "A hotel credit of &pound;100 to &pound;250 per stay",
    "A VIP seasonal welcome amenity",
    "An upgrade, early check-in and late check-out, subject to availability"
+  ],
+  "suite_ladder": [
+   {
+    "name": "Deluxe Junior Suite",
+    "size": "65 m² (700 sq ft)",
+    "f": "Couples wanting a sitting area; choose classic Art Deco or contemporary by floor.",
+    "top": false
+   },
+   {
+    "name": "Claridge&rsquo;s Suite",
+    "size": "95 m² (1,023 sq ft)",
+    "f": "Couples wanting a full one-bedroom with a butler over Brook Street.",
+    "top": false
+   },
+   {
+    "name": "Brook Suite",
+    "size": "115 m² (1,238 sq ft)",
+    "f": "Families adding connecting rooms, or anyone wanting more space to host.",
+    "top": false
+   },
+   {
+    "name": "Royal Suite",
+    "size": "225 m² (2,422 sq ft)",
+    "f": "Families of up to five wanting two bedrooms in the grandest classic suite.",
+    "top": false
+   },
+   {
+    "name": "The Penthouse",
+    "size": "About 1,100 m² (11,840 sq ft)",
+    "f": "Ultimate celebrations: four bedrooms, a rooftop garden and a private pool, designed by Rémi Tessier.",
+    "top": true
+   }
   ]
  }
 ]
