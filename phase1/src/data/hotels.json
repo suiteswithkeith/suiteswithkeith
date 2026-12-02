@@ -198,7 +198,39 @@
    "sleeps": "Up to 5 (official); one listing says 4",
    "best_for": "Families and two couples",
    "note": "I saw this suite on my visit."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Pool Suite",
+    "size": "45 m² (484 sq ft)",
+    "f": "Couples who want a private pool and the open-sea sunset at the entry suite level.",
+    "top": false
+   },
+   {
+    "name": "Hideaway Pool Suite",
+    "size": null,
+    "f": "Couples wanting an elevated, newer suite facing the Oia sunset, set uphill for more seclusion.",
+    "top": false
+   },
+   {
+    "name": "Two Bedroom Pool Suite",
+    "size": "100 m² (1,076 sq ft)",
+    "f": "Families or two couples: bedrooms on separate floors, a large pool and outdoor dining.",
+    "top": false
+   },
+   {
+    "name": "Three-Bedroom Pool Villa",
+    "size": "170 m² (1,830 sq ft) inside, plus 200 m² outside",
+    "f": "Parents with two or three kids who want a garden, open-air pool and two stories.",
+    "top": false
+   },
+   {
+    "name": "Five-Bedroom Villa",
+    "size": "550 m² (5,920 sq ft) inside, plus 450 m² outside",
+    "f": "Multigenerational trips or two families, sleeping up to 14 with a heated jacuzzi and garden.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "gundari-folegandros",
@@ -284,6 +316,38 @@
    "Upgrade on arrival, subject to availability",
    "Daily breakfast for up to two guests per bedroom, served in the restaurant",
    "Early check-in / Late check-out, subject to availability"
+  ],
+  "suite_ladder": [
+   {
+    "name": "Executive Cave Suite",
+    "size": "35 m² (377 sq ft) inside, plus 25 m² outside",
+    "f": "Couples and honeymooners who want a cave suite with its own plunge pool and sea view.",
+    "top": false
+   },
+   {
+    "name": "Deluxe Cave Suite",
+    "size": "54 m² (581 sq ft)",
+    "f": "Couples wanting more interior space for a three-night stay without stepping up to the largest suite.",
+    "top": false
+   },
+   {
+    "name": "Superior Cave Suite",
+    "size": "70 m² (753 sq ft) inside, plus 60 m² outside",
+    "f": "Honeymooners after the biggest suite and largest private pool; sleeps up to three.",
+    "top": false
+   },
+   {
+    "name": "Cliff Front Three-Bedroom Villa",
+    "size": "About 300 m² (3,229 sq ft) inside, plus a 300 m² terrace",
+    "f": "One family wanting a big terrace, a 60 m² pool and a private gym downstairs.",
+    "top": false
+   },
+   {
+    "name": "Cliff Front Four-Bedroom Villa",
+    "size": "About 280 m² (3,014 sq ft) inside, plus a 200 m² terrace",
+    "f": "Two families or a group of friends, up to ten guests, closest to the main building.",
+    "top": true
+   }
   ]
  },
  {
@@ -381,7 +445,39 @@
    "sleeps": "2",
    "best_for": "Honeymoons",
    "note": "I saw this suite on my visit."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Honeymoon Suite with Plunge Pool",
+    "size": "About 45 m² (484 sq ft)",
+    "f": "Honeymooners who want a plunge pool on the caldera at the entry suite level.",
+    "top": false
+   },
+   {
+    "name": "Pool Suite",
+    "size": "50–55 m² (538–592 sq ft)",
+    "f": "Couples wanting a bigger veranda and pool; no two are alike, so ask for a specific unit.",
+    "top": false
+   },
+   {
+    "name": "River Pool Suite",
+    "size": "50 m² (538 sq ft)",
+    "f": "Honeymoons: the river-shaped plunge pool with jacuzzi is the standout suite on the caldera.",
+    "top": false
+   },
+   {
+    "name": "Executive Pool Suite",
+    "size": null,
+    "f": "Couples who want more room and a private pool while staying in the suite range.",
+    "top": false
+   },
+   {
+    "name": "Canaves Suite with Private Pool",
+    "size": null,
+    "f": "Small families or friends wanting the largest suite, with space for up to five guests.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "parilio-paros",
@@ -476,7 +572,39 @@
    "sleeps": "2",
    "best_for": "Couples",
    "note": "I saw this suite on my visit."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Aurora Suite",
+    "size": "About 30 m² (323 sq ft)",
+    "f": "Couples who want the design and service at the entry suite level, ground or first floor.",
+    "top": false
+   },
+   {
+    "name": "Uranus Suite",
+    "size": "About 40 m² (431 sq ft)",
+    "f": "Couples wanting an upper-floor suite with a private terrace and jacuzzi.",
+    "top": false
+   },
+   {
+    "name": "Sun Suite",
+    "size": "About 40 m² (431 sq ft)",
+    "f": "Couples wanting a private pool; request the one up at the hilltop villas for ocean views.",
+    "top": false
+   },
+   {
+    "name": "Aurelia Villa",
+    "size": "Up to 130 m² (1,400 sq ft)",
+    "f": "One family wanting three king bedrooms and a private pool looking toward Naousa and the sea.",
+    "top": false
+   },
+   {
+    "name": "Jupiter Villa",
+    "size": "180 m² (1,938 sq ft)",
+    "f": "Two families or a group celebration: five king bedrooms around a private pool.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "andronis-boutique-santorini",
@@ -572,7 +700,39 @@
    "sleeps": "2",
    "best_for": "Honeymoons",
    "note": "I saw this suite on my visit."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Petite Suite",
+    "size": "30 m² (323 sq ft)",
+    "f": "Couples on a tighter budget who still want cave-style Oia and a jacuzzi.",
+    "top": false
+   },
+   {
+    "name": "Elegant Suite",
+    "size": "50 m² (538 sq ft)",
+    "f": "Couples wanting more room in a classic cave suite with a water feature.",
+    "top": false
+   },
+   {
+    "name": "Eternal Suite",
+    "size": "50 m² (538 sq ft)",
+    "f": "Honeymooners after something unique: two levels with a hot tub and pool facing the sea.",
+    "top": false
+   },
+   {
+    "name": "Executive Suite",
+    "size": "70 m² (753 sq ft)",
+    "f": "Couples or a family of three wanting the largest suite, some with a cave plunge pool.",
+    "top": false
+   },
+   {
+    "name": "Two Bedroom Villa with Private Pool and Hot Tub",
+    "size": "80 m² (861 sq ft)",
+    "f": "Small families or two couples wanting caldera views and their own pool in central Oia.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "bill-and-coo-coast-mykonos",
@@ -763,7 +923,39 @@
    "sleeps": "2",
    "best_for": "Couples",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Junior Suite with Sea View &amp; Jetted Tub",
+    "size": "28–30 m² (301–323 sq ft)",
+    "f": "Couples who want the bay view and a jacuzzi; ask for those left of the pool bar.",
+    "top": false
+   },
+   {
+    "name": "Kalesma Suite with Private Pool",
+    "size": "63 m² (678 sq ft)",
+    "f": "Couples wanting a heated private pool and huge outdoor area at suite pricing.",
+    "top": false
+   },
+   {
+    "name": "One-Bedroom Villa Sea View with Private Pool",
+    "size": "63 m² (678 sq ft)",
+    "f": "Couples who want villa-style privacy and a sea-view pool above Ornos Bay.",
+    "top": false
+   },
+   {
+    "name": "Apollon Villa with Private Pool",
+    "size": "240 m² (2,583 sq ft)",
+    "f": "Families or friends wanting three bedrooms and a private pool for up to six.",
+    "top": false
+   },
+   {
+    "name": "Leto Villa",
+    "size": "483 m² (5,199 sq ft)",
+    "f": "Large groups up to 14, combining two villas into one seven-bedroom compound.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "cali-mykonos",
@@ -859,7 +1051,39 @@
    "sleeps": "2",
    "best_for": "Couples",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Terrace Pool Suite",
+    "size": "About 40 m² (431 sq ft)",
+    "f": "Couples who want a private plunge pool at the lowest suite rate.",
+    "top": false
+   },
+   {
+    "name": "Premium Pool Sea Suite",
+    "size": "About 65 m² (700 sq ft)",
+    "f": "Couples wanting full sea views and a larger private pool.",
+    "top": false
+   },
+   {
+    "name": "Cali Suite",
+    "size": "65 m² (700 sq ft) inside, plus a 75 m² terrace",
+    "f": "Couples after the namesake suite, with a heated saltwater pool and big terrace facing the sea.",
+    "top": false
+   },
+   {
+    "name": "Two-Bedroom Villa",
+    "size": "115 m² (1,238 sq ft) inside, plus 85 m² outside",
+    "f": "Two couples or a small family wanting a heated seawater pool and their own living room.",
+    "top": false
+   },
+   {
+    "name": "Four-Bedroom Villa Calliope",
+    "size": "350 m² (3,767 sq ft) inside, plus 670 m² outside",
+    "f": "Two families or several generations, with three seawater pools and a separate one-bedroom residence.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "cosme-paros",
@@ -946,7 +1170,27 @@
    "why": "My pick over the showier Cosmos Suite, for privacy: a wide terrace wraps a private pool that blends into the Paros landscape, steps from the property&rsquo;s beach.",
    "best_for": "Couples who value privacy",
    "note": "I saw this suite on my visit."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Astro Suite",
+    "size": null,
+    "f": "Couples who want a private plunge pool with sunbeds and outdoor dining.",
+    "top": false
+   },
+   {
+    "name": "Enastro Suite",
+    "size": null,
+    "f": "Couples who value privacy: a wide terrace around a private pool, set back from the main pool.",
+    "top": false
+   },
+   {
+    "name": "Cosmos Suite",
+    "size": "40 m² (431 sq ft)",
+    "f": "Couples who want the showpiece sea-view plunge pool and do not mind overlooking the main pool.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "stamna-sifnos",
@@ -1138,7 +1382,39 @@
    "sleeps": "2",
    "best_for": "Honeymoons and anniversaries",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Superior Suite with Private Pool",
+    "size": null,
+    "f": "Couples wanting a private pool in Oia, and anyone who needs a suite with few stairs.",
+    "top": false
+   },
+   {
+    "name": "Exclusive Suite with Infinity Pool",
+    "size": null,
+    "f": "Couples who want an infinity pool on the caldera, steps from Lycabettus.",
+    "top": false
+   },
+   {
+    "name": "Exceptional Suite with Infinity Pool",
+    "size": "75 m² (807 sq ft)",
+    "f": "Couples or a family of three wanting the largest one-bedroom suite and a private veranda.",
+    "top": false
+   },
+   {
+    "name": "Two Bedroom Villa with Private Pool",
+    "size": "120 m² (1,292 sq ft)",
+    "f": "Small families or two couples wanting a brand-new villa with volcano views.",
+    "top": false
+   },
+   {
+    "name": "Sunset Villa Aristotelis or Socrates with Infinity Pool",
+    "size": "60 m² (646 sq ft)",
+    "f": "Honeymoons and anniversaries: a heated infinity pool aimed at the Oia sunset.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "andronis-concept-santorini",
@@ -1226,6 +1502,38 @@
    "Welcome amenities",
    "Daily breakfast",
    "Early check-in and late check-out (subject to availability)"
+  ],
+  "suite_ladder": [
+   {
+    "name": "Cozy Suite",
+    "size": "35 m² (377 sq ft)",
+    "f": "Couples who want a private infinity pool and the Kallos Spa at the entry suite level.",
+    "top": false
+   },
+   {
+    "name": "Finesse Suite",
+    "size": "50 m² (538 sq ft)",
+    "f": "Couples or a family of three wanting more room and caldera sunset views.",
+    "top": false
+   },
+   {
+    "name": "Wet Allure",
+    "size": "55 m² (592 sq ft)",
+    "f": "Couples on a wellness stay who want two bathrooms and a private infinity pool.",
+    "top": false
+   },
+   {
+    "name": "Fabulous Suite",
+    "size": "90 m² (969 sq ft)",
+    "f": "Families or two couples, up to four, wanting a three-level suite with a private infinity pool.",
+    "top": false
+   },
+   {
+    "name": "Three Bedroom Villa with Infinity Pool",
+    "size": "180 m² (1,938 sq ft)",
+    "f": "Families or friends on a longer wellness stay, with two private pools and a kitchen.",
+    "top": true
+   }
   ]
  },
  {
@@ -1326,7 +1634,39 @@
    "sleeps": "Up to 12",
    "best_for": "Large families and groups",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Sunset Suite with Infinity Pool",
+    "size": "42 m² (452 sq ft)",
+    "f": "Couples who want a private infinity pool facing the sunset at the entry level.",
+    "top": false
+   },
+   {
+    "name": "Executive Suite with Infinity Pool",
+    "size": "50 m² (538 sq ft)",
+    "f": "Couples wanting more space and a private pool, close to the resort&rsquo;s restaurants.",
+    "top": false
+   },
+   {
+    "name": "Two Bedroom Suite with Infinity Pool",
+    "size": null,
+    "f": "Families who want the ARCADemy kids club and a private pool without a full villa.",
+    "top": false
+   },
+   {
+    "name": "Three Bedroom Villa with Infinity Pool",
+    "size": "200 m² (2,153 sq ft)",
+    "f": "Families of up to six wanting two stories, en suite bedrooms and sunset views.",
+    "top": false
+   },
+   {
+    "name": "Eden Villa with Infinity Pool",
+    "size": "600 m² (6,458 sq ft)",
+    "f": "Large families or groups, up to 12, taking a three-story private estate in a secluded corner.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "canaves-ena-santorini",
@@ -2879,7 +3219,33 @@
    "sleeps": "2",
    "best_for": "Couples",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Element Suite",
+    "size": "About 35 m² (377 sq ft)",
+    "f": "Couples who want a terrace with sunbeds and outdoor dining at the entry level.",
+    "top": false
+   },
+   {
+    "name": "Drift Suite",
+    "size": "45 m² (484 sq ft)",
+    "f": "Couples or a family of three wanting a separate living area and bigger terrace.",
+    "top": false
+   },
+   {
+    "name": "Horizon Suite with Private Pool",
+    "size": "45 m² (484 sq ft)",
+    "f": "Couples wanting a private pool and uninterrupted sea views.",
+    "top": false
+   },
+   {
+    "name": "Unity Suite",
+    "size": "75 m² (807 sq ft)",
+    "f": "Families or two couples, up to five, wanting two bedrooms.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "white-pebble-suites-milos",
@@ -3131,7 +3497,39 @@
    "sleeps": "Up to 4",
    "best_for": "Families and two couples",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Pure Suite",
+    "size": "28 m² (301 sq ft)",
+    "f": "Couples who want the quiet side of Paros at the lowest suite rate.",
+    "top": false
+   },
+   {
+    "name": "Element Suite",
+    "size": "35 m² (377 sq ft)",
+    "f": "Couples wanting a private pool without a big rate jump.",
+    "top": false
+   },
+   {
+    "name": "Essence Suite Sea View",
+    "size": "50 m² (538 sq ft)",
+    "f": "Couples or a family of three wanting sea views and a private pool.",
+    "top": false
+   },
+   {
+    "name": "Deluxe Suite",
+    "size": "70 m² (753 sq ft)",
+    "f": "Families or two couples, up to four, wanting room to spread out.",
+    "top": false
+   },
+   {
+    "name": "Minois Blu Suite Sea View",
+    "size": "70 m² (753 sq ft)",
+    "f": "Families or two couples wanting two bedrooms, sea views and an infinity pool.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "vione-paros",
@@ -3223,7 +3621,33 @@
    "sleeps": "2",
    "best_for": "Couples on a value-conscious splurge",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Junior Suite with Private Pool &amp; Sea View",
+    "size": "32 m² (344 sq ft)",
+    "f": "Couples on a value-minded splurge who want their own pool and sea views.",
+    "top": false
+   },
+   {
+    "name": "One Bedroom Suite with Private Pool &amp; Sea View",
+    "size": "47 m² (506 sq ft)",
+    "f": "Couples or a family of three wanting a separate bedroom.",
+    "top": false
+   },
+   {
+    "name": "Vione Suite with Private Pool &amp; Sea View",
+    "size": "60 m² (646 sq ft)",
+    "f": "Couples wanting the namesake suite with a sitting area, close to the large spa.",
+    "top": false
+   },
+   {
+    "name": "Two Bedroom Suite with Private Pool &amp; Sea View",
+    "size": "About 75 m² (807 sq ft)",
+    "f": "Families or two couples, up to five, who want two bedrooms and a pool.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "jupiter-villa-paros",
@@ -3307,7 +3731,27 @@
    "sleeps": "5 bedrooms; occupancy not confirmed",
    "best_for": "Families, groups and villa buyouts",
    "note": "I saw this suite on my visit."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Sun Suite",
+    "size": "About 40 m² (431 sq ft)",
+    "f": "Couples traveling with the group who want their own private pool; request the hilltop unit.",
+    "top": false
+   },
+   {
+    "name": "Aurelia Villa",
+    "size": "Up to 130 m² (1,400 sq ft)",
+    "f": "One family, or the backup when Jupiter is taken: three king bedrooms and a private pool.",
+    "top": false
+   },
+   {
+    "name": "Jupiter Villa",
+    "size": "180 m² (1,938 sq ft)",
+    "f": "Two families or a group celebration: five king bedrooms, a private pool and the hotel&rsquo;s team.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "fouquets-mykonos",
@@ -3403,7 +3847,39 @@
    "sleeps": "2",
    "best_for": "Couples",
    "note": "Details from the hotel. Ask me for current photos and rates."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Paraga Junior Suite Private Pool, Sea View",
+    "size": "35 m² (377 sq ft)",
+    "f": "Couples who want a heated private pool over Paraga Bay at the entry suite level.",
+    "top": false
+   },
+   {
+    "name": "Aegean Suite Private Pool, Sea View",
+    "size": "50 m² (538 sq ft)",
+    "f": "Couples wanting a vast private pool that seems to merge into the sea.",
+    "top": false
+   },
+   {
+    "name": "Two-Bedroom Aegean Suite Private Pool, Sea View",
+    "size": "93 m² (1,001 sq ft)",
+    "f": "Families or two couples, up to four, wanting a private pool.",
+    "top": false
+   },
+   {
+    "name": "Cyclades Suite Private Pool, Sea View",
+    "size": "149 m² (1,603 sq ft)",
+    "f": "Two couples wanting the most private two-bedroom, with a full-length pool and jacuzzi.",
+    "top": false
+   },
+   {
+    "name": "Paradiso Villa",
+    "size": "1,148 m² (12,356 sq ft)",
+    "f": "Milestone birthdays and big groups, up to 14, with a gated entrance and a pool over the sea.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "four-seasons-mykonos",
@@ -3529,7 +4005,39 @@
    "sleeps": "Up to 6",
    "best_for": "Families and groups",
    "note": "I saw this suite on my visit."
-  }
+  },
+  "suite_ladder": [
+   {
+    "name": "Executive Suite",
+    "size": "58 m² (624 sq ft)",
+    "f": "Couples or a small family wanting a sea view and a plunge pool on the terrace.",
+    "top": false
+   },
+   {
+    "name": "Premier Executive Suite",
+    "size": "58 m² (624 sq ft)",
+    "f": "Couples wanting a better-placed suite at the same size, with a plunge pool.",
+    "top": false
+   },
+   {
+    "name": "One-Bedroom Sea-View Suite",
+    "size": "93–98 m² (1,001–1,055 sq ft)",
+    "f": "Families wanting a two-level suite with a living room and sea-view pool.",
+    "top": false
+   },
+   {
+    "name": "Two-Bedroom Sea-View Villa",
+    "size": "120 m² (1,292 sq ft)",
+    "f": "Small families, up to two adults and two kids, wanting a private pool facing the sea.",
+    "top": false
+   },
+   {
+    "name": "Three-Bedroom Villa",
+    "size": "177 m² (1,905 sq ft)",
+    "f": "Families or groups, up to six, with an infinity pool, cabana and outdoor living room.",
+    "top": true
+   }
+  ]
  },
  {
   "slug": "bill-and-coo-suites-mykonos",
