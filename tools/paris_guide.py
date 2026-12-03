@@ -61,7 +61,7 @@ H = {
              best_for="Design lovers, food lovers, families"),
     LU: dict(name="Mandarin Oriental Lutetia", plain="Mandarin Oriental Lutetia", anchor="lutetia", brand="Mandarin Oriental",
              area=AREAS[2], where="Boulevard Raspail, Saint-Germain, 6th", visit=TOURED, lat=48.8510, lng=2.3271,
-             imgs=["mandarin-oriental-lutetia/rooftop-view", "mandarin-oriental-lutetia/room", "mandarin-oriental-lutetia/signature-suite-balcony"],
+             imgs=["mandarin-oriental-lutetia/rooftop-view", "mandarin-oriental-lutetia/bar", "mandarin-oriental-lutetia/signature-suite-balcony"],
              style="The Left Bank&rsquo;s only palace (Mandarin Oriental)",
              one="I&rsquo;m really into Lutetia: the luxury option on the other side of the river, in a real neighborhood, full of real Parisians.",
              body="The only palace on the Left Bank, built in 1910 by the family behind Le Bon March&eacute; and shaped like a boat. After World War II it was where survivors of the camps came home. Today the dining is vibrant and fun, there&rsquo;s live music in the bar Thursday to Saturday, and the Raspail market sets up outside three times a week.",

@@ -41,7 +41,7 @@ PERKS_GENERIC = ("Book through me and you get Fora perks plus someone who has wa
 PHOTOS = {
     "hotel-de-crillon": ["facade-concorde", "salon", "suite", "bathroom", "nonos", "spa-pool"],
     "cheval-blanc-paris": ["seine-view", "junior-suite", "winter-garden", "bathroom-hammam", "dior-spa-pool", "langosteria"],
-    "mandarin-oriental-lutetia": ["rooftop-view", "signature-suite-balcony", "room", "living-room", "window", "bathroom", "top-floor-room", "emblem"],
+    "mandarin-oriental-lutetia": ["rooftop-view", "facade", "bar", "signature-suite-balcony", "room", "living-room", "window", "bathroom", "top-floor-room", "emblem"],
     "jk-place-paris": ["salon", "master-jk", "bedroom", "courtyard", "spa-pool", "library"],
 }
 
@@ -206,6 +206,8 @@ LUTETIA = {
     "perks_html": PERKS_GENERIC,
     "review": {"stamp": "Toured December 2026", "date": "2026-12-03", "city": "Paris", "country": "FR"},
     "gallery": gallery("mandarin-oriental-lutetia", {
+        "facade": ("The awnings of Mandarin Oriental Lutetia on Boulevard Raspail", "On Boulevard Raspail, in the 6th"),
+        "bar": ("The bar at Mandarin Oriental Lutetia under its original painted ceiling", "The bar, under its original 1910 paintings"),
         "room": ("A bedroom at Mandarin Oriental Lutetia with the Lutetia throw and French windows", "Calm, design-forward rooms"),
         "living-room": ("A suite living room at Mandarin Oriental Lutetia", "A suite living room"),
         "window": ("Haussmann facades through a suite window at Mandarin Oriental Lutetia", "Saint-Germain through the window"),
