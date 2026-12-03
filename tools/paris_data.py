@@ -198,7 +198,7 @@ LUTETIA = {
         {"b": "Great for families.", "t": "Connecting rooms are guaranteed at the time of booking, kids get a treasure-hunt notebook and a gift at check-in, and the pool has children&rsquo;s hours from 9am to noon and 2pm to 7pm."},
         {"b": "Suites top out at two bedrooms.", "t": "There&rsquo;s no huge multi-bedroom suite like some Mandarin Orientals have. For a bigger group, connecting rooms are the answer."},
         {"b": "The rooms are calm, not period.", "t": "Bright, modern and design-forward, with an Art Deco palette of blues and lots of natural light. They grew on me the longer I stayed in them."},
-        {"b": "The suite to book.", "t": "For a special trip, the signature suite with the balcony. For the ultimate, one of the two penthouse suites with a private rooftop, or the 6th-floor Presidential Suite at about 1,900 square feet."},
+        {"b": "The suite to book.", "t": "For a special trip, the signature suite with the balcony. For the ultimate, one of the two <a href="/mandarin-oriental-lutetia-penthouse-paris.html">penthouse suites</a> with a private rooftop, or the 6th-floor Presidential Suite at about 1,900 square feet."},
         {"b": "Lutetia or J.K. Place?", "t": "They&rsquo;re the two Left Bank options and a great complement to each other. See <a href=\"/jk-place-vs-mandarin-oriental-lutetia.html\">my comparison</a>."},
         {"b": "Compare the rest of Paris.", "t": "My <a href=\"/paris.html\">Paris guide</a> puts every hotel I&rsquo;ve seen side by side."},
     ],
