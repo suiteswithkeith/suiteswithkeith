@@ -8646,14 +8646,14 @@
   "h1_b": "Cheval Blanc?",
   "deck": "Two Right Bank palaces with very different personalities. One is a ducal residence on Place de la Concorde; the other is LVMH&rsquo;s contemporary showpiece on the Seine.",
   "stamp": "From my December 2026 site visits",
-  "preload": "/images/hotels/hotel-de-crillon/facade-concorde.jpg",
+  "preload": "/images/hotels/hotel-de-crillon/suite-living-room.jpg",
   "choose": [
    {
     "eyebrow": "Choose the Crillon",
     "h3": "If you want classic Paris, residential and grand",
     "lead": "A ducal home on the Concorde where no two rooms are alike, a butler for every room, the Lagerfeld suites and a new chapter in the kitchen under Alan Taudon.",
-    "img": "/images/hotels/hotel-de-crillon/facade-concorde.jpg",
-    "alt": "The Hôtel de Crillon on Place de la Concorde",
+    "img": "/images/hotels/hotel-de-crillon/suite-living-room.jpg",
+    "alt": "A suite living room at the Hôtel de Crillon, with herringbone floors, a mirrored bar cabinet and a velvet sofa",
     "w": 1400,
     "h": 934
    },
@@ -8866,8 +8866,8 @@
     "eyebrow": "Choose the Crillon",
     "h3": "If you want classic Paris grandeur",
     "lead": "A ducal residence on the Concorde, a butler for every room, the Lagerfeld suites and a terrace suite facing the Eiffel Tower.",
-    "img": "/images/hotels/hotel-de-crillon/facade-concorde.jpg",
-    "alt": "The Hôtel de Crillon on Place de la Concorde",
+    "img": "/images/hotels/hotel-de-crillon/suite-living-room.jpg",
+    "alt": "A suite living room at the Hôtel de Crillon, with herringbone floors, a mirrored bar cabinet and a velvet sofa",
     "w": 1400,
     "h": 934
    }

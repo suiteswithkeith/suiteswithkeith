@@ -39,9 +39,9 @@ PERKS_GENERIC = ("Book through me and you get Fora perks plus someone who has wa
 
 # Photo slots (filenames Keith's photos should use). Placeholders are generated for any missing.
 PHOTOS = {
-    "hotel-de-crillon": ["facade-concorde", "salon", "suite", "bathroom", "nonos", "spa-pool"],
+    "hotel-de-crillon": ["suite-living-room", "suite", "art-corner", "bedroom", "bedside", "bathroom", "bedroom-mirrors", "upper-floor-bedroom", "nonos", "dining-room"],
     "cheval-blanc-paris": ["seine-view", "junior-suite", "winter-garden", "bathroom-hammam", "dior-spa-pool", "langosteria"],
-    "mandarin-oriental-lutetia": ["rooftop-view", "facade", "bar", "signature-suite-balcony", "room", "living-room", "window", "bathroom", "top-floor-room", "emblem"],
+    "mandarin-oriental-lutetia": ["rooftop-view", "facade", "left-bank-street", "bar", "signature-suite-balcony", "room", "living-room", "window", "bathroom", "top-floor-room", "emblem"],
     "jk-place-paris": ["salon", "master-jk", "bedroom", "courtyard", "spa-pool", "library"],
 }
 
@@ -58,7 +58,7 @@ CRILLON = {
     "plain_name": "Hôtel de Crillon, A Rosewood Hotel",
     "short_name": "the Crillon",
     "img_dir": "hotels/hotel-de-crillon",
-    "hero_img": "facade-concorde.jpg",
+    "hero_img": "suite-living-room.jpg",
     "img2": "suite.jpg",
     "seo_title": "Hôtel de Crillon Review: Rosewood on Place de la Concorde",
     "tagline": "A ducal residence on Place de la Concorde where no two rooms are alike and every one of them comes with a butler.",
@@ -96,11 +96,15 @@ CRILLON = {
     "perks_html": PERKS_GENERIC,
     "review": {"stamp": "Toured December 2026", "date": "2026-12-02", "city": "Paris", "country": "FR"},
     "gallery": gallery("hotel-de-crillon", {
-        "salon": ("A salon at the Hôtel de Crillon", "The salons, restored by Rosewood"),
-        "suite": ("A suite at the Hôtel de Crillon", "No two rooms are alike"),
-        "bathroom": ("A marble bathroom at the Hôtel de Crillon", "A shower and a tub in nearly every room"),
-        "nonos": ("Nonos, Paul Pairet's grill at the Hôtel de Crillon", "Nonos, Paul Pairet&rsquo;s French grill"),
-        "spa-pool": ("The pool at the Hôtel de Crillon", "The spa pool"),
+        "suite": ("Velvet sofas and black-and-white photographs in a Crillon suite", "No two rooms are alike"),
+        "art-corner": ("A velvet sofa and framed fashion photographs in a suite at the Hôtel de Crillon", "Art chosen for every room"),
+        "bedroom": ("A bedroom at the Hôtel de Crillon with a tufted headboard and woven wall panels", "Calm, tailored bedrooms"),
+        "bedside": ("A crystal lamp and bedside table at the Hôtel de Crillon", "The details at the bedside"),
+        "bathroom": ("A white marble bathroom with a tub and a steam shower at the Hôtel de Crillon", "A shower and a tub in nearly every room"),
+        "bedroom-mirrors": ("A suite bedroom under the mansard roof at the Hôtel de Crillon, between antiqued mirrors", "A suite under the roof"),
+        "upper-floor-bedroom": ("A bed under a sloped ceiling on an upper floor of the Hôtel de Crillon", "Upper-floor bedrooms under the eaves"),
+        "nonos": ("The marble bar at Nonos, Paul Pairet's grill at the Hôtel de Crillon", "Nonos, Paul Pairet&rsquo;s French grill"),
+        "dining-room": ("Banquettes and cane chairs in a dining room at the Hôtel de Crillon, with garden windows", "Dining by the courtyard windows"),
     }),
     "hide_hero_in_gallery": True,
 }
@@ -207,6 +211,7 @@ LUTETIA = {
     "review": {"stamp": "Toured December 2026", "date": "2026-12-03", "city": "Paris", "country": "FR"},
     "gallery": gallery("mandarin-oriental-lutetia", {
         "facade": ("The awnings of Mandarin Oriental Lutetia on Boulevard Raspail", "On Boulevard Raspail, in the 6th"),
+        "left-bank-street": ("A sunlit Left Bank street of cafés and pizzerias a short walk from Mandarin Oriental Lutetia", "The neighborhood: the Left Bank on foot"),
         "bar": ("The bar at Mandarin Oriental Lutetia under its original painted ceiling", "The bar, under its original 1910 paintings"),
         "room": ("A bedroom at Mandarin Oriental Lutetia with the Lutetia throw and French windows", "Calm, design-forward rooms"),
         "living-room": ("A suite living room at Mandarin Oriental Lutetia", "A suite living room"),
@@ -381,11 +386,11 @@ VERSUS = {
         "h1_b": "Cheval Blanc?",
         "deck": "Two Right Bank palaces with very different personalities. One is a ducal residence on Place de la Concorde; the other is LVMH&rsquo;s contemporary showpiece on the Seine.",
         "stamp": "From my December 2026 site visits",
-        "preload": img("hotel-de-crillon", "facade-concorde"),
+        "preload": img("hotel-de-crillon", "suite-living-room"),
         "choose": [
             {"eyebrow": "Choose the Crillon", "h3": "If you want classic Paris, residential and grand",
              "lead": "A ducal home on the Concorde where no two rooms are alike, a butler for every room, the Lagerfeld suites and a new chapter in the kitchen under Alan Taudon.",
-             "img": img("hotel-de-crillon", "facade-concorde"), "alt": "The Hôtel de Crillon on Place de la Concorde", "w": 1400, "h": 934},
+             "img": img("hotel-de-crillon", "suite-living-room"), "alt": "A suite living room at the Hôtel de Crillon, with herringbone floors, a mirrored bar cabinet and a velvet sofa", "w": 1400, "h": 934},
             {"eyebrow": "Choose Cheval Blanc", "h3": "If you want contemporary, and the Seine",
              "lead": "Seventy-two keys over the river at Pont Neuf, a tub, hammam and walk-in closet in every room, six Michelin stars and the Dior Spa&rsquo;s 30-meter pool.",
              "img": img("cheval-blanc-paris", "seine-view"), "alt": "The Seine from Cheval Blanc Paris", "w": 1400, "h": 934},
@@ -461,7 +466,7 @@ VERSUS = {
              "img": img("mandarin-oriental-lutetia", "rooftop-view"), "alt": "The Eiffel Tower and Les Invalides from a penthouse rooftop at Mandarin Oriental Lutetia", "w": 1400, "h": 934},
             {"eyebrow": "Choose the Crillon", "h3": "If you want classic Paris grandeur",
              "lead": "A ducal residence on the Concorde, a butler for every room, the Lagerfeld suites and a terrace suite facing the Eiffel Tower.",
-             "img": img("hotel-de-crillon", "facade-concorde"), "alt": "The Hôtel de Crillon on Place de la Concorde", "w": 1400, "h": 934},
+             "img": img("hotel-de-crillon", "suite-living-room"), "alt": "A suite living room at the Hôtel de Crillon, with herringbone floors, a mirrored bar cabinet and a velvet sofa", "w": 1400, "h": 934},
         ],
         "rows": [
             ["Where", "Saint-Germain, 6th, Left Bank", "Place de la Concorde, 8th, Right Bank"],

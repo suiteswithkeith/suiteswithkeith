@@ -11235,7 +11235,7 @@
   "plain_name": "Hôtel de Crillon, A Rosewood Hotel",
   "short_name": "the Crillon",
   "img_dir": "hotels/hotel-de-crillon",
-  "hero_img": "facade-concorde.jpg",
+  "hero_img": "suite-living-room.jpg",
   "img2": "suite.jpg",
   "seo_title": "Hôtel de Crillon Review: Rosewood on Place de la Concorde",
   "tagline": "A ducal residence on Place de la Concorde where no two rooms are alike and every one of them comes with a butler.",
@@ -11312,39 +11312,67 @@
   },
   "gallery": [
    {
-    "src": "/images/hotels/hotel-de-crillon/salon.jpg",
-    "alt": "A salon at the Hôtel de Crillon",
-    "w": 1400,
-    "h": 934,
-    "caption": "The salons, restored by Rosewood"
-   },
-   {
     "src": "/images/hotels/hotel-de-crillon/suite.jpg",
-    "alt": "A suite at the Hôtel de Crillon",
-    "w": 1400,
-    "h": 934,
+    "alt": "Velvet sofas and black-and-white photographs in a Crillon suite",
+    "w": 1600,
+    "h": 1067,
     "caption": "No two rooms are alike"
    },
    {
+    "src": "/images/hotels/hotel-de-crillon/art-corner.jpg",
+    "alt": "A velvet sofa and framed fashion photographs in a suite at the Hôtel de Crillon",
+    "w": 1400,
+    "h": 934,
+    "caption": "Art chosen for every room"
+   },
+   {
+    "src": "/images/hotels/hotel-de-crillon/bedroom.jpg",
+    "alt": "A bedroom at the Hôtel de Crillon with a tufted headboard and woven wall panels",
+    "w": 1400,
+    "h": 934,
+    "caption": "Calm, tailored bedrooms"
+   },
+   {
+    "src": "/images/hotels/hotel-de-crillon/bedside.jpg",
+    "alt": "A crystal lamp and bedside table at the Hôtel de Crillon",
+    "w": 1400,
+    "h": 934,
+    "caption": "The details at the bedside"
+   },
+   {
     "src": "/images/hotels/hotel-de-crillon/bathroom.jpg",
-    "alt": "A marble bathroom at the Hôtel de Crillon",
+    "alt": "A white marble bathroom with a tub and a steam shower at the Hôtel de Crillon",
     "w": 1400,
     "h": 934,
     "caption": "A shower and a tub in nearly every room"
    },
    {
+    "src": "/images/hotels/hotel-de-crillon/bedroom-mirrors.jpg",
+    "alt": "A suite bedroom under the mansard roof at the Hôtel de Crillon, between antiqued mirrors",
+    "w": 1400,
+    "h": 934,
+    "caption": "A suite under the roof"
+   },
+   {
+    "src": "/images/hotels/hotel-de-crillon/upper-floor-bedroom.jpg",
+    "alt": "A bed under a sloped ceiling on an upper floor of the Hôtel de Crillon",
+    "w": 1400,
+    "h": 934,
+    "caption": "Upper-floor bedrooms under the eaves"
+   },
+   {
     "src": "/images/hotels/hotel-de-crillon/nonos.jpg",
-    "alt": "Nonos, Paul Pairet's grill at the Hôtel de Crillon",
+    "alt": "The marble bar at Nonos, Paul Pairet's grill at the Hôtel de Crillon",
     "w": 1400,
     "h": 934,
     "caption": "Nonos, Paul Pairet&rsquo;s French grill"
    },
    {
-    "src": "/images/hotels/hotel-de-crillon/spa-pool.jpg",
-    "alt": "The pool at the Hôtel de Crillon",
+    "src": "/images/hotels/hotel-de-crillon/dining-room.jpg",
+    "alt": "Banquettes and cane chairs in a dining room at the Hôtel de Crillon, with garden windows",
     "w": 1400,
     "h": 934,
-    "caption": "The spa pool"
+    "caption": "Dining by the courtyard windows"
    }
   ],
   "hide_hero_in_gallery": true
@@ -19421,6 +19449,13 @@
     "w": 1400,
     "h": 934,
     "caption": "On Boulevard Raspail, in the 6th"
+   },
+   {
+    "src": "/images/hotels/mandarin-oriental-lutetia/left-bank-street.jpg",
+    "alt": "A sunlit Left Bank street of cafés and pizzerias a short walk from Mandarin Oriental Lutetia",
+    "w": 1400,
+    "h": 934,
+    "caption": "The neighborhood: the Left Bank on foot"
    },
    {
     "src": "/images/hotels/mandarin-oriental-lutetia/bar.jpg",
