@@ -190,7 +190,7 @@ def build(guide):
                 f'{" &middot; ".join(h["perks"][:2])}</span>') if h["perks"] else ""
         if h["photos"]:
             imgs = "".join(f'<img src="{p}" alt="{esc(h["name"])}" loading="lazy" decoding="async">'
-                           for p in h["photos"][:5])
+                           for p in h["photos"])
             nav = ('<button type="button" class="hl-nv hl-p" aria-label="Previous photo">&#8249;</button>'
                    '<button type="button" class="hl-nv hl-n" aria-label="Next photo">&#8250;</button>'
                    if len(h["photos"]) > 1 else "")
@@ -258,7 +258,7 @@ def build(guide):
     for (area, slug, brand, _), c in zip(rows, cards):
         d = data[slug]
         print(f"   {re.search(r'hl-tab[^>]*>([^<]+)', c).group(1):16} {d['name'][:34]:34} "
-              f"photos {len(read_hotel(slug)['photos'][:5])}  perks {len(d['perks'].split('&middot;')) if d['perks'] else 0}"
+              f"photos {len(read_hotel(slug)['photos'])}  perks {len(d['perks'].split('&middot;')) if d['perks'] else 0}"
               f"  {d['img']}")
 
 

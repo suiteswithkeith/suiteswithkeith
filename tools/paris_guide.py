@@ -189,11 +189,24 @@ def hero_intro():
 '''
 
 
+def review_photos(s):
+    """Every photo in the hotel review's slideshow, in order, so the guide card swipes through all of them."""
+    page = Path(__file__).resolve().parent.parent / "hotels" / f"{s}.html"
+    if not page.exists():
+        return []
+    car = re.search(r'<section class="cn-carousel".*?</section>', page.read_text(), re.S)
+    out = []
+    for m in re.finditer(r'<figure.*?<img[^>]*src="([^"]+)"', car.group(0) if car else "", re.S):
+        if m.group(1) not in out:
+            out.append(m.group(1))
+    return out
+
+
 def media(s):
-    imgs = H[s]["imgs"]
+    imgs = review_photos(s) or [src(p) for p in H[s]["imgs"]]
     if not imgs:
         return '<span class="hl-media"><span class="hl-noimg">Photos coming</span></span>'
-    t = "".join(f'<img src="{src(p)}" alt="{H[s]["plain"]}" loading="lazy" decoding="async">' for p in imgs)
+    t = "".join(f'<img src="{p}" alt="{H[s]["plain"]}" loading="lazy" decoding="async">' for p in imgs)
     nav = ('<button type="button" class="hl-nv hl-p" aria-label="Previous photo">&#8249;</button>'
            '<button type="button" class="hl-nv hl-n" aria-label="Next photo">&#8250;</button>') if len(imgs) > 1 else ""
     return f'<span class="hl-media"><span class="hl-track">{t}</span>{nav}</span>'
