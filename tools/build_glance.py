@@ -7,6 +7,10 @@ guide page. Rerunnable: the block sits between <!--glance--> markers and is
 replaced on each run, so run it again after photo or copy changes, or after an
 Astro rebuild writes a guide back without it.
 
+The list replaces the older "Hotel by hotel" section (#hotels): that section is
+removed, its List / Map toggle moves to the top of this list, and links and map
+pins that pointed at its entries are repointed at the cards here.
+
     python3 tools/build_glance.py            # all guides in GUIDES
     python3 tools/build_glance.py tuscany    # one guide
 """
@@ -79,13 +83,27 @@ NAMES = {
     "como-alpina-dolomites": "COMO Alpina Dolomites",
 }
 
+# Old "Hotel by hotel" anchors that are not simply the start of the hotel's slug.
+OLD_IDS = {"belmond-caruso": "belmond-hotel-caruso-ravello"}
+
+# Map pins for hotels the old section never listed: slug -> (lat, lng).
+PINS = {
+    "castelfalfi-tuscany": (43.5506, 10.8600),
+    "portrait-firenze": (43.7683, 11.2529),
+    "mandarin-oriental-lago-di-como": (45.8412, 9.1021),
+    "hotel-cipriani-venice": (45.4272, 12.3446),
+    "belmond-hotel-caruso-ravello": (40.6523, 14.6139),
+}
+# Corrections to pins carried over from the old section.
+PIN_FIX = {"lake-como-edition": (45.9920, 9.2370)}  # Cadenabbia, not Cernobbio
+
 # Card line overrides, where the review's own opener is not the line to lead a list with.
 LINES = {
     "le-sirenuse-positano": "A really cool, lively property in the middle of Positano, where you come to see "
                             "and be seen. Book a true sea-view room.",
 }
 
-CSS = ('<style>.hl-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px}.hl-count{color:var(--ash)}.hl-chips{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 30px}.hl-chip{border:1px solid var(--brass,#BE975A);background:none;color:var(--brass,#836229);padding:8px 14px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;font-family:inherit}.hl-chip.on{background:var(--olive,#4A5040);border-color:var(--olive,#4A5040);color:#F2EFE6}.hl-row{margin-bottom:26px}.hl-tab{display:inline-block;background:#6E6A5E;color:#F2EFE6;font-size:11px;letter-spacing:.22em;text-transform:uppercase;padding:8px 22px;min-width:min(320px,70%);text-align:center}.hl-tab.hl-stay{background:var(--olive,#4A5040)}.hl-card{display:grid;grid-template-columns:1fr;background:var(--paper,#FBFAF6);border:1px solid var(--hairline,rgba(0,0,0,.12));text-decoration:none;color:var(--ink)}@media(min-width:820px){.hl-card{grid-template-columns:1.05fr 1fr}}.hl-txt{padding:24px 26px;display:flex;flex-direction:column}.hl-brand{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ash);margin-bottom:8px}.hl-name{font-family:var(--display);font-size:clamp(1.7rem,3vw,2.3rem);line-height:1.1;margin-bottom:8px}.hl-loc{font-size:.95rem;margin-bottom:14px}.hl-loc:before{content:"\\25CF  ";font-size:.7em;color:var(--brass)}.hl-perk{font-size:.95rem;line-height:1.5}.hl-dia{color:var(--brass)}.hl-one{border-top:1px solid var(--hairline,rgba(0,0,0,.1));margin-top:20px;padding-top:16px;font-size:1.02rem;font-style:italic;line-height:1.5}.hl-go{margin-top:14px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass)}.hl-media{position:relative;display:block;min-height:240px;background:#E9E3D6;overflow:hidden}.hl-track{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.hl-track::-webkit-scrollbar{display:none}.hl-track img{flex:0 0 100%;width:100%;height:100%;min-height:240px;max-height:380px;object-fit:cover;scroll-snap-align:start}.hl-noimg{display:flex;align-items:center;justify-content:center;width:100%;min-height:240px;color:var(--ash);font-style:italic}.hl-nv{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:52px;border:0;background:rgba(20,20,18,.72);color:#fff;font-size:26px;cursor:pointer}.hl-p{left:0}.hl-n{right:0}@media(max-width:819px){.hl-chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.hl-chip{white-space:nowrap;flex:0 0 auto}.hl-media{order:-1}.hl-track img{max-height:260px}.hl-txt{padding:20px}}</style>')
+CSS = ('<style>.hl-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px}.hl-count{color:var(--ash)}.hl-chips{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 30px}.hl-chip{border:1px solid var(--brass,#BE975A);background:none;color:var(--brass,#836229);padding:8px 14px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;font-family:inherit}.hl-chip.on{background:var(--olive,#4A5040);border-color:var(--olive,#4A5040);color:#F2EFE6}.hl-row{margin-bottom:26px;scroll-margin-top:84px}.hl-tab{display:inline-block;background:#6E6A5E;color:#F2EFE6;font-size:11px;letter-spacing:.22em;text-transform:uppercase;padding:8px 22px;min-width:min(320px,70%);text-align:center}.hl-tab.hl-stay{background:var(--olive,#4A5040)}.hl-card{display:grid;grid-template-columns:1fr;background:var(--paper,#FBFAF6);border:1px solid var(--hairline,rgba(0,0,0,.12));text-decoration:none;color:var(--ink)}@media(min-width:820px){.hl-card{grid-template-columns:1.05fr 1fr}}.hl-txt{padding:24px 26px;display:flex;flex-direction:column}.hl-brand{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ash);margin-bottom:8px}.hl-name{font-family:var(--display);font-size:clamp(1.7rem,3vw,2.3rem);line-height:1.1;margin-bottom:8px}.hl-loc{font-size:.95rem;margin-bottom:14px}.hl-loc:before{content:"\\25CF  ";font-size:.7em;color:var(--brass)}.hl-perk{font-size:.95rem;line-height:1.5}.hl-dia{color:var(--brass)}.hl-one{border-top:1px solid var(--hairline,rgba(0,0,0,.1));margin-top:20px;padding-top:16px;font-size:1.02rem;font-style:italic;line-height:1.5}.hl-go{margin-top:14px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass)}.hl-media{position:relative;display:block;min-height:240px;background:#E9E3D6;overflow:hidden}.hl-track{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.hl-track::-webkit-scrollbar{display:none}.hl-track img{flex:0 0 100%;width:100%;height:100%;min-height:240px;max-height:380px;object-fit:cover;scroll-snap-align:start}.hl-noimg{display:flex;align-items:center;justify-content:center;width:100%;min-height:240px;color:var(--ash);font-style:italic}.hl-nv{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:52px;border:0;background:rgba(20,20,18,.72);color:#fff;font-size:26px;cursor:pointer}.hl-p{left:0}.hl-n{right:0}@media(max-width:819px){.hl-chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.hl-chip{white-space:nowrap;flex:0 0 auto}.hl-media{order:-1}.hl-track img{max-height:260px}.hl-txt{padding:20px}}</style>')
 
 JS = ('<script>(function(){document.querySelectorAll(".hl-media").forEach(function(m){var t=m.querySelector(".hl-track");m.querySelectorAll(".hl-nv").forEach(function(b){b.addEventListener("click",function(e){e.preventDefault();e.stopPropagation();t.scrollBy({left:(b.classList.contains("hl-n")?1:-1)*t.clientWidth,behavior:"smooth"})})})});document.querySelectorAll(".hl-chip").forEach(function(c){c.addEventListener("click",function(){document.querySelectorAll(".hl-chip").forEach(function(x){x.classList.remove("on")});c.classList.add("on");document.querySelectorAll(".hl-row").forEach(function(r){r.style.display=(!c.dataset.a||r.dataset.area===c.dataset.a)?"":"none"});if(window.gtag)gtag("event","guide_area_filter",{area:c.textContent})})})})();</script>')
 
@@ -141,6 +159,20 @@ def build(guide):
     page = re.sub(r"<!--glance-->.*?<!--/glance-->", "", page, flags=re.S)
     page = re.sub(r'\s*<a class="toc-link" href="#all-hotels">.*?</a>', "", page)
 
+    # One hotel list per page: drop the older "Hotel by hotel" section and point
+    # everything that linked into it at the cards below.
+    slugs = [r[1] for r in rows]
+    m = re.search(r'\s*<section class="section" id="hotels".*?</section>', page, re.S)
+    if m:
+        old = re.findall(r' id="([^"]+)"', m.group(0))
+        page = page[:m.start()] + page[m.end():]
+        for o in old:
+            new = OLD_IDS.get(o) or next((x for x in slugs if x == o or x.startswith(o + "-")), None)
+            if new and new != o:
+                page = page.replace(f'"#{o}"', f'"#{new}"')
+    page = re.sub(r'\s*<a class="toc-link" href="#hotels">.*?</a>', "", page)
+    page = page.replace('href="#hotels"', 'href="#all-hotels"')
+
     areas, cards, data, all_seen = [], [], {}, True
     for area, slug, brand, stayed in rows:
         h = read_hotel(slug)
@@ -166,7 +198,7 @@ def build(guide):
         else:
             media = '<span class="hl-media"><span class="hl-noimg">Photos coming soon</span></span>'
         cards.append(
-            f'<div class="hl-row" data-area="{esc(area)}">{tab}<label class="hl-cmp"><input type="checkbox" '
+            f'<div class="hl-row" id="{slug}" data-area="{esc(area)}">{tab}<label class="hl-cmp"><input type="checkbox" '
             f'value="{slug}" aria-label="Compare {esc(h["name"])}">Compare</label>'
             f'<a class="hl-card" href="/hotels/{slug}.html"><span class="hl-txt">'
             f'<span class="hl-brand">{esc(brand)}</span><span class="hl-name">{h["name_html"]}</span>'
@@ -185,8 +217,29 @@ def build(guide):
     block = (f'<!--glance-->{CSS}<section class="section" id="all-hotels" style="scroll-margin-top:70px;">'
              f'<div class="container"><div class="hl-head sec-head reveal"><div><span class="eyebrow">At a glance</span>'
              f'<h2 class="display-l">{title}</h2></div><span class="hl-count">{len(rows)} hotels &middot; all bookable '
-             f'through me</span></div><div class="hl-chips">{chips}</div>\n' + "\n".join(cards) +
-             f'</div></section>{JS}<!--/glance-->')
+             f'through me</span></div><div class="mv" data-hide=".hl-list" style="margin-top:26px;"></div>'
+             f'<div class="hl-list"><div class="hl-chips">{chips}</div>\n' + "\n".join(cards) +
+             f'</div></div></section>{JS}<!--/glance-->')
+
+    # The map: pins link to the cards, and every hotel in the list has one.
+    mm = re.search(r'(<script type="application/json" id="swk-map-data">)(.*?)(</script>)', page, re.S)
+    if mm:
+        md = json.loads(mm.group(2))
+        have = {h["href"].lstrip("#") for h in md["hotels"]}
+        for area, slug, brand, _ in rows:
+            if slug not in have and slug in PINS:
+                d = data[slug]
+                md["hotels"].append({"name": d["name_html"], "href": f"#{slug}", "img": d["img"],
+                                     "sub": " &middot; ".join(x for x in (esc(area), d["style"]) if x),
+                                     "group": "", "cta": "See my take", "lat": PINS[slug][0], "lng": PINS[slug][1]})
+        for h in md["hotels"]:
+            fix = PIN_FIX.get(h["href"].lstrip("#"))
+            if fix:
+                h["lat"], h["lng"] = fix
+        missing = [x for x in slugs if x not in {h["href"].lstrip("#") for h in md["hotels"]}]
+        if missing:
+            print(f"   !! no map pin for: {', '.join(missing)}")
+        page = page[:mm.start(2)] + json.dumps(md, ensure_ascii=False).replace("</", "<\\/") + page[mm.end(2):]
 
     # After the intro section (the first <section>), as on London and Rome.
     first = page.index("<section")
