@@ -11221,118 +11221,133 @@
   ]
  },
  {
+  "island": "Paris",
+  "island_page": "paris.html",
+  "locale": "Paris, France",
+  "region_label": "Neighborhood",
+  "rank_href": "paris.html",
+  "know_heading": "The Fine Print, From Your Advisor",
+  "cta_island_text": "My Paris Guide",
+  "cta2_text": "All My Rankings",
+  "cta2_href": "rankings.html",
   "slug": "hotel-de-crillon-paris",
   "name": "H&ocirc;tel de Crillon, A Rosewood Hotel",
   "plain_name": "Hôtel de Crillon, A Rosewood Hotel",
   "short_name": "the Crillon",
-  "island": "Paris",
-  "island_page": "featured-destinations.html",
-  "locale": "Paris, France",
-  "img_dir": "proposals/paris/crillon",
-  "hero_img": "pool.jpg",
-  "img2": "room.jpg",
-  "tagline": "The 18th-century landmark on Place de la Concorde, reborn under Rosewood. It's grand without stuffiness, with one of the city's most beautiful pools.",
-  "meta_desc": "Why Hôtel de Crillon leads Keith's Paris list: the 18th-century landmark on Place de la Concorde reborn under Rosewood, with one of the city's most beautiful pools.",
-  "style_label": "Storied palace (Rosewood, Forbes Five-Star)",
-  "perfect_for": "Landmark stays, celebrations, pool and spa lovers",
-  "region_label": "Region",
-  "region_html": "Place de la Concorde, 8th Arrondissement, Paris",
-  "rank_text": "Featured on my Paris collection",
-  "rank_href": "featured-destinations.html",
-  "stat1_num": "5&#9733;",
-  "stat1_label": "Forbes Five-Star, On My Paris List",
-  "stat2_num": "4th",
-  "stat2_label": "Night Free + Confirmed Upgrade Through My Program",
-  "know_heading": "The Fine Print, From Your Advisor",
-  "cta_line": "The Crillon earned its place on my list. Let me match you to the right room, time it to the right season, and build the rest of the trip around it.",
+  "img_dir": "hotels/hotel-de-crillon",
+  "hero_img": "facade-concorde.jpg",
+  "img2": "suite.jpg",
+  "seo_title": "Hôtel de Crillon Review: Rosewood on Place de la Concorde",
+  "tagline": "A ducal residence on Place de la Concorde where no two rooms are alike and every one of them comes with a butler.",
+  "meta_desc": "Keith's Hôtel de Crillon review from his December 2026 visit: Rosewood's palace on Place de la Concorde, butlers for every room, the Lagerfeld suites and the new Alan Taudon era.",
+  "style_label": "Residential palace (Rosewood)",
+  "perfect_for": "Classic Paris first-timers, families who want a suite plus a room, design lovers, celebrations",
+  "region_html": "Place de la Concorde, 8th arrondissement, Paris",
+  "rank_text": "My pick for a palace that feels like a home &middot; Paris guide",
+  "stat1_num": "124",
+  "stat1_label": "Rooms And Suites, No Two Alike",
+  "stat2_num": "Butler",
+  "stat2_label": "For Every Room And Suite",
+  "cta_line": "A Concorde-view suite, the Lagerfeld apartments or the whole artists&rsquo; floor for the family? Tell me your dates and I&rsquo;ll set it up.",
   "intro": [
-   "The Crillon opens the Paris section of my featured page for a reason: the 18th-century landmark on Place de la Concorde, reborn under Rosewood, grand without stuffiness, with one of the city's most beautiful pools. Forbes Five-Star, and in my proposal's words, Paris history reimagined: glamorous, art-filled, and impeccably run, a short stroll from the Tuileries and the Champs-Élysées.",
-   "\"Grand without stuffiness\" is the phrase to hold onto. Rosewood's rebirth kept the landmark bones (the facade has watched over the Concorde since before the Revolution) and layered in an art-filled, contemporary warmth the old palaces rarely manage. The mosaic-lined pool is the city's most beautiful swim.",
-   "I'm a preferred partner of Rosewood, and the program here is decisive: a 4th night free plus a confirmed one-category upgrade at booking. Because of that, my proposal advice is to size up from the base room to make the most of the offer."
+   "The Crillon has stood on Place de la Concorde since the 18th century and has been a hotel since 1909. Rosewood took four years, from 2013 to 2017, to restore it, and the brief was clear the moment I walked in: make it feel like a ducal residence again, not a grand hotel lobby.",
+   "That residential idea runs all the way into the rooms. Every one of the 124 rooms and suites is different in color, furniture and art, so you never get the sense of a floor plan stamped out a hundred times. Every room and suite also comes with butler service, a steamer and a shoe box, and all but two have both a shower and a tub.",
+   "It&rsquo;s also a palace with a real local following at the table. Nonos, the French grill by Paul Pairet, is full of Parisians, the Butterfly p&acirc;tisserie opens at 11am, and Chef Alan Taudon, who held two Michelin stars at L&rsquo;Orangerie at the George V, now runs the kitchens, with his new fine-dining room due in early 2027."
   ],
   "stood_out": [
    {
-    "b": "The landmark itself.",
-    "t": "An 18th-century monument on Place de la Concorde, and the most storied address of any Paris palace."
+    "b": "A butler for everyone.",
+    "t": "Not just for the suites. Every room and suite has butler service, which is rare even among the Paris palaces."
    },
    {
-    "b": "One of the city's most beautiful pools.",
-    "t": "The mosaic-lined pool is worth planning an afternoon around. My featured page singles it out."
+    "b": "No two rooms alike.",
+    "t": "Each room has its own colors, furniture and art, part of Rosewood&rsquo;s plan to make the Crillon feel like a private residence."
    },
    {
-    "b": "Grand without stuffiness.",
-    "t": "Rosewood's art-filled rebirth. Glamour that doesn't require whispering."
+    "b": "The signature suites.",
+    "t": "They&rsquo;re spread over the 2nd, 4th, 6th and 7th floors. The two on the 4th were designed by Karl Lagerfeld and look over Place de la Concorde, and the larger suites on the 4th and 6th have the highest ceilings in the building."
    },
    {
-    "b": "The Rosewood program.",
-    "t": "4th night free plus a confirmed one-category upgrade at booking. It's the strongest combined offer on my Paris list."
+    "b": "The artists&rsquo; floor.",
+    "t": "The 7th floor holds three Atelier d&rsquo;Artiste suites, L&rsquo;&Eacute;crivain, Le Po&egrave;te and Le Peintre, and you can take the whole floor for a family or a group of friends."
+   },
+   {
+    "b": "Nonos and Butterfly.",
+    "t": "Paul Pairet&rsquo;s French grill is a local favorite, and the p&acirc;tisserie is worth a stop even if you&rsquo;re staying elsewhere."
+   },
+   {
+    "b": "A new chapter in the kitchen.",
+    "t": "Alan Taudon arrived from the George V in June 2026. His L&rsquo;Herbier Secret terrace table is open now for a handful of guests a night, and the main restaurant reopens in early 2027."
    }
   ],
   "know": [
    {
-    "b": "Size up from the base room.",
-    "t": "With a confirmed upgrade in play, booking one category higher compounds the benefit. That's exactly the strategy in my <a href=\"../sample-proposal-paris.html\">Paris proposal</a>."
+    "b": "Eiffel views are a suite thing.",
+    "t": "A full Eiffel Tower view is confirmed only in the signature suites, six of them. One or two rooms in each regular category may catch it, but it can&rsquo;t be promised in high season."
    },
    {
-    "b": "Concorde is grand-boulevard Paris.",
-    "t": "Monumental and central, steps to the Tuileries and a short stroll to the Champs-Élysées."
+    "b": "Want a tub? It&rsquo;s almost everywhere.",
+    "t": "Every room and suite has a shower and a tub except two signature suites on the 7th floor. If a bath matters, I&rsquo;ll steer you away from those two."
    },
    {
-    "b": "Compare the five palaces properly.",
-    "t": "Crillon, Le Meurice, the Peninsula and Fouquet's each fit a different couple, and my proposal shows how I frame the choice."
+    "b": "Families: think suite plus room.",
+    "t": "Connecting options are suite-to-room for now. Room-to-room connections are planned but need construction first."
+   },
+   {
+    "b": "The Crillon or Cheval Blanc?",
+    "t": "Classic, residential grandeur on the Concorde, or the contemporary LVMH showpiece on the Seine. See <a href=\"/hotel-de-crillon-vs-cheval-blanc-paris.html\">my comparison</a>."
+   },
+   {
+    "b": "Compare the rest of Paris.",
+    "t": "My <a href=\"/paris.html\">Paris guide</a> puts every hotel I&rsquo;ve seen side by side."
    }
   ],
-  "verdict": "A landmark stay, with Paris history under Rosewood's hand, the city's most beautiful pool and my list's best combined perks.",
-  "perks_html": "Work with me and you get two things: Fora perks, and someone who knows the Crillon personally. As a Fora X advisor, my clients receive a space-available upgrade, daily breakfast, and a hotel credit. I know the property and the team, so I personalize your stay, from the room I request to what&rsquo;s arranged before you arrive, and I&rsquo;m your direct line to them while you&rsquo;re there. Rates are identical to booking direct.",
-  "cta_island_text": "My Featured Destinations",
-  "cta2_text": "My Sample Paris Proposal",
-  "cta2_href": "sample-proposal-paris.html",
-  "perks_list": [
-   "&euro;95 food and drink or Spa credit",
-   "Daily breakfast for up to two people per bedroom",
-   "Complimentary one-category upgrade at booking or upon arrival (varies by hotel)",
-   "Personalized welcome",
-   "Pre-registration prior to arrival"
-  ],
-  "signature_suite": {
-   "name": "Les Grands Appartements",
-   "why": "Designed by Karl Lagerfeld on the fourth floor, these two suites overlook Place de la Concorde and the Eiffel Tower and can join with an adjoining bedroom into a three-bedroom Paris apartment.",
-   "sleeps": "6 (combined three-bedroom)",
-   "best_for": "Design lovers and families",
-   "note": "Details from the hotel. Ask me for current photos and rates."
+  "verdict": "The most residential of the Paris palaces: a ducal home on Place de la Concorde where every room is different and every room has a butler.",
+  "perks_html": "Book through me and you get Fora perks plus someone who has walked the property and knows the team. I personalize the stay, from the room I request to what&rsquo;s arranged before you arrive, and I&rsquo;m your direct line to them while you&rsquo;re there. Rates are identical to booking direct.",
+  "review": {
+   "stamp": "Toured December 2026",
+   "date": "2026-12-02",
+   "city": "Paris",
+   "country": "FR"
   },
-  "suite_ladder": [
+  "gallery": [
    {
-    "name": "Junior Suite",
-    "size": "45 m² (484 sq ft)",
-    "f": "Couples wanting a step above the base room, which compounds any confirmed upgrade.",
-    "top": false
+    "src": "/images/hotels/hotel-de-crillon/salon.jpg",
+    "alt": "A salon at the Hôtel de Crillon",
+    "w": 1400,
+    "h": 934,
+    "caption": "The salons, restored by Rosewood"
    },
    {
-    "name": "Deluxe Suite",
-    "size": null,
-    "f": "Couples or a small family up to three wanting a separate living room.",
-    "top": false
+    "src": "/images/hotels/hotel-de-crillon/suite.jpg",
+    "alt": "A suite at the Hôtel de Crillon",
+    "w": 1400,
+    "h": 934,
+    "caption": "No two rooms are alike"
    },
    {
-    "name": "Premier Suite",
-    "size": null,
-    "f": "Couples wanting a larger suite for longer stays or entertaining.",
-    "top": false
+    "src": "/images/hotels/hotel-de-crillon/bathroom.jpg",
+    "alt": "A marble bathroom at the Hôtel de Crillon",
+    "w": 1400,
+    "h": 934,
+    "caption": "A shower and a tub in nearly every room"
    },
    {
-    "name": "Suite Bernstein",
-    "size": "about 232 m² (2,500 sq ft) plus terrace",
-    "f": "Couples wanting a sixth-floor signature suite with a large terrace over the rooftops.",
-    "top": false
+    "src": "/images/hotels/hotel-de-crillon/nonos.jpg",
+    "alt": "Nonos, Paul Pairet's grill at the Hôtel de Crillon",
+    "w": 1400,
+    "h": 934,
+    "caption": "Nonos, Paul Pairet&rsquo;s French grill"
    },
    {
-    "name": "Les Grands Appartements",
-    "size": null,
-    "f": "Design lovers and families wanting Karl Lagerfeld&rsquo;s suites overlooking Place de la Concorde.",
-    "top": true
+    "src": "/images/hotels/hotel-de-crillon/spa-pool.jpg",
+    "alt": "The pool at the Hôtel de Crillon",
+    "w": 1400,
+    "h": 934,
+    "caption": "The spa pool"
    }
-  ]
+  ],
+  "hide_hero_in_gallery": true
  },
  {
   "slug": "amangiri-utah",
@@ -19171,5 +19186,400 @@
     "top": true
    }
   ]
+ },
+ {
+  "island": "Paris",
+  "island_page": "paris.html",
+  "locale": "Paris, France",
+  "region_label": "Neighborhood",
+  "rank_href": "paris.html",
+  "know_heading": "The Fine Print, From Your Advisor",
+  "cta_island_text": "My Paris Guide",
+  "cta2_text": "All My Rankings",
+  "cta2_href": "rankings.html",
+  "slug": "cheval-blanc-paris",
+  "name": "Cheval Blanc Paris",
+  "plain_name": "Cheval Blanc Paris",
+  "short_name": "Cheval Blanc",
+  "img_dir": "hotels/cheval-blanc-paris",
+  "hero_img": "seine-view.jpg",
+  "img2": "junior-suite.jpg",
+  "seo_title": "Cheval Blanc Paris Review: LVMH's Palace on the Seine",
+  "tagline": "LVMH&rsquo;s 72-key palace above La Samaritaine: the Seine and Pont Neuf in the window, six Michelin stars under one roof, and the Dior Spa downstairs.",
+  "meta_desc": "Keith's Cheval Blanc Paris review from his December 2026 visit: which rooms see the Seine and the Eiffel Tower, six Michelin stars, the Dior Spa and its 30-meter pool.",
+  "style_label": "Contemporary palace (LVMH, Cheval Blanc)",
+  "perfect_for": "Design lovers, food lovers, return visitors, families who want connecting rooms",
+  "region_html": "Pont Neuf &amp; the Louvre, 1st arrondissement, Paris",
+  "rank_text": "My pick for food lovers &middot; Paris guide",
+  "stat1_num": "6",
+  "stat1_label": "Michelin Stars Across Three Restaurants",
+  "stat2_num": "72",
+  "stat2_label": "Keys, Most Of Them Suites",
+  "cta_line": "A winter-garden junior suite on the Seine, an Eiffel Tower Suite or connecting rooms for the family? Tell me your dates and I&rsquo;ll set it up.",
+  "intro": [
+   "Cheval Blanc is LVMH&rsquo;s own hotel brand, the small collection that started in Courchevel and now runs from Saint-Tropez and St. Barth to the Maldives and the Seychelles. The Paris property opened in 2021 at the top of La Samaritaine, it earned France&rsquo;s Palace distinction in 2026, and the LVMH art collection hangs throughout.",
+   "What you notice first is the view. The hotel sits right on the Seine at Pont Neuf, and nothing else in Paris looks this directly down the river. There are 72 keys over floors two to six, most of them suites, and each floor repeats the same layout, which makes it easy to pick exactly the room you want.",
+   "Then there&rsquo;s the food. Six Michelin stars across three restaurants: Arnaud Donckele&rsquo;s three-star Pl&eacute;nitude, the two-star Japanese restaurant Hakuba, and the one-star brasserie Le Tout-Paris on the 7th floor, open from breakfast until the late bar. Langosteria, the Italian seafood restaurant with the Eiffel Tower in its windows, is the fourth."
+  ],
+  "stood_out": [
+   {
+    "b": "The most complete rooms I saw in Paris.",
+    "t": "Even the entry Deluxe has a bathtub, a private hammam and a walk-in closet."
+   },
+   {
+    "b": "The junior suites.",
+    "t": "The most popular category, and I can see why: a winter garden that feels like an enclosed terrace, with the Seine right outside."
+   },
+   {
+    "b": "Six Michelin stars.",
+    "t": "Pl&eacute;nitude (three), Hakuba (two) and Le Tout-Paris (one), plus Langosteria, all without leaving the building."
+   },
+   {
+    "b": "The Dior Spa and the pool.",
+    "t": "A 30-meter indoor pool, the longest hotel pool in Paris, with Dior treatment suites and a full Dior boutique on site."
+   },
+   {
+    "b": "More than 70 welcome amenities.",
+    "t": "Cosmetics, gifts and food and drink (alcohol aside) are waiting at check-in, all included."
+   },
+   {
+    "b": "A scent you can only buy here.",
+    "t": "Jo Malone created a fragrance just for the hotel, and it&rsquo;s sold only on site."
+   }
+  ],
+  "know": [
+   {
+    "b": "Choose your view, not your floor.",
+    "t": "Floors two to six share the same layout and there&rsquo;s no premium for a higher floor in the same category, so the decision is Louvre or Seine."
+   },
+   {
+    "b": "The entry Deluxe looks toward the Louvre.",
+    "t": "At 45 square meters it faces the Louvre colonnade. For the river, the Deluxe Pont Neuf is 65 square meters with the Seine and Pont Neuf in view."
+   },
+   {
+    "b": "Eiffel Tower views are limited.",
+    "t": "Only the Eiffel Tower Suites and the top-floor junior suites have them, so ask early if that&rsquo;s the dream."
+   },
+   {
+    "b": "Easy for families.",
+    "t": "Connecting options are everywhere: a suite to a room, a Deluxe to a suite, or two Deluxes together. The Deluxe Pont Neuf is the one I&rsquo;d pick for a family."
+   },
+   {
+    "b": "Langosteria moves outside in summer.",
+    "t": "From May to September the terrace pop-up opens, one of the best outdoor tables in the city."
+   },
+   {
+    "b": "Cheval Blanc or the Crillon?",
+    "t": "See <a href=\"/hotel-de-crillon-vs-cheval-blanc-paris.html\">my comparison</a>, or <a href=\"/mandarin-oriental-lutetia-vs-cheval-blanc-paris.html\">Lutetia or Cheval Blanc</a> if you&rsquo;re weighing the Left Bank."
+   }
+  ],
+  "verdict": "The most complete rooms I saw in Paris, the Seine filling the window, and six Michelin stars under one roof. The pick for travelers who want Paris at its most contemporary.",
+  "perks_html": "Book through me and you get Fora perks plus someone who has walked the property and knows the team. I personalize the stay, from the room I request to what&rsquo;s arranged before you arrive, and I&rsquo;m your direct line to them while you&rsquo;re there. Rates are identical to booking direct.",
+  "review": {
+   "stamp": "Toured December 2026",
+   "date": "2026-12-02",
+   "city": "Paris",
+   "country": "FR"
+  },
+  "gallery": [
+   {
+    "src": "/images/hotels/cheval-blanc-paris/junior-suite.jpg",
+    "alt": "A junior suite at Cheval Blanc Paris looking over the Seine",
+    "w": 1400,
+    "h": 934,
+    "caption": "A junior suite on the Seine"
+   },
+   {
+    "src": "/images/hotels/cheval-blanc-paris/winter-garden.jpg",
+    "alt": "The winter garden in a junior suite at Cheval Blanc Paris",
+    "w": 1400,
+    "h": 934,
+    "caption": "The winter garden"
+   },
+   {
+    "src": "/images/hotels/cheval-blanc-paris/bathroom-hammam.jpg",
+    "alt": "A bathroom with a tub and private hammam at Cheval Blanc Paris",
+    "w": 1400,
+    "h": 934,
+    "caption": "A tub and a hammam in every room"
+   },
+   {
+    "src": "/images/hotels/cheval-blanc-paris/dior-spa-pool.jpg",
+    "alt": "The 30-meter pool in the Dior Spa at Cheval Blanc Paris",
+    "w": 1400,
+    "h": 934,
+    "caption": "The 30-meter pool"
+   },
+   {
+    "src": "/images/hotels/cheval-blanc-paris/langosteria.jpg",
+    "alt": "Langosteria at Cheval Blanc Paris with the Eiffel Tower in view",
+    "w": 1400,
+    "h": 934,
+    "caption": "Langosteria"
+   }
+  ],
+  "hide_hero_in_gallery": true
+ },
+ {
+  "island": "Paris",
+  "island_page": "paris.html",
+  "locale": "Paris, France",
+  "region_label": "Neighborhood",
+  "rank_href": "paris.html",
+  "know_heading": "The Fine Print, From Your Advisor",
+  "cta_island_text": "My Paris Guide",
+  "cta2_text": "All My Rankings",
+  "cta2_href": "rankings.html",
+  "slug": "mandarin-oriental-lutetia-paris",
+  "name": "Mandarin Oriental Lutetia",
+  "plain_name": "Mandarin Oriental Lutetia",
+  "short_name": "Lutetia",
+  "img_dir": "hotels/mandarin-oriental-lutetia",
+  "hero_img": "facade.jpg",
+  "img2": "signature-suite-balcony.jpg",
+  "seo_title": "Mandarin Oriental Lutetia Review: The Left Bank Palace",
+  "tagline": "The only palace on the Left Bank, in a real neighborhood, with dining full of actual Parisians. The luxury alternative on the other side of the river.",
+  "meta_desc": "Keith's Mandarin Oriental Lutetia review from his December 2026 visit: the only palace on the Left Bank, its WWII history, the suites with rooftops, the spa and why it pairs with J.K. Place.",
+  "style_label": "Left Bank palace (Mandarin Oriental)",
+  "perfect_for": "Return visitors, families, food and bar lovers, anyone who wants a real Paris neighborhood",
+  "region_html": "Boulevard Raspail, Saint-Germain-des-Pr&eacute;s, 6th arrondissement, Paris",
+  "rank_text": "My Left Bank palace pick &middot; Paris guide",
+  "stat1_num": "Only",
+  "stat1_label": "Palace On The Left Bank",
+  "stat2_num": "1910",
+  "stat2_label": "Built By The Family Behind Le Bon March&eacute;",
+  "cta_line": "A suite with a balcony, a penthouse with its own rooftop or connecting rooms for the family? Tell me your dates and I&rsquo;ll set it up.",
+  "intro": [
+   "I&rsquo;m really into Lutetia. It&rsquo;s the luxury option on the other side of the river, in a real neighborhood, and it&rsquo;s the only palace on the Left Bank, so over here it has no direct competition. Walk out the door and you&rsquo;re in Saint-Germain, with the Raspail market setting up outside three times a week and Le Bon March&eacute; down the street.",
+   "The building has more story than almost any hotel I&rsquo;ve seen. The owners of Le Bon March&eacute; built it between 1907 and 1910 in the shape of a boat (Lutetia is the Roman name for Paris, and a ship is the city&rsquo;s symbol), and the Art Nouveau and Art Deco bones are everywhere, down to the original 1910 paintings in the bar. After the occupation in World War II, de Gaulle made it the place where survivors of the camps came home. Lists of names were posted here, and families came to look for the people they&rsquo;d lost. Not long ago, a 96-year-old guest came back with her reservation receipt from 1945.",
+   "Mandarin Oriental took over in April 2025, and what I love most is the energy. The dining is vibrant and fun and feels like real Parisians, not just hotel guests, there&rsquo;s live music in the bar Thursday through Saturday, and the whole place is more casual and family-friendly than its Right Bank peers without giving up any of the luxury."
+  ],
+  "stood_out": [
+   {
+    "b": "A real neighborhood.",
+    "t": "Saint-Germain on your doorstep, the Raspail market outside three times a week, and the local feel you don&rsquo;t get on the Right Bank."
+   },
+   {
+    "b": "The scene.",
+    "t": "Restaurants and a bar full of Parisians, with live music Thursday, Friday and Saturday."
+   },
+   {
+    "b": "The suites with outdoor space.",
+    "t": "The signature suite I saw, about 520 square feet, has the most romantic balcony, with views from the bathroom, the bedroom and the living room. The two penthouse suites each have a private rooftop with the Eiffel Tower, Notre-Dame, Sacr&eacute;-C&oelig;ur and Saint-Sulpice."
+   },
+   {
+    "b": "A big spa, by Paris standards.",
+    "t": "A 55-foot pool and a spacious gym, both with natural daylight, plus a sauna, steam bath, plunge pool, jacuzzi and Pilates reformers."
+   },
+   {
+    "b": "Herm&egrave;s next door.",
+    "t": "The Herm&egrave;s flagship is in the old swimming pool building next door, and the concierge arranges appointments for suite guests."
+   },
+   {
+    "b": "A bath and a shower in every room.",
+    "t": "Even the entry Grand Superior has both, plus a Dyson hair dryer."
+   }
+  ],
+  "know": [
+   {
+    "b": "Great for families.",
+    "t": "Connecting rooms are guaranteed at the time of booking, kids get a treasure-hunt notebook and a gift at check-in, and the pool has children&rsquo;s hours from 9am to noon and 2pm to 7pm."
+   },
+   {
+    "b": "Suites top out at two bedrooms.",
+    "t": "There&rsquo;s no huge multi-bedroom suite like some Mandarin Orientals have. For a bigger group, connecting rooms are the answer."
+   },
+   {
+    "b": "The rooms are calm, not period.",
+    "t": "Bright, modern and design-forward, with an Art Deco palette of blues and lots of natural light. They grew on me the longer I stayed in them."
+   },
+   {
+    "b": "The suite to book.",
+    "t": "For a special trip, the signature suite with the balcony. For the ultimate, one of the two penthouse suites with a private rooftop, or the 6th-floor Presidential Suite at about 1,900 square feet."
+   },
+   {
+    "b": "Lutetia or J.K. Place?",
+    "t": "They&rsquo;re the two Left Bank options and a great complement to each other. See <a href=\"/jk-place-vs-mandarin-oriental-lutetia.html\">my comparison</a>."
+   },
+   {
+    "b": "Compare the rest of Paris.",
+    "t": "My <a href=\"/paris.html\">Paris guide</a> puts every hotel I&rsquo;ve seen side by side."
+   }
+  ],
+  "verdict": "The palace for living on the Left Bank: real neighborhood, real Parisians at the next table, and the best energy of any hotel I saw in Paris.",
+  "perks_html": "Book through me and you get Fora perks plus someone who has walked the property and knows the team. I personalize the stay, from the room I request to what&rsquo;s arranged before you arrive, and I&rsquo;m your direct line to them while you&rsquo;re there. Rates are identical to booking direct.",
+  "review": {
+   "stamp": "Toured December 2026",
+   "date": "2026-12-03",
+   "city": "Paris",
+   "country": "FR"
+  },
+  "gallery": [
+   {
+    "src": "/images/hotels/mandarin-oriental-lutetia/bar.jpg",
+    "alt": "The bar at Mandarin Oriental Lutetia with its original 1910 paintings",
+    "w": 1400,
+    "h": 934,
+    "caption": "The bar, with its original 1910 paintings"
+   },
+   {
+    "src": "/images/hotels/mandarin-oriental-lutetia/signature-suite-balcony.jpg",
+    "alt": "The balcony of a signature suite at Mandarin Oriental Lutetia",
+    "w": 1400,
+    "h": 934,
+    "caption": "The signature suite balcony"
+   },
+   {
+    "src": "/images/hotels/mandarin-oriental-lutetia/room.jpg",
+    "alt": "A room at Mandarin Oriental Lutetia in an Art Deco blue palette",
+    "w": 1400,
+    "h": 934,
+    "caption": "Bright, Art Deco rooms"
+   },
+   {
+    "src": "/images/hotels/mandarin-oriental-lutetia/spa-pool.jpg",
+    "alt": "The daylit pool at Mandarin Oriental Lutetia",
+    "w": 1400,
+    "h": 934,
+    "caption": "The 55-foot pool"
+   },
+   {
+    "src": "/images/hotels/mandarin-oriental-lutetia/rooftop-view.jpg",
+    "alt": "The view from a penthouse rooftop at Mandarin Oriental Lutetia",
+    "w": 1400,
+    "h": 934,
+    "caption": "From a penthouse rooftop"
+   }
+  ],
+  "hide_hero_in_gallery": true
+ },
+ {
+  "island": "Paris",
+  "island_page": "paris.html",
+  "locale": "Paris, France",
+  "region_label": "Neighborhood",
+  "rank_href": "paris.html",
+  "know_heading": "The Fine Print, From Your Advisor",
+  "cta_island_text": "My Paris Guide",
+  "cta2_text": "All My Rankings",
+  "cta2_href": "rankings.html",
+  "slug": "jk-place-paris",
+  "name": "J.K. Place Paris",
+  "plain_name": "J.K. Place Paris",
+  "short_name": "J.K. Place",
+  "img_dir": "hotels/jk-place-paris",
+  "hero_img": "salon.jpg",
+  "img2": "master-jk.jpg",
+  "seo_title": "J.K. Place Paris Review: Palace Service in 29 Rooms",
+  "tagline": "Palace-level service in a 29-room Left Bank mansion, for less than the palaces charge.",
+  "meta_desc": "Keith's J.K. Place Paris review from his December 2026 visit: 29 rooms on rue de Lille, which room to book, the spa and pool, and how it compares with Lutetia.",
+  "style_label": "Boutique mansion (J.K. Place)",
+  "perfect_for": "Couples, return visitors, travelers who want to be known by name, design lovers",
+  "region_html": "Rue de Lille, 7th arrondissement, Paris",
+  "rank_text": "My pick for palace service at a smaller scale &middot; Paris guide",
+  "stat1_num": "29",
+  "stat1_label": "Rooms, The Largest J.K. Place",
+  "stat2_num": "Half",
+  "stat2_label": "Of Guests Are Coming Back",
+  "cta_line": "A Master J.K., a room with one of the four bathtubs, or J.K. Place paired with Lutetia? Tell me your dates and I&rsquo;ll set it up.",
+  "intro": [
+   "J.K. Place Paris sits somewhere special: between the very best boutique hotels and the entry palaces. It&rsquo;s small enough to personalize everything and complete enough, with a spa, a pool and a real gym, to rival far bigger hotels. You get palace-level service in a 29-room property, for less than the palaces charge.",
+   "Twenty-nine rooms makes it the largest in the J.K. collection (Capri has 22, Rome 27), set in a former mansion on rue de Lille in the 7th, a block from the Seine and a few minutes&rsquo; walk from the Mus&eacute;e d&rsquo;Orsay. The neighborhood is residential and quiet, with the National Assembly and the embassies around the corner.",
+   "What sets it apart is recognition. The hotel manager greets every guest and sits down for a coffee at check-in, issues are handled informally, and there&rsquo;s no loyalty program, yet roughly half of all guests across the J.K. hotels are coming back. As the team put it to me, it&rsquo;s like welcoming friends to their home in Paris."
+  ],
+  "stood_out": [
+   {
+    "b": "You&rsquo;re known by name.",
+    "t": "A coffee with the manager at check-in, and a team that remembers how you like things on the second day, not the second trip."
+   },
+   {
+    "b": "No bill at the table.",
+    "t": "At the bar or the restaurant you won&rsquo;t be handed a bill unless you ask for one. It feels like a home, not a hotel."
+   },
+   {
+    "b": "Everything you need in the room.",
+    "t": "Minibar snacks, a coffee station and a walk-in closet in every room. There&rsquo;s no alcohol in the minibar by default, but it can be arranged."
+   },
+   {
+    "b": "A spa with a pool.",
+    "t": "The spa partners with Biologique Recherche, with a pool, a sauna and a substantial gym, which is rare for a hotel this size in Paris."
+   },
+   {
+    "b": "The heavy key.",
+    "t": "A big physical room key, on purpose: it brings you past the desk, so the team always knows when you&rsquo;re in."
+   },
+   {
+    "b": "Casa Tua.",
+    "t": "The Italian restaurant, with the courtyard as its summer dining room."
+   }
+  ],
+  "know": [
+   {
+    "b": "The Classic is for one.",
+    "t": "At about 250 square feet, the smallest room is single occupancy only. Couples should start at the Superior, about 300 square feet, or the J.K. Junior."
+   },
+   {
+    "b": "Book the Master J.K.",
+    "t": "About 600 square feet, just below the Signature Suite. There are six of them, and it&rsquo;s the room I&rsquo;d book."
+   },
+   {
+    "b": "Want a bath? Ask me.",
+    "t": "There are only four bathtubs in the hotel. Most rooms have large Italian-style walk-in showers instead."
+   },
+   {
+    "b": "J.K. Place or Lutetia?",
+    "t": "The two Left Bank options, and a great complement to each other. See <a href=\"/jk-place-vs-mandarin-oriental-lutetia.html\">my comparison</a>."
+   },
+   {
+    "b": "Compare the rest of Paris.",
+    "t": "My <a href=\"/paris.html\">Paris guide</a> puts every hotel I&rsquo;ve seen side by side."
+   }
+  ],
+  "verdict": "Palace service in a 29-room home on the Left Bank, for less than the palaces charge. My pick for travelers who want to be known by name.",
+  "perks_html": "Book through me and you get Fora perks plus someone who has walked the property and knows the team. I personalize the stay, from the room I request to what&rsquo;s arranged before you arrive, and I&rsquo;m your direct line to them while you&rsquo;re there. Rates are identical to booking direct.",
+  "review": {
+   "stamp": "Toured December 2026",
+   "date": "2026-12-03",
+   "city": "Paris",
+   "country": "FR"
+  },
+  "gallery": [
+   {
+    "src": "/images/hotels/jk-place-paris/master-jk.jpg",
+    "alt": "A Master J.K. room at J.K. Place Paris",
+    "w": 1400,
+    "h": 934,
+    "caption": "A Master J.K., about 600 square feet"
+   },
+   {
+    "src": "/images/hotels/jk-place-paris/bedroom.jpg",
+    "alt": "A bedroom at J.K. Place Paris",
+    "w": 1400,
+    "h": 934,
+    "caption": "A bedroom"
+   },
+   {
+    "src": "/images/hotels/jk-place-paris/courtyard.jpg",
+    "alt": "The courtyard at J.K. Place Paris",
+    "w": 1400,
+    "h": 934,
+    "caption": "The courtyard"
+   },
+   {
+    "src": "/images/hotels/jk-place-paris/spa-pool.jpg",
+    "alt": "The spa pool at J.K. Place Paris",
+    "w": 1400,
+    "h": 934,
+    "caption": "The spa pool"
+   },
+   {
+    "src": "/images/hotels/jk-place-paris/library.jpg",
+    "alt": "A sitting room at J.K. Place Paris",
+    "w": 1400,
+    "h": 934,
+    "caption": "Like staying in a friend&rsquo;s home"
+   }
+  ],
+  "hide_hero_in_gallery": true
  }
 ]

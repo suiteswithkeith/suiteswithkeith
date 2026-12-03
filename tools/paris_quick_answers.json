@@ -1,0 +1,191 @@
+{
+ "hotel-de-crillon-paris": [
+  {
+   "q": "What are the best suites at the H&ocirc;tel de Crillon?",
+   "ladder": [
+    {
+     "name": "Grand Premier Suite",
+     "f": "The top regular suite category, for couples who want a full suite without going signature."
+    },
+    {
+     "name": "Atelier d&rsquo;Artiste suites",
+     "size": "7th floor",
+     "f": "L&rsquo;&Eacute;crivain, Le Po&egrave;te and Le Peintre; take one, or the whole floor for a family or friends."
+    },
+    {
+     "name": "Signature suites, 4th and 6th floors",
+     "f": "The larger signature suites, with the highest ceilings in the building."
+    },
+    {
+     "name": "Suite Bernstein",
+     "size": "112 m² (1,205 sq ft) terrace",
+     "f": "A 6th-floor suite with a private terrace over Place de la Concorde and the Eiffel Tower."
+    },
+    {
+     "name": "Les Grands Appartements",
+     "f": "The two Karl Lagerfeld suites on the 4th floor, overlooking Place de la Concorde."
+    }
+   ],
+   "note": "Eiffel Tower views are confirmed only in the signature suites. Ask me which one fits your dates and party."
+  },
+  {
+   "q": "Is there a butler?",
+   "a": "Yes, for every room and suite, not just the suites."
+  },
+  {
+   "q": "Does every room have a bathtub?",
+   "a": "All but two signature suites on the 7th floor have both a shower and a tub."
+  },
+  {
+   "q": "What are the restaurants like?",
+   "a": "Nonos, Paul Pairet&rsquo;s French grill, is a local favorite, and the Butterfly p&acirc;tisserie opens at 11am. Chef Alan Taudon now runs the kitchens; his L&rsquo;Herbier Secret terrace table is open now and his fine-dining restaurant reopens in early 2027."
+  },
+  {
+   "q": "Is the Crillon good for families?",
+   "a": "Yes, with a suite plus a connecting room. Connections are suite-to-room for now, and the whole 7th-floor artists&rsquo; floor can be taken for a larger family."
+  }
+ ],
+ "cheval-blanc-paris": [
+  {
+   "q": "Which room should I book at Cheval Blanc Paris?",
+   "ladder": [
+    {
+     "name": "Deluxe Room",
+     "size": "45 m² (484 sq ft)",
+     "f": "The entry room, facing the Louvre colonnade, with a tub, a hammam and a walk-in closet."
+    },
+    {
+     "name": "Deluxe Pont Neuf",
+     "size": "65 m² (700 sq ft)",
+     "f": "The Seine and Pont Neuf in the window; my pick for families."
+    },
+    {
+     "name": "Junior Suite",
+     "f": "The most popular category, with a winter garden and the Seine outside; the top-floor ones see the Eiffel Tower."
+    },
+    {
+     "name": "Notre-Dame Suite",
+     "f": "A signature suite named for its view."
+    },
+    {
+     "name": "Eiffel Tower Suite",
+     "f": "The signature suite for the Eiffel Tower view."
+    }
+   ],
+   "note": "There&rsquo;s no premium for a higher floor in the same category, so choose by view."
+  },
+  {
+   "q": "Does Cheval Blanc Paris have a spa and a pool?",
+   "a": "Yes, the Dior Spa, with treatment suites, a Dior boutique and a 30-meter indoor pool, the longest hotel pool in Paris."
+  },
+  {
+   "q": "What are the restaurants?",
+   "a": "Pl&eacute;nitude (three Michelin stars), Hakuba (two, Japanese), Le Tout-Paris (one, a brasserie open from breakfast until the late bar) and Langosteria (Italian seafood with an Eiffel Tower view, plus a terrace from May to September)."
+  },
+  {
+   "q": "Which rooms have Eiffel Tower views?",
+   "a": "Only the Eiffel Tower Suites and the top-floor junior suites."
+  },
+  {
+   "q": "Is it good for families?",
+   "a": "Very. A suite can connect to a room, a Deluxe to a suite, or two Deluxes together."
+  }
+ ],
+ "mandarin-oriental-lutetia-paris": [
+  {
+   "q": "What are the best suites at Mandarin Oriental Lutetia?",
+   "ladder": [
+    {
+     "name": "Grand Superior",
+     "f": "The entry room, already with a tub, a separate shower and a Dyson hair dryer."
+    },
+    {
+     "name": "Junior Suite",
+     "f": "A step up in space for a longer stay."
+    },
+    {
+     "name": "Deluxe Suite",
+     "f": "Art Deco blues, city views and a lot of natural light."
+    },
+    {
+     "name": "Signature Suite",
+     "size": "About 520 sq ft",
+     "f": "The most romantic balcony, with views from the bathroom, bedroom and living room."
+    },
+    {
+     "name": "Penthouse Suites",
+     "f": "Two of them, each with a private rooftop facing the Eiffel Tower, Notre-Dame and Sacr&eacute;-C&oelig;ur."
+    },
+    {
+     "name": "Presidential Suite",
+     "size": "About 1,900 sq ft",
+     "f": "The 6th-floor top suite."
+    }
+   ],
+   "note": "Suites top out at two bedrooms; for a bigger group I&rsquo;ll book connecting rooms."
+  },
+  {
+   "q": "Does Lutetia have a spa, a pool and a gym?",
+   "a": "Yes: a 55-foot pool and a spacious gym, both with natural daylight, plus a sauna, steam bath, plunge pool, jacuzzi and Pilates reformers."
+  },
+  {
+   "q": "Is Lutetia good for families?",
+   "a": "Very. Connecting rooms are guaranteed at booking, kids get a treasure-hunt notebook and a gift, and children can swim from 9am to noon and 2pm to 7pm."
+  },
+  {
+   "q": "Is there live music?",
+   "a": "Yes, in the bar on Thursday, Friday and Saturday."
+  },
+  {
+   "q": "Is it the only palace on the Left Bank?",
+   "a": "Yes. Lutetia is the only hotel on the Left Bank with France&rsquo;s Palace distinction."
+  }
+ ],
+ "jk-place-paris": [
+  {
+   "q": "Which room should I book at J.K. Place Paris?",
+   "ladder": [
+    {
+     "name": "Classic",
+     "size": "About 250 sq ft",
+     "f": "Single occupancy only."
+    },
+    {
+     "name": "Superior",
+     "size": "About 300 sq ft",
+     "f": "The starting point for couples."
+    },
+    {
+     "name": "J.K. Junior",
+     "f": "A step up between the Superior and the Master J.K."
+    },
+    {
+     "name": "Master J.K.",
+     "size": "About 600 sq ft",
+     "f": "Six of them, just below the Signature Suite; the room I&rsquo;d book."
+    },
+    {
+     "name": "Signature Suite",
+     "f": "The top category."
+    }
+   ],
+   "note": "Only four rooms have a bathtub, so tell me if a bath matters."
+  },
+  {
+   "q": "Does J.K. Place Paris have a spa and a pool?",
+   "a": "Yes, a spa with Biologique Recherche treatments, a pool, a sauna and a substantial gym."
+  },
+  {
+   "q": "Is there a minibar?",
+   "a": "Every room has minibar snacks and a coffee station. Alcohol isn&rsquo;t stocked by default but can be arranged."
+  },
+  {
+   "q": "What&rsquo;s the restaurant?",
+   "a": "Casa Tua, Italian, with the courtyard in summer."
+  },
+  {
+   "q": "Where is it?",
+   "a": "On rue de Lille in the 7th, a block from the Seine and a few minutes&rsquo; walk from the Mus&eacute;e d&rsquo;Orsay."
+  }
+ ]
+}

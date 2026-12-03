@@ -6,8 +6,8 @@ sys.path.insert(0, D)
 import render as RM
 from render import render, travel
 COASTAL = {'amalfi','santorini','mykonos','paros','athens','crete','kea','cyclades'}
-R = '/home/user/suiteswithkeith/'
-PAGES = json.load(open('/tmp/claude-0/s/vs-pages.json'))
+R = os.path.abspath(os.path.join(D, '..', '..')) + '/'
+PAGES = json.load(open(D + 'vs-pages.json'))
 d = json.load(open(R + 'phase1/src/data/hotels.json')); L = d if isinstance(d, list) else d['hotels']; HJ = {h['slug']: h for h in L}
 CSS = ('<style>.wm-card{background:#FBF8F1;border:1px solid rgba(131,98,41,.25);padding:clamp(8px,1.6vw,14px);box-shadow:0 18px 40px -30px rgba(40,30,10,.45)}'
        '.wm-svg{display:block;width:100%;height:auto}.wm-svg text{font-family:var(--body,Georgia,serif)}.wm-svg .wm-disp{font-family:var(--display,Georgia,serif)}.wm-svg .wm-num{font-family:var(--body,Georgia,serif)}'

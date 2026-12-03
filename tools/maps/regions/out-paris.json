@@ -1,0 +1,327 @@
+{
+ "region": "paris",
+ "mode": "walk",
+ "hotels": {
+  "hotel-de-crillon-paris": {
+   "lat": 48.8676,
+   "lng": 2.3214,
+   "label": "Hôtel de Crillon"
+  },
+  "cheval-blanc-paris": {
+   "lat": 48.859,
+   "lng": 2.3424,
+   "label": "Cheval Blanc Paris"
+  },
+  "mandarin-oriental-lutetia-paris": {
+   "lat": 48.851,
+   "lng": 2.3271,
+   "label": "Lutetia"
+  },
+  "jk-place-paris": {
+   "lat": 48.8592,
+   "lng": 2.3235,
+   "label": "J.K. Place"
+  },
+  "le-meurice-paris": {
+   "lat": 48.8651,
+   "lng": 2.3283,
+   "label": "Le Meurice"
+  }
+ },
+ "water": [
+  {
+   "name": "The Seine",
+   "kind": "river",
+   "width_m": 150,
+   "line": [
+    [
+     48.8585,
+     2.29
+    ],
+    [
+     48.8625,
+     2.301
+    ],
+    [
+     48.864,
+     2.311
+    ],
+    [
+     48.8627,
+     2.32
+    ],
+    [
+     48.8608,
+     2.329
+    ],
+    [
+     48.8592,
+     2.3365
+    ],
+    [
+     48.8574,
+     2.3415
+    ],
+    [
+     48.8552,
+     2.347
+    ],
+    [
+     48.853,
+     2.353
+    ],
+    [
+     48.85,
+     2.359
+    ]
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "name": "Tuileries Garden",
+   "polygon": [
+    [
+     48.8659,
+     2.3222
+    ],
+    [
+     48.8648,
+     2.333
+    ],
+    [
+     48.8626,
+     2.332
+    ],
+    [
+     48.8636,
+     2.3212
+    ]
+   ]
+  },
+  {
+   "name": "Luxembourg Garden",
+   "polygon": [
+    [
+     48.849,
+     2.3325
+    ],
+    [
+     48.8482,
+     2.3405
+    ],
+    [
+     48.8447,
+     2.3392
+    ],
+    [
+     48.8456,
+     2.3318
+    ]
+   ]
+  }
+ ],
+ "roads": [
+  {
+   "name": "Rue de Rivoli",
+   "line": [
+    [
+     48.8656,
+     2.3225
+    ],
+    [
+     48.863,
+     2.333
+    ],
+    [
+     48.8604,
+     2.342
+    ],
+    [
+     48.8575,
+     2.353
+    ]
+   ],
+   "label": true,
+   "major": true
+  },
+  {
+   "name": "Boulevard Saint-Germain",
+   "line": [
+    [
+     48.8612,
+     2.3185
+    ],
+    [
+     48.8575,
+     2.326
+    ],
+    [
+     48.854,
+     2.334
+    ],
+    [
+     48.851,
+     2.346
+    ]
+   ],
+   "label": true,
+   "major": true
+  },
+  {
+   "name": "Boulevard Raspail",
+   "line": [
+    [
+     48.8565,
+     2.3262
+    ],
+    [
+     48.853,
+     2.3268
+    ],
+    [
+     48.849,
+     2.3283
+    ],
+    [
+     48.845,
+     2.329
+    ]
+   ],
+   "label": true,
+   "major": false
+  },
+  {
+   "name": "Champs-Élysées",
+   "line": [
+    [
+     48.87,
+     2.307
+    ],
+    [
+     48.8676,
+     2.315
+    ],
+    [
+     48.8658,
+     2.3205
+    ]
+   ],
+   "label": true,
+   "major": true
+  }
+ ],
+ "landmarks": [
+  {
+   "name": "Louvre",
+   "lat": 48.8608,
+   "lng": 2.336,
+   "icon": "museum",
+   "importance": 1
+  },
+  {
+   "name": "Musée d’Orsay",
+   "lat": 48.86,
+   "lng": 2.3266,
+   "icon": "museum",
+   "importance": 1
+  },
+  {
+   "name": "Place de la Concorde",
+   "lat": 48.8656,
+   "lng": 2.3212,
+   "icon": "monument",
+   "importance": 1
+  },
+  {
+   "name": "Notre-Dame",
+   "lat": 48.853,
+   "lng": 2.3499,
+   "icon": "church",
+   "importance": 1
+  },
+  {
+   "name": "Pont Neuf",
+   "lat": 48.8571,
+   "lng": 2.341,
+   "icon": "bridge",
+   "importance": 2
+  },
+  {
+   "name": "Le Bon Marché",
+   "lat": 48.851,
+   "lng": 2.3245,
+   "icon": "shop",
+   "importance": 2
+  },
+  {
+   "name": "Saint-Germain-des-Prés",
+   "lat": 48.854,
+   "lng": 2.334,
+   "icon": "church",
+   "importance": 2
+  },
+  {
+   "name": "Saint-Sulpice",
+   "lat": 48.851,
+   "lng": 2.3348,
+   "icon": "church",
+   "importance": 3
+  },
+  {
+   "name": "Grand Palais",
+   "lat": 48.8661,
+   "lng": 2.3125,
+   "icon": "dome",
+   "importance": 2
+  },
+  {
+   "name": "Assemblée nationale",
+   "lat": 48.8619,
+   "lng": 2.3185,
+   "icon": "palace",
+   "importance": 3
+  },
+  {
+   "name": "Place Vendôme",
+   "lat": 48.8675,
+   "lng": 2.3294,
+   "icon": "column",
+   "importance": 2
+  },
+  {
+   "name": "Palais Garnier",
+   "lat": 48.872,
+   "lng": 2.3316,
+   "icon": "theater",
+   "importance": 2
+  }
+ ],
+ "areas": [
+  {
+   "name": "Saint-Germain",
+   "lat": 48.8525,
+   "lng": 2.331
+  },
+  {
+   "name": "7th arrondissement",
+   "lat": 48.8575,
+   "lng": 2.319
+  },
+  {
+   "name": "Tuileries",
+   "lat": 48.8641,
+   "lng": 2.327
+  },
+  {
+   "name": "Le Marais",
+   "lat": 48.858,
+   "lng": 2.358
+  },
+  {
+   "name": "Concorde",
+   "lat": 48.869,
+   "lng": 2.323
+  }
+ ]
+}

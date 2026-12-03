@@ -580,5 +580,21 @@
  "waldorf-astoria-admiralty-arch-vs-the-goring": [
   "waldorf-astoria-london-admiralty-arch",
   "the-goring-london"
+ ],
+ "jk-place-vs-mandarin-oriental-lutetia": [
+  "jk-place-paris",
+  "mandarin-oriental-lutetia-paris"
+ ],
+ "hotel-de-crillon-vs-cheval-blanc-paris": [
+  "hotel-de-crillon-paris",
+  "cheval-blanc-paris"
+ ],
+ "mandarin-oriental-lutetia-vs-cheval-blanc-paris": [
+  "mandarin-oriental-lutetia-paris",
+  "cheval-blanc-paris"
+ ],
+ "mandarin-oriental-lutetia-vs-hotel-de-crillon": [
+  "mandarin-oriental-lutetia-paris",
+  "hotel-de-crillon-paris"
  ]
 }

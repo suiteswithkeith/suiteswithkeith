@@ -1,0 +1,371 @@
+#!/usr/bin/env python3
+"""Build paris.html, the Paris destination guide, on the London guide's frame.
+
+Reuses london.html's head styles, nav, footer and scripts (filters, compare-up-to-4,
+List / Map view) and writes the Paris content: hero, intro and A to Z index, every hotel
+at a glance with neighborhood filters, Best for grid, hotel by hotel, know before you go,
+comparisons, FAQ and the inquiry form.
+
+    python3 tools/paris_guide.py
+"""
+import html
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+LONDON = (ROOT / "london.html").read_text()
+
+TOURED, STAYED = "Toured December 2026", "Stayed December 2026"
+CR, LM, CB, LU, JK = ("hotel-de-crillon-paris", "le-meurice-paris", "cheval-blanc-paris",
+                      "mandarin-oriental-lutetia-paris", "jk-place-paris")
+
+AREAS = ["Concorde &amp; Tuileries", "Louvre &amp; Pont Neuf", "Left Bank"]
+
+# order = the order of the hotel-by-hotel section
+H = {
+    CR: dict(name="H&ocirc;tel de Crillon", plain="Hôtel de Crillon", anchor="hotel-de-crillon", brand="Rosewood",
+             area=AREAS[0], where="Place de la Concorde, 8th", visit=TOURED, lat=48.8676, lng=2.3214,
+             imgs=["hotel-de-crillon/facade-concorde", "hotel-de-crillon/suite", "hotel-de-crillon/salon"],
+             style="Residential palace (Rosewood)",
+             one="A ducal home on Place de la Concorde where no two rooms are alike and every one has a butler.",
+             body="Rosewood spent four years restoring the Crillon to feel like a private residence, and it works. All 124 rooms and suites are different, every one comes with butler service, and Nonos, Paul Pairet&rsquo;s French grill, is full of Parisians. Chef Alan Taudon, from the George V, now runs the kitchens, with his new restaurant due in early 2027.",
+             right_for="First-timers who picture classic Paris, families who want a suite plus a room, design lovers, celebrations",
+             room=("A signature suite, for the view.", "Full Eiffel Tower views are confirmed only in the signature suites. For a group, take the whole 7th-floor artists&rsquo; floor."),
+             notes=[("A butler for every room.", "Not just the suites, which is rare even among the palaces."),
+                    ("The Lagerfeld suites.", "Two suites on the 4th floor designed by Karl Lagerfeld, looking over Place de la Concorde."),
+                    ("The artists&rsquo; floor.", "Three Atelier d&rsquo;Artiste suites on the 7th: L&rsquo;&Eacute;crivain, Le Po&egrave;te and Le Peintre."),
+                    ("A tub almost everywhere.", "Every room and suite has a shower and a tub, except two signature suites on the 7th floor.")],
+             verdict="The most residential of the Paris palaces, and my pick for classic Paris grandeur.",
+             best_for="Classic Paris, families who want a suite plus a room, celebrations"),
+    LM: dict(name="Le Meurice", plain="Le Meurice", anchor="le-meurice", brand="Dorchester Collection",
+             area=AREAS[0], where="Rue de Rivoli, on the Tuileries, 1st", visit=STAYED, lat=48.8651, lng=2.3283,
+             imgs=[], style="Classic palace (Dorchester Collection)",
+             one="Where I stayed in Paris: the Dorchester Collection classic facing the Tuileries. My full review is coming.",
+             body="Le Meurice is where I based myself for this Paris trip, right on the rue de Rivoli with the Tuileries Garden across the street and the Louvre a few minutes&rsquo; walk away. My full review, with my own photos, is coming soon.",
+             right_for="Classicists, first palace stays, anyone who wants the Tuileries outside the window",
+             room=None, notes=[], verdict="", best_for="Classic Paris, the Tuileries"),
+    CB: dict(name="Cheval Blanc Paris", plain="Cheval Blanc Paris", anchor="cheval-blanc", brand="LVMH &middot; Cheval Blanc",
+             area=AREAS[1], where="Pont Neuf, by the Louvre, 1st", visit=TOURED, lat=48.8590, lng=2.3424,
+             imgs=["cheval-blanc-paris/seine-view", "cheval-blanc-paris/junior-suite", "cheval-blanc-paris/dior-spa-pool"],
+             style="Contemporary palace (LVMH)",
+             one="The most complete rooms I saw in Paris, the Seine in the window and six Michelin stars under one roof.",
+             body="LVMH&rsquo;s palace sits at the top of La Samaritaine, right on the Seine at Pont Neuf. There are 72 keys, most of them suites, and even the entry room has a tub, a private hammam and a walk-in closet. Downstairs is the Dior Spa with a 30-meter pool; upstairs, Pl&eacute;nitude, Hakuba and Le Tout-Paris share six Michelin stars, with Langosteria looking at the Eiffel Tower.",
+             right_for="Design lovers, food lovers, return visitors, families who want connecting rooms",
+             room=("A junior suite with a winter garden.", "The most popular category, with the Seine outside. The top-floor ones see the Eiffel Tower too."),
+             notes=[("Choose by view, not floor.", "Floors two to six share the same layout, with no premium for a higher floor in the same category."),
+                    ("The longest hotel pool in Paris.", "Thirty meters, in the Dior Spa, with a full Dior boutique on site."),
+                    ("Easy for families.", "A suite to a room, a Deluxe to a suite or two Deluxes together. The Deluxe Pont Neuf is the family pick."),
+                    ("Langosteria in summer.", "The terrace pop-up runs from May to September.")],
+             verdict="The pick for Paris at its most contemporary, and for food lovers.",
+             best_for="Design lovers, food lovers, families"),
+    LU: dict(name="Mandarin Oriental Lutetia", plain="Mandarin Oriental Lutetia", anchor="lutetia", brand="Mandarin Oriental",
+             area=AREAS[2], where="Boulevard Raspail, Saint-Germain, 6th", visit=TOURED, lat=48.8510, lng=2.3271,
+             imgs=["mandarin-oriental-lutetia/facade", "mandarin-oriental-lutetia/bar", "mandarin-oriental-lutetia/signature-suite-balcony"],
+             style="The Left Bank&rsquo;s only palace (Mandarin Oriental)",
+             one="I&rsquo;m really into Lutetia: the luxury option on the other side of the river, in a real neighborhood, full of real Parisians.",
+             body="The only palace on the Left Bank, built in 1910 by the family behind Le Bon March&eacute; and shaped like a boat. After World War II it was where survivors of the camps came home. Today the dining is vibrant and fun, there&rsquo;s live music in the bar Thursday to Saturday, and the Raspail market sets up outside three times a week.",
+             right_for="Return visitors, families, food and bar lovers, anyone who wants a real Paris neighborhood",
+             room=("The signature suite with the balcony.", "About 520 square feet with views from the bathroom, the bedroom and the living room. For the ultimate, a penthouse suite with its own rooftop."),
+             notes=[("Families are easy.", "Connecting rooms are guaranteed at booking, with a kids&rsquo; treasure hunt and children&rsquo;s pool hours."),
+                    ("A big, daylit spa.", "A 55-foot pool and a spacious gym, both with natural light, plus Pilates reformers."),
+                    ("Herm&egrave;s next door.", "In the old swimming pool building; the concierge arranges appointments for suite guests."),
+                    ("A great complement to J.K. Place.", "The two Left Bank options pair beautifully on a longer stay.")],
+             verdict="The palace for living on the Left Bank, with the best energy of any hotel I saw in Paris.",
+             best_for="Return visitors, families, food and bar lovers"),
+    JK: dict(name="J.K. Place Paris", plain="J.K. Place Paris", anchor="jk-place", brand="J.K. Place",
+             area=AREAS[2], where="Rue de Lille, 7th", visit=TOURED, lat=48.8592, lng=2.3235,
+             imgs=["jk-place-paris/salon", "jk-place-paris/master-jk", "jk-place-paris/spa-pool"],
+             style="Boutique mansion (J.K. Place)",
+             one="Palace-level service in a 29-room property on the Left Bank, for less than the palaces charge.",
+             body="A former mansion on rue de Lille, a block from the Seine and a few minutes from the Mus&eacute;e d&rsquo;Orsay. The manager greets every guest and sits down for coffee at check-in, there&rsquo;s no bill at the table unless you ask, and about half of guests come back. It still has a spa with a pool and a real gym.",
+             right_for="Couples, return visitors, travelers who want to be known by name",
+             room=("A Master J.K.", "About 600 square feet, six of them, just below the Signature Suite. Only four rooms have a tub, so ask if a bath matters."),
+             notes=[("The Classic is for one.", "The smallest room, about 250 square feet, is single occupancy only."),
+                    ("Everything in the room.", "Minibar snacks, a coffee station and a walk-in closet; alcohol arranged on request."),
+                    ("Quiet and residential.", "The 7th, by the National Assembly and the embassies.")],
+             verdict="My pick for travelers who want to be known by name.",
+             best_for="Couples, return visitors, being known by name"),
+}
+ORDER = [CR, LM, CB, LU, JK]
+
+VS = [("jk-place-vs-mandarin-oriental-lutetia", JK, LU),
+      ("hotel-de-crillon-vs-cheval-blanc-paris", CR, CB),
+      ("mandarin-oriental-lutetia-vs-cheval-blanc-paris", LU, CB),
+      ("mandarin-oriental-lutetia-vs-hotel-de-crillon", LU, CR)]
+
+AWARDS = [
+    ("Best for the Left Bank", LU, "The only palace on this side of the river, in a real neighborhood, with Saint-Germain on the doorstep.", [JK]),
+    ("Best for being known by name", JK, "Twenty-nine rooms, a coffee with the manager at check-in and no bill at the table unless you ask.", []),
+    ("Best for food lovers", CB, "Six Michelin stars across three restaurants, plus Langosteria with the Eiffel Tower in the windows.", [CR]),
+    ("Best rooms", CB, "Even the entry room has a tub, a private hammam and a walk-in closet.", []),
+    ("Best for classic Paris grandeur", CR, "A ducal residence on Place de la Concorde, where no two rooms are alike.", [LM]),
+    ("Best for butler service", CR, "Every room and suite has a butler, not just the suites.", []),
+    ("Best for families", LU, "Connecting rooms guaranteed at booking, a kids&rsquo; treasure hunt and children&rsquo;s pool hours.", [CB]),
+    ("Best spa and pool", CB, "The Dior Spa and a 30-meter pool, the longest hotel pool in Paris.", [LU]),
+    ("Best scene", LU, "Restaurants and a bar full of Parisians, with live music Thursday to Saturday.", []),
+]
+
+KNOW = [
+    ("Pick a bank first.", "The Right Bank around the Concorde, the Tuileries and the Louvre is classic Paris: the palaces, the big sights and the shopping. The Left Bank, Saint-Germain and the 7th, is residential and local, with cafés, markets and a slower pace."),
+    ("Match the hotel to the visit.", "First-timers usually love a classic Right Bank palace. Return visitors often prefer the Left Bank, where you can live like a Parisian for a few days."),
+    ("Eiffel views are a suite thing.", "At most of these hotels a full Eiffel Tower view is confirmed only in certain suites. If it&rsquo;s the dream, tell me early and I&rsquo;ll book the right one."),
+    ("Book the big tables ahead.", "Pl&eacute;nitude, Hakuba and the best hotel restaurants fill up. Send me your dates and I&rsquo;ll have the concierge teams line them up with the rooms."),
+]
+
+FAQ = [
+    ("Should I stay on the Left Bank or the Right Bank in Paris?",
+     f"For a first trip, the Right Bank: <a href=\"/hotels/{CR}.html\">the Crillon</a> on the Concorde, <a href=\"/hotels/{LM}.html\">Le Meurice</a> on the Tuileries or <a href=\"/hotels/{CB}.html\">Cheval Blanc</a> on the Seine. If you&rsquo;ve done Paris before, try the Left Bank: <a href=\"/hotels/{LU}.html\">Lutetia</a> or <a href=\"/hotels/{JK}.html\">J.K. Place</a>."),
+    ("What is the only palace hotel on the Left Bank?",
+     f"<a href=\"/hotels/{LU}.html\">Mandarin Oriental Lutetia</a>. It&rsquo;s the only hotel on the Left Bank with France&rsquo;s Palace distinction."),
+    ("Which Paris hotel is best for families?",
+     f"<a href=\"/hotels/{LU}.html\">Lutetia</a> guarantees connecting rooms at booking and has a kids&rsquo; program and children&rsquo;s pool hours. <a href=\"/hotels/{CB}.html\">Cheval Blanc</a> connects rooms in every combination, and at <a href=\"/hotels/{CR}.html\">the Crillon</a> a suite connects to a room."),
+    ("Which Paris hotel has the best spa and pool?",
+     f"<a href=\"/hotels/{CB}.html\">Cheval Blanc</a>, with the Dior Spa and a 30-meter pool, the longest hotel pool in Paris. <a href=\"/hotels/{LU}.html\">Lutetia</a>&rsquo;s 55-foot pool and gym are both filled with daylight, and <a href=\"/hotels/{JK}.html\">J.K. Place</a> has a pool, sauna and gym, rare for a hotel of 29 rooms."),
+    ("Which Paris hotels have Eiffel Tower views?",
+     f"At <a href=\"/hotels/{CR}.html\">the Crillon</a>, the signature suites. At <a href=\"/hotels/{CB}.html\">Cheval Blanc</a>, the Eiffel Tower Suites, the top-floor junior suites and Langosteria. At <a href=\"/hotels/{LU}.html\">Lutetia</a>, the penthouse suites&rsquo; private rooftops."),
+    ("Which Paris hotel has the best restaurants?",
+     f"<a href=\"/hotels/{CB}.html\">Cheval Blanc</a>: six Michelin stars across Pl&eacute;nitude, Hakuba and Le Tout-Paris, plus Langosteria. For a livelier, more local dining room, <a href=\"/hotels/{LU}.html\">Lutetia</a>; for a grill Parisians love, Nonos at <a href=\"/hotels/{CR}.html\">the Crillon</a>."),
+    ("Is there a smaller alternative to the Paris palaces?",
+     f"<a href=\"/hotels/{JK}.html\">J.K. Place Paris</a>: palace-level service in 29 rooms on the Left Bank, for less than the palaces charge."),
+    ("Which Paris hotel has a butler for every room?",
+     f"<a href=\"/hotels/{CR}.html\">The H&ocirc;tel de Crillon</a>. Every room and suite has butler service."),
+]
+
+
+def src(p):
+    return f"/images/hotels/{p}.jpg"
+
+
+def url(s):
+    return f"/hotels/{s}.html"
+
+
+def first_img(s):
+    return src(H[s]["imgs"][0]) if H[s]["imgs"] else ""
+
+
+def az():
+    items = sorted(ORDER, key=lambda s: re.sub(r"^(the |h&ocirc;tel de )", "", H[s]["plain"].lower().replace("hôtel de ", "")))
+    letters, links, seen = [], [], set()
+    for s in items:
+        key = re.sub(r"^(the |hôtel de )", "", H[s]["plain"].lower())[0].upper()
+        idattr = ""
+        if key not in seen:
+            seen.add(key); letters.append(key); idattr = f' id="az-{key}"'
+        links.append(f'<a{idattr} href="{url(s)}">{H[s]["name"]}<small>{H[s]["where"]}</small></a>')
+    ls = "".join(f'<a href="#az-{k}">{k}</a>' for k in letters)
+    style = re.search(r"<style>\.az-ix\{.*?</style>", LONDON, re.S).group(0)
+    return (style + f'<div class="az-ix"><div class="az-ix-h"><b>Every review, A to Z</b><span>{len(ORDER)} hotels</span></div>'
+            f'<div class="az-ix-l">{ls}</div><div class="az-ix-c">{"".join(links)}</div></div>')
+
+
+def hero_intro():
+    toc = "".join(f'<a class="toc-link" href="#{a}">{t}</a>\n' for a, t in [
+        ("all-hotels", "Every hotel, at a glance"), ("best-of", "Best for&hellip;"), ("hotels", "The hotels"),
+        ("know", "Know before you go"), ("compare", "Head-to-head"), ("faq", "Paris FAQ")])
+    return f'''<header class="hero" style="min-height:min(78svh,720px);">
+<img class="hero-img" src="{src('mandarin-oriental-lutetia/facade')}" alt="Mandarin Oriental Lutetia on the Left Bank" width="1400" height="934" fetchpriority="high">
+<div class="container">
+<p class="eyebrow">Destination guide &middot; France</p>
+<h1 class="display-xl" style="margin-top:18px;">Paris,<br><em>hotel by hotel</em></h1>
+<p class="sub">The Paris hotels I stayed at and toured in December 2026, who each one is for, and whether to choose the Left Bank or the Right. More are coming as I finish the trip.</p>
+<div class="hero-ctas"><a class="btn" href="#inquire" data-gtag-label="start_planning" data-gtag-location="guide_hero">Plan my Paris stay</a></div>
+</div>
+</header>
+<section class="section">
+<div class="container intro-grid">
+<div class="reveal">
+<p class="deck" style="max-width:44ch;">The first Paris decision isn&rsquo;t which hotel. It&rsquo;s which side of the river.</p>
+<p class="body-2" style="margin-top:18px; max-width:56ch;">The Right Bank is classic Paris: the Concorde, the Tuileries, the Louvre and the great palaces. The Left Bank, Saint-Germain and the 7th, is where Paris feels like a neighborhood, with markets, caf&eacute;s and fewer tour buses.</p>
+<p class="body-2" style="margin-top:18px; max-width:56ch;">In December 2026 I stayed at Le Meurice and toured the H&ocirc;tel de Crillon, Cheval Blanc, Mandarin Oriental Lutetia and J.K. Place. Here is where I would send my own clients, and why.</p>
+{az()}
+</div>
+<div class="reveal" style="display:flex; flex-direction:column; gap:10px;">
+<p class="stamp plain" style="font-weight:400; color:var(--brass);">On this page</p>
+{toc}</div>
+</div>
+</section>
+'''
+
+
+def media(s):
+    imgs = H[s]["imgs"]
+    if not imgs:
+        return '<span class="hl-media"><span class="hl-noimg">Photos coming</span></span>'
+    t = "".join(f'<img src="{src(p)}" alt="{H[s]["plain"]}" loading="lazy" decoding="async">' for p in imgs)
+    nav = ('<button type="button" class="hl-nv hl-p" aria-label="Previous photo">&#8249;</button>'
+           '<button type="button" class="hl-nv hl-n" aria-label="Next photo">&#8250;</button>') if len(imgs) > 1 else ""
+    return f'<span class="hl-media"><span class="hl-track">{t}</span>{nav}</span>'
+
+
+def glance():
+    style = re.search(r"<style>\.hl-head\{.*?</style>", LONDON, re.S).group(0)
+    chips = '<button type="button" class="hl-chip on" data-a="">All</button>' + "".join(
+        f'<button type="button" class="hl-chip" data-a="{a}">{a}</button>' for a in AREAS)
+    rows = ""
+    for s in sorted(ORDER, key=lambda s: AREAS.index(H[s]["area"])):
+        h = H[s]
+        tab = "hl-tab hl-stay" if h["visit"] == STAYED else "hl-tab"
+        rows += (f'<div class="hl-row" data-area="{h["area"]}"><div class="{tab}">{h["visit"].split()[0]}</div>'
+                 f'<label class="hl-cmp"><input type="checkbox" value="{s}" aria-label="Compare {h["plain"]}">Compare</label>'
+                 f'<a class="hl-card" href="{url(s)}"><span class="hl-txt"><span class="hl-brand">{h["brand"]}</span>'
+                 f'<span class="hl-name">{h["name"]}</span><span class="hl-loc">{h["where"]}</span>'
+                 f'<span class="hl-one">{h["one"]}</span><span class="hl-go">Read my review &rarr;</span></span>'
+                 f'{media(s)}</a></div>')
+    script = re.search(r'<script>\(function\(\)\{document\.querySelectorAll\("\.hl-media"\).*?</script>', LONDON, re.S).group(0)
+    script = script.replace("london_area_filter", "paris_area_filter")
+    return (style + '<section class="section" id="all-hotels" style="scroll-margin-top:70px;"><div class="container">'
+            '<div class="hl-head sec-head reveal"><div><span class="eyebrow">At a glance</span>'
+            '<h2 class="display-l">Every hotel I&rsquo;ve seen in Paris</h2></div>'
+            f'<span class="hl-count">{len(ORDER)} hotels &middot; all bookable through me</span></div>'
+            f'<div class="hl-chips">{chips}</div>{rows}</div></section>' + script)
+
+
+def best_of():
+    style = re.search(r"<style>\.aw-grid\{.*?</style>", LONDON, re.S).group(0)
+    cards = ""
+    for cat, s, why, ru in AWARDS:
+        also = (' <span class="aw-ru">Also great: ' + ", ".join(f'<a href="{url(x)}">{H[x]["name"]}</a>' for x in ru) + "</span>") if ru else ""
+        cards += (f'<div class="aw"><span class="aw-cat">{cat}</span><a class="aw-win" href="{url(s)}">{H[s]["name"]}</a>'
+                  f'<p class="aw-why">{why}</p>{also}</div>')
+    return (style + '<section class="section" id="best-of" style="scroll-margin-top:70px;"><div class="container">'
+            '<div class="sec-head reveal"><span class="eyebrow">Keith&rsquo;s Paris awards</span>'
+            '<h2 class="display-l">The best Paris hotel for&hellip;</h2><p class="deck" style="margin-top:16px; max-width:56ch;">'
+            'My picks from every hotel I&rsquo;ve stayed at or walked through, category by category.</p></div>'
+            f'<div class="aw-grid">{cards}</div></div></section>')
+
+
+def hotel_blocks():
+    out = ""
+    for n, s in enumerate(ORDER):
+        h = H[s]
+        flip = " flip" if n % 2 else ""
+        fig = (f'<figure class="reveal hp-media"><a href="{url(s)}"><img src="{first_img(s)}" alt="{h["plain"]}" loading="lazy" decoding="async"></a></figure>'
+               if h["imgs"] else '<figure class="reveal hp-media"><span class="hl-noimg" style="aspect-ratio:4/3;background:#E9E3D6;">Photos coming</span></figure>')
+        kv = f'<div class="kv-row"><dt>Right for</dt><dd>{h["right_for"]}</dd></div>'
+        if h["room"]:
+            kv += (f'<div class="kv-row"><dt>Room I&rsquo;d book</dt><dd><b>{h["room"][0]}</b>'
+                   f'<span class="body-2" style="display:block; font-size:.9rem; margin-top:4px;">{h["room"][1]}</span></dd></div>')
+        notes = ""
+        if h["notes"]:
+            ps = "".join(f'<p class="hp-note"><b>{b}</b> <span>{t}</span></p>' for b, t in h["notes"])
+            second = (f'<img src="{src(h["imgs"][1])}" alt="{h["plain"]}" loading="lazy" decoding="async" style="margin-top:24px; aspect-ratio:4/3; object-fit:cover;">'
+                      if len(h["imgs"]) > 1 else "")
+            notes = (f' <div class="hp-notes"> <div class="reveal"> <p class="stamp plain" style="font-weight:400; color:var(--brass); margin-bottom:16px;">Keith&rsquo;s notes</p> {ps} </div>'
+                     f' <div class="reveal"> <p class="stamp plain" style="font-weight:400; color:var(--brass); margin-bottom:16px;">The verdict</p> <div class="verdict"><p>{h["verdict"]}</p></div> {second} </div> </div>')
+        btn = "Read the full review" if h["visit"] == TOURED else "See the hotel"
+        out += (f'<div class="hp-block" id="{h["anchor"]}" style="scroll-margin-top:70px;"> <div class="hp-grid{flip}"> {fig} <div class="reveal">'
+                f' <span class="eyebrow">{h["where"]} &middot; {h["visit"]}</span>'
+                f' <h3 class="display-m hp-name" style="font-size:clamp(1.792rem,3.36vw,2.352rem); margin-top:12px;"><a href="{url(s)}">{h["name"]}</a></h3>'
+                f' <p class="deck" style="margin-top:8px; font-size:1.05rem;">{h["style"]}</p> <p class="body-2" style="margin-top:18px;">{h["body"]}</p>'
+                f' <dl class="kv" style="margin-top:26px;">{kv}</dl> <p style="margin-top:24px;"><a class="btn btn-ghost" href="{url(s)}">{btn}</a></p> </div> </div>{notes} </div>\n')
+    return ('<section class="section" id="hotels" style="scroll-margin-top:70px;">\n<div class="container">\n'
+            '<div class="sec-head reveal"><span class="eyebrow">Hotel by hotel</span><h2 class="display-l">Where I would stay in Paris</h2>\n'
+            '<p class="deck" style="margin-top:16px; max-width:50ch;">Five very different hotels, each matched to the traveler it suits.</p></div>'
+            '<div class="mv" data-hide=".hp-list" style="margin-top:26px;"></div>\n'
+            f'<div class="hp-list">\n{out}</div>\n</div>\n</section>\n')
+
+
+def know():
+    rows = "".join(f'<div class="kv-row"><dt>{i:02d}</dt><dd><b>{b}</b> <span class="body-2">{t}</span></dd></div>'
+                   for i, (b, t) in enumerate(KNOW, 1))
+    return ('<section class="section" id="know" style="padding-top:0; scroll-margin-top:70px;">\n<div class="container">\n'
+            '<div class="sec-head reveal"><span class="eyebrow">Know before you go</span><h2 class="display-l">The fine print, from your advisor</h2></div>\n'
+            f'<dl class="kv reveal">{rows}</dl>\n</div>\n</section>\n')
+
+
+def compare():
+    style = re.search(r"<style>\.vc-row\{.*?</style>", LONDON, re.S).group(0)
+    cards = ""
+    for slug, a, b in VS:
+        cards += (f'<a class="vc" href="/{slug}.html"><span class="vc-m two"><img src="{first_img(a)}" alt="" loading="lazy" decoding="async">'
+                  f'<img src="{first_img(b)}" alt="" loading="lazy" decoding="async"></span><span class="vc-b"><span class="vc-a">{H[a]["name"]}</span>'
+                  f'<span class="vc-or">or</span><span class="vc-a">{H[b]["name"]}</span><span class="vc-go">Compare &rarr;</span></span></a>')
+    return (style + '<section class="section" id="compare" style="scroll-margin-top:70px;"><div class="container"><div class="sec-head reveal">'
+            '<span class="eyebrow">Head-to-head</span><h2 class="display-l">Deciding between two?</h2>'
+            '<p class="deck" style="margin-top:14px;">Swipe through every Paris comparison I&rsquo;ve written from my visits.</p></div>'
+            f'<div class="vc-row" id="vc-row">{cards}</div></div></section>\n')
+
+
+def faq():
+    items = "".join(f'<details><summary>{q}</summary><p class="body-2">{a}</p></details>' for q, a in FAQ)
+    return ('<section class="section" id="faq" style="scroll-margin-top:70px;">\n<div class="container" style="max-width:820px;">\n'
+            '<div class="sec-head reveal"><span class="eyebrow">Before you ask</span><h2 class="display-l">Paris FAQ</h2></div>\n'
+            f'<div class="vs-faq reveal">{items}</div>\n</div>\n</section>\n')
+
+
+def inquire():
+    i = LONDON.find('<section class="section inquire"')
+    s = LONDON[i:LONDON.find("<footer", i)]
+    opts = "<option>Not sure yet</option>" + "".join(
+        f"<option>{H[x]['name']}</option>" for x in sorted(ORDER, key=lambda x: H[x]["plain"]))
+    s = re.sub(r"(<option value=\"\" selected disabled>Choose a hotel</option>).*?(</select>)", lambda m: m.group(1) + opts + m.group(2), s, flags=re.S)
+    return (s.replace("Inquiry: London", "Inquiry: Paris").replace('value="london"', 'value="paris"')
+             .replace("London in May, 4 nights", "Paris in May, 4 nights")
+             .replace("4 nights &middot; anniversary &middot; then Paris", "4 nights &middot; anniversary &middot; then London"))
+
+
+def strip(t):
+    return html.unescape(re.sub(r"<[^>]+>", "", t))
+
+
+def head():
+    h = LONDON[:LONDON.find('<nav class="nav"')]
+    title = "Where to Stay in Paris: Luxury Hotel Guide (2026) | Suites With Keith"
+    desc = ("Where to stay in Paris, from Keith's December 2026 stays and site visits: the Crillon, Cheval Blanc, "
+            "Lutetia, J.K. Place and Le Meurice compared, Left Bank or Right, best-for picks, a map and FAQs.")
+    img = "https://suiteswithkeith.com" + src("mandarin-oriental-lutetia/facade")
+    h = re.sub(r"<title>.*?</title>", f"<title>{title}</title>", h)
+    h = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m.group(1) + html.escape(desc, quote=True), h)
+    h = re.sub(r'(<meta property="og:description" content=")[^"]*', lambda m: m.group(1) + html.escape(desc, quote=True), h)
+    h = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + title, h)
+    h = h.replace("https://suiteswithkeith.com/london.html", "https://suiteswithkeith.com/paris.html")
+    h = re.sub(r'(<meta property="og:image" content=")[^"]*', lambda m: m.group(1) + img, h)
+    h = re.sub(r'(<link rel="preload" as="image" href=")[^"]*', lambda m: m.group(1) + src("mandarin-oriental-lutetia/facade"), h)
+    art = {"@context": "https://schema.org", "@type": "Article", "headline": "Where to Stay in Paris: Luxury Hotel Guide (2026)",
+           "description": "Keith's Paris hotel guide from his December 2026 stays and site visits: Hôtel de Crillon, Cheval Blanc Paris, Mandarin Oriental Lutetia, J.K. Place Paris and Le Meurice. Who each one suits and whether to choose the Left Bank or the Right.",
+           "image": img, "datePublished": "2026-12-03",
+           "author": {"@type": "Person", "name": "Keith Pence", "url": "https://suiteswithkeith.com/about.html"},
+           "publisher": {"@type": "Organization", "name": "Suites With Keith", "url": "https://suiteswithkeith.com/"},
+           "mainEntityOfPage": "https://suiteswithkeith.com/paris.html"}
+    h = re.sub(r'<script type="application/ld\+json">\{"@context":"https://schema.org","@type":"Article".*?</script>',
+               lambda m: f'<script type="application/ld+json">{json.dumps(art, ensure_ascii=False)}</script>', h, flags=re.S)
+    fq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": strip(q), "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q, a in FAQ]}
+    h = re.sub(r'<script type="application/ld\+json">\{"@context": "https://schema.org", "@type": "FAQPage".*?</script>',
+               lambda m: f'<script type="application/ld+json">{json.dumps(fq, ensure_ascii=False)}</script>', h, flags=re.S)
+    return h
+
+
+def tail():
+    t = LONDON[LONDON.find('<footer class="site">'):].replace("Plan my London stay", "Plan my Paris stay")
+    mapd = {"country": "Paris", "hotels": [
+        {"name": strip(H[s]["name"]), "href": f'#{H[s]["anchor"]}', "img": first_img(s),
+         "sub": f'{H[s]["where"]} &middot; {H[s]["style"]}', "group": "", "cta": "See my take",
+         "lat": H[s]["lat"], "lng": H[s]["lng"]} for s in ORDER]}
+    hl = {s: {"name": strip(H[s]["name"]), "name_html": H[s]["name"], "url": url(s), "img": first_img(s),
+              "brand": H[s]["brand"], "where": H[s]["where"], "style": H[s]["style"], "best_for": H[s]["best_for"],
+              "verdict": H[s]["verdict"] or H[s]["one"], "stat": "", "suite": "", "perks": "", "visit": H[s]["visit"]}
+          for s in ORDER}
+    t = re.sub(r'(<script type="application/json" id="swk-map-data">).*?(</script>)',
+               lambda m: m.group(1) + json.dumps(mapd, ensure_ascii=False) + m.group(2), t, flags=re.S)
+    t = re.sub(r'(<script type="application/json" id="hl-data">).*?(</script>)',
+               lambda m: m.group(1) + json.dumps(hl, ensure_ascii=False) + m.group(2), t, flags=re.S)
+    return t
+
+
+def nav():
+    i = LONDON.find('<nav class="nav"')
+    return LONDON[i:LONDON.find('<header class="hero"', i)]
+
+
+def main():
+    page = (head() + nav() + hero_intro() + glance() + best_of() + hotel_blocks() + know() + compare() + faq()
+            + inquire() + tail())
+    (ROOT / "paris.html").write_text(page)
+    print("paris.html", len(page))
+
+
+if __name__ == "__main__":
+    main()
