@@ -42,7 +42,7 @@ PHOTOS = {
     "hotel-de-crillon": ["suite-living-room", "bar-salon", "painted-ceiling", "bar", "courtyard", "lobby", "suite", "art-corner", "bedroom", "bedside", "bedroom-prints", "bathroom", "green-marble-bath", "green-marble-vanity", "bedroom-mirrors", "upper-floor-bedroom", "nonos", "butterfly", "dining-room"],
     "cheval-blanc-paris": ["pont-neuf-view", "pont-neuf-window", "glass-corner", "bedroom", "bedroom-from-bath", "suite-living-room", "terrace-view", "dior-spa-pool", "dior-spa-salon", "samaritaine", "seine-pont-neuf", "seine-louvre"],
     "mandarin-oriental-lutetia": ["rooftop-view", "facade", "left-bank-street", "bar", "signature-suite-balcony", "room", "living-room", "window", "bathroom", "top-floor-room", "emblem"],
-    "jk-place-paris": ["salon", "master-jk", "bedroom", "closet", "bathroom", "library", "spa-pool", "entrance"],
+    "jk-place-paris": ["salon", "master-jk", "bedroom", "bathroom", "library", "spa-pool", "entrance"],
 }
 
 
@@ -285,7 +285,6 @@ JK = {
     "gallery": gallery("jk-place-paris", {
         "master-jk": ("A bedroom at J.K. Place Paris with a four-poster bed and lamplit panelled walls", "The four-poster"),
         "bedroom": ("A bedroom at J.K. Place Paris with a four-poster bed and a sitting area by the window", "A sitting area by the window"),
-        "closet": ("A walk-in closet with J.K. garment bags at J.K. Place Paris", "A walk-in closet in every room"),
         "bathroom": ("A bathroom at J.K. Place Paris with J. and K. monogrammed towels and a mustard leather chair", "J. and K. on the towels"),
         "library": ("A sitting room at J.K. Place Paris with framed prints and a book on the table", "Like staying in a friend&rsquo;s home"),
         "spa-pool": ("The spa pool at J.K. Place Paris with striped loungers", "The spa pool"),
