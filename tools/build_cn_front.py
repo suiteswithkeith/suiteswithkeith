@@ -185,35 +185,15 @@ def parse(slug):
     stamp = text(stamp.group(1)) if stamp else ""
     title = text(re.search(r"<title>(.*?)</title>", src, re.S).group(1))
 
-    # Section one: verdict, key facts, perks box.
-    sec1 = re.compile(r'\s*<section class="section">\s*<div class="container">\s*<div class="verdict.*?</section>',
-                      re.S).match(src, hero.end())
-    if not sec1:
-        raise Skip("verdict section not where expected")
-    s1 = sec1.group(0)
-    verdict = re.search(r'class="verdict[^"]*">\s*<p>(.*?)</p>', s1, re.S).group(1).strip()
-    kv = re.search(r'<dl class="kv[^"]*"[^>]*>(.*?)</dl>', s1, re.S)
-    kv_rows = re.findall(r"<dt>(.*?)</dt><dd>(.*?)</dd>", kv.group(1), re.S) if kv else []
-    perks = re.search(r'<div[^>]*border:1px solid var\(--brass\)[^>]*>.*?</div>', s1, re.S)
-    perks = perks.group(0) if perks else ""
-
-    # Section two: the review intro.
-    sec2 = re.compile(r'\s*<section class="section">\s*<div class="container">(.*?)'
-                      r'<div class="reveal" style="max-width:62ch;">(.*?)</div>', re.S).match(src, sec1.end())
-    if not sec2:
-        raise Skip("review intro not where expected")
-    dropped, intro = sec2.group(1), sec2.group(2).strip()
-    if "<div" in intro:
-        raise Skip("review intro has nested blocks")
-    if re.search(r"<(img|figure|p|ul|dl)\b", re.sub(r'<div class="sec-head.*?</div>', "", dropped, flags=re.S)):
-        raise Skip("content between section head and intro")
-    intro = re.sub(r'<p style="margin-bottom:16px;">', "<p>", intro)
-    tail = re.compile(r"\s*</div>\s*</section>").match(src, sec2.end())  # nothing left in the section
-    end = tail.end() if tail else sec2.end()
+    hb = re.compile(r'\s*<section class="section">\s*<div class="container hb-intro">').match(src, hero.end())
+    if hb:
+        body = parse_hb(src, hero, h)
+    else:
+        body = parse_std(src, hero)
 
     figs = []
     for m in re.finditer(r"<figure(?! class=\"swk-quote)[^>]*>\s*(<img [^>]*>)\s*(?:<figcaption[^>]*>(.*?)</figcaption>)?\s*</figure>",
-                         src[sec1.end():], re.S):
+                         src[hero.end():], re.S):
         tag, cap = m.group(1), (m.group(2) or "").strip()
         fsrc = attr(tag, "src")
         if not fsrc or not fsrc.startswith("/") or not (ROOT / fsrc.lstrip("/")).exists():
@@ -238,10 +218,77 @@ def parse(slug):
         hero_media = {"src": attr(tag, "src"), "alt": attr(tag, "alt") or "", "w": size[0], "h": size[1],
                       "cap": "", "pos": pos.group(1).strip() if pos else None}
 
-    return {"src": src, "start": hero.start(), "end": end, "tail_open": not tail, "kind": kind,
-            "visit": visit, "loc": loc, "name": name, "stamp": stamp, "title": title, "verdict": verdict,
-            "kv": [(text(a), b.strip()) for a, b in kv_rows], "perks": perks, "intro": intro,
-            "figs": figs, "hero": hero_media}
+    body.update({"src": src, "start": hero.start(), "kind": kind, "visit": visit, "loc": loc, "name": name,
+                 "title": title, "figs": figs, "hero": hero_media})
+    body.setdefault("stamp", stamp)
+    return body
+
+
+def parse_hb(src, hero, h):
+    """The hand-built "hotel brief" layout: sub line and stats in the hero, deck and facts side by side."""
+    sec = re.compile(r'\s*<section class="section">\s*<div class="container hb-intro">\s*<div class="reveal">(.*?)</div>'
+                     r'\s*<div class="reveal">\s*<dl class="kv">(.*?)</dl>\s*</div>\s*</div>\s*</section>', re.S).match(src, hero.end())
+    sub = re.search(r'<p class="sub"[^>]*>(.*?)</p>', h, re.S)
+    if not sec or not sub:
+        raise Skip("hotel-brief layout not as expected")
+    paras = re.findall(r"<p[^>]*>(.*?)</p>", sec.group(1), re.S)
+    if "<div" in sec.group(1) or not paras:
+        raise Skip("hotel-brief intro has nested blocks")
+    intro = "".join(f"<p>{x.strip()}</p>" for x in paras)
+    kv = []
+    for k, v in re.findall(r"<dt>(.*?)</dt><dd[^>]*>(.*?)</dd>", sec.group(2), re.S):
+        k, v = text(k), v.strip()
+        if k.lower() == "perfect for":
+            k = "Perfect for"
+        elif k.lower() == "my ranking":
+            k, v = "My ranking", re.sub(r"\s*(&rarr;|→)", "", v)
+        elif k.lower() == "featured in":
+            k, v = "My ranking", re.sub(r">\s*", ">Featured in ", re.sub(r"\s*(&rarr;|→)", "", v), count=1)
+        elif text(v).endswith("→"):
+            continue  # a link to a guide, not a fact
+        kv.append((k, v))
+    end, perks = sec.end(), ""
+    ps = re.compile(r'\s*<section class="section"[^>]*>\s*<div class="container"[^>]*>\s*(<div class="swk-perks".*?</div>)'
+                    r'\s*</div>\s*</section>', re.S).match(src, end)
+    if ps:
+        perks, end = ps.group(1), ps.end()
+    stats = re.search(r'<p class="hb-stats"[^>]*>(.*?)</p>', h, re.S)
+    return {"end": end, "tail_open": False, "verdict": sub.group(1).strip(), "kv": kv, "perks": perks,
+            "intro": intro, "moved": "", "stamp": text(stats.group(1)) if stats else ""}
+
+
+def parse_std(src, hero):
+    # Section one: verdict, key facts, perks box.
+    sec1 = re.compile(r'\s*<section class="section">\s*<div class="container">\s*<div class="verdict.*?</section>',
+                      re.S).match(src, hero.end())
+    if not sec1:
+        raise Skip("verdict section not where expected")
+    s1 = sec1.group(0)
+    verdict = re.search(r'class="verdict[^"]*">\s*<p>(.*?)</p>', s1, re.S).group(1).strip()
+    kv = re.search(r'<dl class="kv[^"]*"[^>]*>(.*?)</dl>', s1, re.S)
+    kv_rows = re.findall(r"<dt>(.*?)</dt><dd[^>]*>(.*?)</dd>", kv.group(1), re.S) if kv else []
+    perks = re.search(r'<div[^>]*border:1px solid var\(--brass\)[^>]*>.*?</div>', s1, re.S)
+    perks = perks.group(0) if perks else ""
+
+    # Section two: the review intro.
+    sec2 = re.compile(r'\s*<section class="section">\s*<div class="container">(.*?)'
+                      r'<div class="reveal" style="max-width:62ch;">(.*?)</div>', re.S).match(src, sec1.end())
+    if not sec2:
+        raise Skip("review intro not where expected")
+    dropped, intro = sec2.group(1), sec2.group(2).strip()
+    if "<div" in intro:
+        raise Skip("review intro has nested blocks")
+    dropped = re.sub(r'<div class="sec-head.*?</div>', "", dropped, flags=re.S)
+    moved = re.search(r'<div class="photos"[^>]*>.*?</div>', dropped, re.S)  # a gallery above the intro moves below it
+    moved = moved.group(0) if moved else ""
+    if re.search(r"<(img|figure|p|ul|dl)\b", dropped.replace(moved, "")):
+        raise Skip("content between section head and intro")
+    intro = re.sub(r'<p style="margin-bottom:16px;">', "<p>", intro)
+    tail = re.compile(r"\s*</div>\s*</section>").match(src, sec2.end())  # nothing left in the section
+    end = tail.end() if tail else sec2.end()
+
+    return {"end": end, "tail_open": not tail, "verdict": verdict,
+            "kv": [(text(a), b.strip()) for a, b in kv_rows], "perks": perks, "intro": intro, "moved": moved}
 
 
 def pick_slides(p, ov):
@@ -393,7 +440,10 @@ def build(slug):
 </section>'''
 
     perks_html = f'<div class="cn-perks">{p["perks"]}</div>' if p["perks"] else ""
-    reopen = '<section class="section"> <div class="container"> ' if p["tail_open"] else ""
+    if p["tail_open"]:
+        reopen = '<section class="section"> <div class="container"> ' + p["moved"]
+    else:
+        reopen = f'<section class="section"> <div class="container"> {p["moved"]} </div> </section>' if p["moved"] else ""
     front = f'''<header class="cn-title"><div class="container">
 <p class="cn-eyebrow">{kind} &middot; {html.escape(place, quote=False)}</p>
 <h1 class="cn-h1">{h1}</h1>
