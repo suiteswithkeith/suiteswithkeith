@@ -1,0 +1,157 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const D = '/images/hotels/waldorf-astoria-admiralty-arch/';
+const suites = [
+  ['buckingham-suite-bedroom', 'plans-royal-suite', 'Royal Suite', '182 m&sup2; &middot; 1,959 sq ft &middot; one bedroom', 'Directly above the central arch, the one room in London that looks straight down The Mall to Buckingham Palace, with views over Trafalgar Square on the other side. A living and dining room for up to ten, a master bedroom with a walk-in wardrobe and a marble double-vanity bathroom, and connecting rooms through either wing. From around &pound;18,000 a night.', ''],
+  ['victory-residence-bedroom', 'plans-victory-residence', 'Victory Residence', '279 m&sup2; &middot; 3,003 sq ft &middot; two bedrooms', 'The largest residence, named for Nelson&rsquo;s flagship. Dual-aspect views along The Mall to Buckingham Palace and St James&rsquo;s Park, a living and dining room for ten, a cocktail lounge, a full kitchen, two en-suite bedrooms and connecting rooms available.', 'I toured it'],
+  ['signature-bedroom', 'plans-admiral-residence', 'Admiral Residence', '221 m&sup2; &middot; 2,379 sq ft &middot; two bedrooms', 'The former home of the First Sea Lord. The Admiral&rsquo;s Drawing Room keeps its Royal Coat of Arms plasterwork and anchor motifs over a restored fireplace, with a study, full kitchen and views along The Mall to Buckingham Palace and St James&rsquo;s Park.', 'I toured it'],
+  ['nelson-suite-terrace', 'plans-nelson-suite', 'Nelson Suite', '131 m&sup2; &middot; 1,410 sq ft &middot; one bedroom', 'The penthouse, on the top floor, looking toward Nelson&rsquo;s Column and across Trafalgar Square. A private bar, a dramatic skylit bedroom, and a private roof terrace bigger than the suite itself, with outdoor lounge and dining.', ''],
+  ['trafalgar-apartment-living', 'plans-trafalgar-apartment', 'Trafalgar Apartment', '132 m&sup2; &middot; 1,421 sq ft &middot; two bedrooms', 'Made for families or friends traveling together: two bedrooms and two bathrooms around separate living and dining rooms, overlooking Trafalgar Square, with a spiral staircase up to a mezzanine feature bathroom.', ''],
+  ['lord-louis-living', 'plans-lord-louis', 'Lord Louis Residence', '87 m&sup2; &middot; 936 sq ft &middot; one bedroom', 'Named for Lord Louis Mountbatten, whose father lived in the arch as First Sea Lord. A north-wing residence looking toward St James&rsquo;s and The Mall, with a living and dining room, private kitchen, marble bathroom and connecting rooms available.', ''],
+];
+
+const faq = [
+  ['Which suite sits above the arch?', 'The Royal Suite, directly above the central arch, looking straight down The Mall to Buckingham Palace. The smaller Bridge Suite (44 m&sup2;) sits in the historic passage linking the arch to the Old Admiralty Buildings.'],
+  ['Which is best for a family?', 'The Victory Residence (two en-suite bedrooms and a kitchen) or the Trafalgar Apartment (two bedrooms around separate living and dining rooms). Most suites also connect to extra rooms, so I can build out a whole floor.'],
+  ['When does it open?', 'A soft opening is planned for late January 2027, with a full opening in February. I can get you on the books now.'],
+  ['What&rsquo;s included in the suites?', 'Signature Suites come with return airport transfers, and One Bedroom Suites and Residences with a one-way transfer. Two- and three-night stays are possible on the top suites.'],
+  ['What do I get booking through you?', 'A guaranteed 8am check-in, an upgrade guaranteed at booking, daily breakfast for two and a $100 hotel credit, at the same rate as booking direct.'],
+];
+---
+<Layout
+  canonical="waldorf-astoria-admiralty-arch-suites-london.html"
+  title="Waldorf Astoria Admiralty Arch Suites | Suites With Keith"
+  description="Keith&apos;s guide to the signature suites at Waldorf Astoria Admiralty Arch: the Royal Suite above the arch, the Victory and Admiral Residences, floor plans."
+  preload="/images/hotels/waldorf-astoria-admiralty-arch/buckingham-suite-bedroom.jpg"
+  ctaLabel="Ask about a suite"
+>
+
+<script type="application/ld+json" slot="head" set:html={JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q.replace(/&rsquo;/g, '’'), acceptedAnswer: { '@type': 'Answer', text: a.replace(/<[^>]+>/g, '').replace(/&rsquo;/g, '’').replace(/&pound;/g, '£').replace(/&sup2;/g, '²') } })),
+})} />
+
+<header class="hero" style="min-height:min(78svh,720px);">
+  <img class="hero-img" src={D + 'exterior-rendering.jpg'} alt="Rendering of Admiralty Arch at dusk, home of Waldorf Astoria London" fetchpriority="high" />
+  <div class="container">
+    <p class="eyebrow">London &middot; Hard-hat tour, December 2026 &middot; Opening 2027</p>
+    <h1 class="display-xl" style="margin-top:18px;">The Suites at Admiralty Arch</h1>
+    <p class="sub">Nine Signature Suites and Residences inside the arch, from the Royal Suite above the central gate to residences with their own kitchens.</p>
+    <div class="hero-ctas">
+      <a class="btn" href="#inquire" data-gtag-label="start_planning" data-gtag-location="hero">Ask about a suite</a>
+      <a class="btn btn-ghost on-shadow" href="/hotels/waldorf-astoria-london-admiralty-arch.html" style="border-color:rgba(242,239,230,.4); color:var(--band-ink);">Read my first look</a>
+    </div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container" style="max-width:860px;">
+    <p class="deck reveal" style="max-width:48ch;">I toured the Admiral and Victory Residences in a hard hat. Every suite here is named for the building&rsquo;s naval and royal history.</p>
+    <p class="body-2 reveal" style="margin-top:20px; max-width:62ch;">The residences sit in the north wing, which has its own entrance, private staircase and lift. Standard rooms are classically British; the suites each have a distinct, bolder style, and the residences lean contemporary, which is more my taste. The renderings and floor plans below come from the hotel&rsquo;s suite brochure, since interior photography is embargoed until opening.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;">
+  <div class="container">
+    <div class="st">
+      {suites.map(([img, plan, name, size, text, tag]) => (
+        <article class="reveal">
+          <img src={D + img + '.jpg'} alt={'Rendering of the ' + name + ' at Waldorf Astoria London Admiralty Arch'} loading="lazy" decoding="async" />
+          <div class="b">
+            <h2 set:html={name} />
+            <span class="sz" set:html={size} />
+            <p set:html={text} />
+            {tag && <span class="tg">{tag}</span>}
+            <a class="pl" href={D + plan + '.jpg'} target="_blank" rel="noopener"><img src={D + plan + '.jpg'} alt={'Floor plan of the ' + name} loading="lazy" decoding="async" /><span>Floor plan &middot; tap to enlarge</span></a>
+          </div>
+        </article>
+      ))}
+    </div>
+    <p class="body-2" style="margin-top:22px; max-width:62ch;"><b>Also in the arch:</b> the Bridge Suite, 44 m&sup2;, set in the historic passage linking the arch to the Old Admiralty Buildings and designed like the bridge of a great ship. The smaller, lower-priced way to stay inside the arch itself.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container" style="max-width:860px;">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Booking through me</span>
+      <h2 class="display-l">What I add</h2>
+    </div>
+    <ul class="why reveal">
+      <li><b>An upgrade, guaranteed at booking</b></li>
+      <li><b>8am check-in, guaranteed</b></li>
+      <li>Daily breakfast for two and a $100 hotel credit per stay</li>
+    </ul>
+    <p class="body-2 reveal" style="margin-top:18px; max-width:62ch;">Same rate as booking direct. I&rsquo;ve toured the building and know the team, so I&rsquo;ll set up the details before you arrive.</p>
+    <dl class="kv reveal" style="margin-top:24px;">
+      <div class="kv-row"><dt>The hotel</dt><dd><a href="/hotels/waldorf-astoria-london-admiralty-arch.html">My Admiralty Arch first look</a></dd></div>
+      <div class="kv-row"><dt>Comparing London?</dt><dd><a href="/london.html">My London guide</a>, <a href="/corinthia-royal-penthouse-london.html">Corinthia&rsquo;s Royal Penthouse</a>, <a href="/mandarin-oriental-mayfair-penthouse-london.html">The Mayfair Penthouse</a>, and more <a href="/luxury-villas.html">villas &amp; penthouses</a></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;">
+  <div class="container" style="max-width:820px;">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Before you ask</span>
+      <h2 class="display-l">The questions I get</h2>
+    </div>
+    <div class="faq reveal">
+      {faq.map(([q, a]) => (
+        <details>
+          <summary set:html={q} />
+          <p class="body-2" set:html={a} />
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="section inquire band on-shadow" id="inquire" style="scroll-margin-top:70px;">
+  <div class="container">
+    <span class="eyebrow reveal" style="display:block; margin-bottom:16px;">The suites at Admiralty Arch</span>
+    <h2 class="display-l reveal">When are you thinking?</h2>
+    <p class="deck reveal" style="margin:18px auto 0; max-width:44ch;">Tell me your dates and who&rsquo;s coming. I&rsquo;ll get you on the books before it opens.</p>
+    <form class="inquire-form reveal" action="https://formspree.io/f/mjgnadov" method="POST">
+      <input type="hidden" name="_subject" value="Admiralty Arch suite inquiry" />
+      <input type="hidden" name="hotel" value="Waldorf Astoria London Admiralty Arch (suites)" />
+      <input type="hidden" name="page" value="waldorf-astoria-admiralty-arch-suites-london" />
+      <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
+      <div class="step1">
+        <label for="q-when" style="color:var(--band-ash);">When are you thinking?</label>
+        <input id="q-when" type="text" name="travel_dates" placeholder="June 2027 · 4 nights · Trooping the Colour" required autocomplete="off" />
+      </div>
+      <div class="step2">
+        <label for="q-name" style="color:var(--band-ash);">And where do I send the plan?</label>
+        <input id="q-name" type="text" name="name" placeholder="Name" required autocomplete="name" />
+        <input id="q-email" type="email" name="email" placeholder="Email" required autocomplete="email" />
+        <label for="q-details" style="margin-top:2px; color:var(--band-ash);">Anything else? Which suite, group size (optional)</label>
+        <input id="q-details" type="text" name="details" placeholder="Royal Suite · or the Victory Residence for a family of 4" autocomplete="off" />
+      </div>
+      <button type="submit" class="btn" data-gtag-label="villa_inquiry_send" data-gtag-location="villa_cta">Send</button>
+      <p class="note" style="color:var(--band-ash);">Traveling within the next 30 days? You&rsquo;ll hear from me today.</p>
+      <p class="status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+</Layout>
+
+<style>
+  .why { margin-top: 24px; padding-left: 1.1em; max-width: 62ch; }
+  .why li { margin-bottom: 10px; line-height: 1.55; }
+  .st { display: grid; gap: 26px; grid-template-columns: 1fr; }
+  @media (min-width: 820px) { .st { grid-template-columns: 1fr 1fr; } }
+  .st article { background: var(--paper, #FBFAF6); border: 1px solid var(--hairline, rgba(0,0,0,.12)); display: flex; flex-direction: column; }
+  .st article > img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; }
+  .st .b { padding: 22px 24px 26px; display: flex; flex-direction: column; }
+  .st h2 { font-family: var(--display); font-weight: 400; font-size: 1.9rem; line-height: 1.1; margin: 0; }
+  .st .sz { display: block; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--brass, #836229); margin: 8px 0 12px; }
+  .st p { margin: 0; line-height: 1.6; }
+  .st .tg { align-self: flex-start; margin-top: 12px; font-size: 10px; letter-spacing: .18em; text-transform: uppercase; color: #F2EFE6; background: #4A5040; padding: 4px 9px; }
+  .st .pl { display: block; margin-top: 18px; background: #F6F4EF; border: 1px solid rgba(131,98,41,.2); padding: 12px; text-decoration: none; }
+  .st .pl img { display: block; width: 100%; height: 170px; object-fit: contain; }
+  .st .pl span { display: block; margin-top: 8px; font-size: 10px; letter-spacing: .18em; text-transform: uppercase; color: var(--ash); text-align: center; }
+</style>
