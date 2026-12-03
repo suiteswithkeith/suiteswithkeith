@@ -40,7 +40,7 @@ PERKS_GENERIC = ("Book through me and you get Fora perks plus someone who has wa
 # Photo slots (filenames Keith's photos should use). Placeholders are generated for any missing.
 PHOTOS = {
     "hotel-de-crillon": ["suite-living-room", "bar-salon", "painted-ceiling", "bar", "courtyard", "lobby", "suite", "art-corner", "bedroom", "bedside", "bedroom-prints", "bathroom", "green-marble-bath", "green-marble-vanity", "bedroom-mirrors", "upper-floor-bedroom", "nonos", "butterfly", "dining-room"],
-    "cheval-blanc-paris": ["seine-view", "junior-suite", "winter-garden", "bathroom-hammam", "dior-spa-pool", "langosteria"],
+    "cheval-blanc-paris": ["pont-neuf-view", "pont-neuf-window", "glass-corner", "bedroom", "bedroom-from-bath", "suite-living-room", "terrace-view", "dior-spa-pool", "dior-spa-salon", "samaritaine", "seine-pont-neuf"],
     "mandarin-oriental-lutetia": ["rooftop-view", "facade", "left-bank-street", "bar", "signature-suite-balcony", "room", "living-room", "window", "bathroom", "top-floor-room", "emblem"],
     "jk-place-paris": ["salon", "master-jk", "bedroom", "courtyard", "spa-pool", "library"],
 }
@@ -125,8 +125,8 @@ CHEVAL = {
     "plain_name": "Cheval Blanc Paris",
     "short_name": "Cheval Blanc",
     "img_dir": "hotels/cheval-blanc-paris",
-    "hero_img": "seine-view.jpg",
-    "img2": "junior-suite.jpg",
+    "hero_img": "pont-neuf-view.jpg",
+    "img2": "glass-corner.jpg",
     "seo_title": "Cheval Blanc Paris Review: LVMH's Palace on the Seine",
     "tagline": "LVMH&rsquo;s 72-key palace above La Samaritaine: the Seine and Pont Neuf in the window, six Michelin stars under one roof, and the Dior Spa downstairs.",
     "meta_desc": "Keith's Cheval Blanc Paris review from his December 2026 visit: which rooms see the Seine and the Eiffel Tower, six Michelin stars, the Dior Spa and its 30-meter pool.",
@@ -164,11 +164,16 @@ CHEVAL = {
     "perks_html": PERKS_GENERIC,
     "review": {"stamp": "Toured December 2026", "date": "2026-12-02", "city": "Paris", "country": "FR"},
     "gallery": gallery("cheval-blanc-paris", {
-        "junior-suite": ("A junior suite at Cheval Blanc Paris looking over the Seine", "A junior suite on the Seine"),
-        "winter-garden": ("The winter garden in a junior suite at Cheval Blanc Paris", "The winter garden"),
-        "bathroom-hammam": ("A bathroom with a tub and private hammam at Cheval Blanc Paris", "A tub and a hammam in every room"),
-        "dior-spa-pool": ("The 30-meter pool in the Dior Spa at Cheval Blanc Paris", "The 30-meter pool"),
-        "langosteria": ("Langosteria at Cheval Blanc Paris with the Eiffel Tower in view", "Langosteria"),
+        "pont-neuf-window": ("Pont Neuf and the Île de la Cité from a window at Cheval Blanc Paris", "Pont Neuf, right below you"),
+        "glass-corner": ("A bedroom at Cheval Blanc Paris opening onto a glass corner over the rooftops", "Bedroom to the glass corner"),
+        "bedroom": ("A bedroom at Cheval Blanc Paris with a sculptural plaster chandelier", "The bedroom"),
+        "bedroom-from-bath": ("The bedroom seen through the glass wall of the bathroom at Cheval Blanc Paris", "From the bathroom, through glass"),
+        "suite-living-room": ("A suite living room at Cheval Blanc Paris opening onto a private terrace", "A suite with its own terrace"),
+        "terrace-view": ("Notre-Dame, the Sainte-Chapelle spire and the Panthéon from a suite at Cheval Blanc Paris", "Notre-Dame, Sainte-Chapelle and the Panth&eacute;on"),
+        "dior-spa-pool": ("The 30-meter pool in the Dior Spa at Cheval Blanc Paris, with Seine scenes on the screens", "The 30-meter pool"),
+        "dior-spa-salon": ("The Dior Spa lounge at Cheval Blanc Paris, with Dior boxes and pressed-rose art", "The Dior Spa"),
+        "samaritaine": ("La Samaritaine's Art Deco facade with its December decorations, Cheval Blanc Paris above", "La Samaritaine, dressed for December"),
+        "seine-pont-neuf": ("The Seine from Pont Neuf toward the Pont des Arts, the Louvre and the Eiffel Tower", "The Seine from Pont Neuf, a minute from the door"),
     }),
     "hide_hero_in_gallery": True,
 }
@@ -402,7 +407,7 @@ VERSUS = {
              "img": img("hotel-de-crillon", "suite-living-room"), "alt": "A suite living room at the Hôtel de Crillon, with herringbone floors, a mirrored bar cabinet and a velvet sofa", "w": 1400, "h": 934},
             {"eyebrow": "Choose Cheval Blanc", "h3": "If you want contemporary, and the Seine",
              "lead": "Seventy-two keys over the river at Pont Neuf, a tub, hammam and walk-in closet in every room, six Michelin stars and the Dior Spa&rsquo;s 30-meter pool.",
-             "img": img("cheval-blanc-paris", "seine-view"), "alt": "The Seine from Cheval Blanc Paris", "w": 1400, "h": 934},
+             "img": img("cheval-blanc-paris", "pont-neuf-view"), "alt": "Pont Neuf and the Seine through the glass corner of a room at Cheval Blanc Paris", "w": 1400, "h": 934},
         ],
         "rows": [
             ["Where", "Place de la Concorde, 8th", "Pont Neuf, by the Louvre, 1st"],
@@ -439,7 +444,7 @@ VERSUS = {
              "img": img("mandarin-oriental-lutetia", "rooftop-view"), "alt": "The Eiffel Tower and Les Invalides from a penthouse rooftop at Mandarin Oriental Lutetia", "w": 1400, "h": 934},
             {"eyebrow": "Choose Cheval Blanc", "h3": "If you want the river and the rooms",
              "lead": "The Seine at Pont Neuf in the window, a tub, hammam and walk-in closet in every room, six Michelin stars and the Dior Spa.",
-             "img": img("cheval-blanc-paris", "seine-view"), "alt": "The Seine from Cheval Blanc Paris", "w": 1400, "h": 934},
+             "img": img("cheval-blanc-paris", "pont-neuf-view"), "alt": "Pont Neuf and the Seine through the glass corner of a room at Cheval Blanc Paris", "w": 1400, "h": 934},
         ],
         "rows": [
             ["Where", "Saint-Germain, Left Bank", "Pont Neuf, Right Bank"],

@@ -47,7 +47,7 @@ H = {
              room=None, notes=[], verdict="", best_for="Classic Paris, the Tuileries"),
     CB: dict(name="Cheval Blanc Paris", plain="Cheval Blanc Paris", anchor="cheval-blanc", brand="LVMH &middot; Cheval Blanc",
              area=AREAS[1], where="Pont Neuf, by the Louvre, 1st", visit=TOURED, lat=48.8590, lng=2.3424,
-             imgs=["cheval-blanc-paris/seine-view", "cheval-blanc-paris/junior-suite", "cheval-blanc-paris/dior-spa-pool"],
+             imgs=["cheval-blanc-paris/pont-neuf-view", "cheval-blanc-paris/glass-corner", "cheval-blanc-paris/dior-spa-pool"],
              style="Contemporary palace (LVMH)",
              one="The most complete rooms I saw in Paris, the Seine in the window and six Michelin stars under one roof.",
              body="LVMH&rsquo;s palace sits at the top of La Samaritaine, right on the Seine at Pont Neuf. There are 72 keys, most of them suites, and even the entry room has a tub, a private hammam and a walk-in closet. Downstairs is the Dior Spa with a 30-meter pool; upstairs, Pl&eacute;nitude, Hakuba and Le Tout-Paris share six Michelin stars, with Langosteria looking at the Eiffel Tower.",

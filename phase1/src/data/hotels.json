@@ -19293,8 +19293,8 @@
   "plain_name": "Cheval Blanc Paris",
   "short_name": "Cheval Blanc",
   "img_dir": "hotels/cheval-blanc-paris",
-  "hero_img": "seine-view.jpg",
-  "img2": "junior-suite.jpg",
+  "hero_img": "pont-neuf-view.jpg",
+  "img2": "glass-corner.jpg",
   "seo_title": "Cheval Blanc Paris Review: LVMH's Palace on the Seine",
   "tagline": "LVMH&rsquo;s 72-key palace above La Samaritaine: the Seine and Pont Neuf in the window, six Michelin stars under one roof, and the Dior Spa downstairs.",
   "meta_desc": "Keith's Cheval Blanc Paris review from his December 2026 visit: which rooms see the Seine and the Eiffel Tower, six Michelin stars, the Dior Spa and its 30-meter pool.",
@@ -19374,39 +19374,74 @@
   },
   "gallery": [
    {
-    "src": "/images/hotels/cheval-blanc-paris/junior-suite.jpg",
-    "alt": "A junior suite at Cheval Blanc Paris looking over the Seine",
-    "w": 1400,
-    "h": 934,
-    "caption": "A junior suite on the Seine"
+    "src": "/images/hotels/cheval-blanc-paris/pont-neuf-window.jpg",
+    "alt": "Pont Neuf and the Île de la Cité from a window at Cheval Blanc Paris",
+    "w": 1067,
+    "h": 1600,
+    "caption": "Pont Neuf, right below you"
    },
    {
-    "src": "/images/hotels/cheval-blanc-paris/winter-garden.jpg",
-    "alt": "The winter garden in a junior suite at Cheval Blanc Paris",
-    "w": 1400,
-    "h": 934,
-    "caption": "The winter garden"
+    "src": "/images/hotels/cheval-blanc-paris/glass-corner.jpg",
+    "alt": "A bedroom at Cheval Blanc Paris opening onto a glass corner over the rooftops",
+    "w": 1600,
+    "h": 1067,
+    "caption": "Bedroom to the glass corner"
    },
    {
-    "src": "/images/hotels/cheval-blanc-paris/bathroom-hammam.jpg",
-    "alt": "A bathroom with a tub and private hammam at Cheval Blanc Paris",
+    "src": "/images/hotels/cheval-blanc-paris/bedroom.jpg",
+    "alt": "A bedroom at Cheval Blanc Paris with a sculptural plaster chandelier",
     "w": 1400,
     "h": 934,
-    "caption": "A tub and a hammam in every room"
+    "caption": "The bedroom"
+   },
+   {
+    "src": "/images/hotels/cheval-blanc-paris/bedroom-from-bath.jpg",
+    "alt": "The bedroom seen through the glass wall of the bathroom at Cheval Blanc Paris",
+    "w": 1400,
+    "h": 934,
+    "caption": "From the bathroom, through glass"
+   },
+   {
+    "src": "/images/hotels/cheval-blanc-paris/suite-living-room.jpg",
+    "alt": "A suite living room at Cheval Blanc Paris opening onto a private terrace",
+    "w": 1400,
+    "h": 934,
+    "caption": "A suite with its own terrace"
+   },
+   {
+    "src": "/images/hotels/cheval-blanc-paris/terrace-view.jpg",
+    "alt": "Notre-Dame, the Sainte-Chapelle spire and the Panthéon from a suite at Cheval Blanc Paris",
+    "w": 1400,
+    "h": 934,
+    "caption": "Notre-Dame, Sainte-Chapelle and the Panth&eacute;on"
    },
    {
     "src": "/images/hotels/cheval-blanc-paris/dior-spa-pool.jpg",
-    "alt": "The 30-meter pool in the Dior Spa at Cheval Blanc Paris",
+    "alt": "The 30-meter pool in the Dior Spa at Cheval Blanc Paris, with Seine scenes on the screens",
     "w": 1400,
     "h": 934,
     "caption": "The 30-meter pool"
    },
    {
-    "src": "/images/hotels/cheval-blanc-paris/langosteria.jpg",
-    "alt": "Langosteria at Cheval Blanc Paris with the Eiffel Tower in view",
+    "src": "/images/hotels/cheval-blanc-paris/dior-spa-salon.jpg",
+    "alt": "The Dior Spa lounge at Cheval Blanc Paris, with Dior boxes and pressed-rose art",
     "w": 1400,
     "h": 934,
-    "caption": "Langosteria"
+    "caption": "The Dior Spa"
+   },
+   {
+    "src": "/images/hotels/cheval-blanc-paris/samaritaine.jpg",
+    "alt": "La Samaritaine's Art Deco facade with its December decorations, Cheval Blanc Paris above",
+    "w": 1067,
+    "h": 1600,
+    "caption": "La Samaritaine, dressed for December"
+   },
+   {
+    "src": "/images/hotels/cheval-blanc-paris/seine-pont-neuf.jpg",
+    "alt": "The Seine from Pont Neuf toward the Pont des Arts, the Louvre and the Eiffel Tower",
+    "w": 1400,
+    "h": 934,
+    "caption": "The Seine from Pont Neuf, a minute from the door"
    }
   ],
   "hide_hero_in_gallery": true
