@@ -8532,5 +8532,410 @@
     "label": "My London guide"
    }
   ]
+ },
+ "jk-place-vs-mandarin-oriental-lutetia": {
+  "title": "J.K. Place or Lutetia: Paris's Left Bank Hotels | Suites With Keith",
+  "description": "J.K. Place Paris or Mandarin Oriental Lutetia? Keith compares the two Left Bank options from his December 2026 visits: size, service, rooms, spas and who each suits.",
+  "eyebrow": "Head-to-head &middot; Paris",
+  "h1_a": "J.K. Place",
+  "h1_b": "Lutetia?",
+  "deck": "The two Left Bank options, a few minutes apart. One is a 29-room mansion that knows you by name; the other is the only palace on this side of the river, with the best scene in Paris.",
+  "stamp": "From my December 2026 site visits",
+  "preload": "/images/hotels/jk-place-paris/salon.jpg",
+  "choose": [
+   {
+    "eyebrow": "Choose J.K. Place",
+    "h3": "If you want to be known by name",
+    "lead": "Twenty-nine rooms, a coffee with the manager at check-in, no bill at the table unless you ask, and a spa with a pool. Palace-level service for less than the palaces charge.",
+    "img": "/images/hotels/jk-place-paris/salon.jpg",
+    "alt": "A salon at J.K. Place Paris",
+    "w": 1400,
+    "h": 934
+   },
+   {
+    "eyebrow": "Choose Lutetia",
+    "h3": "If you want a palace with a scene",
+    "lead": "The only palace on the Left Bank, with restaurants and a bar full of Parisians, live music, a 55-foot pool and suites with balconies and rooftops.",
+    "img": "/images/hotels/mandarin-oriental-lutetia/facade.jpg",
+    "alt": "The facade of Mandarin Oriental Lutetia",
+    "w": 1400,
+    "h": 934
+   }
+  ],
+  "rows": [
+   [
+    "Where",
+    "Rue de Lille, 7th, by the Mus&eacute;e d&rsquo;Orsay",
+    "Boulevard Raspail, Saint-Germain, 6th"
+   ],
+   [
+    "Size",
+    "29 rooms",
+    "A full palace"
+   ],
+   [
+    "The feel",
+    "A friend&rsquo;s home in Paris",
+    "Vibrant, local and family-friendly"
+   ],
+   [
+    "Service",
+    "The manager greets every guest",
+    "Palace service, Mandarin Oriental polish"
+   ],
+   [
+    "Spa",
+    "Pool, sauna and a real gym",
+    "55-foot daylit pool, gym, Pilates"
+   ],
+   [
+    "Bathtubs",
+    "Only four in the hotel",
+    "In every room, with a separate shower"
+   ],
+   [
+    "For families",
+    "Better for couples",
+    "Connecting rooms guaranteed at booking"
+   ],
+   [
+    "Price",
+    "Below the palaces",
+    "Palace pricing"
+   ]
+  ],
+  "footnote": "Both are bookable through me at the same rate as booking direct.",
+  "verdict": {
+   "h2": "Known by name, or part of the scene?",
+   "paras": [
+    "J.K. Place is for travelers who want palace-level service in an intimate setting, at a lower entry point. It&rsquo;s small, quiet and personal, and you&rsquo;ll be greeted by name.",
+    "Lutetia is for travelers who want the full palace, a big spa and the energy of a hotel the neighborhood actually uses. They&rsquo;re a great complement to each other: I&rsquo;d happily split a longer Left Bank stay between them."
+   ]
+  },
+  "subject": "J.K. Place vs Lutetia Inquiry",
+  "hotel": "J.K. Place Paris / Mandarin Oriental Lutetia",
+  "placeholder": "May, 5 nights, anniversary",
+  "related": [
+   {
+    "href": "/hotels/jk-place-paris.html",
+    "label": "J.K. Place Paris review"
+   },
+   {
+    "href": "/hotels/mandarin-oriental-lutetia-paris.html",
+    "label": "Mandarin Oriental Lutetia review"
+   },
+   {
+    "href": "/mandarin-oriental-lutetia-vs-cheval-blanc-paris.html",
+    "label": "Lutetia or Cheval Blanc"
+   },
+   {
+    "href": "/mandarin-oriental-lutetia-vs-hotel-de-crillon.html",
+    "label": "Lutetia or the Crillon"
+   },
+   {
+    "href": "/paris.html",
+    "label": "My Paris guide"
+   }
+  ]
+ },
+ "hotel-de-crillon-vs-cheval-blanc-paris": {
+  "title": "Hôtel de Crillon or Cheval Blanc Paris | Suites With Keith",
+  "description": "Hôtel de Crillon or Cheval Blanc Paris? Keith compares them from his December 2026 visits: classic or contemporary, rooms, views, dining, spas and families.",
+  "eyebrow": "Head-to-head &middot; Paris",
+  "h1_a": "The Crillon",
+  "h1_b": "Cheval Blanc?",
+  "deck": "Two Right Bank palaces with very different personalities. One is a ducal residence on Place de la Concorde; the other is LVMH&rsquo;s contemporary showpiece on the Seine.",
+  "stamp": "From my December 2026 site visits",
+  "preload": "/images/hotels/hotel-de-crillon/facade-concorde.jpg",
+  "choose": [
+   {
+    "eyebrow": "Choose the Crillon",
+    "h3": "If you want classic Paris, residential and grand",
+    "lead": "A ducal home on the Concorde where no two rooms are alike, a butler for every room, the Lagerfeld suites and a new chapter in the kitchen under Alan Taudon.",
+    "img": "/images/hotels/hotel-de-crillon/facade-concorde.jpg",
+    "alt": "The Hôtel de Crillon on Place de la Concorde",
+    "w": 1400,
+    "h": 934
+   },
+   {
+    "eyebrow": "Choose Cheval Blanc",
+    "h3": "If you want contemporary, and the Seine",
+    "lead": "Seventy-two keys over the river at Pont Neuf, a tub, hammam and walk-in closet in every room, six Michelin stars and the Dior Spa&rsquo;s 30-meter pool.",
+    "img": "/images/hotels/cheval-blanc-paris/seine-view.jpg",
+    "alt": "The Seine from Cheval Blanc Paris",
+    "w": 1400,
+    "h": 934
+   }
+  ],
+  "rows": [
+   [
+    "Where",
+    "Place de la Concorde, 8th",
+    "Pont Neuf, by the Louvre, 1st"
+   ],
+   [
+    "Style",
+    "Residential, ducal, every room different",
+    "Contemporary, LVMH art throughout"
+   ],
+   [
+    "Size",
+    "124 rooms and suites",
+    "72 keys, most of them suites"
+   ],
+   [
+    "In every room",
+    "Butler service, a steamer and a shoe box",
+    "A tub, a private hammam and a walk-in closet"
+   ],
+   [
+    "Dining",
+    "Nonos by Paul Pairet; Alan Taudon&rsquo;s new restaurant in 2027",
+    "Six Michelin stars across three restaurants"
+   ],
+   [
+    "Spa",
+    "Sense, A Rosewood Spa, with a pool",
+    "The Dior Spa, with a 30-meter pool"
+   ],
+   [
+    "Eiffel views",
+    "Signature suites",
+    "Eiffel Tower Suites and top-floor junior suites"
+   ],
+   [
+    "For families",
+    "A suite plus a connecting room",
+    "Connecting options in every combination"
+   ]
+  ],
+  "footnote": "Both are bookable through me at the same rate as booking direct.",
+  "verdict": {
+   "h2": "Grandeur, or the Seine?",
+   "paras": [
+    "The Crillon is the one for travelers who picture classic Paris: a historic palace that feels like a private residence, with butlers for everyone and suites that look over the Concorde.",
+    "Cheval Blanc is the one for travelers who want Paris at its most contemporary: the most complete rooms I saw in the city, the river in the window and the best dining under one roof. Food lovers should pick Cheval Blanc."
+   ]
+  },
+  "subject": "Crillon vs Cheval Blanc Inquiry",
+  "hotel": "Hôtel de Crillon / Cheval Blanc Paris",
+  "placeholder": "June, 4 nights, family of four",
+  "related": [
+   {
+    "href": "/hotels/hotel-de-crillon-paris.html",
+    "label": "H&ocirc;tel de Crillon review"
+   },
+   {
+    "href": "/hotels/cheval-blanc-paris.html",
+    "label": "Cheval Blanc Paris review"
+   },
+   {
+    "href": "/mandarin-oriental-lutetia-vs-cheval-blanc-paris.html",
+    "label": "Lutetia or Cheval Blanc"
+   },
+   {
+    "href": "/mandarin-oriental-lutetia-vs-hotel-de-crillon.html",
+    "label": "Lutetia or the Crillon"
+   },
+   {
+    "href": "/paris.html",
+    "label": "My Paris guide"
+   }
+  ]
+ },
+ "mandarin-oriental-lutetia-vs-cheval-blanc-paris": {
+  "title": "Lutetia or Cheval Blanc Paris: Left or Right Bank | Suites With Keith",
+  "description": "Mandarin Oriental Lutetia or Cheval Blanc Paris? Keith compares the Left Bank palace and LVMH's Seine-side palace from his December 2026 visits.",
+  "eyebrow": "Head-to-head &middot; Paris",
+  "h1_a": "Lutetia",
+  "h1_b": "Cheval Blanc?",
+  "deck": "Two palaces, on opposite sides of the river. Lutetia is history and a real neighborhood on the Left Bank; Cheval Blanc is contemporary design right on the Seine.",
+  "stamp": "From my December 2026 site visits",
+  "preload": "/images/hotels/mandarin-oriental-lutetia/facade.jpg",
+  "choose": [
+   {
+    "eyebrow": "Choose Lutetia",
+    "h3": "If you want to live like a local",
+    "lead": "Saint-Germain on the doorstep, a bar full of Parisians, live music, guaranteed connecting rooms and a building with a remarkable WWII story.",
+    "img": "/images/hotels/mandarin-oriental-lutetia/facade.jpg",
+    "alt": "The facade of Mandarin Oriental Lutetia",
+    "w": 1400,
+    "h": 934
+   },
+   {
+    "eyebrow": "Choose Cheval Blanc",
+    "h3": "If you want the river and the rooms",
+    "lead": "The Seine at Pont Neuf in the window, a tub, hammam and walk-in closet in every room, six Michelin stars and the Dior Spa.",
+    "img": "/images/hotels/cheval-blanc-paris/seine-view.jpg",
+    "alt": "The Seine from Cheval Blanc Paris",
+    "w": 1400,
+    "h": 934
+   }
+  ],
+  "rows": [
+   [
+    "Where",
+    "Saint-Germain, Left Bank",
+    "Pont Neuf, Right Bank"
+   ],
+   [
+    "Built",
+    "1910, by Le Bon March&eacute;&rsquo;s owners",
+    "Opened in 2021, inside La Samaritaine"
+   ],
+   [
+    "The feel",
+    "Vibrant, local, family-friendly",
+    "Contemporary, polished, art-filled"
+   ],
+   [
+    "Dining",
+    "Lively and full of Parisians",
+    "Six Michelin stars across three restaurants"
+   ],
+   [
+    "Spa",
+    "55-foot daylit pool, Pilates",
+    "The Dior Spa, 30-meter pool"
+   ],
+   [
+    "Outdoor space",
+    "Balconies and two penthouse rooftops",
+    "Junior suites with winter gardens"
+   ],
+   [
+    "For families",
+    "Connecting rooms guaranteed at booking",
+    "Connecting options in every combination"
+   ]
+  ],
+  "footnote": "Both are bookable through me at the same rate as booking direct.",
+  "verdict": {
+   "h2": "Neighborhood, or river?",
+   "paras": [
+    "Lutetia is for travelers who want the Left Bank: a real neighborhood, a lively scene and a palace with a story. It&rsquo;s my pick for return visitors to Paris.",
+    "Cheval Blanc is for travelers who want the most complete rooms in the city, the river view and the food. Either way, you&rsquo;re a short walk across the Seine from the other."
+   ]
+  },
+  "subject": "Lutetia vs Cheval Blanc Inquiry",
+  "hotel": "Mandarin Oriental Lutetia / Cheval Blanc Paris",
+  "placeholder": "October, 5 nights, two of us",
+  "related": [
+   {
+    "href": "/hotels/mandarin-oriental-lutetia-paris.html",
+    "label": "Mandarin Oriental Lutetia review"
+   },
+   {
+    "href": "/hotels/cheval-blanc-paris.html",
+    "label": "Cheval Blanc Paris review"
+   },
+   {
+    "href": "/jk-place-vs-mandarin-oriental-lutetia.html",
+    "label": "J.K. Place or Lutetia"
+   },
+   {
+    "href": "/hotel-de-crillon-vs-cheval-blanc-paris.html",
+    "label": "The Crillon or Cheval Blanc"
+   },
+   {
+    "href": "/paris.html",
+    "label": "My Paris guide"
+   }
+  ]
+ },
+ "mandarin-oriental-lutetia-vs-hotel-de-crillon": {
+  "title": "Lutetia or Hôtel de Crillon: Which Paris Palace | Suites With Keith",
+  "description": "Mandarin Oriental Lutetia or Hôtel de Crillon? Keith compares the Left Bank palace and Rosewood's palace on the Concorde from his December 2026 visits.",
+  "eyebrow": "Head-to-head &middot; Paris",
+  "h1_a": "Lutetia",
+  "h1_b": "the Crillon?",
+  "deck": "Two historic palaces with big stories. The Crillon is classic grandeur on Place de la Concorde; Lutetia is the Left Bank&rsquo;s palace, lively and local.",
+  "stamp": "From my December 2026 site visits",
+  "preload": "/images/hotels/mandarin-oriental-lutetia/facade.jpg",
+  "choose": [
+   {
+    "eyebrow": "Choose Lutetia",
+    "h3": "If you want the Left Bank",
+    "lead": "Saint-Germain outside, Parisians at the next table, live music in the bar, a 55-foot pool and connecting rooms guaranteed for families.",
+    "img": "/images/hotels/mandarin-oriental-lutetia/facade.jpg",
+    "alt": "The facade of Mandarin Oriental Lutetia",
+    "w": 1400,
+    "h": 934
+   },
+   {
+    "eyebrow": "Choose the Crillon",
+    "h3": "If you want classic Paris grandeur",
+    "lead": "A ducal residence on the Concorde, a butler for every room, the Lagerfeld suites and a terrace suite facing the Eiffel Tower.",
+    "img": "/images/hotels/hotel-de-crillon/facade-concorde.jpg",
+    "alt": "The Hôtel de Crillon on Place de la Concorde",
+    "w": 1400,
+    "h": 934
+   }
+  ],
+  "rows": [
+   [
+    "Where",
+    "Saint-Germain, 6th, Left Bank",
+    "Place de la Concorde, 8th, Right Bank"
+   ],
+   [
+    "History",
+    "1910; a home for returning WWII survivors",
+    "18th-century facade; a hotel since 1909"
+   ],
+   [
+    "The feel",
+    "Vibrant, casual luxury",
+    "Residential and grand"
+   ],
+   [
+    "Rooms",
+    "Bright Art Deco, tub and shower in every room",
+    "No two alike, butler for every room"
+   ],
+   [
+    "Big suites",
+    "Up to two bedrooms; two penthouse rooftops",
+    "Lagerfeld suites; a whole artists&rsquo; floor"
+   ],
+   [
+    "For families",
+    "Connecting rooms guaranteed at booking",
+    "Suite plus a connecting room"
+   ]
+  ],
+  "footnote": "Both are bookable through me at the same rate as booking direct.",
+  "verdict": {
+   "h2": "Left Bank life, or Concorde grandeur?",
+   "paras": [
+    "The Crillon is the classic: the palace I&rsquo;d choose for a first trip to Paris, or for a celebration in a suite over the Concorde.",
+    "Lutetia is the one for travelers who have done the Right Bank and want to live in a real neighborhood, with a palace&rsquo;s comforts and the liveliest dining room I saw in Paris."
+   ]
+  },
+  "subject": "Lutetia vs Crillon Inquiry",
+  "hotel": "Mandarin Oriental Lutetia / Hôtel de Crillon",
+  "placeholder": "April, 6 nights, first trip to Paris",
+  "related": [
+   {
+    "href": "/hotels/mandarin-oriental-lutetia-paris.html",
+    "label": "Mandarin Oriental Lutetia review"
+   },
+   {
+    "href": "/hotels/hotel-de-crillon-paris.html",
+    "label": "H&ocirc;tel de Crillon review"
+   },
+   {
+    "href": "/jk-place-vs-mandarin-oriental-lutetia.html",
+    "label": "J.K. Place or Lutetia"
+   },
+   {
+    "href": "/hotel-de-crillon-vs-cheval-blanc-paris.html",
+    "label": "The Crillon or Cheval Blanc"
+   },
+   {
+    "href": "/paris.html",
+    "label": "My Paris guide"
+   }
+  ]
  }
 }

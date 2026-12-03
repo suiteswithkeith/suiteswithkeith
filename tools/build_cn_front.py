@@ -40,6 +40,35 @@ _extra = Path(__file__).with_name("cn_extra_slides.json")
 EXTRA = json.loads(_extra.read_text()) if _extra.exists() else {}
 
 OVERRIDES = {
+    # Paris, December 2026 (slides follow PHOTOS in tools/paris_data.py)
+    "hotel-de-crillon-paris": {
+        "eyebrow": "Place de la Concorde, Paris",
+        "facts": [("Neighborhood", "Place de la Concorde, 8th"),
+                  ("Style", "Residential palace (Rosewood)"),
+                  ("Rooms", "124, no two alike, a butler for each"),
+                  ("Perfect for", "Classic Paris, families, celebrations")],
+    },
+    "cheval-blanc-paris": {
+        "eyebrow": "Pont Neuf, Paris",
+        "facts": [("Neighborhood", "Pont Neuf and the Louvre, 1st"),
+                  ("Style", "Contemporary palace (LVMH)"),
+                  ("Dining", "Six Michelin stars, three restaurants"),
+                  ("Perfect for", "Design lovers, food lovers, families")],
+    },
+    "mandarin-oriental-lutetia-paris": {
+        "eyebrow": "Saint-Germain, Paris",
+        "facts": [("Neighborhood", "Saint-Germain-des-Pr&eacute;s, 6th"),
+                  ("Style", "The Left Bank&rsquo;s only palace"),
+                  ("Built", "1910, by the family behind Le Bon March&eacute;"),
+                  ("Perfect for", "Return visitors, families, food lovers")],
+    },
+    "jk-place-paris": {
+        "eyebrow": "Rue de Lille, Paris",
+        "facts": [("Neighborhood", "Rue de Lille, 7th"),
+                  ("Style", "Boutique mansion (J.K. Place)"),
+                  ("Rooms", "29, the largest J.K. Place"),
+                  ("Perfect for", "Couples, return visitors, being known by name")],
+    },
     "st-clement-london": {
         "eyebrow": "The Strand, London",
         "slides": ["loft-living", "loft-library", "room", "bed", "bathroom-tub",
