@@ -40,7 +40,7 @@ PERKS_GENERIC = ("Book through me and you get Fora perks plus someone who has wa
 # Photo slots (filenames Keith's photos should use). Placeholders are generated for any missing.
 PHOTOS = {
     "hotel-de-crillon": ["suite-living-room", "bar-salon", "painted-ceiling", "bar", "courtyard", "lobby", "suite", "art-corner", "bedroom", "bedside", "bedroom-prints", "bathroom", "green-marble-bath", "green-marble-vanity", "bedroom-mirrors", "upper-floor-bedroom", "nonos", "butterfly", "dining-room"],
-    "cheval-blanc-paris": ["pont-neuf-view", "pont-neuf-window", "glass-corner", "bedroom", "bedroom-from-bath", "suite-living-room", "terrace-view", "dior-spa-pool", "dior-spa-salon", "samaritaine", "seine-pont-neuf"],
+    "cheval-blanc-paris": ["pont-neuf-view", "pont-neuf-window", "glass-corner", "bedroom", "bedroom-from-bath", "suite-living-room", "terrace-view", "dior-spa-pool", "dior-spa-salon", "samaritaine", "seine-pont-neuf", "seine-louvre"],
     "mandarin-oriental-lutetia": ["rooftop-view", "facade", "left-bank-street", "bar", "signature-suite-balcony", "room", "living-room", "window", "bathroom", "top-floor-room", "emblem"],
     "jk-place-paris": ["salon", "master-jk", "bedroom", "courtyard", "spa-pool", "library"],
 }
@@ -174,6 +174,7 @@ CHEVAL = {
         "dior-spa-salon": ("The Dior Spa lounge at Cheval Blanc Paris, with Dior boxes and pressed-rose art", "The Dior Spa"),
         "samaritaine": ("La Samaritaine's Art Deco facade with its December decorations, Cheval Blanc Paris above", "La Samaritaine, dressed for December"),
         "seine-pont-neuf": ("The Seine from Pont Neuf toward the Pont des Arts, the Louvre and the Eiffel Tower", "The Seine from Pont Neuf, a minute from the door"),
+        "seine-louvre": ("The Seine below Pont Neuf, with the Louvre along the quay and the Musée d'Orsay in the distance", "The Louvre along the quay"),
     }),
     "hide_hero_in_gallery": True,
 }
