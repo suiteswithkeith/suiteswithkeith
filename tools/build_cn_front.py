@@ -26,7 +26,8 @@ OUT = ROOT / "hotels" if LIVE else ROOT / "hotels" / "_preview"
 
 # Pages Keith has stayed at whose page label has not caught up yet (Dec 3 2026:
 # "everything in napa i have stayed at"). No stay dates given yet.
-STAYED = {"alila-napa-valley", "auberge-du-soleil-napa", "carneros-resort-napa", "four-seasons-napa-valley",
+STAYED = {"macarthur-place-sonoma", "madrona-manor-healdsburg", "montage-healdsburg",
+          "alila-napa-valley", "auberge-du-soleil-napa", "carneros-resort-napa", "four-seasons-napa-valley",
           "meadowood-napa-valley", "solage-calistoga", "stanly-ranch-napa"}
 MAX_SLIDES = 8
 
@@ -35,6 +36,9 @@ DISCLOSURE = ("Every hotel on Suites With Keith is one I&rsquo;ve stayed at or t
 
 # Hand-set values for pages where the automatic pick was not good enough.
 # Any key left out falls back to what the page itself says.
+_extra = Path(__file__).with_name("cn_extra_slides.json")
+EXTRA = json.loads(_extra.read_text()) if _extra.exists() else {}
+
 OVERRIDES = {
     "st-clement-london": {
         "eyebrow": "The Strand, London",
@@ -322,7 +326,14 @@ def pick_slides(p, ov):
         best = max(keep, key=score)
         keep.remove(best)
         keep.insert(0, best)
-    return ([hero] if hero else []) + keep
+    out = ([hero] if hero else []) + keep
+    # hotel-supplied photos (Fora portal) top up thin carousels, after the page's own
+    for e in EXTRA.get(p.get("slug", ""), []):
+        if len(out) >= MAX_SLIDES:
+            break
+        out.append({"src": e["src"], "alt": e.get("alt", ""), "cap": e.get("cap", ""),
+                    "w": e["w"], "h": e["h"]})
+    return out
 
 
 def slide_html(f, n, total):
@@ -408,6 +419,7 @@ def build(slug):
     facts_html = "".join(f"<div><dt>{html.escape(k, quote=False)}</dt><dd>{html.escape(v, quote=False)}</dd></div>"
                          for k, v in facts)
 
+    p["slug"] = slug
     slides = pick_slides(p, ov)
     total = len(slides)
     if total == 0:
