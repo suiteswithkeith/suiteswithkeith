@@ -105,7 +105,7 @@ CRILLON = {
         "art-corner": ("A velvet sofa and framed fashion photographs in a suite at the Hôtel de Crillon", "Art chosen for every room"),
         "bedroom": ("A bedroom at the Hôtel de Crillon with a tufted headboard and woven wall panels", "Calm, tailored bedrooms"),
         "bedside": ("A crystal lamp and bedside table at the Hôtel de Crillon", "The details at the bedside"),
-        "bedroom-prints": ("A bedroom at the Hôtel de Crillon with a gilt flower lamp and framed prints above the bed", "Another room, another look"),
+        "bedroom-prints": ("The Suite Jardin at the Hôtel de Crillon, with a gilt flower lamp and framed prints above the bed", "The Suite Jardin, on the courtyard"),
         "bathroom": ("A white marble bathroom with a tub and a steam shower at the Hôtel de Crillon", "A shower and a tub in nearly every room"),
         "green-marble-bath": ("A bathtub set in green marble at the Hôtel de Crillon", "Green marble in another bathroom"),
         "green-marble-vanity": ("A double vanity in green marble with lit mirrors at the Hôtel de Crillon", "A double vanity"),
