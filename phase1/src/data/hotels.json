@@ -16578,7 +16578,7 @@
   "hero_img": "exterior-rendering.jpg",
   "img2": "exterior-rendering.jpg",
   "tagline": "A hotel inside Admiralty Arch itself, facing Buckingham Palace down The Mall, opening in early 2027.",
-  "meta_desc": "A first look at Waldorf Astoria Admiralty Arch from Keith's hard-hat tour: the Bridge Suite in the arch, the Admiral Residence and perks.",
+  "meta_desc": "A first look at Waldorf Astoria Admiralty Arch from Keith's hard-hat tour: the Royal Suite above the arch, the residences and perks.",
   "style_label": "Historic landmark, opening 2027 (Waldorf Astoria)",
   "perfect_for": "Families who need connecting rooms, royal-occasion trips, travelers who want history with St. James&rsquo;s Park on the doorstep",
   "region_html": "The Mall, St. James&rsquo;s, London",
@@ -16600,7 +16600,7 @@
    },
    {
     "b": "The residences.",
-    "t": "I toured two of them: the Admiral Residence (221 m&sup2;, the former home of the First Sea Lord, looking down The Mall to the palace), whose bedroom has a painted coffered ceiling, Ionic columns and a hand-painted screen around the bed, and the Victory Residence. They&rsquo;re Signature Suites with full kitchens in the north wing, with their own entrance, private staircase and lift, and terraces looking out over the rooftops toward the London Eye. They lean contemporary, which is more my taste. The smaller residence starts around &pound;8,500 a night; the largest, in Churchill&rsquo;s former meeting room, is about 220 m&sup2; and connects to three more bedrooms. Two- and three-night stays are possible."
+    "t": "I toured two of them: the Admiral Residence (221 m&sup2;, two bedrooms, the former home of the First Sea Lord, looking along The Mall to the palace), whose bedroom has a painted coffered ceiling, Ionic columns and a hand-painted screen around the bed, and the Victory Residence. They&rsquo;re Signature Suites with full kitchens in the north wing, with their own entrance, private staircase and lift, and terraces looking out over the rooftops toward the London Eye. They lean contemporary, which is more my taste. The smaller residence starts around &pound;8,500 a night; the largest, in Churchill&rsquo;s former meeting room, is about 220 m&sup2; and connects to three more bedrooms. Two- and three-night stays are possible."
    },
    {
     "b": "Families, done properly.",
@@ -16750,11 +16750,12 @@
    }
   ],
   "signature_suite": {
-   "name": "Bridge Suite",
-   "size": "44 m² (474 sq ft)",
-   "why": "Set within the historic passage connecting the arch to the Old Admiralty Buildings, 44 m&sup2; (474 sq ft) and designed like the bridge of a great ship: the bedroom leads into a living area inside the bridge itself. There&rsquo;s nothing else like it in London.",
-   "best_for": "Couples who want the most unusual room in London",
-   "note": "Details from the hotel; I saw the building on my hard-hat tour."
+   "name": "Royal Suite",
+   "size": "182 m² (1,959 sq ft)",
+   "sleeps": "Dining for up to 10; connecting rooms available",
+   "why": "Directly above the central arch, 182 m&sup2; (1,959 sq ft), with dual-aspect views down The Mall to Buckingham Palace and over Trafalgar Square, a living and dining room for up to ten, and connecting rooms through either wing. From around &pound;18,000 a night. For a royal procession, there&rsquo;s nothing like it.",
+   "best_for": "Royal occasions, once-in-a-lifetime celebrations",
+   "note": "Details from the hotel&rsquo;s suite brochure."
   }
  },
  {
