@@ -11312,6 +11312,41 @@
   },
   "gallery": [
    {
+    "src": "/images/hotels/hotel-de-crillon/bar-salon.jpg",
+    "alt": "Les Ambassadeurs at the Hôtel de Crillon, a marble and gilt salon under a painted sky, now the bar",
+    "w": 1400,
+    "h": 934,
+    "caption": "Les Ambassadeurs, the bar under a painted sky"
+   },
+   {
+    "src": "/images/hotels/hotel-de-crillon/painted-ceiling.jpg",
+    "alt": "Crystal chandeliers hanging from the painted cloud ceiling of Les Ambassadeurs at the Hôtel de Crillon",
+    "w": 1067,
+    "h": 1600,
+    "caption": "Chandeliers from a painted sky"
+   },
+   {
+    "src": "/images/hotels/hotel-de-crillon/bar.jpg",
+    "alt": "The oval bar at Les Ambassadeurs, Hôtel de Crillon, with brass lamps and a Christmas tree beyond",
+    "w": 1400,
+    "h": 934,
+    "caption": "The bar itself"
+   },
+   {
+    "src": "/images/hotels/hotel-de-crillon/courtyard.jpg",
+    "alt": "The inner courtyard of the Hôtel de Crillon, with striped awnings and a carved pediment",
+    "w": 1400,
+    "h": 934,
+    "caption": "The courtyard, with its striped awnings"
+   },
+   {
+    "src": "/images/hotels/hotel-de-crillon/lobby.jpg",
+    "alt": "The stone lobby of the Hôtel de Crillon at dusk, with a Christmas tree",
+    "w": 1400,
+    "h": 934,
+    "caption": "The lobby in December"
+   },
+   {
     "src": "/images/hotels/hotel-de-crillon/suite.jpg",
     "alt": "Velvet sofas and black-and-white photographs in a Crillon suite",
     "w": 1600,
@@ -11340,11 +11375,32 @@
     "caption": "The details at the bedside"
    },
    {
+    "src": "/images/hotels/hotel-de-crillon/bedroom-prints.jpg",
+    "alt": "A bedroom at the Hôtel de Crillon with a gilt flower lamp and framed prints above the bed",
+    "w": 1400,
+    "h": 934,
+    "caption": "Another room, another look"
+   },
+   {
     "src": "/images/hotels/hotel-de-crillon/bathroom.jpg",
     "alt": "A white marble bathroom with a tub and a steam shower at the Hôtel de Crillon",
     "w": 1400,
     "h": 934,
     "caption": "A shower and a tub in nearly every room"
+   },
+   {
+    "src": "/images/hotels/hotel-de-crillon/green-marble-bath.jpg",
+    "alt": "A bathtub set in green marble at the Hôtel de Crillon",
+    "w": 1400,
+    "h": 934,
+    "caption": "Green marble in another bathroom"
+   },
+   {
+    "src": "/images/hotels/hotel-de-crillon/green-marble-vanity.jpg",
+    "alt": "A double vanity in green marble with lit mirrors at the Hôtel de Crillon",
+    "w": 1400,
+    "h": 934,
+    "caption": "A double vanity"
    },
    {
     "src": "/images/hotels/hotel-de-crillon/bedroom-mirrors.jpg",
@@ -11366,6 +11422,13 @@
     "w": 1400,
     "h": 934,
     "caption": "Nonos, Paul Pairet&rsquo;s French grill"
+   },
+   {
+    "src": "/images/hotels/hotel-de-crillon/butterfly.jpg",
+    "alt": "Pastries in the case at Butterfly, the pâtisserie at the Hôtel de Crillon",
+    "w": 1400,
+    "h": 934,
+    "caption": "Butterfly, the p&acirc;tisserie"
    },
    {
     "src": "/images/hotels/hotel-de-crillon/dining-room.jpg",

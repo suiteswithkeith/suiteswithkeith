@@ -39,7 +39,7 @@ PERKS_GENERIC = ("Book through me and you get Fora perks plus someone who has wa
 
 # Photo slots (filenames Keith's photos should use). Placeholders are generated for any missing.
 PHOTOS = {
-    "hotel-de-crillon": ["suite-living-room", "suite", "art-corner", "bedroom", "bedside", "bathroom", "bedroom-mirrors", "upper-floor-bedroom", "nonos", "dining-room"],
+    "hotel-de-crillon": ["suite-living-room", "bar-salon", "painted-ceiling", "bar", "courtyard", "lobby", "suite", "art-corner", "bedroom", "bedside", "bedroom-prints", "bathroom", "green-marble-bath", "green-marble-vanity", "bedroom-mirrors", "upper-floor-bedroom", "nonos", "butterfly", "dining-room"],
     "cheval-blanc-paris": ["seine-view", "junior-suite", "winter-garden", "bathroom-hammam", "dior-spa-pool", "langosteria"],
     "mandarin-oriental-lutetia": ["rooftop-view", "facade", "left-bank-street", "bar", "signature-suite-balcony", "room", "living-room", "window", "bathroom", "top-floor-room", "emblem"],
     "jk-place-paris": ["salon", "master-jk", "bedroom", "courtyard", "spa-pool", "library"],
@@ -96,14 +96,23 @@ CRILLON = {
     "perks_html": PERKS_GENERIC,
     "review": {"stamp": "Toured December 2026", "date": "2026-12-02", "city": "Paris", "country": "FR"},
     "gallery": gallery("hotel-de-crillon", {
+        "bar-salon": ("Les Ambassadeurs at the Hôtel de Crillon, a marble and gilt salon under a painted sky, now the bar", "Les Ambassadeurs, the bar under a painted sky"),
+        "painted-ceiling": ("Crystal chandeliers hanging from the painted cloud ceiling of Les Ambassadeurs at the Hôtel de Crillon", "Chandeliers from a painted sky"),
+        "bar": ("The oval bar at Les Ambassadeurs, Hôtel de Crillon, with brass lamps and a Christmas tree beyond", "The bar itself"),
+        "courtyard": ("The inner courtyard of the Hôtel de Crillon, with striped awnings and a carved pediment", "The courtyard, with its striped awnings"),
+        "lobby": ("The stone lobby of the Hôtel de Crillon at dusk, with a Christmas tree", "The lobby in December"),
         "suite": ("Velvet sofas and black-and-white photographs in a Crillon suite", "No two rooms are alike"),
         "art-corner": ("A velvet sofa and framed fashion photographs in a suite at the Hôtel de Crillon", "Art chosen for every room"),
         "bedroom": ("A bedroom at the Hôtel de Crillon with a tufted headboard and woven wall panels", "Calm, tailored bedrooms"),
         "bedside": ("A crystal lamp and bedside table at the Hôtel de Crillon", "The details at the bedside"),
+        "bedroom-prints": ("A bedroom at the Hôtel de Crillon with a gilt flower lamp and framed prints above the bed", "Another room, another look"),
         "bathroom": ("A white marble bathroom with a tub and a steam shower at the Hôtel de Crillon", "A shower and a tub in nearly every room"),
+        "green-marble-bath": ("A bathtub set in green marble at the Hôtel de Crillon", "Green marble in another bathroom"),
+        "green-marble-vanity": ("A double vanity in green marble with lit mirrors at the Hôtel de Crillon", "A double vanity"),
         "bedroom-mirrors": ("A suite bedroom under the mansard roof at the Hôtel de Crillon, between antiqued mirrors", "A suite under the roof"),
         "upper-floor-bedroom": ("A bed under a sloped ceiling on an upper floor of the Hôtel de Crillon", "Upper-floor bedrooms under the eaves"),
         "nonos": ("The marble bar at Nonos, Paul Pairet's grill at the Hôtel de Crillon", "Nonos, Paul Pairet&rsquo;s French grill"),
+        "butterfly": ("Pastries in the case at Butterfly, the pâtisserie at the Hôtel de Crillon", "Butterfly, the p&acirc;tisserie"),
         "dining-room": ("Banquettes and cane chairs in a dining room at the Hôtel de Crillon, with garden windows", "Dining by the courtyard windows"),
     }),
     "hide_hero_in_gallery": True,
