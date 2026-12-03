@@ -19335,7 +19335,7 @@
   "plain_name": "Mandarin Oriental Lutetia",
   "short_name": "Lutetia",
   "img_dir": "hotels/mandarin-oriental-lutetia",
-  "hero_img": "facade.jpg",
+  "hero_img": "rooftop-view.jpg",
   "img2": "signature-suite-balcony.jpg",
   "seo_title": "Mandarin Oriental Lutetia Review: The Left Bank Palace",
   "tagline": "The only palace on the Left Bank, in a real neighborhood, with dining full of actual Parisians. The luxury alternative on the other side of the river.",
@@ -19416,39 +19416,46 @@
   },
   "gallery": [
    {
-    "src": "/images/hotels/mandarin-oriental-lutetia/bar.jpg",
-    "alt": "The bar at Mandarin Oriental Lutetia with its original 1910 paintings",
-    "w": 1400,
-    "h": 934,
-    "caption": "The bar, with its original 1910 paintings"
-   },
-   {
-    "src": "/images/hotels/mandarin-oriental-lutetia/signature-suite-balcony.jpg",
-    "alt": "The balcony of a signature suite at Mandarin Oriental Lutetia",
-    "w": 1400,
-    "h": 934,
-    "caption": "The signature suite balcony"
-   },
-   {
     "src": "/images/hotels/mandarin-oriental-lutetia/room.jpg",
-    "alt": "A room at Mandarin Oriental Lutetia in an Art Deco blue palette",
+    "alt": "A bedroom at Mandarin Oriental Lutetia with the Lutetia throw and French windows",
     "w": 1400,
     "h": 934,
-    "caption": "Bright, Art Deco rooms"
+    "caption": "Calm, design-forward rooms"
    },
    {
-    "src": "/images/hotels/mandarin-oriental-lutetia/spa-pool.jpg",
-    "alt": "The daylit pool at Mandarin Oriental Lutetia",
+    "src": "/images/hotels/mandarin-oriental-lutetia/living-room.jpg",
+    "alt": "A suite living room at Mandarin Oriental Lutetia",
     "w": 1400,
     "h": 934,
-    "caption": "The 55-foot pool"
+    "caption": "A suite living room"
    },
    {
-    "src": "/images/hotels/mandarin-oriental-lutetia/rooftop-view.jpg",
-    "alt": "The view from a penthouse rooftop at Mandarin Oriental Lutetia",
+    "src": "/images/hotels/mandarin-oriental-lutetia/window.jpg",
+    "alt": "Haussmann facades through a suite window at Mandarin Oriental Lutetia",
     "w": 1400,
     "h": 934,
-    "caption": "From a penthouse rooftop"
+    "caption": "Saint-Germain through the window"
+   },
+   {
+    "src": "/images/hotels/mandarin-oriental-lutetia/bathroom.jpg",
+    "alt": "A marble bathtub at Mandarin Oriental Lutetia",
+    "w": 1400,
+    "h": 934,
+    "caption": "Every room has a bath and a shower"
+   },
+   {
+    "src": "/images/hotels/mandarin-oriental-lutetia/top-floor-room.jpg",
+    "alt": "A top-floor room at Mandarin Oriental Lutetia with an arched French window",
+    "w": 1400,
+    "h": 934,
+    "caption": "A top-floor room"
+   },
+   {
+    "src": "/images/hotels/mandarin-oriental-lutetia/emblem.jpg",
+    "alt": "The Lutetia ship emblem woven into a bed throw",
+    "w": 1400,
+    "h": 934,
+    "caption": "The ship: the symbol of Paris, and of the hotel"
    }
   ],
   "hide_hero_in_gallery": true

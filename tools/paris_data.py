@@ -41,7 +41,7 @@ PERKS_GENERIC = ("Book through me and you get Fora perks plus someone who has wa
 PHOTOS = {
     "hotel-de-crillon": ["facade-concorde", "salon", "suite", "bathroom", "nonos", "spa-pool"],
     "cheval-blanc-paris": ["seine-view", "junior-suite", "winter-garden", "bathroom-hammam", "dior-spa-pool", "langosteria"],
-    "mandarin-oriental-lutetia": ["facade", "bar", "signature-suite-balcony", "room", "spa-pool", "rooftop-view"],
+    "mandarin-oriental-lutetia": ["rooftop-view", "signature-suite-balcony", "room", "living-room", "window", "bathroom", "top-floor-room", "emblem"],
     "jk-place-paris": ["salon", "master-jk", "bedroom", "courtyard", "spa-pool", "library"],
 }
 
@@ -167,7 +167,7 @@ LUTETIA = {
     "plain_name": "Mandarin Oriental Lutetia",
     "short_name": "Lutetia",
     "img_dir": "hotels/mandarin-oriental-lutetia",
-    "hero_img": "facade.jpg",
+    "hero_img": "rooftop-view.jpg",
     "img2": "signature-suite-balcony.jpg",
     "seo_title": "Mandarin Oriental Lutetia Review: The Left Bank Palace",
     "tagline": "The only palace on the Left Bank, in a real neighborhood, with dining full of actual Parisians. The luxury alternative on the other side of the river.",
@@ -206,11 +206,12 @@ LUTETIA = {
     "perks_html": PERKS_GENERIC,
     "review": {"stamp": "Toured December 2026", "date": "2026-12-03", "city": "Paris", "country": "FR"},
     "gallery": gallery("mandarin-oriental-lutetia", {
-        "bar": ("The bar at Mandarin Oriental Lutetia with its original 1910 paintings", "The bar, with its original 1910 paintings"),
-        "signature-suite-balcony": ("The balcony of a signature suite at Mandarin Oriental Lutetia", "The signature suite balcony"),
-        "room": ("A room at Mandarin Oriental Lutetia in an Art Deco blue palette", "Bright, Art Deco rooms"),
-        "spa-pool": ("The daylit pool at Mandarin Oriental Lutetia", "The 55-foot pool"),
-        "rooftop-view": ("The view from a penthouse rooftop at Mandarin Oriental Lutetia", "From a penthouse rooftop"),
+        "room": ("A bedroom at Mandarin Oriental Lutetia with the Lutetia throw and French windows", "Calm, design-forward rooms"),
+        "living-room": ("A suite living room at Mandarin Oriental Lutetia", "A suite living room"),
+        "window": ("Haussmann facades through a suite window at Mandarin Oriental Lutetia", "Saint-Germain through the window"),
+        "bathroom": ("A marble bathtub at Mandarin Oriental Lutetia", "Every room has a bath and a shower"),
+        "top-floor-room": ("A top-floor room at Mandarin Oriental Lutetia with an arched French window", "A top-floor room"),
+        "emblem": ("The Lutetia ship emblem woven into a bed throw", "The ship: the symbol of Paris, and of the hotel"),
     }),
     "hide_hero_in_gallery": True,
 }
@@ -348,7 +349,7 @@ VERSUS = {
              "img": img("jk-place-paris", "salon"), "alt": "A salon at J.K. Place Paris", "w": 1400, "h": 934},
             {"eyebrow": "Choose Lutetia", "h3": "If you want a palace with a scene",
              "lead": "The only palace on the Left Bank, with restaurants and a bar full of Parisians, live music, a 55-foot pool and suites with balconies and rooftops.",
-             "img": img("mandarin-oriental-lutetia", "facade"), "alt": "The facade of Mandarin Oriental Lutetia", "w": 1400, "h": 934},
+             "img": img("mandarin-oriental-lutetia", "rooftop-view"), "alt": "The Eiffel Tower and Les Invalides from a penthouse rooftop at Mandarin Oriental Lutetia", "w": 1400, "h": 934},
         ],
         "rows": [
             ["Where", "Rue de Lille, 7th, by the Mus&eacute;e d&rsquo;Orsay", "Boulevard Raspail, Saint-Germain, 6th"],
@@ -415,11 +416,11 @@ VERSUS = {
         "h1_b": "Cheval Blanc?",
         "deck": "Two palaces, on opposite sides of the river. Lutetia is history and a real neighborhood on the Left Bank; Cheval Blanc is contemporary design right on the Seine.",
         "stamp": "From my December 2026 site visits",
-        "preload": img("mandarin-oriental-lutetia", "facade"),
+        "preload": img("mandarin-oriental-lutetia", "rooftop-view"),
         "choose": [
             {"eyebrow": "Choose Lutetia", "h3": "If you want to live like a local",
              "lead": "Saint-Germain on the doorstep, a bar full of Parisians, live music, guaranteed connecting rooms and a building with a remarkable WWII story.",
-             "img": img("mandarin-oriental-lutetia", "facade"), "alt": "The facade of Mandarin Oriental Lutetia", "w": 1400, "h": 934},
+             "img": img("mandarin-oriental-lutetia", "rooftop-view"), "alt": "The Eiffel Tower and Les Invalides from a penthouse rooftop at Mandarin Oriental Lutetia", "w": 1400, "h": 934},
             {"eyebrow": "Choose Cheval Blanc", "h3": "If you want the river and the rooms",
              "lead": "The Seine at Pont Neuf in the window, a tub, hammam and walk-in closet in every room, six Michelin stars and the Dior Spa.",
              "img": img("cheval-blanc-paris", "seine-view"), "alt": "The Seine from Cheval Blanc Paris", "w": 1400, "h": 934},
@@ -451,11 +452,11 @@ VERSUS = {
         "h1_b": "the Crillon?",
         "deck": "Two historic palaces with big stories. The Crillon is classic grandeur on Place de la Concorde; Lutetia is the Left Bank&rsquo;s palace, lively and local.",
         "stamp": "From my December 2026 site visits",
-        "preload": img("mandarin-oriental-lutetia", "facade"),
+        "preload": img("mandarin-oriental-lutetia", "rooftop-view"),
         "choose": [
             {"eyebrow": "Choose Lutetia", "h3": "If you want the Left Bank",
              "lead": "Saint-Germain outside, Parisians at the next table, live music in the bar, a 55-foot pool and connecting rooms guaranteed for families.",
-             "img": img("mandarin-oriental-lutetia", "facade"), "alt": "The facade of Mandarin Oriental Lutetia", "w": 1400, "h": 934},
+             "img": img("mandarin-oriental-lutetia", "rooftop-view"), "alt": "The Eiffel Tower and Les Invalides from a penthouse rooftop at Mandarin Oriental Lutetia", "w": 1400, "h": 934},
             {"eyebrow": "Choose the Crillon", "h3": "If you want classic Paris grandeur",
              "lead": "A ducal residence on the Concorde, a butler for every room, the Lagerfeld suites and a terrace suite facing the Eiffel Tower.",
              "img": img("hotel-de-crillon", "facade-concorde"), "alt": "The Hôtel de Crillon on Place de la Concorde", "w": 1400, "h": 934},

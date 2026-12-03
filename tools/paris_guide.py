@@ -61,7 +61,7 @@ H = {
              best_for="Design lovers, food lovers, families"),
     LU: dict(name="Mandarin Oriental Lutetia", plain="Mandarin Oriental Lutetia", anchor="lutetia", brand="Mandarin Oriental",
              area=AREAS[2], where="Boulevard Raspail, Saint-Germain, 6th", visit=TOURED, lat=48.8510, lng=2.3271,
-             imgs=["mandarin-oriental-lutetia/facade", "mandarin-oriental-lutetia/bar", "mandarin-oriental-lutetia/signature-suite-balcony"],
+             imgs=["mandarin-oriental-lutetia/rooftop-view", "mandarin-oriental-lutetia/room", "mandarin-oriental-lutetia/signature-suite-balcony"],
              style="The Left Bank&rsquo;s only palace (Mandarin Oriental)",
              one="I&rsquo;m really into Lutetia: the luxury option on the other side of the river, in a real neighborhood, full of real Parisians.",
              body="The only palace on the Left Bank, built in 1910 by the family behind Le Bon March&eacute; and shaped like a boat. After World War II it was where survivors of the camps came home. Today the dining is vibrant and fun, there&rsquo;s live music in the bar Thursday to Saturday, and the Raspail market sets up outside three times a week.",
@@ -165,7 +165,7 @@ def hero_intro():
         ("all-hotels", "Every hotel, at a glance"), ("best-of", "Best for&hellip;"), ("hotels", "The hotels"),
         ("know", "Know before you go"), ("compare", "Head-to-head"), ("faq", "Paris FAQ")])
     return f'''<header class="hero" style="min-height:min(78svh,720px);">
-<img class="hero-img" src="{src('mandarin-oriental-lutetia/facade')}" alt="Mandarin Oriental Lutetia on the Left Bank" width="1400" height="934" fetchpriority="high">
+<img class="hero-img" src="{src('mandarin-oriental-lutetia/rooftop-view')}" alt="The Eiffel Tower and Les Invalides from a penthouse rooftop at Mandarin Oriental Lutetia" width="1400" height="934" fetchpriority="high">
 <div class="container">
 <p class="eyebrow">Destination guide &middot; France</p>
 <h1 class="display-xl" style="margin-top:18px;">Paris,<br><em>hotel by hotel</em></h1>
@@ -315,14 +315,14 @@ def head():
     title = "Where to Stay in Paris: Luxury Hotel Guide (2026) | Suites With Keith"
     desc = ("Where to stay in Paris, from Keith's December 2026 stays and site visits: the Crillon, Cheval Blanc, "
             "Lutetia, J.K. Place and Le Meurice compared, Left Bank or Right, best-for picks, a map and FAQs.")
-    img = "https://suiteswithkeith.com" + src("mandarin-oriental-lutetia/facade")
+    img = "https://suiteswithkeith.com" + src("mandarin-oriental-lutetia/rooftop-view")
     h = re.sub(r"<title>.*?</title>", f"<title>{title}</title>", h)
     h = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m.group(1) + html.escape(desc, quote=True), h)
     h = re.sub(r'(<meta property="og:description" content=")[^"]*', lambda m: m.group(1) + html.escape(desc, quote=True), h)
     h = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + title, h)
     h = h.replace("https://suiteswithkeith.com/london.html", "https://suiteswithkeith.com/paris.html")
     h = re.sub(r'(<meta property="og:image" content=")[^"]*', lambda m: m.group(1) + img, h)
-    h = re.sub(r'(<link rel="preload" as="image" href=")[^"]*', lambda m: m.group(1) + src("mandarin-oriental-lutetia/facade"), h)
+    h = re.sub(r'(<link rel="preload" as="image" href=")[^"]*', lambda m: m.group(1) + src("mandarin-oriental-lutetia/rooftop-view"), h)
     art = {"@context": "https://schema.org", "@type": "Article", "headline": "Where to Stay in Paris: Luxury Hotel Guide (2026)",
            "description": "Keith's Paris hotel guide from his December 2026 stays and site visits: Hôtel de Crillon, Cheval Blanc Paris, Mandarin Oriental Lutetia, J.K. Place Paris and Le Meurice. Who each one suits and whether to choose the Left Bank or the Right.",
            "image": img, "datePublished": "2026-12-03",
