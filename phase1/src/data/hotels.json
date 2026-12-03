@@ -19707,38 +19707,52 @@
   "gallery": [
    {
     "src": "/images/hotels/jk-place-paris/master-jk.jpg",
-    "alt": "A Master J.K. room at J.K. Place Paris",
-    "w": 1400,
-    "h": 934,
-    "caption": "A Master J.K., about 600 square feet"
+    "alt": "A bedroom at J.K. Place Paris with a four-poster bed and lamplit panelled walls",
+    "w": 1600,
+    "h": 1067,
+    "caption": "The four-poster"
    },
    {
     "src": "/images/hotels/jk-place-paris/bedroom.jpg",
-    "alt": "A bedroom at J.K. Place Paris",
+    "alt": "A bedroom at J.K. Place Paris with a four-poster bed and a sitting area by the window",
     "w": 1400,
     "h": 934,
-    "caption": "A bedroom"
+    "caption": "A sitting area by the window"
    },
    {
-    "src": "/images/hotels/jk-place-paris/courtyard.jpg",
-    "alt": "The courtyard at J.K. Place Paris",
+    "src": "/images/hotels/jk-place-paris/closet.jpg",
+    "alt": "A walk-in closet with J.K. garment bags at J.K. Place Paris",
     "w": 1400,
     "h": 934,
-    "caption": "The courtyard"
+    "caption": "A walk-in closet in every room"
    },
    {
-    "src": "/images/hotels/jk-place-paris/spa-pool.jpg",
-    "alt": "The spa pool at J.K. Place Paris",
+    "src": "/images/hotels/jk-place-paris/bathroom.jpg",
+    "alt": "A bathroom at J.K. Place Paris with J. and K. monogrammed towels and a mustard leather chair",
     "w": 1400,
     "h": 934,
-    "caption": "The spa pool"
+    "caption": "J. and K. on the towels"
    },
    {
     "src": "/images/hotels/jk-place-paris/library.jpg",
-    "alt": "A sitting room at J.K. Place Paris",
-    "w": 1400,
-    "h": 934,
+    "alt": "A sitting room at J.K. Place Paris with framed prints and a book on the table",
+    "w": 1067,
+    "h": 1600,
     "caption": "Like staying in a friend&rsquo;s home"
+   },
+   {
+    "src": "/images/hotels/jk-place-paris/spa-pool.jpg",
+    "alt": "The spa pool at J.K. Place Paris with striped loungers",
+    "w": 1067,
+    "h": 1600,
+    "caption": "The spa pool"
+   },
+   {
+    "src": "/images/hotels/jk-place-paris/entrance.jpg",
+    "alt": "The front door of J.K. Place Paris on rue de Lille",
+    "w": 1067,
+    "h": 1600,
+    "caption": "The front door on rue de Lille"
    }
   ],
   "hide_hero_in_gallery": true

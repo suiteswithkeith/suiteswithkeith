@@ -75,7 +75,7 @@ H = {
              best_for="Return visitors, families, food and bar lovers"),
     JK: dict(name="J.K. Place Paris", plain="J.K. Place Paris", anchor="jk-place", brand="J.K. Place",
              area=AREAS[2], where="Rue de Lille, 7th", visit=TOURED, lat=48.8592, lng=2.3235,
-             imgs=["jk-place-paris/salon", "jk-place-paris/master-jk", "jk-place-paris/spa-pool"],
+             imgs=["jk-place-paris/salon", "jk-place-paris/master-jk", "jk-place-paris/bedroom"],
              style="Boutique mansion (J.K. Place)",
              one="Palace-level service in a 29-room property on the Left Bank, for less than the palaces charge.",
              body="A former mansion on rue de Lille, a block from the Seine and a few minutes from the Mus&eacute;e d&rsquo;Orsay. The manager greets every guest and sits down for coffee at check-in, there&rsquo;s no bill at the table unless you ask, and about half of guests come back. It still has a spa with a pool and a real gym.",
