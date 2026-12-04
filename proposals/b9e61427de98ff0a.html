@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F2EFE6">
+<title>Lake Como &amp; the Dolomites · Molly &amp; Joe</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap">
+<style>
+  /* Molly & Joe, July 2027. Same page system as the Kate & Mark proposal.
+     Desktop shows the pages as designed, print gives one page per sheet, phones get one reflowing column. */
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:#E9E5DA;color:#1F201A;-webkit-font-smoothing:antialiased;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  a{color:#836229}
+  em{font-style:italic}
+  img{display:block}
+  .doc{display:flex;flex-direction:column;align-items:center;gap:28px;padding:28px 0}
+  .page{position:relative;width:1056px;height:816px;overflow:hidden;flex:none}
+  .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .map{position:absolute;inset:0}
+  .map svg{display:block}
+  .map .map-d{width:100%;height:100%}
+  .map .map-m{display:none;width:100%;height:auto}
+  .map .stamp{font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:10.5px;fill:#1F201A}
+  .map .num{font-family:'Instrument Serif', Didot, Georgia, serif;font-size:15px;fill:#836229}
+  .map .note{font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:12.5px;fill:#65665C}
+  .map .hike{font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:12.5px;fill:#1F201A}
+  .map .halo{paint-order:stroke;stroke:#F2EFE6;stroke-width:4px;stroke-linejoin:round}
+  .map .country{font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-size:11px;fill:#8C8D82;font-weight:400}
+  .map .sea{font-family:'Instrument Serif', Didot, Georgia, serif;font-style:italic;font-size:14px;fill:#8C8D82;letter-spacing:.05em}
+
+  @page{size:11in 8.5in;margin:0}
+  @media print{
+    body{background:none}
+    .doc{display:block;padding:0}
+    .page{width:11in;height:8.5in;break-after:page;page-break-after:always}
+    .page:last-child{break-after:auto;page-break-after:auto}
+  }
+
+  @media screen and (max-width:1099px){
+    .doc{gap:0;padding:0}
+    .page{width:100%;height:auto;overflow:visible;display:flex!important;flex-direction:column!important;gap:0!important;padding:0!important}
+    .page [style*="grid-template-columns:minmax(0"],.page [style*="grid-template-columns:repeat(3"],.page [style*="gap:28px;flex:1"],.page [style*="repeat(2,minmax(0,1fr));gap:18px"]{display:flex!important;flex-direction:column}
+    .page [style*="gap:64px"],.page [style*="gap:48px"]{gap:28px!important}
+    .page [style*="gap:36px"]{gap:24px!important}
+    .page > div,.page > div[style]{width:100%}
+    .page[style*="padding:36px 56px"],.page[style*="padding:40px 56px"],.page[style*="padding:52px 56px"]{padding:40px 20px 24px!important;gap:20px!important}
+    .page [style*="padding:52px 56px 40px"]{padding:40px 20px 24px!important}
+    .page [style*="padding:24px 0"]{padding:18px 0!important}
+    .page [style*="grid-template-columns:64px"]{grid-template-columns:44px minmax(0,1fr)!important;gap:12px!important}
+    .page [style*="font-size:40px;line-height:1;color:#836229"]{font-size:32px!important}
+    .ph{flex:none!important;min-height:0!important;height:auto!important;width:100%;aspect-ratio:4/3}
+    .page > .ph{order:-1}
+    .cover .ph{aspect-ratio:4/5}
+    .ph2{display:flex!important;flex-direction:column;gap:6px;order:-1;width:100%}
+    .page [style*="align-items:end"]{align-items:stretch!important}
+    .page [style*="justify-content:space-between;align-items:baseline"]{flex-wrap:wrap}
+    .page [style*="white-space:nowrap"]{white-space:normal!important}
+    .page [style*="grid-template-columns:150px"]{display:flex!important;flex-direction:column;gap:6px!important}
+    .page [style*="grid-template-columns:150px"] > div[style*="text-align:right"]{text-align:left!important;color:#836229}
+    .page [style*="margin-top:auto"]{margin-top:24px!important}
+    .page [style*="font-size:60px"],.page [style*="font-size:56px"],.page [style*="font-size:52px"]{font-size:42px!important}
+    .page [style*="font-size:48px"],.page [style*="font-size:44px"],.page [style*="font-size:40px;line-height:1.15"]{font-size:36px!important}
+    .page [style*="font-size:38px"],.page [style*="font-size:36px"]{font-size:32px!important}
+    .page [style*="padding:26px 28px"]{padding:22px 20px!important}
+    .map{position:static;order:2;margin:24px 0 0;border-top:1px solid rgba(22,23,18,.15);border-bottom:1px solid rgba(22,23,18,.15)}
+    .map .map-d{display:none}
+    .map .map-m{display:block}
+    .panel{display:contents!important}
+    .panel > *{margin:16px 20px 0!important}
+    .panel > :first-child{margin-top:40px!important}
+    .panel > [style*="margin-top:auto"]{order:3;margin:24px 20px 24px!important}
+    .page [style*="grid-template-columns:minmax(0,1.35fr)"] > div:first-child{display:contents!important}
+    .page [style*="repeat(2,minmax(0,1fr));gap:18px"]{order:1}
+  }
+  @media screen and (min-width:600px) and (max-width:1099px){
+    .ph{aspect-ratio:3/2}
+    .cover .ph{aspect-ratio:4/3}
+  }
+</style>
+</head>
+<body>
+<main class="doc">
+<section class="page cover" aria-label="Cover" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);background:#F2EFE6;color:#1F201A">
+  <div style="display:flex;flex-direction:column;padding:52px 56px 40px">
+    <div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:12px;color:#1F201A">Suites With Keith</div>
+    <div style="margin-top:auto;display:flex;flex-direction:column;gap:22px">
+      <div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:12px;color:#836229">July 25 to August 2, 2027</div>
+      <h1 style="font-family:'Instrument Serif', Didot, Georgia, serif;font-weight:400;font-size:56px;line-height:1.04;letter-spacing:-.01em;margin:0;text-wrap:balance">A birthday <em>summer</em> on Lake Como and in the Dolomites</h1>
+      <div style="width:56px;height:1px;background:#836229"></div>
+      <p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:17px;line-height:1.65;color:#65665C;margin:0;max-width:360px">Prepared for Molly &amp; Joe by Keith Pence, Suites With Keith. A proposal: nothing is booked yet.</p>
+    </div>
+    <div style="margin-top:auto;padding-top:14px;border-top:1px solid rgba(22,23,18,.15);display:flex;justify-content:space-between;font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:11px;color:#8C8D82"><span>Your proposal</span><span>01</span></div>
+  </div>
+  <div class="ph" style="position:relative"><img src="/images/proposals/lake-como/passalacqua/garden-lake.jpg" alt="Passalacqua's gardens above Lake Como" fetchpriority="high" decoding="async"></div>
+</section>
+<section class="page" aria-label="Route" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:64px;padding:52px 56px 40px;background:#F2EFE6;color:#1F201A">
+  <div style="display:flex;flex-direction:column;gap:20px">
+    <div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:12px;color:#836229">The plan, after Ibiza</div>
+    <h2 style="font-family:'Instrument Serif', Didot, Georgia, serif;font-weight:400;font-size:52px;line-height:1.05;margin:0">The <em>route</em></h2>
+    <p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:16px;line-height:1.65;margin:0;text-wrap:pretty;"><strong style="font-weight:500">July 25 to August 2, 2027 (8 nights in Italy).</strong> Ibiza first for the birthday weekend, so the jet lag is spent there, then the lake and the mountains with fresh legs.</p>
+    <div style="margin-top:auto;padding:26px 28px;background:#FBFAF6;border:1px solid rgba(22,23,18,.15);display:flex;flex-direction:column;gap:12px">
+      <h3 style="font-family:'Instrument Serif', Didot, Georgia, serif;font-weight:400;font-size:28px;line-height:1.02;margin:0">Why the lake <em>first</em></h3>
+      <p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:15.5px;line-height:1.65;margin:0;text-wrap:pretty;">Ibiza to Milan is the easiest flight out of the island, and Passalacqua is about an hour from the airport. Three slow days on the lake after a big birthday weekend, then the Dolomites, where you finish on the best hiking of the trip.</p>
+    </div>
+    <div style="padding-top:14px;border-top:1px solid rgba(22,23,18,.15);font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:11px;color:#8C8D82">Molly &amp; Joe · July 2027</div>
+  </div>
+  <div style="display:flex;flex-direction:column">
+    <div style="display:grid;grid-template-columns:64px minmax(0,1fr);gap:20px;padding:20px 0;border-top:1px solid rgba(22,23,18,.15)">
+      <div style="font-family:'Instrument Serif', Didot, Georgia, serif;font-size:40px;line-height:1;color:#836229">1</div>
+      <div style="display:flex;flex-direction:column;gap:6px"><div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:12px;color:#65665C">Ibiza to Milan · Sun, July 25</div><p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:16px;line-height:1.65;margin:0;text-wrap:pretty;">A short flight from Ibiza to Milan, then a private driver to the lake.</p></div>
+    </div>
+    <div style="display:grid;grid-template-columns:64px minmax(0,1fr);gap:20px;padding:20px 0;border-top:1px solid rgba(22,23,18,.15)">
+      <div style="font-family:'Instrument Serif', Didot, Georgia, serif;font-size:40px;line-height:1;color:#836229">2</div>
+      <div style="display:flex;flex-direction:column;gap:6px"><div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:12px;color:#65665C">Passalacqua · July 25 to 28 · 3 nights</div><p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:16px;line-height:1.65;margin:0;text-wrap:pretty;">Lake Como: the gardens, tennis, a day on the water.</p></div>
+    </div>
+    <div style="display:grid;grid-template-columns:64px minmax(0,1fr);gap:20px;padding:20px 0;border-top:1px solid rgba(22,23,18,.15)">
+      <div style="font-family:'Instrument Serif', Didot, Georgia, serif;font-size:40px;line-height:1;color:#836229">3</div>
+      <div style="display:flex;flex-direction:column;gap:6px"><div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:12px;color:#65665C">Forestis · July 28 to 31 · 3 nights</div><p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:16px;line-height:1.65;margin:0;text-wrap:pretty;">About four hours by car, with lunch on Lake Garda on the way. A Tower Suite with half board.</p></div>
+    </div>
+    <div style="display:grid;grid-template-columns:64px minmax(0,1fr);gap:20px;padding:20px 0;border-top:1px solid rgba(22,23,18,.15)">
+      <div style="font-family:'Instrument Serif', Didot, Georgia, serif;font-size:40px;line-height:1;color:#836229">4</div>
+      <div style="display:flex;flex-direction:column;gap:6px"><div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:12px;color:#65665C">Gardena Grödnerhof · July 31 to Aug 2 · 2 nights</div><p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:16px;line-height:1.65;margin:0;text-wrap:pretty;">About an hour on to Ortisei, with Seceda and the Alpe di Siusi minutes away.</p></div>
+    </div>
+    <div style="display:grid;grid-template-columns:64px minmax(0,1fr);gap:20px;padding:20px 0;border-top:1px solid rgba(22,23,18,.15);border-bottom:1px solid rgba(22,23,18,.15)">
+      <div style="font-family:'Instrument Serif', Didot, Georgia, serif;font-size:40px;line-height:1;color:#836229">5</div>
+      <div style="display:flex;flex-direction:column;gap:6px"><div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:12px;color:#65665C">Home · Mon, August 2</div><p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:16px;line-height:1.65;margin:0;text-wrap:pretty;">Fly home from Venice (about 3 hours by car) or Munich, whichever works best for your award seats.</p></div>
+    </div>
+    <div style="margin-top:auto;padding-top:14px;border-top:1px solid rgba(22,23,18,.15);text-align:right;font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:11px;color:#8C8D82">02</div>
+  </div>
+</section>
+<section class="page" aria-label="Late July" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;padding:52px 56px 40px;background:#F2EFE6;color:#1F201A">
+  <div style="display:flex;flex-direction:column;gap:18px">
+    <div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:12px;color:#836229">Your question</div>
+    <h2 style="font-family:'Instrument Serif', Didot, Georgia, serif;font-weight:400;font-size:44px;line-height:1.06;margin:0">Ten days later, <em>barely</em> a difference</h2>
+    <p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:16px;line-height:1.65;margin:0;text-wrap:pretty;">Late July and the first days of August are the same season in both places: long, warm days, every lift and mountain hut open, and busy trails at the famous viewpoints.</p>
+    <p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:16px;line-height:1.65;margin:0;text-wrap:pretty;">The real jump comes in mid-August, when Italy itself goes on holiday around Ferragosto on August 15. You are home on August 2, well before it.</p>
+    <p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:16px;line-height:1.65;margin:0;text-wrap:pretty;">On the lake, expect warm afternoons, so a morning tennis game and an afternoon on the water. In the mountains it stays fresher, and I will plan the big hikes with early starts and quieter routes, so you are past the busiest stretches before the day crowds arrive.</p>
+    <p style="margin:0;padding-left:12px;border-left:1px solid #836229;font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:15.5px;line-height:1.5;color:#1F201A;text-wrap:pretty"><span style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:10.5px;color:#836229">Keith's note </span>Moving the trip after Ibiza is the better plan. You land in Italy rested, and you finish on the mountains rather than a travel day.</p>
+    <div style="margin-top:auto;padding-top:14px;border-top:1px solid rgba(22,23,18,.15);display:flex;justify-content:space-between;font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:11px;color:#8C8D82"><span>Molly &amp; Joe · July 2027</span><span>03</span></div>
+  </div>
+  <div class="ph" style="position:relative;min-height:100%"><img src="/images/dolomites/general/keith-sassolungo-alpe-di-siusi.jpg" alt="Sassolungo from the Alpe di Siusi" loading="lazy" decoding="async"></div>
+</section>
+<section class="page" aria-label="Passalacqua" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);background:#F2EFE6;color:#1F201A">
+  <div style="display:flex;flex-direction:column;gap:20px;padding:52px 56px 40px">
+    <div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:12px;color:#836229">Moltrasio, Lake Como · July 25 to 28</div>
+    <h2 style="font-family:'Instrument Serif', Didot, Georgia, serif;font-weight:400;font-size:56px;line-height:1.02;margin:0"><em>Passalacqua</em></h2>
+    <div style="display:flex;flex-direction:column;margin-top:4px"><p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:16px;line-height:1.65;margin:0;padding:12px 0;border-top:1px solid rgba(22,23,18,.15);text-wrap:pretty">A historic villa with only 24 rooms, set in terraced gardens that step down to the lake. Quiet and discreet rather than flashy, which is exactly why it suits you two.</p><p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:16px;line-height:1.65;margin:0;padding:12px 0;border-top:1px solid rgba(22,23,18,.15);text-wrap:pretty">Tennis, a pool in the gardens, a spa, and a private dock for a day out on the lake.</p><p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:16px;line-height:1.65;margin:0;padding:12px 0;border-top:1px solid rgba(22,23,18,.15);text-wrap:pretty;border-bottom:1px solid rgba(22,23,18,.15)">Your room: the Grand Room in the Palazz, about 540 sq ft with breakfast. €9,900 for three nights, fully refundable until July 3, 2027, and paid to the hotel at your stay.</p></div>
+    <p style="margin:0;padding-left:12px;border-left:1px solid #836229;font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:15.5px;line-height:1.5;color:#1F201A;text-wrap:pretty"><span style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:10.5px;color:#836229">Keith's note </span>The Palazz rooms are the smart buy here: more space than an entry room in the villa for less money. I'll ask for the best Palazz room they have and an upgrade on arrival.</p>
+    <div style="margin-top:auto;padding-top:14px;border-top:1px solid rgba(22,23,18,.15);display:flex;justify-content:space-between;font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:11px;color:#8C8D82"><span>July 25 to 28 · 3 nights</span><span>04</span></div>
+  </div>
+  <div class="ph" style="position:relative"><img src="/images/proposals/lake-como/passalacqua/pool-garden-film.jpg" alt="Passalacqua" loading="lazy" decoding="async"></div>
+</section>
+<section class="page" aria-label="Forestis" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);background:#F2EFE6;color:#1F201A">
+  <div style="display:flex;flex-direction:column;gap:20px;padding:52px 56px 40px">
+    <div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:12px;color:#836229">Above Brixen · July 28 to 31</div>
+    <h2 style="font-family:'Instrument Serif', Didot, Georgia, serif;font-weight:400;font-size:56px;line-height:1.02;margin:0"><em>Forestis</em></h2>
+    <div style="display:flex;flex-direction:column;margin-top:4px"><p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:16px;line-height:1.65;margin:0;padding:12px 0;border-top:1px solid rgba(22,23,18,.15);text-wrap:pretty">Minimalist towers in the forest at about 1,800 m, looking straight across to the Odle peaks. One of the most striking hotels in the Alps.</p><p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:16px;line-height:1.65;margin:0;padding:12px 0;border-top:1px solid rgba(22,23,18,.15);text-wrap:pretty">It sits on its own up the mountain, so half board makes sense, and the hiking starts close by, with the hotel's own guided walks as well.</p><p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:16px;line-height:1.65;margin:0;padding:12px 0;border-top:1px solid rgba(22,23,18,.15);text-wrap:pretty;border-bottom:1px solid rgba(22,23,18,.15)">Your room: a Tower Suite, 55 m² with floor-to-ceiling windows, breakfast and dinner. €7,350 for three nights, fully refundable until June 29, 2027.</p></div>
+    <p style="margin:0;padding-left:12px;border-left:1px solid #836229;font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:15.5px;line-height:1.5;color:#1F201A;text-wrap:pretty"><span style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:10.5px;color:#836229">Keith's note </span>I know the team here personally. I'll push for a higher floor in the tower with the best view of the Odle, and save one night for dinner at YERA, the fireside restaurant above the hotel.</p>
+    <div style="margin-top:auto;padding-top:14px;border-top:1px solid rgba(22,23,18,.15);display:flex;justify-content:space-between;font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:11px;color:#8C8D82"><span>July 28 to 31 · 3 nights</span><span>05</span></div>
+  </div>
+  <div class="ph" style="position:relative"><img src="/images/dolomites/forestis/tower-suite-view.jpg" alt="Forestis" loading="lazy" decoding="async"></div>
+</section>
+<section class="page" aria-label="Gardena Grödnerhof" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);background:#F2EFE6;color:#1F201A">
+  <div style="display:flex;flex-direction:column;gap:20px;padding:52px 56px 40px">
+    <div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:12px;color:#836229">Ortisei, Val Gardena · July 31 to August 2</div>
+    <h2 style="font-family:'Instrument Serif', Didot, Georgia, serif;font-weight:400;font-size:56px;line-height:1.02;margin:0">Gardena <em>Grödnerhof</em></h2>
+    <div style="display:flex;flex-direction:column;margin-top:4px"><p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:16px;line-height:1.65;margin:0;padding:12px 0;border-top:1px solid rgba(22,23,18,.15);text-wrap:pretty">A family-run hotel in the middle of Ortisei, with the Michelin-starred Anna Stuben and a large, calm spa.</p><p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:16px;line-height:1.65;margin:0;padding:12px 0;border-top:1px solid rgba(22,23,18,.15);text-wrap:pretty">The lifts to Seceda and the Alpe di Siusi are minutes away, and you have the town, its restaurants and its woodcarving tradition on the doorstep.</p><p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:16px;line-height:1.65;margin:0;padding:12px 0;border-top:1px solid rgba(22,23,18,.15);text-wrap:pretty;border-bottom:1px solid rgba(22,23,18,.15)">Your room: the Seceda Suite, one of the newly renovated categories, about 75 m² with a fireplace and balcony, breakfast included. €4,120 for two nights, fully refundable until July 10, 2027.</p></div>
+    <p style="margin:0;padding-left:12px;border-left:1px solid #836229;font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:15.5px;line-height:1.5;color:#1F201A;text-wrap:pretty"><span style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:10.5px;color:#836229">Keith's note </span>You were leaning Gardena over COMO Alpina and I agree: for two nights, the town setting wins. COMO has hiking from the door, but it is up on the Alpe di Siusi and quieter in the evenings. I can quote it side by side if you want to see it.</p>
+    <div style="margin-top:auto;padding-top:14px;border-top:1px solid rgba(22,23,18,.15);display:flex;justify-content:space-between;font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:11px;color:#8C8D82"><span>July 31 to August 2 · 2 nights</span><span>06</span></div>
+  </div>
+  <div class="ph" style="position:relative"><img src="/images/dolomites/gardena-grodnerhof/keith-suite-ortisei-view.jpg" alt="Gardena Grödnerhof" loading="lazy" decoding="async"></div>
+</section>
+<section class="page" aria-label="Your days" style="display:flex;flex-direction:column;gap:14px;padding:40px 56px 30px;background:#E9E5DA;color:#1F201A">
+  <div style="display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:end">
+    <div style="display:flex;flex-direction:column;gap:12px"><div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:12px;color:#836229">A first sketch of your days</div><h2 style="font-family:'Instrument Serif', Didot, Georgia, serif;font-weight:400;font-size:36px;line-height:1.06;margin:0">Slow on the lake, then <em>the big hikes</em></h2></div>
+    <p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:15px;line-height:1.65;margin:0;text-wrap:pretty;color:#65665C">A first pass so you can see the shape of it. Once the hotels are set, I will match every hike to you two, with parking, lifts and timings in your itinerary app.</p>
+  </div>
+  <div style="display:flex;flex-direction:column"><div style="display:grid;grid-template-columns:150px minmax(0,1fr) 130px;gap:24px;padding:10px 0;border-top:1px solid rgba(22,23,18,.15)">
+      <div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:11px;color:#836229;line-height:1.6">Sun, July 25</div>
+      <div style="display:flex;flex-direction:column;gap:4px"><h3 style="font-family:'Instrument Serif', Didot, Georgia, serif;font-weight:400;font-size:21px;line-height:1.15;margin:0">Arrive on the lake</h3><p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:14.5px;line-height:1.5;margin:0;text-wrap:pretty">Ibiza to Milan, a driver to Moltrasio, and nothing else on the calendar.</p></div>
+      <div style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:14.5px;line-height:1.5;text-align:right">Passalacqua</div>
+    </div><div style="display:grid;grid-template-columns:150px minmax(0,1fr) 130px;gap:24px;padding:10px 0;border-top:1px solid rgba(22,23,18,.15)">
+      <div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:11px;color:#836229;line-height:1.6">Mon, July 26</div>
+      <div style="display:flex;flex-direction:column;gap:4px"><h3 style="font-family:'Instrument Serif', Didot, Georgia, serif;font-weight:400;font-size:21px;line-height:1.15;margin:0">A day on the water</h3><p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:14.5px;line-height:1.5;margin:0;text-wrap:pretty">A private boat from the hotel dock: Bellagio, the villas and a long lunch by the lake.</p></div>
+      <div style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:14.5px;line-height:1.5;text-align:right">Boat day</div>
+    </div><div style="display:grid;grid-template-columns:150px minmax(0,1fr) 130px;gap:24px;padding:10px 0;border-top:1px solid rgba(22,23,18,.15)">
+      <div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:11px;color:#836229;line-height:1.6">Tue, July 27</div>
+      <div style="display:flex;flex-direction:column;gap:4px"><h3 style="font-family:'Instrument Serif', Didot, Georgia, serif;font-weight:400;font-size:21px;line-height:1.15;margin:0">Tennis, then a walk</h3><p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:14.5px;line-height:1.5;margin:0;text-wrap:pretty">An early game, then the Greenway walk along the western shore, and the spa.</p></div>
+      <div style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:14.5px;line-height:1.5;text-align:right">On your own</div>
+    </div><div style="display:grid;grid-template-columns:150px minmax(0,1fr) 130px;gap:24px;padding:10px 0;border-top:1px solid rgba(22,23,18,.15)">
+      <div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:11px;color:#836229;line-height:1.6">Wed, July 28</div>
+      <div style="display:flex;flex-direction:column;gap:4px"><h3 style="font-family:'Instrument Serif', Didot, Georgia, serif;font-weight:400;font-size:21px;line-height:1.15;margin:0">To the mountains</h3><p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:14.5px;line-height:1.5;margin:0;text-wrap:pretty">A driver north, with lunch in Riva on Lake Garda, then the Forestis spa.</p></div>
+      <div style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:14.5px;line-height:1.5;text-align:right">Transfer</div>
+    </div><div style="display:grid;grid-template-columns:150px minmax(0,1fr) 130px;gap:24px;padding:10px 0;border-top:1px solid rgba(22,23,18,.15)">
+      <div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:11px;color:#836229;line-height:1.6">Thu, July 29</div>
+      <div style="display:flex;flex-direction:column;gap:4px"><h3 style="font-family:'Instrument Serif', Didot, Georgia, serif;font-weight:400;font-size:21px;line-height:1.15;margin:0">Sass de Putia</h3><p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:14.5px;line-height:1.5;margin:0;text-wrap:pretty">A proper loop around one of the great peaks near Forestis, about 30 minutes away.</p></div>
+      <div style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:14.5px;line-height:1.5;text-align:right">On your own</div>
+    </div><div style="display:grid;grid-template-columns:150px minmax(0,1fr) 130px;gap:24px;padding:10px 0;border-top:1px solid rgba(22,23,18,.15)">
+      <div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:11px;color:#836229;line-height:1.6">Fri, July 30</div>
+      <div style="display:flex;flex-direction:column;gap:4px"><h3 style="font-family:'Instrument Serif', Didot, Georgia, serif;font-weight:400;font-size:21px;line-height:1.15;margin:0">Val di Funes</h3><p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:14.5px;line-height:1.5;margin:0;text-wrap:pretty">The Adolf Munkel Trail beneath the Odle, with lunch at Geisleralm.</p></div>
+      <div style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:14.5px;line-height:1.5;text-align:right">On your own</div>
+    </div><div style="display:grid;grid-template-columns:150px minmax(0,1fr) 130px;gap:24px;padding:10px 0;border-top:1px solid rgba(22,23,18,.15)">
+      <div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:11px;color:#836229;line-height:1.6">Sat, July 31</div>
+      <div style="display:flex;flex-direction:column;gap:4px"><h3 style="font-family:'Instrument Serif', Didot, Georgia, serif;font-weight:400;font-size:21px;line-height:1.15;margin:0">On to Ortisei</h3><p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:14.5px;line-height:1.5;margin:0;text-wrap:pretty">About an hour to Gardena, an afternoon on the Alpe di Siusi, dinner at Anna Stuben.</p></div>
+      <div style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:14.5px;line-height:1.5;text-align:right">Gardena</div>
+    </div><div style="display:grid;grid-template-columns:150px minmax(0,1fr) 130px;gap:24px;padding:10px 0;border-top:1px solid rgba(22,23,18,.15);border-bottom:1px solid rgba(22,23,18,.15)">
+      <div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:11px;color:#836229;line-height:1.6">Sun, Aug 1</div>
+      <div style="display:flex;flex-direction:column;gap:4px"><h3 style="font-family:'Instrument Serif', Didot, Georgia, serif;font-weight:400;font-size:21px;line-height:1.15;margin:0">Seceda with a guide</h3><p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:14.5px;line-height:1.5;margin:0;text-wrap:pretty">The big day: the Seceda ridge and the quieter paths off it, with a mountain hut lunch.</p></div>
+      <div style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:14.5px;line-height:1.5;text-align:right">Guided</div>
+    </div></div>
+  <div style="margin-top:auto;padding-top:14px;border-top:1px solid rgba(22,23,18,.15);display:flex;justify-content:space-between;font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:11px;color:#8C8D82"><span>Molly &amp; Joe · July 2027</span><span>07</span></div>
+</section>
+<section class="page" aria-label="Route B" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:64px;padding:52px 56px 40px;background:#F2EFE6;color:#1F201A">
+  <div style="display:flex;flex-direction:column;gap:20px">
+    <div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:12px;color:#836229">If flights work better the other way</div>
+    <h2 style="font-family:'Instrument Serif', Didot, Georgia, serif;font-weight:400;font-size:52px;line-height:1.05;margin:0">The mountains <em>first</em></h2>
+    <p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:16px;line-height:1.65;margin:0;text-wrap:pretty;">Same hotels, same rooms, reversed. Fly Ibiza to Venice, a driver to Forestis, and finish on the lake, about an hour from Milan for the flight home.</p>
+    <p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:16px;line-height:1.65;margin:0;text-wrap:pretty;color:#65665C">This works just as well. The only reason I lead with the lake is that Ibiza to Milan is the easier flight, so it comes down to which award seats you find.</p>
+    <div style="padding-top:14px;border-top:1px solid rgba(22,23,18,.15);font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:11px;color:#8C8D82;margin-top:auto">Molly &amp; Joe · July 2027</div>
+  </div>
+  <div style="display:flex;flex-direction:column">
+    <div style="display:grid;grid-template-columns:64px minmax(0,1fr);gap:20px;padding:20px 0;border-top:1px solid rgba(22,23,18,.15)">
+      <div style="font-family:'Instrument Serif', Didot, Georgia, serif;font-size:40px;line-height:1;color:#836229">1</div>
+      <div style="display:flex;flex-direction:column;gap:6px"><div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:12px;color:#65665C">Forestis · July 25 to 28 · 3 nights</div><p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:16px;line-height:1.65;margin:0;text-wrap:pretty;">Tower Suite with half board. €7,350, fully refundable until June 26, 2027.</p></div>
+    </div>
+    <div style="display:grid;grid-template-columns:64px minmax(0,1fr);gap:20px;padding:20px 0;border-top:1px solid rgba(22,23,18,.15)">
+      <div style="font-family:'Instrument Serif', Didot, Georgia, serif;font-size:40px;line-height:1;color:#836229">2</div>
+      <div style="display:flex;flex-direction:column;gap:6px"><div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:12px;color:#65665C">Gardena Grödnerhof · July 28 to 30 · 2 nights</div><p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:16px;line-height:1.65;margin:0;text-wrap:pretty;">Seceda Suite. €4,120, fully refundable until July 7, 2027.</p></div>
+    </div>
+    <div style="display:grid;grid-template-columns:64px minmax(0,1fr);gap:20px;padding:20px 0;border-top:1px solid rgba(22,23,18,.15)">
+      <div style="font-family:'Instrument Serif', Didot, Georgia, serif;font-size:40px;line-height:1;color:#836229">3</div>
+      <div style="display:flex;flex-direction:column;gap:6px"><div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:12px;color:#65665C">Passalacqua · July 30 to Aug 2 · 3 nights</div><p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:16px;line-height:1.65;margin:0;text-wrap:pretty;">Grand Room in the Palazz. €9,570, fully refundable until July 8, 2027.</p></div>
+    </div>
+    <div style="display:grid;grid-template-columns:64px minmax(0,1fr);gap:20px;padding:20px 0;border-top:1px solid rgba(22,23,18,.15);border-bottom:1px solid rgba(22,23,18,.15)">
+      <div style="font-family:'Instrument Serif', Didot, Georgia, serif;font-size:40px;line-height:1;color:#836229">4</div>
+      <div style="display:flex;flex-direction:column;gap:6px"><div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:12px;color:#65665C">Home · Mon, August 2</div><p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:16px;line-height:1.65;margin:0;text-wrap:pretty;">About an hour from the lake to Milan Malpensa.</p></div>
+    </div>
+    <div style="margin-top:auto;padding-top:14px;border-top:1px solid rgba(22,23,18,.15);text-align:right;font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:11px;color:#8C8D82">08</div>
+  </div>
+</section>
+<section class="page" aria-label="Lake Garda" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;padding:52px 56px 40px;background:#E9E5DA;color:#1F201A">
+  <div style="display:flex;flex-direction:column;gap:18px">
+    <div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:12px;color:#836229">The lake alternative</div>
+    <h2 style="font-family:'Instrument Serif', Didot, Georgia, serif;font-weight:400;font-size:46px;line-height:1.05;margin:0">Villa <em>Feltrinelli</em>, Lake Garda</h2>
+    <p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:16px;line-height:1.65;margin:0;text-wrap:pretty;">You asked how it compares. A 19th-century villa on Garda's western shore with only twenty rooms and suites, adults only, and a two-Michelin-star kitchen.</p>
+    <p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:16px;line-height:1.65;margin:0;text-wrap:pretty;">Garda is also closer to the Dolomites than Como, so the drive between the two halves of the trip gets shorter.</p>
+    <p style="margin:0;padding-left:12px;border-left:1px solid #836229;font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:15.5px;line-height:1.5;color:#1F201A;text-wrap:pretty"><span style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:10.5px;color:#836229">Keith's note </span>I'm in touch with the hotel for your exact dates and will send real numbers. Until then, Passalacqua stays my pick: it fits what you described, and its booking terms are far more forgiving.</p>
+    <div style="margin-top:auto;padding-top:14px;border-top:1px solid rgba(22,23,18,.15);display:flex;justify-content:space-between;font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:11px;color:#8C8D82"><span>Molly &amp; Joe · July 2027</span><span>09</span></div>
+  </div>
+  <div style="display:flex;flex-direction:column;justify-content:center">
+    <div style="display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;padding:12px 0;border-top:1px solid rgba(22,23,18,.15)"><div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:11px;color:#836229;line-height:1.6">Rooms</div><div style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:15px;line-height:1.55;text-wrap:pretty">Junior Suites from about €1,800 a night, larger suites from about €2,200 to €3,400, before taxes</div></div>
+    <div style="display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;padding:12px 0;border-top:1px solid rgba(22,23,18,.15)"><div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:11px;color:#836229;line-height:1.6">Food</div><div style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:15px;line-height:1.55;text-wrap:pretty">Two Michelin stars in the villa itself, a single tasting menu built around vegetables and herbs</div></div>
+    <div style="display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;padding:12px 0;border-top:1px solid rgba(22,23,18,.15)"><div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:11px;color:#836229;line-height:1.6">The feel</div><div style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:15px;line-height:1.55;text-wrap:pretty">A private home more than a hotel: gardens, a lakeside pool, croquet, and the villa's own boats</div></div>
+    <div style="display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;padding:12px 0;border-top:1px solid rgba(22,23,18,.15)"><div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:11px;color:#836229;line-height:1.6">Getting there</div><div style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:15px;line-height:1.55;text-wrap:pretty">Western shore near Gargnano, roughly two and a half hours from the Dolomites</div></div>
+    <div style="display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;padding:12px 0;border-top:1px solid rgba(22,23,18,.15);border-bottom:1px solid rgba(22,23,18,.15)"><div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:11px;color:#836229;line-height:1.6">Booking terms</div><div style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:15px;line-height:1.55;text-wrap:pretty">A 50% deposit at booking, and the full stay is charged inside 45 days of arrival</div></div>
+  </div>
+</section>
+<section class="page" aria-label="Your stays" style="display:flex;flex-direction:column;gap:18px;padding:40px 56px 30px;background:#F2EFE6;color:#1F201A">
+  <div style="display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:end">
+    <div style="display:flex;flex-direction:column;gap:12px"><div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:12px;color:#836229">Your three stays, the lake first</div><h2 style="font-family:'Instrument Serif', Didot, Georgia, serif;font-weight:400;font-size:36px;line-height:1.06;margin:0">The <em>numbers</em></h2></div>
+    <p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:15.5px;line-height:1.65;margin:0;text-wrap:pretty;color:#65665C">Hotels for all eight nights come to €21,370 on this route, or €21,040 the other way round. All three are on refundable rates today, so holding them now costs you nothing while flights come together.</p>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;flex:1;align-items:start"><div style="display:flex;flex-direction:column;padding:18px 20px 12px;background:#FBFAF6;border:1px solid rgba(22,23,18,.15)">
+      <div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:11px;color:#65665C">July 25 to 28 · 3 nights</div>
+      <h3 style="font-family:'Instrument Serif', Didot, Georgia, serif;font-weight:400;font-size:24px;line-height:1.1;margin:8px 0 12px">Passalacqua</h3><div style="display:flex;flex-direction:column;gap:3px;padding:9px 0;border-top:1px solid rgba(22,23,18,.15)"><span style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:10px;color:#836229">Your room</span><span style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:14px;line-height:1.45;text-wrap:pretty">Grand Room in the Palazz, about 540 sq ft</span></div><div style="display:flex;flex-direction:column;gap:3px;padding:9px 0;border-top:1px solid rgba(22,23,18,.15)"><span style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:10px;color:#836229">Stay</span><span style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:14px;line-height:1.45;text-wrap:pretty">€9,900 with breakfast, paid to the hotel at your stay</span></div><div style="display:flex;flex-direction:column;gap:3px;padding:9px 0;border-top:1px solid rgba(22,23,18,.15)"><span style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:10px;color:#836229">If plans change</span><span style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:14px;line-height:1.45;text-wrap:pretty">Free to cancel until July 3, 2027. After that the full stay is charged</span></div><div style="display:flex;flex-direction:column;gap:3px;padding:9px 0;border-top:1px solid rgba(22,23,18,.15)"><span style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:10px;color:#836229">Partner benefits</span><span style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:14px;line-height:1.45;text-wrap:pretty">An upgrade when available, a $100 credit, early or late check-out when available</span></div></div><div style="display:flex;flex-direction:column;padding:18px 20px 12px;background:#FBFAF6;border:1px solid rgba(22,23,18,.15)">
+      <div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:11px;color:#65665C">July 28 to 31 · 3 nights</div>
+      <h3 style="font-family:'Instrument Serif', Didot, Georgia, serif;font-weight:400;font-size:24px;line-height:1.1;margin:8px 0 12px">Forestis</h3><div style="display:flex;flex-direction:column;gap:3px;padding:9px 0;border-top:1px solid rgba(22,23,18,.15)"><span style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:10px;color:#836229">Your room</span><span style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:14px;line-height:1.45;text-wrap:pretty">Tower Suite, 55 m²</span></div><div style="display:flex;flex-direction:column;gap:3px;padding:9px 0;border-top:1px solid rgba(22,23,18,.15)"><span style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:10px;color:#836229">Stay</span><span style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:14px;line-height:1.45;text-wrap:pretty">€7,350 with breakfast and dinner</span></div><div style="display:flex;flex-direction:column;gap:3px;padding:9px 0;border-top:1px solid rgba(22,23,18,.15)"><span style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:10px;color:#836229">If plans change</span><span style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:14px;line-height:1.45;text-wrap:pretty">Free to cancel until June 29, 2027. After that, 50% of the stay is charged</span></div><div style="display:flex;flex-direction:column;gap:3px;padding:9px 0;border-top:1px solid rgba(22,23,18,.15)"><span style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:10px;color:#836229">Good to know</span><span style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:14px;line-height:1.45;text-wrap:pretty">Local tax of €3.80 per person per night, paid at the hotel</span></div></div><div style="display:flex;flex-direction:column;padding:18px 20px 12px;background:#FBFAF6;border:1px solid rgba(22,23,18,.15)">
+      <div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:11px;color:#65665C">July 31 to Aug 2 · 2 nights</div>
+      <h3 style="font-family:'Instrument Serif', Didot, Georgia, serif;font-weight:400;font-size:24px;line-height:1.1;margin:8px 0 12px">Gardena Grödnerhof</h3><div style="display:flex;flex-direction:column;gap:3px;padding:9px 0;border-top:1px solid rgba(22,23,18,.15)"><span style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:10px;color:#836229">Your room</span><span style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:14px;line-height:1.45;text-wrap:pretty">Seceda Suite, about 75 m²</span></div><div style="display:flex;flex-direction:column;gap:3px;padding:9px 0;border-top:1px solid rgba(22,23,18,.15)"><span style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:10px;color:#836229">Stay</span><span style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:14px;line-height:1.45;text-wrap:pretty">€4,120 with breakfast</span></div><div style="display:flex;flex-direction:column;gap:3px;padding:9px 0;border-top:1px solid rgba(22,23,18,.15)"><span style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:10px;color:#836229">If plans change</span><span style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:14px;line-height:1.45;text-wrap:pretty">Free to cancel until July 10, 2027. After that, 30% of the stay is charged</span></div><div style="display:flex;flex-direction:column;gap:3px;padding:9px 0;border-top:1px solid rgba(22,23,18,.15)"><span style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:10px;color:#836229">Partner benefits</span><span style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:14px;line-height:1.45;text-wrap:pretty">A $100 credit, a welcome from Anna Stuben, an upgrade when available</span></div></div></div>
+  <div style="padding-top:14px;border-top:1px solid rgba(22,23,18,.15);display:flex;justify-content:space-between;font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:11px;color:#8C8D82"><span>Molly &amp; Joe · July 2027</span><span>10</span></div>
+</section>
+<section class="page" aria-label="Next steps" style="display:flex;flex-direction:column;padding:52px 56px 40px;background:#F2EFE6;color:#1F201A">
+  <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;flex:1">
+    <div style="display:flex;flex-direction:column;gap:18px">
+      <div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:12px;color:#836229">Next steps</div>
+      <h2 style="font-family:'Instrument Serif', Didot, Georgia, serif;font-weight:400;font-size:48px;line-height:1.05;margin:0">Planning with <em>Keith</em></h2>
+      <p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:15.5px;line-height:1.65;margin:0;text-wrap:pretty;"><strong style="font-weight:500">1. Hold the hotels.</strong> Your updated quote has both routes. Book the three hotels for the route you like, or both routes if flights are still open, and we cancel the set you don't use. <a href="https://trips.foratravel.com/quotes/suites-with-keith/PJOMZ6m1L6">Your Lake Como and Dolomites quote</a>.</p>
+      <p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:15.5px;line-height:1.65;margin:0;text-wrap:pretty;"><strong style="font-weight:500">2. The planning fee.</strong> $650, which covers the transfers, guides, the boat day, dinner and spa reservations, 24/7 support while you travel and your itinerary app. <a href="https://secure.foratravel.com/invoices/suites-with-keith/n3AkDmvNw1">Your planning fee</a>.</p>
+      <p style="font-family:'Newsreader', Georgia, 'Times New Roman', serif;font-weight:400;font-size:15.5px;line-height:1.65;margin:0;text-wrap:pretty;"><strong style="font-weight:500">3. Flights.</strong> Look for Ibiza to Milan on July 25 and home from Venice or Munich on August 2 (or the reverse), skipping Ryanair, and send me what you find. I'll time every transfer to them.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;justify-content:flex-end;gap:24px;padding-bottom:12px">
+      <p style="font-family:'Instrument Serif', Didot, Georgia, serif;font-weight:400;font-style:italic;font-size:40px;line-height:1.15;margin:0;text-wrap:balance">Happy early birthday to you both. This one is going to be good.</p>
+      <div style="width:56px;height:1px;background:#836229"></div>
+      <div style="display:flex;align-items:center;gap:18px"><img src="/images/personal/keith-headshot-square.jpg" alt="Keith Pence, luxury travel advisor" width="320" height="320" loading="lazy" decoding="async" style="width:80px;height:80px;border-radius:50%;object-fit:cover;display:block;flex:none;border:1px solid rgba(131,98,41,.35)"><div style="font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:12px;color:#1F201A;line-height:1.8">Keith Pence · Suites With Keith · <span style="color:#836229">@suiteswithkeith</span></div></div>
+    </div>
+  </div>
+  <div style="margin-top:28px;padding-top:14px;border-top:1px solid rgba(22,23,18,.15);display:flex;justify-content:space-between;font-family:'Instrument Serif', Didot, Georgia, serif;text-transform:uppercase;letter-spacing:.2em;font-weight:400;font-size:11px;color:#8C8D82"><span>Molly &amp; Joe · July 2027</span><span>11</span></div>
+</section>
+</main>
+</body>
+</html>
