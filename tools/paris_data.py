@@ -208,7 +208,7 @@ LUTETIA = {
     "stood_out": [
         {"b": "A real neighborhood.", "t": "Saint-Germain on your doorstep, the Raspail market outside three times a week, and the local feel you don&rsquo;t get on the Right Bank."},
         {"b": "The scene.", "t": "Restaurants and a bar full of Parisians, with live music Thursday, Friday and Saturday."},
-        {"b": "The suites with outdoor space.", "t": "The signature suite I saw, about 520 square feet, has the most romantic balcony, with views from the bathroom, the bedroom and the living room. The two penthouse suites each have a private rooftop with the Eiffel Tower, Notre-Dame, Sacr&eacute;-C&oelig;ur and Saint-Sulpice."},
+        {"b": "The suites with outdoor space.", "t": "The signature suite I saw, about 520 square feet, has the most romantic balcony, with views from the bathroom, the bedroom and the living room. The <a href=\"/mandarin-oriental-lutetia-penthouse-paris.html\">two penthouse suites</a> each have a private rooftop with the Eiffel Tower, Notre-Dame, Sacr&eacute;-C&oelig;ur and Saint-Sulpice."},
         {"b": "A big spa, by Paris standards.", "t": "A 55-foot pool and a spacious gym, both with natural daylight, plus a sauna, steam bath, plunge pool, jacuzzi and Pilates reformers."},
         {"b": "Herm&egrave;s next door.", "t": "The Herm&egrave;s flagship is in the old swimming pool building next door, and the concierge arranges appointments for suite guests."},
         {"b": "A bath and a shower in every room.", "t": "Even the entry Grand Superior has both, plus a Dyson hair dryer."},
