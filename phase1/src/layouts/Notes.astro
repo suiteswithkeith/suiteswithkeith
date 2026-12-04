@@ -36,6 +36,18 @@ const faqLd = faq.length ? { '@context': 'https://schema.org', '@type': 'FAQPage
       <>
         {s.h2 && <h2 class="nt-h2" id={s.id} set:html={s.h2} />}
         {s.img && <figure class="nt-fig"><img src={s.img} alt={s.alt} loading="lazy" decoding="async" />{s.cap && <figcaption set:html={s.cap} />}</figure>}
+        {s.media && (
+          <div class={'nt-duo' + (s.media.length === 1 ? ' one' : '')}>
+            {s.media.map((m) => (
+              <figure>
+                {m.video
+                  ? <video src={m.video} poster={m.poster} autoplay muted loop playsinline preload="metadata" aria-label={m.alt}></video>
+                  : <img src={m.img} alt={m.alt} loading="lazy" decoding="async" />}
+                {m.cap && <figcaption set:html={m.cap} />}
+              </figure>
+            ))}
+          </div>
+        )}
         {s.html && <Fragment set:html={s.html} />}
         {s.signup && (
           <aside class="nt-sign" id="newsletter">
@@ -100,6 +112,13 @@ const faqLd = faq.length ? { '@context': 'https://schema.org', '@type': 'FAQPage
   .nt-fig { margin: 1.6em 0; }
   .nt-fig img { width: 100%; height: auto; display: block; }
   .nt-fig figcaption { font-size: .85rem; color: var(--ash); margin-top: 8px; }
+  .nt-duo { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 1.6em 0; align-items: start; }
+  .nt-duo.one { grid-template-columns: 1fr; max-width: 420px; margin-left: auto; margin-right: auto; }
+  .nt-duo figure { margin: 0; }
+  .nt-duo img, .nt-duo video { width: 100%; height: auto; display: block; background: #e9e5da; }
+  .nt-duo video { aspect-ratio: 9 / 16; object-fit: cover; }
+  .nt-duo figcaption { font-size: .8rem; color: var(--ash); margin-top: 6px; line-height: 1.4; }
+  .nt-note { font-size: 1rem !important; color: var(--ash) !important; border-left: 2px solid var(--brass, #BE975A); padding-left: 16px; font-style: italic; }
   .nt-sign { margin: 2.4em 0; padding: 28px 26px; border: 1px solid var(--brass, #BE975A); background: var(--paper, #FBFAF6); }
   .nt-sign-h { font-family: var(--display); font-size: 1.6rem !important; line-height: 1.2 !important; margin: 10px 0 8px !important; }
   .nt-sign-p { font-size: 1rem !important; color: var(--ash) !important; }
