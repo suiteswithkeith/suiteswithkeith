@@ -3198,10 +3198,10 @@
     "eyebrow": "Choose Passalacqua",
     "h3": "If you want the villa",
     "lead": "A whimsical 1787 villa in Moltrasio that&rsquo;s meant to feel like your home, filled with antiques the family collected over time and lots of wicker. Only hotel guests can use the restaurants and spa, so it&rsquo;s peaceful, private and truly exclusive.",
-    "img": "/images/proposals/lake-como/passalacqua/garden-lake.jpg",
-    "alt": "Passalacqua’s terraced gardens above Lake Como",
-    "w": 1882,
-    "h": 1224
+    "img": "/images/proposals/lake-como/passalacqua/garden-car-film.jpg",
+    "alt": "A vintage orange beach car on the terrace steps in the gardens of Passalacqua, the lake beyond",
+    "w": 1600,
+    "h": 1240
    }
   ],
   "rows": [
@@ -3465,10 +3465,10 @@
     "paras": [
      "I usually split the journey: a private car from Milan to the water in the town of Como, then about 30 minutes by private boat to the hotel&rsquo;s own dock. The road takes 45 minutes to an hour and it&rsquo;s narrow and winding. Arriving by boat is faster and far more memorable, especially on a honeymoon."
     ],
-    "img": "/images/lake-como/grand-hotel-tremezzo/boat-dock.jpg",
-    "alt": "A wooden boat pulling up to Grand Hotel Tremezzo’s dock, with orange-and-white umbrellas on the lakefront",
-    "w": 898,
-    "h": 1196
+    "img": "/images/lake-como/grand-hotel-tremezzo/speedboat-film.jpg",
+    "alt": "A vintage wooden speedboat at the Grand Hotel Tremezzo dock, the mountains of Lake Como behind",
+    "w": 1600,
+    "h": 1225
    },
    {
     "h3": "Which is better with children?",
@@ -3502,10 +3502,10 @@
      "Villa d&rsquo;Este has eight clay courts, which makes it the best hotel on the lake for a tennis trip with friends, especially paired with one of the estate&rsquo;s private villas.",
      "Grand Hotel Tremezzo has a single, beautiful clay court tucked into its gardens. It&rsquo;s perfect for a game or two between swims."
     ],
-    "img": "/images/lake-como/grand-hotel-tremezzo/clay-court.jpg",
-    "alt": "Grand Hotel Tremezzo’s clay tennis court in the gardens above Lake Como",
-    "w": 898,
-    "h": 1196
+    "img": "/images/lake-como/grand-hotel-tremezzo/clay-court-film.jpg",
+    "alt": "The clay tennis court in the gardens of Grand Hotel Tremezzo, the mountains behind",
+    "w": 1222,
+    "h": 1600
    }
   ],
   "faq": [
@@ -3578,10 +3578,10 @@
     "eyebrow": "Choose Grand Hotel Tremezzo",
     "h3": "If you want fun, and the lake view",
     "lead": "Like stepping into a Wes Anderson film. Five restaurants, tiered gardens with a beautiful pool, a clay court, and lake-view junior suites with balconies that feel like they sit on top of the water. Great for families.",
-    "img": "/images/lake-como/grand-hotel-tremezzo/garden-pool.jpg",
-    "alt": "The garden pool at Grand Hotel Tremezzo, with fringed orange and white umbrellas and the mountains behind",
-    "w": 898,
-    "h": 1196
+    "img": "/images/lake-como/grand-hotel-tremezzo/facade-wide.jpg",
+    "alt": "The facade of Grand Hotel Tremezzo above its lakefront terrace of orange and white umbrellas",
+    "w": 1600,
+    "h": 1229
    },
    {
     "eyebrow": "Choose Passalacqua",
@@ -3665,10 +3665,10 @@
     "paras": [
      "The De Santis family runs Grand Hotel Tremezzo and opened Passalacqua in 2022. You&rsquo;ll recognize the style in the rooms, but Passalacqua was built as the opposite of a grand hotel: small, private and run like a home."
     ],
-    "img": "/images/lake-como/grand-hotel-tremezzo/facade-night.jpg",
-    "alt": "Grand Hotel Tremezzo’s Art Nouveau facade lit up at dusk",
-    "w": 898,
-    "h": 1196
+    "img": "/images/lake-como/grand-hotel-tremezzo/facade-from-pool.jpg",
+    "alt": "The facade and lakefront terrace of Grand Hotel Tremezzo, seen from the floating pool",
+    "w": 1203,
+    "h": 1600
    },
    {
     "h3": "Which has the better lake view?",
@@ -3685,10 +3685,10 @@
     "paras": [
      "This is the biggest difference. Grand Hotel Tremezzo welcomes outside guests and it&rsquo;s a magnet for photos, so it&rsquo;s busy. Passalacqua doesn&rsquo;t allow outside guests in its restaurants or spa at all. If you&rsquo;re staying nearby and want to see it, I can sometimes arrange a lunch or a tour for my clients."
     ],
-    "img": "/images/lake-como/grand-hotel-tremezzo/floating-pool.jpg",
-    "alt": "Grand Hotel Tremezzo’s pool floating on Lake Como, above a busy lakefront terrace with orange-and-white umbrellas",
-    "w": 898,
-    "h": 1196
+    "img": "/images/lake-como/grand-hotel-tremezzo/floating-pool-film.jpg",
+    "alt": "The floating pool at Grand Hotel Tremezzo, looking across Lake Como",
+    "w": 1220,
+    "h": 1600
    },
    {
     "h3": "The pools",
@@ -4154,16 +4154,16 @@
   "h1_b": "the EDITION?",
   "deck": "Next-door neighbors in Tremezzina, and two very different hotels. Grand Hotel Tremezzo is a colorful 1910 grand hotel; the EDITION is a 148-room modern hotel in a converted building. Lake-view rooms cost about the same at both, so the question is which experience you want.",
   "stamp": "Toured Grand Hotel Tremezzo &middot; stayed at the EDITION &middot; October 2026",
-  "preload": "/images/lake-como/grand-hotel-tremezzo/garden-pool.jpg",
+  "preload": "/images/lake-como/grand-hotel-tremezzo/facade-wide.jpg",
   "choose": [
    {
     "eyebrow": "Choose Grand Hotel Tremezzo",
     "h3": "My pick of the two",
     "lead": "Tiered gardens with a beautiful pool, five restaurants, a clay court, and lake-view junior suites with balconies. Even its garden-view rooms look onto genuinely pretty gardens. If you can find availability, I&rsquo;d book here.",
-    "img": "/images/lake-como/grand-hotel-tremezzo/garden-pool.jpg",
-    "alt": "The garden pool at Grand Hotel Tremezzo, with fringed orange and white umbrellas",
-    "w": 898,
-    "h": 1196
+    "img": "/images/lake-como/grand-hotel-tremezzo/facade-wide.jpg",
+    "alt": "The facade of Grand Hotel Tremezzo above its lakefront terrace of orange and white umbrellas",
+    "w": 1600,
+    "h": 1229
    },
    {
     "eyebrow": "Choose the EDITION",

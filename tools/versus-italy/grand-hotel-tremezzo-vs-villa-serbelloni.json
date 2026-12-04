@@ -5,7 +5,7 @@
   "description": "Grand Hotel Tremezzo vs Villa Serbelloni, compared by a travel advisor who toured Grand Hotel Tremezzo with lunch and stayed at Villa Serbelloni in October 2026: Bellagio, crowds, rooms, swimming, and who each one suits.",
   "place": "Lake Como",
   "hero": [
-    {"src": "/images/lake-como/grand-hotel-tremezzo/floating-pool.jpg", "alt": "Grand Hotel Tremezzo&rsquo;s pool floating on Lake Como", "pos": "50% 50%"},
+    {"src": "/images/lake-como/grand-hotel-tremezzo/floating-pool-film.jpg", "alt": "The floating pool at Grand Hotel Tremezzo, looking across Lake Como", "pos": "50% 50%"},
     {"src": "/images/lake-como/villa-serbelloni/balcony.jpg", "alt": "A balcony at Grand Hotel Villa Serbelloni looking up Lake Como from Bellagio", "pos": "50% 50%"}
   ],
   "h1_a": "Grand Hotel Tremezzo or",
@@ -13,7 +13,7 @@
   "sub": "Two grand hotels in the middle of Lake Como, on opposite shores. Grand Hotel Tremezzo is fun, colorful and my favorite on the lake. Villa Serbelloni is very historic, with the lake&rsquo;s best swimming, in the heart of Bellagio. Here is how I would choose.",
   "stamp": "Toured Grand Hotel Tremezzo, with lunch &middot; Stayed at Villa Serbelloni &middot; October 2026",
   "choose": [
-    {"h3": "My pick of the two", "lead": "My favorite hotel on Lake Como. Tiered gardens with my favorite pool, five restaurants, a clay court and lake-view junior suites looking straight across at Bellagio. Stay here and visit Bellagio by boat.", "img": "/images/lake-como/grand-hotel-tremezzo/garden-pool.jpg", "alt": "The garden pool at Grand Hotel Tremezzo, with fringed orange and white umbrellas"},
+    {"h3": "My pick of the two", "lead": "My favorite hotel on Lake Como. Tiered gardens with my favorite pool, five restaurants, a clay court and lake-view junior suites looking straight across at Bellagio. Stay here and visit Bellagio by boat.", "img": "/images/lake-como/grand-hotel-tremezzo/facade-wide.jpg", "alt": "The facade of Grand Hotel Tremezzo above its lakefront terrace of orange and white umbrellas"},
     {"h3": "If you love old Italian grand hotels", "lead": "Very historic and beautifully maintained, with a stunning modern spa, a little speakeasy bar I loved, and the best setup on the lake for actually swimming. It&rsquo;s in Bellagio, which is the catch.", "img": "/images/lake-como/villa-serbelloni/suite.jpg", "alt": "A suite at Villa Serbelloni with a crystal chandelier, frescoed ceiling and red velvet furniture"}
   ],
   "rows": [
@@ -51,7 +51,7 @@
       "At <a href=\"/hotels/grand-hotel-tremezzo-lake-como.html\">Grand Hotel Tremezzo</a>, book a junior suite or above with a lake view. They&rsquo;re spacious and beautifully restored, with balconies and gorgeous bathrooms, and you feel like you&rsquo;re sitting right on top of the lake. Garden-view rooms look onto pretty gardens and cost less.",
       "<a href=\"/hotels/villa-serbelloni-bellagio.html\">Villa Serbelloni</a>&rsquo;s rooms are very traditional: frescoes, chandeliers, damask and antiques, all beautifully kept. If you love that, you&rsquo;ll love it here. For my taste it&rsquo;s a bit too old. Ask for a lake-view room with a balcony."
     ]},
-    {"img": "/images/lake-como/grand-hotel-tremezzo/boat-dock.jpg", "alt": "A wooden boat pulling up to Grand Hotel Tremezzo&rsquo;s dock", "h3": "Getting there, and the feel once you arrive", "paras": [
+    {"img": "/images/lake-como/grand-hotel-tremezzo/speedboat-film.jpg", "alt": "A vintage wooden speedboat at the Grand Hotel Tremezzo dock, the mountains of Lake Como behind", "h3": "Getting there, and the feel once you arrive", "paras": [
       "Both hotels are in the middle of the lake, and the road from the town of Como takes 45 minutes to an hour, narrow and winding. For <a href=\"/hotels/grand-hotel-tremezzo-lake-como.html\">Grand Hotel Tremezzo</a> and <a href=\"/hotels/villa-serbelloni-bellagio.html\">Villa Serbelloni</a> alike, I arrange a private car from Milan to the water in Como, then about 30 minutes by private boat to the hotel&rsquo;s dock.",
       "Once you&rsquo;re there, the moods are opposite. <a href=\"/hotels/grand-hotel-tremezzo-lake-como.html\">Tremezzo</a> is playful, colorful and relaxed; service at lunch was solid, neither overly formal nor overly attentive. <a href=\"/hotels/villa-serbelloni-bellagio.html\">Serbelloni</a> is old-school: service is formal and polished, but warm, and I never felt unwelcome."
     ]}

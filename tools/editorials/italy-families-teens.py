@@ -6,7 +6,7 @@ PAGE = {
     "description": "Where to stay in Italy with teenagers: luxury hotels with two- and three-bedroom suites and villas, pools, tennis, boats and mountains, in Venice, Lake Como, Florence, Tuscany, the Amalfi Coast, the Riviera and the Dolomites, plus the couples' hotels to skip.",
     "og_image": "/images/hotels/airelles-palladio-venice/garden-pool.jpg",
     "hero_images": [
-        {"src": "/images/lake-como/grand-hotel-tremezzo/garden-pool.jpg", "alt": "The garden pool at Grand Hotel Tremezzo, with fringed orange and white umbrellas"},
+        {"src": "/images/lake-como/grand-hotel-tremezzo/facade-wide.jpg", "alt": "The facade of Grand Hotel Tremezzo above its lakefront terrace of orange and white umbrellas"},
         {"src": "/images/hotels/airelles-palladio-venice/garden-pool.jpg", "alt": "The outdoor pool in the gardens at Airelles Palladio"},
         {"src": "/images/tuscany/borgo-pignano-pool-wide.jpg", "alt": "The Borgo Pignano pool cut into the hillside above the Tuscan valley outside Volterra"},
     ],
@@ -41,7 +41,7 @@ PAGE = {
                        ("Alternative: Hotel Cipriani.", "The biggest pool in Venice and a clay court. Its mood leans adult, so it suits older children best.")],
              "verdict": "The best family hotel in Venice, without question. Nothing else in the city gives teenagers this much to do."},
             {"id": "grand-hotel-tremezzo", "href": "/hotels/grand-hotel-tremezzo-lake-como.html",
-             "img": {"src": "/images/lake-como/grand-hotel-tremezzo/garden-pool.jpg", "alt": "The garden pool at Grand Hotel Tremezzo, with fringed orange and white umbrellas"},
+             "img": {"src": "/images/lake-como/grand-hotel-tremezzo/facade-wide.jpg", "alt": "The facade of Grand Hotel Tremezzo above its lakefront terrace of orange and white umbrellas"},
              "img2": {"src": "/images/lake-como/grand-hotel-tremezzo/clay-court-film.jpg", "alt": "Grand Hotel Tremezzo's clay tennis court in the gardens, the mountains behind"},
              "eyebrow": "02 &middot; Lake Como &middot; Tremezzo", "name": "Grand Hotel Tremezzo", "tagline": "Lively, with lots to do",
              "body": ["Lake Como is at its best as a romantic stop, and most of its great hotels are intimate villas built for couples. Tremezzo is the exception. It&rsquo;s lively, with three pools (the garden pool is my favorite), a beautiful clay tennis court, five restaurants and the hotel&rsquo;s own boats. One warning: it&rsquo;s built into the hillside, so there are a lot of stairs."],

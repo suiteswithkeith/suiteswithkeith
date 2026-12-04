@@ -5,7 +5,7 @@
   "description": "Grand Hotel Tremezzo vs Il Sereno, compared by a travel advisor who toured Grand Hotel Tremezzo with lunch and stayed at Il Sereno in October 2026: location, crowds, rooms, pools, families, and who each one suits.",
   "place": "Lake Como",
   "hero": [
-    {"src": "/images/lake-como/grand-hotel-tremezzo/floating-pool.jpg", "alt": "Grand Hotel Tremezzo&rsquo;s pool floating on Lake Como", "pos": "50% 50%"},
+    {"src": "/images/lake-como/grand-hotel-tremezzo/floating-pool-film.jpg", "alt": "The floating pool at Grand Hotel Tremezzo, looking across Lake Como", "pos": "50% 50%"},
     {"src": "/images/proposals/lake-como/il-sereno/exterior.jpg", "alt": "Il Sereno on the water in Torno, Lake Como", "pos": "50% 50%"}
   ],
   "h1_a": "Grand Hotel Tremezzo or",
@@ -13,7 +13,7 @@
   "sub": "My #01 and #02 on Lake Como, and nothing alike. Grand Hotel Tremezzo is a fun 1910 grand hotel in the middle of the lake. Il Sereno is the best true lakefront hotel on Como: modern, quiet and private. Here is how I would choose.",
   "stamp": "Toured Grand Hotel Tremezzo, with lunch &middot; Stayed at Il Sereno &middot; October 2026",
   "choose": [
-    {"h3": "My pick of the two", "lead": "My favorite hotel on Lake Como, in the best spot on the lake. Tiered gardens with my favorite pool, five restaurants, a clay court and lake-view junior suites facing Bellagio. It&rsquo;s fun, and it&rsquo;s great for families.", "img": "/images/lake-como/grand-hotel-tremezzo/garden-pool.jpg", "alt": "The garden pool at Grand Hotel Tremezzo, with fringed orange and white umbrellas"},
+    {"h3": "My pick of the two", "lead": "My favorite hotel on Lake Como, in the best spot on the lake. Tiered gardens with my favorite pool, five restaurants, a clay court and lake-view junior suites facing Bellagio. It&rsquo;s fun, and it&rsquo;s great for families.", "img": "/images/lake-como/grand-hotel-tremezzo/facade-wide.jpg", "alt": "The facade of Grand Hotel Tremezzo above its lakefront terrace of orange and white umbrellas"},
     {"h3": "If you want privacy and the water", "lead": "The best true lakefront hotel on Lake Como, and I couldn&rsquo;t find a single fault. Every room looks at the lake, the pool is heated and built on land, and there are almost no day visitors.", "img": "/images/lake-como-pairing/il-sereno-from-the-water.jpg", "alt": "Il Sereno seen from the lake, with a wooden Riva moored below the stone seawall"}
   ],
   "rows": [
@@ -39,7 +39,7 @@
     ]
   },
   "guide": [
-    {"img": "/images/lake-como/grand-hotel-tremezzo/facade-night.jpg", "alt": "Grand Hotel Tremezzo&rsquo;s Art Nouveau facade lit up at dusk", "h3": "Mid-lake or near Como?", "paras": [
+    {"img": "/images/lake-como/grand-hotel-tremezzo/facade-from-pool.jpg", "alt": "The facade and lakefront terrace of Grand Hotel Tremezzo, seen from the floating pool", "h3": "Mid-lake or near Como?", "paras": [
       "<a href=\"/hotels/grand-hotel-tremezzo-lake-como.html\">Grand Hotel Tremezzo</a> sits in the middle of the lake, where Como is at its most beautiful and the villages and villas are a short boat ride away. The road in is slow: 45 minutes to an hour from the town of Como, narrow and winding. I arrange a private car from Milan to the water in Como, then about 30 minutes by private boat to the hotel&rsquo;s dock.",
       "<a href=\"/hotels/il-sereno-lake-como.html\">Il Sereno</a> is in Torno, near the town of Como and about an hour from Milan by car. Torno is a tiny village without much going on, and that&rsquo;s the point. When you want to go out, the hotel&rsquo;s own Rivas make dinner across the lake easy."
     ]},
@@ -51,7 +51,7 @@
       "At <a href=\"/hotels/grand-hotel-tremezzo-lake-como.html\">Grand Hotel Tremezzo</a>, book a junior suite or above. The lake-view rooms with balconies are spacious and beautifully restored, with gorgeous bathrooms, and you feel like you&rsquo;re sitting right on top of the lake. Garden-view rooms look onto genuinely pretty gardens and cost less.",
       "At <a href=\"/hotels/il-sereno-lake-como.html\">Il Sereno</a>, every room sees the lake, but entry rooms get a partial view, some through the trees. The Grand Suite Lago is where it gets special, with the head-on view and a private terrace. Il Sereno runs genuine promotions on its larger suites more often than its neighbors, and I time bookings to catch them."
     ]},
-    {"img": "/images/lake-como/grand-hotel-tremezzo/clay-court.jpg", "alt": "Grand Hotel Tremezzo&rsquo;s clay tennis court in the gardens above Lake Como", "h3": "Pools, families and the details", "paras": [
+    {"img": "/images/lake-como/grand-hotel-tremezzo/clay-court-film.jpg", "alt": "The clay tennis court in the gardens of Grand Hotel Tremezzo, the mountains behind", "h3": "Pools, families and the details", "paras": [
       "<a href=\"/hotels/grand-hotel-tremezzo-lake-como.html\">Grand Hotel Tremezzo</a> is much better suited to families: it&rsquo;s lively, with lots to explore, five restaurants and a clay court in the gardens. The property is built into the hillside, so there are a lot of stairs. I&rsquo;m not a fan of floating pools, which rock with the water, so the garden pool is the one I&rsquo;d head to.",
       "<a href=\"/hotels/il-sereno-lake-como.html\">Il Sereno</a> isn&rsquo;t a family hotel; I&rsquo;d only send families with older teenagers who are happy by the pool. For couples it&rsquo;s hard to beat: a heated pool with excellent poolside service, a hot tub in the old boathouse you can book privately by the hour, and the softest sheets I&rsquo;ve ever slept on."
     ]}

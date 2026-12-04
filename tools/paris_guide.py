@@ -11,6 +11,7 @@ comparisons, FAQ and the inquiry form.
 import html
 import json
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -66,7 +67,7 @@ H = {
              one="I&rsquo;m really into Lutetia: the luxury option on the other side of the river, in a real neighborhood, full of real Parisians.",
              body="The only palace on the Left Bank, built in 1910 by the family behind Le Bon March&eacute; and shaped like a boat. After World War II it was where survivors of the camps came home. Today the dining is vibrant and fun, there&rsquo;s live music in the bar Thursday to Saturday, and the Raspail market sets up outside three times a week.",
              right_for="Return visitors, families, food and bar lovers, anyone who wants a real Paris neighborhood",
-             room=("The signature suite with the balcony.", "About 520 square feet with views from the bathroom, the bedroom and the living room. For the ultimate, a <a href="/mandarin-oriental-lutetia-penthouse-paris.html">penthouse suite</a> with its own rooftop."),
+             room=("The signature suite with the balcony.", "About 520 square feet with views from the bathroom, the bedroom and the living room. For the ultimate, a <a href=\"/mandarin-oriental-lutetia-penthouse-paris.html\">penthouse suite</a> with its own rooftop."),
              notes=[("Families are easy.", "Connecting rooms are guaranteed at booking, with a kids&rsquo; treasure hunt and children&rsquo;s pool hours."),
                     ("A big, daylit spa.", "A 55-foot pool and a spacious gym, both with natural light, plus Pilates reformers."),
                     ("Herm&egrave;s next door.", "In the old swimming pool building; the concierge arranges appointments for suite guests."),
@@ -376,6 +377,10 @@ def nav():
 def main():
     page = (head() + nav() + hero_intro() + glance() + best_of() + hotel_blocks() + know() + compare() + faq()
             + inquire() + tail())
+    # One hotel list per page: the glance list keeps the map toggle (see one_hotel_list.py).
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from one_hotel_list import fix
+    page = fix(page)
     (ROOT / "paris.html").write_text(page)
     print("paris.html", len(page))
 
