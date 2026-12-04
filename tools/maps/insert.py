@@ -19,6 +19,9 @@ CSS = ('<style>.wm-card{background:#FBF8F1;border:1px solid rgba(131,98,41,.25);
 
 def strip(t): return re.sub(r'<[^>]+>', '', html.unescape(t or '')).strip()
 
+def names_for(cfg, slug):
+    return cfg['hotels'][slug].get('label') or strip(HJ.get(slug, {}).get('name', slug))
+
 def where(slug):
     h = HJ.get(slug)
     if not h: return ''

@@ -171,7 +171,8 @@ class Labels:
         return all(x1 < a or x0 > c or y1 < b or y0 > d for a, b, c, d in self.rects)
     def add(self, r): self.rects.append(r)
 
-def render(cfg, a, b, names=None):
+def render(cfg, a, b, names=None, single=False, span=None):
+    """single=True: one hotel (a), centred, no route; span = metres across the map."""
     hz = cfg['hotels']
     A, B = hz[a], hz[b]
     if cfg.get('coast') and cfg['coast'].get('land'):
@@ -183,7 +184,8 @@ def render(cfg, a, b, names=None):
     mode = cfg.get('mode', 'walk')
     min_span = {'walk': 1500, 'drive': 9000, 'boat': 1800}.get(mode, 1500)
     if mode == 'walk' and dist > 3500: min_span = 3000
-    P = Proj([pa, pb], mode, min_span)
+    if single: min_span = span or {'walk': 2400, 'drive': 12000, 'boat': 2400}.get(mode, 2400)
+    P = Proj([pa] if single else [pa, pb], mode, min_span)
     bb = P.bbox()
     o = []
     o.append(f'<rect width="{W}" height="{H}" fill="{PAPER}"/>')
@@ -224,14 +226,14 @@ def render(cfg, a, b, names=None):
     L = Labels()
     # hotel pins (reserve space first)
     pins = []
-    for n, (slug, h) in enumerate([(a, A), (b, B)], 1):
+    for n, (slug, h) in enumerate([(a, A)] if single else [(a, A), (b, B)], 1):
         x, y = P(h['lat'], h['lng']); pins.append((n, x, y, (names or {}).get(slug, h.get('label', slug))))
         L.add((x-24*FS, y-24*FS, x+24*FS, y+24*FS))
     # hotel labels
     hl = []
     for n, x, y, name in pins:
         size = round(24*FS); tw = text_w(name, size)
-        other = pins[1] if n == 1 else pins[0]
+        other = pins[0] if single else (pins[1] if n == 1 else pins[0])
         g = 30*FS
         cands = [(x-tw/2, y+g, x+tw/2, y+g+size), (x-tw/2, y-g-size, x+tw/2, y-g),
                  (x+g, y-size/2, x+g+tw, y+size/2), (x-g-tw, y-size/2, x-g, y+size/2)]
@@ -243,14 +245,14 @@ def render(cfg, a, b, names=None):
         r = (cxm-tw/2, r[1], cxm+tw/2, r[3])
         L.add((r[0]-4, r[1]-4, r[2]+4, r[3]+4)); hl.append((n, r, name, size))
     # route
-    (_, x1, y1, _), (_, x2, y2, _) = pins
+    (_, x1, y1, _), (_, x2, y2, _) = (pins[0], pins[0]) if single else pins
     mx, my = (x1+x2)/2, (y1+y2)/2
     dx, dy = x2-x1, y2-y1; ln = math.hypot(dx, dy) or 1
     cx, cy = mx - dy/ln*min(40, ln*.12), my + dx/ln*min(40, ln*.12)
     route = f'M{x1:.1f} {y1:.1f} Q{cx:.1f} {cy:.1f} {x2:.1f} {y2:.1f}'
     # landmarks
-    lm = sorted([m for m in cfg.get('landmarks', []) if P.inside(m['lat'], m['lng'], -20)], key=lambda m: m.get('importance', 2))
-    near = {a: [], b: []}
+    lm = sorted([m for m in cfg.get('landmarks', []) if P.inside(m['lat'], m['lng'], -20)], key=(lambda m: hav(pa, (m['lat'], m['lng']))) if single else (lambda m: m.get('importance', 2)))
+    near = {a: []} if single else {a: [], b: []}
     lo = []
     for m in lm[:int(16/FS)]:
         x, y = P(m['lat'], m['lng'])
@@ -264,9 +266,19 @@ def render(cfg, a, b, names=None):
         lo.append(f'<g transform="translate({x:.1f} {y:.1f}) scale({FS})" filter="url(#wm-rough)">{icon(m.get("icon"))}</g>')
         if r:
             L.add(r); lo.append(f'<text x="{r[0]:.1f}" y="{r[3]-2:.1f}" font-size="{size}" fill="{INK}">{esc(m["name"])}</text>')
-        for s, p in ((a, pa), (b, pb)):
+        for s, p in (((a, pa),) if single else ((a, pa), (b, pb))):
             dd = hav(p, (m['lat'], m['lng']))
             near[s].append((dd, m['name']))
+    # park labels (single-hotel maps only, so comparison maps stay as they were)
+    pl = []
+    if single:
+        for pk in cfg.get('parks', []):
+            pts = pk['polygon']; la = sum(q[0] for q in pts)/len(pts); ln_ = sum(q[1] for q in pts)/len(pts)
+            if not P.inside(la, ln_, -30): continue
+            x, y = P(la, ln_); size = round(14*FS); t = pk['name']; tw = text_w(t, size)
+            r = (x-tw/2, y-size/2, x+tw/2, y+size/2)
+            if L.free(r):
+                L.add(r); pl.append(f'<text x="{x:.1f}" y="{y+size/3:.1f}" text-anchor="middle" font-size="{size}" font-style="italic" fill="#4f6a37">{esc(t)}</text>')
     # area labels
     al = []
     for ar in cfg.get('areas', []):
@@ -316,17 +328,22 @@ def render(cfg, a, b, names=None):
         if not L.free(box): continue
         L.add(box)
         rl.append(f'<text x="{x:.1f}" y="{y-7:.1f}" text-anchor="middle" font-size="{size}" letter-spacing="2.5" fill="#6b5a3a" transform="rotate({ang:.1f} {x:.1f} {y:.1f})">{esc(t)}</text>')
-    o += wl + rl + al + lo
-    o.append(f'<path d="{route}" stroke="{BRASS}" stroke-width="2.4" fill="none" stroke-dasharray="1 9" stroke-linecap="round"/>')
+    o += wl + rl + al + pl + lo
+    if not single: o.append(f'<path d="{route}" stroke="{BRASS}" stroke-width="2.4" fill="none" stroke-dasharray="1 9" stroke-linecap="round"/>')
     for n, x, y, name in pins:
-        o.append(f'<g transform="translate({x:.1f} {y:.1f})"><circle r="{21*FS:.0f}" fill="#2E3A4A" stroke="{PAPER}" stroke-width="3"/><text y="{6*FS:.0f}" text-anchor="middle" font-size="{17*FS:.0f}" fill="{PAPER}" font-weight="700" class="wm-num">{n}</text></g>')
+        if single:
+            o.append(f'<g transform="translate({x:.1f} {y:.1f})"><circle r="{30*FS:.0f}" fill="{BRASS}" opacity=".18"/><circle r="{17*FS:.0f}" fill="#2E3A4A" stroke="{PAPER}" stroke-width="3"/><path d="M{-7*FS:.1f} {4*FS:.1f}v{-6*FS:.1f}l{7*FS:.1f} {-6*FS:.1f} {7*FS:.1f} {6*FS:.1f}v{6*FS:.1f}z" fill="{PAPER}"/></g>')
+        else:
+            o.append(f'<g transform="translate({x:.1f} {y:.1f})"><circle r="{21*FS:.0f}" fill="#2E3A4A" stroke="{PAPER}" stroke-width="3"/><text y="{6*FS:.0f}" text-anchor="middle" font-size="{17*FS:.0f}" fill="{PAPER}" font-weight="700" class="wm-num">{n}</text></g>')
     for n, r, name, size in hl:
         o.append(f'<text x="{(r[0]+r[2])/2:.1f}" y="{r[3]-3:.1f}" text-anchor="middle" font-size="{size}" fill="#1f1d19" class="wm-disp" paint-order="stroke" stroke="{PAPER}" stroke-width="5">{esc(name)}</text>')
     # compass
     o.append(f'<g transform="translate({W-48*FS} {H-52*FS}) scale({FS})"><circle r="20" fill="{PAPER}" stroke="#8a7a5a"/><path d="M0 -16 L5 0 L0 16 L-5 0z" fill="{BRASS}"/><text y="-25" text-anchor="middle" font-size="12" fill="{BRASS}">N</text></g>')
     defs = ('<defs><filter id="wm-rough"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter>'
             '<filter id="wm-wash"><feTurbulence type="fractalNoise" baseFrequency=".02" numOctaves="3" seed="9" result="t"/><feColorMatrix in="t" type="matrix" values="0 0 0 0 .55  0 0 0 0 .72  0 0 0 0 .82  0 0 0 .35 0" result="c"/><feComposite in="c" in2="SourceGraphic" operator="in" result="m"/><feBlend in="SourceGraphic" in2="m" mode="multiply"/></filter></defs>')
-    svg = f'<svg class="wm-svg {"wm-port" if H > W else "wm-land"}" viewBox="0 0 {W} {H}" width="100%" role="img" aria-label="Illustrated map showing {esc(pins[0][3])} and {esc(pins[1][3])}">{defs}{"".join(o)}</svg>'
+    svg = f'<svg class="wm-svg {"wm-port" if H > W else "wm-land"}" viewBox="0 0 {W} {H}" width="100%" role="img" aria-label="Illustrated map showing {esc(pins[0][3]) if single else esc(pins[0][3]) + ' and ' + esc(pins[1][3])}">{defs}{"".join(o)}</svg>'
+    if single:
+        return svg, 0, sorted(near[a])
     nearest = {s: [n for d, n in sorted(v) if d < (900 if mode == 'walk' else 6000)][:3] for s, v in near.items()}
     return svg, dist, nearest
 
