@@ -28,7 +28,7 @@ RZ, PA, BR, BG = "ritz-paris", "hotel-plaza-athenee-paris", "le-bristol-paris", 
 H = {
     CR: dict(name="H&ocirc;tel de Crillon", plain="Hôtel de Crillon", anchor="hotel-de-crillon", brand="Rosewood",
              area=AREAS[1], where="Place de la Concorde, 8th", visit=TOURED, lat=48.8676, lng=2.3214,
-             imgs=["hotel-de-crillon/suite-living-room", "hotel-de-crillon/suite", "hotel-de-crillon/bar-salon"],
+             imgs=["hotel-de-crillon/suite", "hotel-de-crillon/suite-living-room", "hotel-de-crillon/bar-salon"],
              style="Residential palace (Rosewood)",
              one="A ducal home on Place de la Concorde where no two rooms are alike and every one has a butler.",
              body="Rosewood spent four years restoring the Crillon to feel like a private residence, and it works. All 124 rooms and suites are different, every one comes with butler service, and Nonos, Paul Pairet&rsquo;s French grill, is full of Parisians. Chef Alan Taudon, from the George V, now runs the kitchens, with his new restaurant due in early 2027.",
