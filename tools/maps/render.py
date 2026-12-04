@@ -153,6 +153,7 @@ ICON = {
  'garden': f'<circle cx="-4" cy="-2" r="6" fill="#B9C99A" stroke="#5c7044"/><circle cx="5" cy="0" r="5" fill="#C9D6B0" stroke="#5c7044"/><path d="M-4 4v8M5 5v7" stroke="#5c7044" stroke-width="1.4"/>',
  'village': f'<path d="M-12 12v-8h8v8zM-4 12v-12h9v12zM5 12v-7h8v7z" fill="#FBF8F1" stroke="{INK}"/><path d="M-4 0l4.5-5 4.5 5" fill="none" stroke="{INK}"/>',
  'viewpoint': f'<circle r="9" fill="none" stroke="{INK}" stroke-width="1.3"/><circle r="3" fill="{BRASS}"/><path d="M0-14v5M0 9v5M-14 0h5M9 0h5" stroke="{INK}"/>',
+ 'eiffel': f'<path d="M-10 13l8-26h4l8 26h-5q-5-9-10 0z" {S}/><path d="M-6 1h12M-3-7h6M0-13v-5" stroke="{INK}" stroke-width="1.2"/>',
  'lighthouse': f'<path d="M-4 12l1-18h6l1 18z" {S}/><path d="M-5-6h10l-2-5h-6z" fill="#C8412E" stroke="{INK}"/>',
 }
 

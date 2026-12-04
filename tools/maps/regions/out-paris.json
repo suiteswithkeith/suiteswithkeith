@@ -26,6 +26,11 @@
    "lat": 48.8651,
    "lng": 2.3283,
    "label": "Le Meurice"
+  },
+  "hotel-plaza-athenee-paris": {
+   "lat": 48.8662,
+   "lng": 2.3044,
+   "label": "Plaza Athénée"
   }
  },
  "water": [
@@ -34,6 +39,10 @@
    "kind": "river",
    "width_m": 150,
    "line": [
+    [
+     48.8545,
+     2.2835
+    ],
     [
      48.8585,
      2.29
@@ -209,6 +218,25 @@
    ],
    "label": true,
    "major": true
+  },
+  {
+   "name": "Avenue Montaigne",
+   "line": [
+    [
+     48.869,
+     2.31
+    ],
+    [
+     48.8664,
+     2.3048
+    ],
+    [
+     48.8645,
+     2.3013
+    ]
+   ],
+   "label": true,
+   "major": false
   }
  ],
  "landmarks": [
@@ -295,6 +323,34 @@
    "lng": 2.3316,
    "icon": "theater",
    "importance": 2
+  },
+  {
+   "name": "Eiffel Tower",
+   "lat": 48.8584,
+   "lng": 2.2945,
+   "icon": "eiffel",
+   "importance": 1
+  },
+  {
+   "name": "Arc de Triomphe",
+   "lat": 48.8738,
+   "lng": 2.295,
+   "icon": "arch",
+   "importance": 1
+  },
+  {
+   "name": "Pont Alexandre III",
+   "lat": 48.8639,
+   "lng": 2.3136,
+   "icon": "bridge",
+   "importance": 2
+  },
+  {
+   "name": "Petit Palais",
+   "lat": 48.866,
+   "lng": 2.3146,
+   "icon": "museum",
+   "importance": 3
   }
  ],
  "areas": [
@@ -322,6 +378,11 @@
    "name": "Concorde",
    "lat": 48.869,
    "lng": 2.323
+  },
+  {
+   "name": "Golden Triangle",
+   "lat": 48.869,
+   "lng": 2.303
   }
  ]
 }
