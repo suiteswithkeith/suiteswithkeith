@@ -117,23 +117,58 @@ KNOW = [
     ("Book the big tables ahead.", "Pl&eacute;nitude, Hakuba and the best hotel restaurants fill up. Send me your dates and I&rsquo;ll have the concierge teams line them up with the rooms."),
 ]
 
+RZ, PA = "ritz-paris", "hotel-plaza-athenee-paris"
+
+
+def L(slug, text):
+    return f'<a href="/hotels/{slug}.html">{text}</a>'
+
+
 FAQ = [
+    ("What is the best hotel in Paris?",
+     f"It depends on the trip. For the definitive milestone stay, {L(RZ, 'the Ritz')}. For the most complete rooms and the best food, {L(CB, 'Cheval Blanc')}. For warm, discreet service and the most walkable address, {L(LM, 'Le Meurice')}, where I stayed. For the Left Bank, {L(LU, 'Lutetia')}. Tell me who&rsquo;s traveling and I&rsquo;ll match you."),
     ("Should I stay on the Left Bank or the Right Bank in Paris?",
-     f"For a first trip, the Right Bank: <a href=\"/hotels/{CR}.html\">the Crillon</a> on the Concorde, <a href=\"/hotels/{LM}.html\">Le Meurice</a> on the Tuileries or <a href=\"/hotels/{CB}.html\">Cheval Blanc</a> on the Seine. If you&rsquo;ve done Paris before, try the Left Bank: <a href=\"/hotels/{LU}.html\">Lutetia</a> or <a href=\"/hotels/{JK}.html\">J.K. Place</a>."),
-    ("What is the only palace hotel on the Left Bank?",
-     f"<a href=\"/hotels/{LU}.html\">Mandarin Oriental Lutetia</a>. It&rsquo;s the only hotel on the Left Bank with France&rsquo;s Palace distinction."),
-    ("Which Paris hotel is best for families?",
-     f"<a href=\"/hotels/{LU}.html\">Lutetia</a> guarantees connecting rooms at booking and has a kids&rsquo; program and children&rsquo;s pool hours. <a href=\"/hotels/{CB}.html\">Cheval Blanc</a> connects rooms in every combination, and at <a href=\"/hotels/{CR}.html\">the Crillon</a> a suite connects to a room."),
-    ("Which Paris hotel has the best spa and pool?",
-     f"<a href=\"/hotels/{CB}.html\">Cheval Blanc</a>, with the Dior Spa and a 30-meter pool, the longest hotel pool in Paris. <a href=\"/hotels/{LU}.html\">Lutetia</a>&rsquo;s 55-foot pool and gym are both filled with daylight, and <a href=\"/hotels/{JK}.html\">J.K. Place</a> has a pool, sauna and gym, rare for a hotel of 29 rooms."),
+     f"For a first trip, the Right Bank: {L(CR, 'the Crillon')} on the Concorde, {L(LM, 'Le Meurice')} on the Tuileries, {L(RZ, 'the Ritz')} on Place Vend&ocirc;me or {L(CB, 'Cheval Blanc')} on the Seine. If you&rsquo;ve done Paris before, try the Left Bank: {L(LU, 'Lutetia')} or {L(JK, 'J.K. Place')}."),
     ("Which Paris hotels have Eiffel Tower views?",
-     f"At <a href=\"/hotels/{CR}.html\">the Crillon</a>, the signature suites. At <a href=\"/hotels/{CB}.html\">Cheval Blanc</a>, the Eiffel Tower Suites, the top-floor junior suites and Langosteria. At <a href=\"/hotels/{LU}.html\">Lutetia</a>, the penthouse suites&rsquo; private rooftops."),
+     f"At {L(LM, 'Le Meurice')}, the Prestige Suite, Eiffel View and the Belle Etoile penthouse terrace. At {L(CR, 'the Crillon')}, the signature suites, including Suite Bernstein&rsquo;s terrace. At {L(CB, 'Cheval Blanc')}, the Eiffel Tower Suites, the top-floor junior suites and Langosteria. At {L(LU, 'Lutetia')}, the two penthouse suites&rsquo; private rooftops. At {L(PA, 'the Plaza Ath&eacute;n&eacute;e')}, partial views from the Avenue Montaigne side. In almost every case it&rsquo;s a suite thing, so tell me early."),
+    ("Which Paris hotel has the best suite?",
+     f"The Belle Etoile Suite at {L(LM, 'Le Meurice')}: a seventh-floor penthouse with a terrace wrapping 360 degrees over the Tuileries, the Eiffel Tower and the rooftops of Paris. Close behind: the private rooftops of {L(LU, 'Lutetia')}&rsquo;s penthouse suites and Suite Bernstein&rsquo;s terrace at {L(CR, 'the Crillon')}. See <a href=\"/le-meurice-belle-etoile-suite-paris.html\">the Belle Etoile Suite</a>."),
+    ("Which Paris hotel is best for shopping?",
+     f"{L(PA, 'The Plaza Ath&eacute;n&eacute;e')}, with the couture houses of Avenue Montaigne outside the door. For fine jewelry, {L(RZ, 'the Ritz')} on Place Vend&ocirc;me. On the Left Bank, {L(LU, 'Lutetia')}, steps from Le Bon March&eacute;, with the Herm&egrave;s flagship next door. {L(CB, 'Cheval Blanc')} sits atop La Samaritaine, with a Dior boutique inside."),
+    ("Which Paris hotel is best for privacy?",
+     f"{L(LM, 'Le Meurice')} for discretion at palace scale: polished, personal and never a scene. For something smaller, {L(JK, 'J.K. Place')}: 29 rooms on a quiet residential street, where the team knows you by name. At {L(RZ, 'the Ritz')}, the private Cambon entrance lets you skip the crowds on Vend&ocirc;me."),
+    ("Which Paris hotel is best to see and be seen?",
+     f"{L(PA, 'The Plaza Ath&eacute;n&eacute;e')} on Avenue Montaigne, with its red awnings and buzzing courtyard. For a local, Left Bank crowd, {L(LU, 'Lutetia')}, with live music in the bar Thursday to Saturday."),
+    ("Which Paris hotel has the best spa and pool?",
+     f"{L(CB, 'Cheval Blanc')}, with the Dior Spa and a 30-meter pool, the longest hotel pool in Paris. {L(RZ, 'The Ritz')} has the Ritz Club, a gilded pool that looks like a Roman bath. {L(LU, 'Lutetia')}&rsquo;s 55-foot pool and gym are filled with daylight, and {L(JK, 'J.K. Place')} has a pool, sauna and gym, rare for a hotel of 29 rooms."),
+    ("Which Paris luxury hotels have a pool?",
+     f"{L(CB, 'Cheval Blanc')}, {L(RZ, 'the Ritz')}, {L(LU, 'Lutetia')}, {L(CR, 'the Crillon')} and {L(JK, 'J.K. Place')}. {L(LM, 'Le Meurice')} and {L(PA, 'the Plaza Ath&eacute;n&eacute;e')} don&rsquo;t have one."),
+    ("Which Paris hotel is best for a honeymoon?",
+     f"{L(RZ, 'The Ritz')}, for the honeymoon that has to be perfect. For a balcony with a view, the signature suite at {L(LU, 'Lutetia')}, the most romantic I saw in Paris. For Paris at its most contemporary, a winter-garden junior suite on the Seine at {L(CB, 'Cheval Blanc')}."),
+    ("Which Paris hotel is best for first-time visitors?",
+     f"{L(LM, 'Le Meurice')}. It faces the Tuileries, with the Louvre, Place Vend&ocirc;me and the Concorde all on foot; I once walked almost 10 miles in a day from here without needing a taxi. {L(RZ, 'The Ritz')} is the other classic first great Paris trip."),
+    ("Which Paris hotel is best for families?",
+     f"{L(LU, 'Lutetia')} guarantees connecting rooms at booking and has a kids&rsquo; program and children&rsquo;s pool hours. About 80 percent of rooms at {L(RZ, 'the Ritz')} connect, and its pool has no restricted hours for children. {L(CB, 'Cheval Blanc')} connects rooms in every combination, and at {L(CR, 'the Crillon')} a suite connects to a room."),
     ("Which Paris hotel has the best restaurants?",
-     f"<a href=\"/hotels/{CB}.html\">Cheval Blanc</a>: six Michelin stars across Pl&eacute;nitude, Hakuba and Le Tout-Paris, plus Langosteria. For a livelier, more local dining room, <a href=\"/hotels/{LU}.html\">Lutetia</a>; for a grill Parisians love, Nonos at <a href=\"/hotels/{CR}.html\">the Crillon</a>."),
+     f"{L(CB, 'Cheval Blanc')}: four restaurants, with six Michelin stars across Pl&eacute;nitude, Hakuba and Le Tout-Paris, plus Langosteria. For a livelier, more local dining room, {L(LU, 'Lutetia')}; for a grill Parisians love, Nonos at {L(CR, 'the Crillon')}; for two Michelin stars under a painted ceiling, Alain Ducasse at {L(LM, 'Le Meurice')}."),
+    ("Which Paris hotel has the best bar?",
+     f"Bar Hemingway at {L(RZ, 'the Ritz')}: 26 seats, no music and the most storied bar in Paris. For live music and a local crowd, {L(LU, 'Lutetia')}."),
+    ("Where is the best afternoon tea in Paris?",
+     f"Le Dal&iacute; at {L(LM, 'Le Meurice')}, with pastries by C&eacute;dric Grolet. In winter, the chalet beside the ice rink at {L(PA, 'the Plaza Ath&eacute;n&eacute;e')}."),
+    ("Which Paris hotels have balconies or terraces?",
+     f"{L(LU, 'Lutetia')}&rsquo;s signature suite balcony and penthouse rooftops, Suite Bernstein&rsquo;s terrace at {L(CR, 'the Crillon')} and the Belle Etoile terrace at {L(LM, 'Le Meurice')}. At {L(PA, 'the Plaza Ath&eacute;n&eacute;e')}, only the sixth floor has balconies you can step onto; below it they&rsquo;re Juliet balconies. {L(CB, 'Cheval Blanc')}&rsquo;s junior suites have enclosed winter gardens."),
+    ("Which Paris hotels have a bathtub in every room?",
+     f"{L(CB, 'Cheval Blanc')} (with a private hammam too), {L(LU, 'Lutetia')} and {L(RZ, 'the Ritz')}. At {L(CR, 'the Crillon')} every room but two 7th-floor suites has one. {L(JK, 'J.K. Place')} has only four, so tell me if a bath matters."),
+    ("Which Paris hotel is best at Christmas?",
+     f"{L(PA, 'The Plaza Ath&eacute;n&eacute;e')}, where the courtyard becomes an ice rink with a chalet you can book for a table or a private party. At {L(RZ, 'the Ritz')}, the b&ucirc;che de No&euml;l from Le Comptoir and a festive class at the Escoffier school, which books up early."),
+    ("Which Paris hotel is best in summer?",
+     f"{L(LM, 'Le Meurice')}, with the Tuileries at their best across the street. {L(PA, 'The Plaza Ath&eacute;n&eacute;e')} turns its courtyard into a Mediterranean restaurant, {L(CB, 'Cheval Blanc')} opens the Langosteria terrace from May to September, and {L(JK, 'J.K. Place')} dines in its courtyard."),
+    ("What is the only palace hotel on the Left Bank?",
+     f"{L(LU, 'Mandarin Oriental Lutetia')}. It&rsquo;s the only hotel on the Left Bank with France&rsquo;s Palace distinction."),
     ("Is there a smaller alternative to the Paris palaces?",
-     f"<a href=\"/hotels/{JK}.html\">J.K. Place Paris</a>: palace-level service in 29 rooms on the Left Bank, for less than the palaces charge."),
+     f"{L(JK, 'J.K. Place Paris')}: palace-level service in 29 rooms on the Left Bank, for less than the palaces charge."),
     ("Which Paris hotel has a butler for every room?",
-     f"<a href=\"/hotels/{CR}.html\">The H&ocirc;tel de Crillon</a>. Every room and suite has butler service."),
+     f"{L(CR, 'The H&ocirc;tel de Crillon')}. Every room and suite has butler service."),
 ]
 
 
