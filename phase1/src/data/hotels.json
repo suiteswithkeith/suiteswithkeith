@@ -5552,17 +5552,17 @@
   "cta2_href": "top-hotel-tennis-courts.html",
   "gallery": [
    {
-    "src": "/images/proposals/lake-como/passalacqua/pool-aerial.jpg",
-    "alt": "Passalacqua’s pool and terraced gardens above Lake Como",
-    "w": 1920,
-    "h": 962,
+    "src": "/images/proposals/lake-como/passalacqua/pool-film.jpg",
+    "alt": "The pool at Passalacqua with fringed umbrellas and the mountains behind",
+    "w": 1232,
+    "h": 1600,
     "caption": "The pool in the terraced gardens"
    },
    {
-    "src": "/images/proposals/lake-como/passalacqua/garden.jpg",
-    "alt": "Passalacqua’s formal gardens with a fountain, a cypress and the lake beyond",
-    "w": 1920,
-    "h": 1035,
+    "src": "/images/proposals/lake-como/passalacqua/pool-garden-film.jpg",
+    "alt": "The garden pool at Passalacqua under the cedars, with white fringed umbrellas",
+    "w": 1600,
+    "h": 1203,
     "caption": "The formal gardens above the lake"
    },
    {
@@ -10008,31 +10008,31 @@
   "img2": "lake-view-suite.jpg",
   "gallery": [
    {
-    "src": "/images/lake-como/grand-hotel-tremezzo/garden-pool.jpg",
-    "alt": "The garden pool at Grand Hotel Tremezzo, with fringed orange and white umbrellas",
-    "w": 898,
-    "h": 1196,
+    "src": "/images/lake-como/grand-hotel-tremezzo/facade-wide.jpg",
+    "alt": "The facade of Grand Hotel Tremezzo above its lakefront terrace of orange and white umbrellas",
+    "w": 1600,
+    "h": 1229,
     "caption": "The garden pool, my favorite on property"
    },
    {
-    "src": "/images/lake-como/grand-hotel-tremezzo/clay-court.jpg",
-    "alt": "Grand Hotel Tremezzo’s clay tennis court in the gardens",
-    "w": 898,
-    "h": 1196,
+    "src": "/images/lake-como/grand-hotel-tremezzo/clay-court-film.jpg",
+    "alt": "The clay tennis court in the gardens of Grand Hotel Tremezzo, the mountains behind",
+    "w": 1222,
+    "h": 1600,
     "caption": "The clay court"
    },
    {
-    "src": "/images/lake-como/grand-hotel-tremezzo/boat-dock.jpg",
-    "alt": "A wooden boat at Grand Hotel Tremezzo’s dock",
-    "w": 898,
-    "h": 1196,
+    "src": "/images/lake-como/grand-hotel-tremezzo/speedboat-film.jpg",
+    "alt": "A vintage wooden speedboat at the Grand Hotel Tremezzo dock, the mountains of Lake Como behind",
+    "w": 1600,
+    "h": 1225,
     "caption": "Arrive by boat"
    },
    {
-    "src": "/images/lake-como/grand-hotel-tremezzo/facade-night.jpg",
-    "alt": "Grand Hotel Tremezzo’s facade lit up at dusk",
-    "w": 898,
-    "h": 1196,
+    "src": "/images/lake-como/grand-hotel-tremezzo/facade-from-pool.jpg",
+    "alt": "The facade and lakefront terrace of Grand Hotel Tremezzo, seen from the floating pool",
+    "w": 1203,
+    "h": 1600,
     "caption": "The Art Nouveau facade at dusk"
    }
   ],
