@@ -21,12 +21,13 @@ TOURED, STAYED = "Toured December 2026", "Stayed December 2026"
 CR, LM, CB, LU, JK = ("hotel-de-crillon-paris", "le-meurice-paris", "cheval-blanc-paris",
                       "mandarin-oriental-lutetia-paris", "jk-place-paris")
 
-AREAS = ["Concorde &amp; Tuileries", "Louvre &amp; Pont Neuf", "Left Bank"]
+AREAS = ["Golden Triangle", "Concorde, Vend&ocirc;me &amp; Tuileries", "Louvre &amp; Pont Neuf", "Left Bank"]
+RZ, PA, BR, BG = "ritz-paris", "hotel-plaza-athenee-paris", "le-bristol-paris", "bulgari-hotel-paris"
 
 # order = the order of the hotel-by-hotel section
 H = {
     CR: dict(name="H&ocirc;tel de Crillon", plain="Hôtel de Crillon", anchor="hotel-de-crillon", brand="Rosewood",
-             area=AREAS[0], where="Place de la Concorde, 8th", visit=TOURED, lat=48.8676, lng=2.3214,
+             area=AREAS[1], where="Place de la Concorde, 8th", visit=TOURED, lat=48.8676, lng=2.3214,
              imgs=["hotel-de-crillon/suite-living-room", "hotel-de-crillon/suite", "hotel-de-crillon/bar-salon"],
              style="Residential palace (Rosewood)",
              one="A ducal home on Place de la Concorde where no two rooms are alike and every one has a butler.",
@@ -40,7 +41,7 @@ H = {
              verdict="The most residential of the Paris palaces, and my pick for classic Paris grandeur.",
              best_for="Classic Paris, families who want a suite plus a room, celebrations"),
     LM: dict(name="Le Meurice", plain="Le Meurice", anchor="le-meurice", brand="Dorchester Collection",
-             area=AREAS[0], where="Rue de Rivoli, on the Tuileries, 1st", visit=STAYED, lat=48.8651, lng=2.3283,
+             area=AREAS[1], where="Rue de Rivoli, on the Tuileries, 1st", visit=STAYED, lat=48.8651, lng=2.3283,
              imgs=[], style="Classic palace (Dorchester Collection)",
              one="Where I stayed in Paris: the Dorchester Collection classic facing the Tuileries, and the people are what make it.",
              body="Le Meurice is where I based myself for this Paris trip, on the rue de Rivoli with the Tuileries across the street. My clients return again and again, and it&rsquo;s the team that does it: dinner to my room in 20 minutes, a next-level turndown, a stunning breakfast room. From the door I walked to the Crillon, Cheval Blanc, Lutetia and J.K. Place and back without a taxi.",
@@ -50,7 +51,7 @@ H = {
                     ("A mixed crowd.", "Sophisticated regulars alongside younger guests.")],
              verdict="My pick for classic Paris on foot, and for service that brings clients back.", best_for="Classic Paris, the Tuileries, walkers"),
     CB: dict(name="Cheval Blanc Paris", plain="Cheval Blanc Paris", anchor="cheval-blanc", brand="LVMH &middot; Cheval Blanc",
-             area=AREAS[1], where="Pont Neuf, by the Louvre, 1st", visit=TOURED, lat=48.8590, lng=2.3424,
+             area=AREAS[2], where="Pont Neuf, by the Louvre, 1st", visit=TOURED, lat=48.8590, lng=2.3424,
              imgs=["cheval-blanc-paris/pont-neuf-view", "cheval-blanc-paris/glass-corner", "cheval-blanc-paris/dior-spa-pool"],
              style="Contemporary palace (LVMH)",
              one="The most complete rooms I saw in Paris, the Seine in the window and six Michelin stars under one roof.",
@@ -64,7 +65,7 @@ H = {
              verdict="The pick for Paris at its most contemporary, and for food lovers.",
              best_for="Design lovers, food lovers, families"),
     LU: dict(name="Mandarin Oriental Lutetia", plain="Mandarin Oriental Lutetia", anchor="lutetia", brand="Mandarin Oriental",
-             area=AREAS[2], where="Boulevard Raspail, Saint-Germain, 6th", visit=TOURED, lat=48.8510, lng=2.3271,
+             area=AREAS[3], where="Boulevard Raspail, Saint-Germain, 6th", visit=TOURED, lat=48.8510, lng=2.3271,
              imgs=["mandarin-oriental-lutetia/rooftop-view", "mandarin-oriental-lutetia/bar", "mandarin-oriental-lutetia/signature-suite-balcony"],
              style="The Left Bank&rsquo;s only palace (Mandarin Oriental)",
              one="I&rsquo;m really into Lutetia: the luxury option on the other side of the river, in a real neighborhood, full of real Parisians.",
@@ -78,7 +79,7 @@ H = {
              verdict="The palace for living on the Left Bank, with the best energy of any hotel I saw in Paris.",
              best_for="Return visitors, families, food and bar lovers"),
     JK: dict(name="J.K. Place Paris", plain="J.K. Place Paris", anchor="jk-place", brand="J.K. Place",
-             area=AREAS[2], where="Rue de Lille, 7th", visit=TOURED, lat=48.8592, lng=2.3235,
+             area=AREAS[3], where="Rue de Lille, 7th", visit=TOURED, lat=48.8592, lng=2.3235,
              imgs=["jk-place-paris/salon", "jk-place-paris/master-jk", "jk-place-paris/bedroom"],
              style="Boutique mansion (J.K. Place)",
              one="Palace-level service in a 29-room property on the Left Bank, for less than the palaces charge.",
@@ -90,8 +91,59 @@ H = {
                     ("Quiet and residential.", "The 7th, by the National Assembly and the embassies.")],
              verdict="My pick for travelers who want to be known by name.",
              best_for="Couples, return visitors, being known by name"),
+    RZ: dict(name="Ritz Paris", plain="Ritz Paris", anchor="ritz", brand="Ritz Paris",
+             area=AREAS[1], where="Place Vend&ocirc;me, 1st", visit=TOURED, lat=48.8681, lng=2.3290,
+             imgs=["ritz-paris/salon", "ritz-paris/facade"], style="The original grand palace",
+             one="The hotel the word &ldquo;ritzy&rdquo; comes from: Bar Hemingway, the Ritz Club pool and a century of legends on Place Vend&ocirc;me.",
+             body="C&eacute;sar Ritz opened it on Place Vend&ocirc;me in 1898, and the 2012&ndash;2016 restoration brought it all back to full shine: the gilded salons, the garden and the Ritz Club pool that looks like a Roman bath. There are 142 rooms and suites, about half of them suites, looked after by more than 600 staff.",
+             right_for="Milestone trips, honeymoons, classicists, families who want connecting rooms",
+             room=("The Executive Suite or above.", "That&rsquo;s where separate living rooms start. Even the entry Superior Rooms have two sinks, a tub and a separate shower."),
+             notes=[("Four staff for every guest.", "More than 600 people for 142 rooms and suites."),
+                    ("Built for families.", "About 80 percent of the rooms connect, and the Ritz Club pool has no restricted hours for children."),
+                    ("Bar Hemingway.", "Twenty-six seats and no reservations, but guests can ask guest relations for a same-day spot."),
+                    ("Classic means classic.", "Gilt, brocade and Louis XV throughout. If you lean modern, that&rsquo;s Cheval Blanc.")],
+             verdict="The definitive Paris palace, for the trip that has to be perfect.",
+             best_for="Milestones, honeymoons, classic Paris"),
+    PA: dict(name="H&ocirc;tel Plaza Ath&eacute;n&eacute;e", plain="Hôtel Plaza Athénée", anchor="plaza-athenee", brand="Dorchester Collection",
+             area=AREAS[0], where="Avenue Montaigne, 8th", visit=TOURED, lat=48.8662, lng=2.3044,
+             imgs=["hotel-plaza-athenee-paris/facade", "hotel-plaza-athenee-paris/courtyard-ice-rink"],
+             style="Classic palace, with Art Deco upper floors (Dorchester Collection)",
+             one="Avenue Montaigne&rsquo;s red-awninged palace, for travelers who want to see and be seen.",
+             body="Of Dorchester Collection&rsquo;s two Paris palaces, this is the one with the energy: the couture houses of Avenue Montaigne outside the door, the famous red awnings, and a lobby and courtyard where people come to be seen. There are 208 rooms, classic Parisian on floors one to six and Art Deco on seven and eight.",
+             right_for="Fashion lovers, celebrations, travelers who want the buzz",
+             room=("Pick the style first.", "Deluxe Rooms and Junior Suites come classic or Art Deco; the duplex suite is Art Deco only. Rooms facing Avenue Montaigne get partial Eiffel Tower views."),
+             notes=[("The courtyard, all year.", "Mediterranean dining under red umbrellas in summer, an ice rink and chalet in winter."),
+                    ("Balconies on the sixth.", "It&rsquo;s the only floor with balconies you can step onto; below it they&rsquo;re Juliet balconies."),
+                    ("The Dior Spa.", "Right on Avenue Montaigne."),
+                    ("Or its quieter sister.", "If you&rsquo;d rather slip in and out unnoticed, that&rsquo;s Le Meurice.")],
+             verdict="The Paris palace with a scene, and the one you dress up for.",
+             best_for="Fashion, celebrations, see and be seen"),
+    BR: dict(name="Le Bristol Paris", plain="Le Bristol Paris", anchor="le-bristol", brand="Oetker Collection",
+             area=AREAS[0], where="Rue du Faubourg Saint-Honor&eacute;, 8th", visit=TOURED, lat=48.8717, lng=2.3147,
+             imgs=["le-bristol-paris/facade", "le-bristol-paris/pool"], style="Historic palace (Oetker Collection)",
+             one="A historic palace with a real garden, a rooftop pool and some of the best suites in Paris.",
+             body="With 189 rooms it&rsquo;s the second-largest palace in Paris, but it doesn&rsquo;t feel big, thanks to a garden of about 12,000 square feet open for lunch, dinner and tea from April to October. The pool is up on the sixth floor, and the gym was recently doubled in size.",
+             right_for="Families, garden lovers, suite seekers",
+             room=("The Imperial Suite, for a family.", "It connects to two junior suites to make a three-bedroom apartment. For an Eiffel view, the top-floor Honeymoon Suite or Suite Paris."),
+             notes=[("The garden.", "Lunch, dinner and tea outside from April to October."),
+                    ("The Eden Suite.", "A 1,500-square-foot terrace and its own private spa."),
+                    ("Eiffel views live on the top floor.", "They&rsquo;re in constant demand, so tell me early.")],
+             verdict="My pick for a garden in the city, and for a family suite.",
+             best_for="Families, gardens, suites"),
+    BG: dict(name="Bulgari Hotel Paris", plain="Bulgari Hotel Paris", anchor="bulgari", brand="Bulgari Hotels",
+             area=AREAS[0], where="Avenue George V, 8th", visit=TOURED, lat=48.8680, lng=2.3009,
+             imgs=["bulgari-hotel-paris/facade", "bulgari-hotel-paris/eiffel-view"], style="Contemporary Italian residence",
+             one="One of the Paris hotels that impressed me most: 76 rooms that feel like a private residence, and the best gym in the city.",
+             body="Bulgari Paris doesn&rsquo;t feel like a grand hotel, and that&rsquo;s the point. Just 76 rooms on the residential side of the Golden Triangle, a reception so discreet you barely notice it, a garden, the largest hotel gym I saw in Paris and Niko Romito&rsquo;s Italian restaurant. For ultra-VIPs there&rsquo;s a private entrance, parking and floor access.",
+             right_for="Privacy seekers, wellness lovers, Eiffel Tower views",
+             room=("A Bulgari Signature Suite.", "About 1,400 square feet, with a guaranteed Eiffel Tower view. In other rooms I ask the right person for a high floor the day before you arrive."),
+             notes=[("The best gym in Paris.", "With a red-light bed, an ice bath and private coaching."),
+                    ("Even the entry rooms are big.", "About 500 square feet."),
+                    ("Bulgari or the Plaza?", "Both are in the Golden Triangle. The Plaza is the scene; Bulgari is the private residence.")],
+             verdict="My pick for privacy, wellness and a guaranteed Eiffel Tower view.",
+             best_for="Privacy, wellness, Eiffel views"),
 }
-ORDER = [CR, LM, CB, LU, JK]
+ORDER = [CR, RZ, LM, PA, BG, BR, CB, LU, JK]
 
 VS = [("jk-place-vs-mandarin-oriental-lutetia", JK, LU),
       ("hotel-de-crillon-vs-cheval-blanc-paris", CR, CB),
@@ -105,9 +157,15 @@ AWARDS = [
     ("Best rooms", CB, "Even the entry room has a tub, a private hammam and a walk-in closet.", []),
     ("Best for classic Paris grandeur", CR, "A ducal residence on Place de la Concorde, where no two rooms are alike.", [LM]),
     ("Best for butler service", CR, "Every room and suite has a butler, not just the suites.", []),
-    ("Best for families", LU, "Connecting rooms guaranteed at booking, a kids&rsquo; treasure hunt and children&rsquo;s pool hours.", [CB]),
-    ("Best spa and pool", CB, "The Dior Spa and a 30-meter pool, the longest hotel pool in Paris.", [LU]),
-    ("Best scene", LU, "Restaurants and a bar full of Parisians, with live music Thursday to Saturday.", []),
+    ("Best for families", LU, "Connecting rooms guaranteed at booking, a kids&rsquo; treasure hunt and children&rsquo;s pool hours.", [RZ, BR]),
+    ("Best spa and pool", CB, "The Dior Spa and a 30-meter pool, the longest hotel pool in Paris.", [LU, BG]),
+    ("Best for a local scene", LU, "Restaurants and a bar full of Parisians, with live music Thursday to Saturday.", []),
+    ("Best for see and be seen", PA, "Avenue Montaigne, the red awnings and a courtyard people dress up for.", []),
+    ("Best for Eiffel Tower views", BG, "Guaranteed in every Signature Suite and the Penthouse, and for other rooms I know exactly who to ask.", [CR, BR]),
+    ("Best for privacy", BG, "Seventy-six rooms, a discreet reception, and a private entrance and parking for VIPs.", [JK]),
+    ("Best gym", BG, "The largest hotel gym I saw in Paris, with a red-light bed, an ice bath and private coaching.", [BR]),
+    ("Best garden", BR, "About 12,000 square feet, with lunch, dinner and tea outside from April to October.", [BG]),
+    ("Best for a milestone", RZ, "The original grand palace, for the anniversary or honeymoon that has to be perfect.", [CR]),
 ]
 
 KNOW = [
@@ -221,7 +279,7 @@ def hero_intro():
 <div class="reveal">
 <p class="deck" style="max-width:44ch;">The first Paris decision isn&rsquo;t which hotel. It&rsquo;s which side of the river.</p>
 <p class="body-2" style="margin-top:18px; max-width:56ch;">The Right Bank is classic Paris: the Concorde, the Tuileries, the Louvre and the great palaces. The Left Bank, Saint-Germain and the 7th, is where Paris feels like a neighborhood, with markets, caf&eacute;s and fewer tour buses.</p>
-<p class="body-2" style="margin-top:18px; max-width:56ch;">In December 2026 I stayed at Le Meurice and toured the H&ocirc;tel de Crillon, Cheval Blanc, Mandarin Oriental Lutetia and J.K. Place. Here is where I would send my own clients, and why.</p>
+<p class="body-2" style="margin-top:18px; max-width:56ch;">In December 2026 I stayed at Le Meurice and toured the H&ocirc;tel de Crillon, the Ritz, the Plaza Ath&eacute;n&eacute;e, Le Bristol, Bulgari, Cheval Blanc, Mandarin Oriental Lutetia and J.K. Place. Here is where I would send my own clients, and why.</p>
 {az()}
 </div>
 <div class="reveal" style="display:flex; flex-direction:column; gap:10px;">
@@ -318,7 +376,7 @@ def hotel_blocks():
                 f' <dl class="kv" style="margin-top:26px;">{kv}</dl> <p style="margin-top:24px;"><a class="btn btn-ghost" href="{url(s)}">{btn}</a></p> </div> </div>{notes} </div>\n')
     return ('<section class="section" id="hotels" style="scroll-margin-top:70px;">\n<div class="container">\n'
             '<div class="sec-head reveal"><span class="eyebrow">Hotel by hotel</span><h2 class="display-l">Where I would stay in Paris</h2>\n'
-            '<p class="deck" style="margin-top:16px; max-width:50ch;">Five very different hotels, each matched to the traveler it suits.</p></div>'
+            '<p class="deck" style="margin-top:16px; max-width:50ch;">Nine very different hotels, each matched to the traveler it suits.</p></div>'
             '<div class="mv" data-hide=".hp-list" style="margin-top:26px;"></div>\n'
             f'<div class="hp-list">\n{out}</div>\n</div>\n</section>\n')
 
@@ -369,8 +427,8 @@ def strip(t):
 def head():
     h = LONDON[:LONDON.find('<nav class="nav"')]
     title = "Where to Stay in Paris: Luxury Hotel Guide (2026) | Suites With Keith"
-    desc = ("Where to stay in Paris, from Keith's December 2026 stays and site visits: the Crillon, Cheval Blanc, "
-            "Lutetia, J.K. Place and Le Meurice compared, Left Bank or Right, best-for picks, a map and FAQs.")
+    desc = ("Where to stay in Paris, from Keith's December 2026 stays and site visits: the Ritz, Crillon, Plaza Athénée, Bulgari, "
+            "Le Bristol, Cheval Blanc, Lutetia, J.K. Place and Le Meurice compared, Left Bank or Right, best-for picks, a map and FAQs.")
     img = "https://suiteswithkeith.com" + src("mandarin-oriental-lutetia/rooftop-view")
     h = re.sub(r"<title>.*?</title>", f"<title>{title}</title>", h)
     h = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m.group(1) + html.escape(desc, quote=True), h)
@@ -380,7 +438,7 @@ def head():
     h = re.sub(r'(<meta property="og:image" content=")[^"]*', lambda m: m.group(1) + img, h)
     h = re.sub(r'(<link rel="preload" as="image" href=")[^"]*', lambda m: m.group(1) + src("mandarin-oriental-lutetia/rooftop-view"), h)
     art = {"@context": "https://schema.org", "@type": "Article", "headline": "Where to Stay in Paris: Luxury Hotel Guide (2026)",
-           "description": "Keith's Paris hotel guide from his December 2026 stays and site visits: Hôtel de Crillon, Cheval Blanc Paris, Mandarin Oriental Lutetia, J.K. Place Paris and Le Meurice. Who each one suits and whether to choose the Left Bank or the Right.",
+           "description": "Keith's Paris hotel guide from his December 2026 stays and site visits: Ritz Paris, Hôtel de Crillon, Hôtel Plaza Athénée, Bulgari Hotel Paris, Le Bristol Paris, Cheval Blanc Paris, Mandarin Oriental Lutetia, J.K. Place Paris and Le Meurice. Who each one suits and whether to choose the Left Bank or the Right.",
            "image": img, "datePublished": "2026-12-03",
            "author": {"@type": "Person", "name": "Keith Pence", "url": "https://suiteswithkeith.com/about.html"},
            "publisher": {"@type": "Organization", "name": "Suites With Keith", "url": "https://suiteswithkeith.com/"},
