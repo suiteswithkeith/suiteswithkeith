@@ -151,6 +151,7 @@ CHEVAL = {
         {"b": "The Dior Spa and the pool.", "t": "A 30-meter indoor pool, the longest hotel pool in Paris, with Dior treatment suites and a full Dior boutique on site."},
         {"b": "More than 70 welcome amenities.", "t": "Cosmetics, gifts and food and drink (alcohol aside) are waiting at check-in, all included."},
         {"b": "A scent you can only buy here.", "t": "Parfums Christian Dior created a fragrance just for the hotel, and it&rsquo;s sold only on site."},
+        {"b": "A beauty fridge in the suites.", "t": "Every suite has its own refrigerator for skincare and cosmetics."},
     ],
     "know": [
         {"b": "Choose your view, not your floor.", "t": "Floors two to six share the same layout and there&rsquo;s no premium for a higher floor in the same category, so the decision is Louvre or Seine."},
