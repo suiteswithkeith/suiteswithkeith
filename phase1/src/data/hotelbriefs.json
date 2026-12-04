@@ -1811,9 +1811,9 @@
  "ritz-paris": {
   "slug": "ritz-paris",
   "title": "Ritz Paris Review: Paris, France | Suites With Keith",
-  "description": "Why the Ritz Paris is on Keith's featured Paris list. It's the Place Vendôme original that gave 'ritzy' to the language, with Bar Hemingway and the Ritz Club pool.",
+  "description": "Keith's Ritz Paris review from his December 2026 site inspection: the suites, Bar Hemingway, the Ritz Club pool, the Roof Bar, and the VIP greeter and transfers you get booking through him.",
   "hero_img": "/images/destinations/ritz-paris.jpg",
-  "eyebrow": "Hotel Guides &middot; Paris, France",
+  "eyebrow": "Review &middot; Place Vend&ocirc;me, Paris",
   "h1": "Ritz Paris",
   "tagline": "The word &ldquo;ritzy&rdquo; exists because of this hotel. Bar Hemingway, the Ritz Club pool, and a century of legends on Place Vend&ocirc;me.",
   "stats": [
@@ -1827,10 +1827,10 @@
    }
   ],
   "intro_paras": [
-   "There are grand hotels, and then there is the hotel the word comes from. César Ritz opened his masterpiece on Place Vendôme in 1898, Escoffier ran the kitchen, and a century of legends followed. Coco Chanel lived here for decades, and Hemingway 'liberated' the bar that now carries his name.",
-   "The four-year restoration brought it all back to full shine: the gilded salons, the garden, the Ritz Club pool downstairs that looks like a Roman bath, and Bar Hemingway pouring what many consider the best martini in Europe. It is unapologetically classic. This is the gilt-and-brocade Paris fantasy, executed at the highest level in the world.",
-   "I send clients here for the once-in-a-lifetime trips: milestone anniversaries, the honeymoon that has to be perfect, the mother-daughter trip she'll never stop talking about. Nobody regrets the Ritz.",
-   "<a href=\"/featured-destinations.html\" class=\"read-link\">See My Featured Destinations &rarr;</a>"
+   "There are grand hotels, and then there is the hotel the word comes from. C&eacute;sar Ritz and his wife Marie-Louise opened it on Place Vend&ocirc;me in 1898, among the first hotels anywhere with electricity and a private bathroom for every room. Escoffier ran the kitchen, and a century of legends followed. Coco Chanel lived here for decades, and Hemingway &lsquo;liberated&rsquo; the bar that now carries his name.",
+   "The hotel closed completely for its 2012&ndash;2016 restoration, which brought it all back to full shine: the gilded salons, the garden, and the Ritz Club pool downstairs that looks like a Roman bath. The rooms are still refreshed every year. It is unapologetically classic, the gilt-and-brocade Paris fantasy executed at the highest level in the world.",
+   "On my site inspection, the numbers explained the service. There are 142 rooms and suites, about half of them suites, looked after by more than 600 staff, roughly four for every guest. Even the entry Superior Rooms have large bathrooms with two sinks, a tub and a separate shower. About 80 percent of the rooms connect, which makes the Ritz unusually good for families, and 50 to 60 percent of guests are American, so the team knows exactly how you like to travel.",
+   "I send clients here for the once-in-a-lifetime trips: milestone anniversaries, the honeymoon that has to be perfect, the mother-daughter trip she&rsquo;ll never stop talking about. Many pair it with Airelles Ch&acirc;teau de Versailles, and through me the transfer between the two is included. Nobody regrets the Ritz."
   ],
   "glance": [
    {
@@ -1857,11 +1857,27 @@
     "notes": [
      {
       "b": "Bar Hemingway.",
-      "t": "Tiny, wood-panelled, and the most storied bar in Paris. Colin Field's martinis alone justify the stay."
+      "t": "26 seats, no music, and the most storied bar in Paris. It takes no advance reservations, but as a hotel guest you can ask guest relations for a same-day spot."
      },
      {
       "b": "The Ritz Club pool.",
-      "t": "A gilded, frescoed swimming hall unlike any other hotel pool in Europe, and worth planning an afternoon around."
+      "t": "A gilded, frescoed swimming hall, open 7am to 10pm with no restricted hours for children, and swimming classes if you want them."
+     },
+     {
+      "b": "Salon Marie-Louise.",
+      "t": "A private breakfast room for hotel guests only, &agrave; la carte from 5:30am."
+     },
+     {
+      "b": "The Roof Bar.",
+      "t": "A cocktail for each of the 12 zodiac signs, with an opening ceremony every evening at 5pm. You can reserve."
+     },
+     {
+      "b": "Le Comptoir.",
+      "t": "The Ritz pastry shop, for the signature croissants and pain au chocolat, and a b&ucirc;che de No&euml;l at Christmas."
+     },
+     {
+      "b": "The Ritz Escoffier cooking school.",
+      "t": "Group or private classes for every level, open to guests and non-guests alike."
      },
      {
       "b": "Place Vend&ocirc;me out the door.",
@@ -1879,12 +1895,24 @@
       "t": "The decor is gilt, brocade and Louis XV throughout. It's glorious if that's the dream, and worth knowing if you lean modern (that's <a href=\"/hotels/cheval-blanc-paris.html\">Cheval Blanc</a>)."
      },
      {
-      "b": "Garden-side rooms are the sleeper pick.",
-      "t": "Vendôme-facing suites get the postcard, but the garden rooms are quieter and catch beautiful light."
+      "b": "No view guarantees.",
+      "t": "Only the penthouse comes with a guaranteed view. Tell me if a view matters and I&rsquo;ll ask, but don&rsquo;t build the trip around one."
      },
      {
-      "b": "Book the table and the bar stool ahead.",
-      "t": "Bar Hemingway takes no reservations and queues form, so go early in the evening or let the concierge steer your timing."
+      "b": "Living rooms start at the Executive Suite.",
+      "t": "The Executive and Deluxe Junior Suites don&rsquo;t have a separate living room. If you want one, book the Executive Suite or above."
+     },
+     {
+      "b": "The minibar isn&rsquo;t included.",
+      "t": "Not in any room or suite."
+     },
+     {
+      "b": "Book the cooking school early.",
+      "t": "Escoffier classes fill up, especially over the festive season."
+     },
+     {
+      "b": "Coming for Fashion Week?",
+      "t": "Use the Cambon entrance, the hotel&rsquo;s private side door on rue Cambon, and skip the crowds on Vend&ocirc;me."
      }
     ],
     "take": "Some hotels have history; this one is history. When the occasion deserves the definitive Paris palace, this is the booking."
