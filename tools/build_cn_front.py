@@ -52,7 +52,7 @@ OVERRIDES = {
         "eyebrow": "Pont Neuf, Paris",
         "facts": [("Neighborhood", "Pont Neuf and the Louvre, 1st"),
                   ("Style", "Contemporary palace (LVMH)"),
-                  ("Dining", "Six Michelin stars, three restaurants"),
+                  ("Dining", "Four restaurants, six Michelin stars"),
                   ("Perfect for", "Design lovers, food lovers, families")],
     },
     "mandarin-oriental-lutetia-paris": {

@@ -101,7 +101,7 @@ VS = [("jk-place-vs-mandarin-oriental-lutetia", JK, LU),
 AWARDS = [
     ("Best for the Left Bank", LU, "The only palace on this side of the river, in a real neighborhood, with Saint-Germain on the doorstep.", [JK]),
     ("Best for being known by name", JK, "Twenty-nine rooms, a coffee with the manager at check-in and no bill at the table unless you ask.", []),
-    ("Best for food lovers", CB, "Six Michelin stars across three restaurants, plus Langosteria with the Eiffel Tower in the windows.", [CR]),
+    ("Best for food lovers", CB, "Four restaurants and six Michelin stars, including Langosteria with the Eiffel Tower in the windows.", [CR]),
     ("Best rooms", CB, "Even the entry room has a tub, a private hammam and a walk-in closet.", []),
     ("Best for classic Paris grandeur", CR, "A ducal residence on Place de la Concorde, where no two rooms are alike.", [LM]),
     ("Best for butler service", CR, "Every room and suite has a butler, not just the suites.", []),

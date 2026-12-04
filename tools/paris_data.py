@@ -142,7 +142,7 @@ CHEVAL = {
     "intro": [
         "Cheval Blanc is LVMH&rsquo;s own hotel brand, the small collection that started in Courchevel and now runs from Saint-Tropez and St. Barth to the Maldives and the Seychelles. The Paris property opened in 2021 at the top of La Samaritaine, it earned France&rsquo;s Palace distinction in 2026, and the LVMH art collection hangs throughout.",
         "What you notice first is the view. The hotel sits right on the Seine at Pont Neuf, and nothing else in Paris looks this directly down the river. There are 72 keys over floors two to six, most of them suites, and each floor repeats the same layout, which makes it easy to pick exactly the room you want.",
-        "Then there&rsquo;s the food. Six Michelin stars across three restaurants: Arnaud Donckele&rsquo;s three-star Pl&eacute;nitude, the two-star Japanese restaurant Hakuba, and the one-star brasserie Le Tout-Paris on the 7th floor, open from breakfast until the late bar. Langosteria, the Italian seafood restaurant with the Eiffel Tower in its windows, is the fourth.",
+        "Then there&rsquo;s the food. Four restaurants, with six Michelin stars between three of them: Arnaud Donckele&rsquo;s three-star Pl&eacute;nitude, the two-star Japanese restaurant Hakuba, and the one-star brasserie Le Tout-Paris on the 7th floor, open from breakfast until the late bar. Langosteria, the Italian seafood restaurant with the Eiffel Tower in its windows, is the fourth.",
     ],
     "stood_out": [
         {"b": "The most complete rooms I saw in Paris.", "t": "Even the entry Deluxe has a bathtub, a private hammam and a walk-in closet."},
@@ -150,7 +150,7 @@ CHEVAL = {
         {"b": "Six Michelin stars.", "t": "Pl&eacute;nitude (three), Hakuba (two) and Le Tout-Paris (one), plus Langosteria, all without leaving the building."},
         {"b": "The Dior Spa and the pool.", "t": "A 30-meter indoor pool, the longest hotel pool in Paris, with Dior treatment suites and a full Dior boutique on site."},
         {"b": "More than 70 welcome amenities.", "t": "Cosmetics, gifts and food and drink (alcohol aside) are waiting at check-in, all included."},
-        {"b": "A scent you can only buy here.", "t": "Jo Malone created a fragrance just for the hotel, and it&rsquo;s sold only on site."},
+        {"b": "A scent you can only buy here.", "t": "Parfums Christian Dior created a fragrance just for the hotel, and it&rsquo;s sold only on site."},
     ],
     "know": [
         {"b": "Choose your view, not your floor.", "t": "Floors two to six share the same layout and there&rsquo;s no premium for a higher floor in the same category, so the decision is Louvre or Seine."},
@@ -416,7 +416,7 @@ VERSUS = {
             ["Style", "Residential, ducal, every room different", "Contemporary, LVMH art throughout"],
             ["Size", "124 rooms and suites", "72 keys, most of them suites"],
             ["In every room", "Butler service, a steamer and a shoe box", "A tub, a private hammam and a walk-in closet"],
-            ["Dining", "Nonos by Paul Pairet; Alan Taudon&rsquo;s new restaurant in 2027", "Six Michelin stars across three restaurants"],
+            ["Dining", "Nonos by Paul Pairet; Alan Taudon&rsquo;s new restaurant in 2027", "Four restaurants, six Michelin stars"],
             ["Spa", "Sense, A Rosewood Spa, with a pool", "The Dior Spa, with a 30-meter pool"],
             ["Eiffel views", "Signature suites", "Eiffel Tower Suites and top-floor junior suites"],
             ["For families", "A suite plus a connecting room", "Connecting options in every combination"],
@@ -452,7 +452,7 @@ VERSUS = {
             ["Where", "Saint-Germain, Left Bank", "Pont Neuf, Right Bank"],
             ["Built", "1910, by Le Bon March&eacute;&rsquo;s owners", "Opened in 2021, inside La Samaritaine"],
             ["The feel", "Vibrant, local, family-friendly", "Contemporary, polished, art-filled"],
-            ["Dining", "Lively and full of Parisians", "Six Michelin stars across three restaurants"],
+            ["Dining", "Lively and full of Parisians", "Four restaurants, six Michelin stars"],
             ["Spa", "55-foot daylit pool, Pilates", "The Dior Spa, 30-meter pool"],
             ["Outdoor space", "Balconies and two penthouse rooftops", "Junior suites with winter gardens"],
             ["For families", "Connecting rooms guaranteed at booking", "Connecting options in every combination"],
