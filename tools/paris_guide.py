@@ -283,6 +283,7 @@ def hero_intro():
 {az()}
 </div>
 <div class="reveal" style="display:flex; flex-direction:column; gap:10px;">
+<figure style="margin:0 0 26px;"><img src="/images/keith/keith-paris-eiffel.jpg" alt="Keith Pence on a Paris balcony with the Eiffel Tower behind him" width="667" height="1000" loading="lazy" decoding="async" style="width:100%; max-width:340px; aspect-ratio:4/5; object-fit:cover; object-position:50% 40%; display:block;"><figcaption class="body-2" style="font-size:.85rem; font-style:italic; margin-top:8px;">Me in Paris, December 2026, on the hotel visits behind this guide.</figcaption></figure>
 <p class="stamp plain" style="font-weight:400; color:var(--brass);">On this page</p>
 {toc}</div>
 </div>
