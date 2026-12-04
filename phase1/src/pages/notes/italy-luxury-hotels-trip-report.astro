@@ -1,13 +1,16 @@
 ---
 import Notes from '../../layouts/Notes.astro';
 const H = (s) => '/hotels/' + s + '.html';
+const V = (n, alt, cap) => ({ video: '/video/' + n + '.mp4', poster: '/video/' + n + '-poster.jpg', alt, cap });
+const F = (img, alt, cap) => ({ img, alt, cap });
 const sections = [
   { html: `
-<p>In October 2026 I spent a month in Italy and saw 45 luxury hotels across Venice, Lake Como, the Dolomites, Tuscany, Florence, Rome, the Amalfi Coast and the Riviera. I stayed at a good handful of them (Hotel Eden, Le Sirenuse, Il Sereno, Forestis, Santa Caterina, La Minerva, Villa Serbelloni and The Lake Como EDITION) and toured the rest with their teams.</p>
-<p>This is what I&rsquo;d tell a friend planning their Italy trip. Every hotel here is beautiful, so the real question is which one fits the trip you&rsquo;re actually taking ... and in Italy, that usually comes down to how many stops you&rsquo;re making and whether you want to be in the middle of things or away from them.</p>
-<p>The short version: <b>Airelles Palladio in Venice is my number one hotel in Italy, Hotel Santa Caterina is the warmest welcome on the coast, and Hotel Eden is my top pick in Rome.</b></p>` },
+<p>In October 2026 I spent a month in Italy and saw 45 luxury hotels across Lake Como, the Dolomites, Venice, Tuscany, Florence, Rome, the Amalfi Coast and the Riviera. I stayed at a good handful of them (Hotel Eden, Le Sirenuse, Il Sereno, Forestis, Santa Caterina, La Minerva, Villa Serbelloni and The Lake Como EDITION) and toured the rest with their teams.</p>
+<p>This is what I&rsquo;d tell a friend planning their Italy trip. Every hotel here is beautiful, so the real question is which one fits the trip you&rsquo;re actually taking ... and in Italy that usually comes down to how many stops you&rsquo;re making, and in what order.</p>
+<p>The short version: <b>Airelles Palladio in Venice is my number one hotel in Italy, Hotel Santa Caterina is the warmest welcome on the coast, and Hotel Eden is my top pick in Rome.</b> And if you only read one section, skip to <a href="#itineraries">the itineraries I&rsquo;d actually book</a>.</p>
+<p class="nt-note">Just as a heads up on the photos: I shoot on film, and unfortunately I lost about half of my rolls from this trip, everything from the Dolomites to Venice to Rome to Amalfi. So Lake Como and Tuscany are on film, and for the rest of the trip you&rsquo;re getting the videos I took on my phone. It still hurts a little to think about ...</p>` },
 
-  { h2: 'My top 10 in Italy', id: 'top-10', html: `
+  { h2: 'My top 10 hotels in Italy', id: 'top-10', html: `
 <ul>
 <li><b>01 &middot; <a href="${H('airelles-palladio-venice')}">Airelles Palladio</a>, Venice.</b> The most beautiful hotel I saw in Italy, on Giudecca, with gardens, a 25-meter pool and a three-story spa, five minutes by boat from St. Mark&rsquo;s.</li>
 <li><b>02 &middot; <a href="${H('hotel-santa-caterina-amalfi')}">Hotel Santa Caterina</a>, Amalfi.</b> A family hotel since 1904, where a lot of the team have been there 15 to 20 years. I stayed in room 45.</li>
@@ -22,35 +25,70 @@ const sections = [
 </ul>
 <p>Bonus: <a href="${H('grand-hotel-miramare-santa-margherita')}">Grand Hotel Miramare</a> in Santa Margherita is the real Italian Riviera at roughly half the price of the Splendido next door.</p>` },
 
-  { h2: 'Venice: why Airelles Palladio is number one', id: 'venice', img: '/images/hotels/airelles-palladio-venice/garden-pool.jpg', alt: 'The garden pool at Airelles Palladio on Giudecca, Venice', cap: 'The garden pool at Airelles Palladio', html: `
+  { h2: 'Lake Como, on film', id: 'como',
+    media: [F('/images/lake-como/grand-hotel-tremezzo/floating-pool-film.jpg', 'The floating pool at Grand Hotel Tremezzo, shot on film', 'The floating pool at Tremezzo'), F('/images/proposals/lake-como/il-sereno/riva-open-water-film.jpg', 'A Riva on open water off Il Sereno, shot on film', 'Out on the Riva from Il Sereno')],
+    html: `
+<p>On Como the first decision is the part of the lake, then the hotel. <a href="${H('grand-hotel-tremezzo-lake-como')}">Grand Hotel Tremezzo</a> sits right in the middle, looking across at Bellagio, with the floating pool and five restaurants. It&rsquo;s fun, and you&rsquo;ll share it with a crowd, so I&rsquo;d book a lake-view junior suite or above. <a href="${H('il-sereno-lake-como')}">Il Sereno</a>, where I stayed, is modern, glass-walled and right on the water, and every room faces the lake. <a href="${H('passalacqua-lake-como')}">Passalacqua</a> has just 24 rooms and only hotel guests can use the restaurants and spa, so it feels like the villa is yours. Two nights at Il Sereno and two at Passalacqua is the Como honeymoon I&rsquo;d book, and they&rsquo;re ten minutes apart by boat.</p>` },
+
+  { media: [F('/images/proposals/lake-como/passalacqua/garden-car-film.jpg', 'A vintage car in the gardens at Passalacqua, shot on film', 'The gardens at Passalacqua'), F('/images/lake-como/general/riva-wake-film.jpg', 'The wake behind a Riva on Lake Como, shot on film', 'A few hours on a Riva')],
+    html: `
+<p><a href="${H('villa-d-este-lake-como')}">Villa d&rsquo;Este</a> is the grand estate with polished, warm service, and I usually steer people there over <a href="${H('villa-serbelloni-bellagio')}">Villa Serbelloni</a>, which has a stunning spa and great swimming but more dated rooms and Bellagio&rsquo;s crowds. The one thing I&rsquo;d never skip on Como is a few hours on a Riva ... the lake makes a lot more sense from the water. I wrote out the <a href="/lake-como-hotels-ranked.html">full Lake Como ranking here</a>.</p>`, signup: true },
+
+  { h2: 'Tuscany and Florence, also on film', id: 'tuscany',
+    media: [F('/images/tuscany/borgo-san-felice-film/piazza-pine.jpg', 'The piazza and umbrella pine at Borgo San Felice, shot on film', 'The piazza at Borgo San Felice'), F('/images/tuscany/borgo-san-felice-film/villa-loggia.jpg', 'An ivy-covered villa and loggia at Borgo San Felice, shot on film', 'Borgo San Felice, Chianti')],
+    html: `
+<p>In Tuscany I&rsquo;d stay in a borgo over a city hotel every time. <a href="${H('borgo-san-felice-tuscany')}">Borgo San Felice</a> was one of my favorite stays of the whole trip: a restored medieval hamlet in the Chianti hills, with fantastic food and service, tennis, a gym and a spa. In summer they put tables out in the piazza with live music at sunset, and I&rsquo;ll make sure you get one of those nights. <a href="${H('como-castello-del-nero-tuscany')}">COMO Castello del Nero</a> is the smartest base for day trips to both Florence and Siena, <a href="${H('il-borro-tuscany')}">Il Borro</a> is a whole medieval village turned hotel, and Borgo Pignano out near Volterra has the sunsets.</p>` },
+
+  { media: [F('/images/tuscany/borgo-pignano-film/sunset-hills.jpg', 'Sunset over the hills from Borgo Pignano near Volterra, shot on film', 'Sunset from Borgo Pignano, near Volterra')],
+    html: `
+<p>In Florence, <a href="${H('belmond-villa-san-michele-florence')}">Villa San Michele</a> up in Fiesole has the best views of the city, and <a href="${H('four-seasons-hotel-firenze')}">Four Seasons Firenze</a> is resort-like calm inside the center. If you came to be <i>in</i> Florence, <a href="${H('hotel-lungarno-florence')}">Hotel Lungarno</a> looks straight at the Ponte Vecchio. I think two nights is plenty for Florence if you&rsquo;re also doing the countryside.</p>` },
+
+  { h2: 'The Dolomites: Forestis', id: 'dolomites',
+    media: [F('/images/dolomites/forestis/keith-odle-sunset-fire-pit.jpg', 'Keith at the fire pit at Forestis with the Odle at sunset', 'Sunset on the Odle from the fire pit'), F('/images/dolomites/forestis/tower-suite-view.jpg', 'The view of the Odle from a tower suite at Forestis', 'The view from a tower suite')],
+    html: `
+<p>This is where the film runs out, so from here on it&rsquo;s phone photos and video.</p>
+<p><a href="${H('forestis-dolomites')}">Forestis</a> won almost every category for me: wellness, views, food, service and privacy. It&rsquo;s adults 14 and over, and families can take the five-bedroom Forestis Villa. Just as a heads up, there&rsquo;s no room category for the best rooms: you want a tower suite on the fourth or fifth floor, in the tower closest to the lodge, above the tree line. Only a request secures it, and I push for it.</p>` },
+
+  { h2: 'Venice: why Airelles Palladio is number one', id: 'venice',
+    media: [V('airelles-palladio-hero', 'Arriving at Airelles Palladio by boat across the lagoon', 'Arriving at Airelles Palladio by boat')],
+    html: `
 <p>Venice is the hardest city in Italy to get right, because most of the great hotels give you a gorgeous palazzo and not much else. <a href="${H('airelles-palladio-venice')}">Airelles Palladio</a> gives you space: gardens, a real pool, a three-story spa, four restaurants and a kids club, and you&rsquo;re still five minutes by boat from St. Mark&rsquo;s. Three nights is usually my Venice sweet spot, and here I could easily do four. Through me, stays of two nights or more include the water taxi from the airport.</p>
 <p>If you&rsquo;d rather be on the Grand Canal itself, <a href="${H('aman-venice')}">Aman Venice</a> is the quiet palazzo pick, and <a href="${H('hotel-cipriani-venice')}">Hotel Cipriani</a> is the classic on Giudecca.</p>` },
 
-  { h2: 'Lake Como: which side of the lake', id: 'como', html: `
-<p>On Como the first decision is the part of the lake, then the hotel. <a href="${H('grand-hotel-tremezzo-lake-como')}">Grand Hotel Tremezzo</a> sits right in the middle, looking across at Bellagio, with the floating pool and five restaurants. It&rsquo;s fun, and you&rsquo;ll share it with a crowd, so book a lake-view junior suite or above. <a href="${H('il-sereno-lake-como')}">Il Sereno</a>, where I stayed, is modern, glass-walled and right on the water, and every room faces the lake. <a href="${H('passalacqua-lake-como')}">Passalacqua</a> has just 24 rooms and only hotel guests can use the restaurants and spa, so it feels like the villa is yours. Two nights at Il Sereno and two at Passalacqua is the Como honeymoon I&rsquo;d book.</p>
-<p><a href="${H('villa-d-este-lake-como')}">Villa d&rsquo;Este</a> is the grand estate with the polished, warm service, and I usually steer people there over <a href="${H('villa-serbelloni-bellagio')}">Villa Serbelloni</a>, which has a stunning spa and great swimming but more dated rooms and Bellagio&rsquo;s crowds. I wrote out the <a href="/lake-como-hotels-ranked.html">full Lake Como ranking here</a>.</p>`, signup: true },
-
-  { h2: 'Rome: Hotel Eden, and who should book what', id: 'rome', img: '/images/destinations/hotel-eden.jpg', alt: 'Hotel Eden in Rome', cap: 'Hotel Eden, above the Spanish Steps', html: `
+  { h2: 'Rome: Hotel Eden, and who should book what', id: 'rome',
+    media: [V('eden-rome-hero-slow', 'The terrace view over Rome from Hotel Eden', 'The view from Hotel Eden'), V('la-minerva-rome-hero', 'Inside La Minerva on the Pantheon&rsquo;s piazza', 'La Minerva, by the Pantheon')],
+    html: `
 <p><a href="${H('hotel-eden-rome')}">Hotel Eden</a> was my top overall pick in Rome: anticipatory, warm service, bright rooms, a fantastic restaurant upstairs and a quiet street just above the Spanish Steps. It usually costs a little less than the Hassler, the de Russie and the Bulgari, for a stay I&rsquo;d rank above all three.</p>
 <p>That said, Rome has a hotel for every kind of traveler. <a href="${H('hotel-de-russie-rome')}">Hotel de Russie</a> has the best courtyard in the city. <a href="${H('bulgari-hotel-rome')}">The Bulgari</a> is spectacular, with base rooms the size of junior suites elsewhere and the biggest gym in Rome. <a href="${H('corinthia-rome')}">Corinthia Rome</a> is a showstopper renovation. <a href="${H('orient-express-la-minerva-rome')}">La Minerva</a>, where I also stayed, has the warmest shared spaces and the friendliest team I found, right by the Pantheon. And <a href="${H('casa-monti-rome')}">Casa Monti</a> is the boutique pick, with real trattorias all around. My <a href="/rome.html">Rome guide</a> has all ten side by side.</p>` },
 
-  { h2: 'The Dolomites: Forestis', id: 'dolomites', img: '/images/dolomites/forestis/tower-suite-view.jpg', alt: 'The view of the Odle from a tower suite at Forestis', cap: 'The Odle from a Forestis tower suite', html: `
-<p><a href="${H('forestis-dolomites')}">Forestis</a> won almost every category for me: wellness, views, food, service and privacy. It&rsquo;s adults 14 and over, and families can take the five-bedroom Forestis Villa. Just as a heads up, there&rsquo;s no room category for the best rooms: you want a tower suite on the fourth or fifth floor, in the tower closest to the lodge, above the tree line. Only a request secures it, and I push for it.</p>` },
-
-  { h2: 'Tuscany and Florence', id: 'tuscany', html: `
-<p>In Tuscany I&rsquo;d stay in a borgo over a city hotel. <a href="${H('borgo-san-felice-tuscany')}">Borgo San Felice</a> was one of my favorite stays of the whole trip: a restored medieval hamlet in the Chianti hills, with fantastic food and service, tennis, a gym and a spa. In summer they put tables out in the piazza with live music at sunset, and I&rsquo;ll make sure you get one of those nights. <a href="${H('como-castello-del-nero-tuscany')}">COMO Castello del Nero</a> is the smartest base for day trips to both Florence and Siena, and <a href="${H('il-borro-tuscany')}">Il Borro</a> is a whole medieval village turned hotel.</p>
-<p>In Florence, <a href="${H('belmond-villa-san-michele-florence')}">Villa San Michele</a> up in Fiesole has the best views of the city, and <a href="${H('four-seasons-hotel-firenze')}">Four Seasons Firenze</a> is resort-like calm inside the center. If you came to be <i>in</i> Florence, <a href="${H('hotel-lungarno-florence')}">Hotel Lungarno</a> looks straight at the Ponte Vecchio.</p>` },
-
-  { h2: 'The Amalfi Coast and the Riviera', id: 'coast', html: `
+  { h2: 'The Amalfi Coast and the Riviera', id: 'coast',
+    media: [V('santa-caterina-hero', 'The terrace at Hotel Santa Caterina above the sea in Amalfi', 'Hotel Santa Caterina, Amalfi'), V('il-san-pietro-hero', 'Il San Pietro di Positano on the cliffs', 'Il San Pietro, outside Positano')],
+    html: `
 <p><a href="${H('hotel-santa-caterina-amalfi')}">Hotel Santa Caterina</a> is a hotel to slow down in: walk down through the gardens to the beach club, take the elevator back up, and stay at least five nights. <a href="${H('le-sirenuse-positano')}">Le Sirenuse</a>, where I stayed, puts you right in the middle of Positano, and <a href="${H('il-san-pietro-di-positano')}">Il San Pietro</a> is on the sunset side of the cliffs, so its beach club keeps the sun in the fall when most others lose it around 4:30 or 5pm. Up in Ravello, <a href="${H('palazzo-avino-ravello')}">Palazzo Avino</a> is the quiet, very pink option at a gentler rate.</p>
 <p>On the Riviera, the <a href="${H('splendido-portofino')}">Splendido</a> is Portofino at its most cinematic, and <a href="${H('grand-hotel-miramare-santa-margherita')}">Grand Hotel Miramare</a> in Santa Margherita gets you a sea-view room for roughly half the price. Ask for a lower floor, where the noble families once lived: more space and bigger terraces.</p>` },
 
+  { h2: 'The itineraries I&rsquo;d actually book', id: 'itineraries', html: `
+<p>After a month of moving around Italy, these are the routes I think work best. A few rules first, because they matter more than any one hotel:</p>
+<ul>
+<li><b>Three nights a stop, minimum.</b> Two if you&rsquo;re splitting one region between two hotels. Any less and the trip turns into check-ins and check-outs.</li>
+<li><b>Run it one way.</b> Fly into one city and home from another, and never double back.</li>
+<li><b>End by the water.</b> By the end of a big trip you&rsquo;ll want a lake or the sea, not another city.</li>
+<li><b>Don&rsquo;t try to do Como and Amalfi in ten days.</b> They&rsquo;re at opposite ends of the country. Pick one, or give yourself three weeks.</li>
+</ul>
+<p><b>10 days, first trip: Rome, Florence, Venice.</b> Three nights each, with a day out in the Tuscan hills. It&rsquo;s the classic for a reason, and it&rsquo;s the one I build most often. I&rsquo;d do Hotel Eden or the de Russie, the Four Seasons or Lungarno, then Airelles Palladio to finish. <a href="/italy-10-day-itinerary.html">My 10-day Italy itinerary, door to door &rarr;</a></p>
+<p><b>14 days: the same, plus the lake or the mountains.</b> After Venice you go north for four nights. I&rsquo;d pick Lake Como (Passalacqua, then Il Sereno) for a honeymoon or anyone who wants villas and boats, and the Dolomites (ending at Forestis) for people who&rsquo;d rather hike and spa than sit by a pool. <a href="/italy-14-day-itinerary.html">My 14-day Italy itinerary &rarr;</a></p>
+<p><b>21 days, north to south: my favorite.</b> Lake Como, Venice, Florence, a borgo in Tuscany, Rome, then six slow nights on the Amalfi Coast split between Santa Caterina and Il San Pietro. This is the Italy trip people talk about for years. <a href="/italy-21-day-itinerary.html">My 21-day Italy itinerary &rarr;</a></p>
+<p><b>The one I&rsquo;d book for myself.</b> If I did this trip again with no rules, it&rsquo;s basically my top 10 in order of the map: three nights at Airelles Palladio, three at Forestis, two each at Il Sereno and Passalacqua, three at Borgo San Felice, three at Hotel Eden, and five at Santa Caterina to finish. It&rsquo;s a lot of moves, so it only works if every transfer is handled for you, which is my job.</p>` },
+
   { h2: 'How I&rsquo;d book it', id: 'book', html: `
 <p>Booking through me costs the same as booking direct, and at most of these hotels I can add daily breakfast, a hotel credit and an upgrade when available. The bigger value in Italy is the routing and the room: which floor, which side of the lake, which tower. I&rsquo;ve walked these hotels, so I&rsquo;ll tell you exactly what to ask for.</p>
-<p>My full <a href="/italy.html">Italy guide</a> has every hotel by region. If you&rsquo;re planning a two- or three-stop trip, send me your dates below and I&rsquo;ll map out the route I&rsquo;d book.</p>` },
+<p>My full <a href="/italy.html">Italy guide</a> has every hotel by region, and <a href="/getting-around-italy.html">Getting around Italy</a> covers trains, drivers, boats and helicopters. Send me your dates below and I&rsquo;ll map out the route I&rsquo;d book for you guys !</p>` },
 ];
 const faq = [
   ['What is the best luxury hotel in Italy ?', 'My number one is Airelles Palladio in Venice, followed by Hotel Santa Caterina in Amalfi and Hotel Eden in Rome.'],
+  ['What is the best 10-day Italy itinerary ?', 'Rome, Florence and Venice, three nights each, with a day in the Tuscan hills. Fly into Rome and home from Venice so you never double back.'],
+  ['Should I add Lake Como or the Dolomites to an Italy trip ?', 'Lake Como for a honeymoon, villas and boats. The Dolomites for hiking and spas. Either works as four nights after Venice on a 14-day trip.'],
+  ['Can I do Lake Como and the Amalfi Coast in one trip ?', 'I would give it three weeks. They sit at opposite ends of Italy, so on a 10-day trip I would pick one.'],
   ['What is the best hotel on Lake Como ?', 'Grand Hotel Tremezzo for fun and families, Il Sereno for a true lakefront stay, and Passalacqua for a honeymoon.'],
   ['Where should I stay in Rome ?', 'Hotel Eden is my top pick. Hotel de Russie has the best courtyard, the Bulgari the biggest rooms and gym, and Casa Monti is the boutique option.'],
   ['What is the best hotel in the Dolomites ?', 'Forestis, above Bressanone. Ask for a high-floor tower suite in the tower closest to the lodge.'],
@@ -58,18 +96,18 @@ const faq = [
 ---
 <Notes
   slug="italy-luxury-hotels-trip-report"
-  seoTitle="I Toured 45 Italy Luxury Hotels: My Honest Picks (2026)"
+  seoTitle="I Toured 45 Italy Luxury Hotels: My Picks + Best Itineraries (2026)"
   title="A month in Italy, 45 hotels. Here&rsquo;s where I&rsquo;d stay."
-  description="A travel advisor's trip report from 45 luxury hotels in Italy: Airelles Palladio, Santa Caterina, Hotel Eden, Forestis, Lake Como, Tuscany and the Amalfi Coast, ranked."
+  description="A travel advisor's Italy trip report from 45 luxury hotels: my top 10, Lake Como, the Dolomites, Venice, Tuscany, Rome and the Amalfi Coast, plus the 10, 14 and 21-day itineraries I'd book."
   kicker="Trip report &middot; Italy &middot; October 2026"
   date="2026-12-04"
   dateLabel="December 2026"
-  hero="/images/hotels/airelles-palladio-venice/salute-view.jpg"
-  heroAlt="The view toward Santa Maria della Salute from Airelles Palladio in Venice"
-  deck="Eight regions, eight stays and a lot of site visits. My top 10, and who should book what."
+  hero="/images/proposals/lake-como/passalacqua/pool-garden-film.jpg"
+  heroAlt="The pool garden at Passalacqua on Lake Como, shot on film"
+  deck="Eight regions, eight stays, a few lost rolls of film. My top 10, who should book what, and the routes I&rsquo;d actually book."
   sections={sections}
   faq={faq}
-  related={[['/italy.html', 'My Italy guide'], ['/lake-como-hotels-ranked.html', 'Lake Como, ranked'], ['/notes/london-luxury-hotels-trip-report.html', 'My London trip report']]}
+  related={[['/italy.html', 'My Italy guide'], ['/italy-21-day-itinerary.html', '21 days in Italy'], ['/lake-como-hotels-ranked.html', 'Lake Como, ranked'], ['/notes/london-luxury-hotels-trip-report.html', 'My London trip report']]}
   formSubject="Italy trip report inquiry"
   placeholder="June 2027 · Rome, Amalfi, Como · 10 nights"
 />
