@@ -1,0 +1,76 @@
+---
+import Notes from '../../layouts/Notes.astro';
+const H = (s) => '/hotels/' + s + '.html';
+const sections = [
+  { html: `
+<p>Over three trips this year, I stayed at or toured 24 of London&rsquo;s top luxury hotels, including two in a hard hat before they open. I slept at 45 Park Lane, The Newman, Mandarin Oriental Hyde Park and St. Clement, and walked through everything else with the teams who run them: the suites, the spas, the back hallways, the rooms I&rsquo;d tell you to avoid.</p>
+<p>This is what I&rsquo;d tell a friend over dinner. Every hotel here is lovely, so the real question is which one is right for <i>your</i> trip ... which, in London more than anywhere, comes down to the neighborhood you want to wake up in.</p>
+<p>If you only read one line: <b>The Dorchester is my overall pick, The Emory is my personal favorite, and St. Clement is the best value in luxury London right now.</b> The rest of this explains why, and who should book what.</p>` },
+
+  { h2: 'My short list', id: 'short-list', html: `
+<ul>
+<li><b>Best overall:</b> <a href="${H('the-dorchester-london')}">The Dorchester</a> - the quintessential British hotel, freshly renovated, and it feels effortless.</li>
+<li><b>My personal favorite:</b> <a href="${H('the-emory-london')}">The Emory</a> - sixty suites on Hyde Park, the minibar included, a butler on WhatsApp.</li>
+<li><b>Best value:</b> <a href="${H('st-clement-london')}">St. Clement</a> - snacks, soft drinks, tea, coffee and laundry all included, on the Thames.</li>
+<li><b>Best first trip:</b> <a href="${H('rosewood-london')}">Rosewood London</a> - classic, central and generous.</li>
+<li><b>Best for return visitors:</b> <a href="${H('the-cadogan-london')}">The Cadogan</a> or <a href="${H('the-chancery-rosewood-london')}">The Chancery Rosewood</a>.</li>
+<li><b>Best service:</b> <a href="${H('the-dorchester-london')}">The Dorchester</a>, with <a href="${H('lanesborough-london')}">The Lanesborough</a> close behind.</li>
+<li><b>Most anticipated opening:</b> <a href="${H('cambridge-house-london')}">Cambridge House</a> and <a href="${H('waldorf-astoria-london-admiralty-arch')}">Waldorf Astoria Admiralty Arch</a>, both 2027.</li>
+</ul>` },
+
+  { h2: 'Why The Dorchester is my overall pick', id: 'dorchester', img: '/images/hotels/the-dorchester/promenade.jpg', alt: 'The Promenade at The Dorchester, London', cap: 'The Promenade, where afternoon tea happens', html: `
+<p>I went in expecting to love Claridge&rsquo;s and The Connaught the most. I left thinking The Dorchester does the classic London grand hotel better than anyone right now. The renovation has made the rooms some of the nicest in Mayfair, the Promenade is the best afternoon tea room in the city, and the service has that rare quality where nothing feels like effort.</p>
+<p>My favorite moment of the whole London trip happened here: I mentioned on a Saturday that my trousers needed hemming, and they were back in my room, done, two hours later. My butler told me they&rsquo;re happy to do anything you wish, as long as it&rsquo;s legal. That&rsquo;s the level you&rsquo;re paying for.</p>
+<p>Through me you get a guaranteed upgrade, 8am check-in and 8pm check-out. The same goes for its smaller sister <a href="${H('45-park-lane-london')}">45 Park Lane</a> next door, which I stayed at: 45 rooms, every one facing Hyde Park, moody and intimate, with Dorchester-quality beds.</p>` },
+
+  { h2: 'Claridge&rsquo;s or The Connaught ?', id: 'mayfair', html: `
+<p>This is the question I get the most, and they&rsquo;re both wonderful. <a href="${H('connaught-london')}">The Connaught</a> feels like a private members&rsquo; club: discreet, hushed, three Michelin stars from H&eacute;l&egrave;ne Darroze, and the martini trolley at the Connaught Bar. I saw two celebrities in the lobby in the space of an hour, which tells you who it&rsquo;s for.</p>
+<p><a href="${H('claridges-london')}">Claridge&rsquo;s</a> is livelier, with Art Deco floors below, contemporary designer suites up top, and a spa they dug six floors down, by hand. If you want the scene, Claridge&rsquo;s. If you want to disappear, The Connaught. And if you want the rooms, consider The Dorchester instead. I wrote the full <a href="/claridges-vs-the-connaught.html">Claridge&rsquo;s vs. The Connaught</a> comparison here.</p>` },
+
+  { h2: 'Staying on Hyde Park', id: 'hyde-park', img: '/images/hotels/the-emory/suite-park-view.jpg', alt: 'A suite at The Emory looking over Hyde Park', cap: 'The view from a park-side suite at The Emory', html: `
+<p><a href="${H('the-emory-london')}">The Emory</a> is my personal favorite in London. Every room is a suite, the full minibar is included (alcohol too, plus a bottle of wine or champagne each day), you message your butler on WhatsApp, and there are four floors of wellness underneath. It&rsquo;s connected to <a href="${H('the-berkeley-london')}">The Berkeley</a>, so you get a distinctly British, warm feel with Knightsbridge right outside. I&rsquo;d pick it over The Chancery Rosewood.</p>
+<p><a href="${H('mandarin-oriental-hyde-park-london')}">Mandarin Oriental Hyde Park</a>, where I stayed, sits right on the park with Harrods and Harvey Nichols a short walk away, and the service notices the little things. <a href="${H('lanesborough-london')}">The Lanesborough</a> has a butler in every room and rooms that are incredibly well kept; personally I&rsquo;d still stay at The Dorchester for classic style with a fresher renovation. And <a href="${H('the-peninsula-london')}">The Peninsula</a> is my pick for ultra-VIPs who want privacy and some of the biggest penthouses in London.</p>` },
+
+  { h2: 'On the river: Corinthia, Raffles, The Savoy and St. Clement', id: 'river', img: '/images/hotels/corinthia-london/view-london-eye.jpg', alt: 'The London Eye seen from the top of Corinthia London', cap: 'The London Eye from Corinthia', html: `
+<p><a href="${H('corinthia-london')}">Corinthia</a> and <a href="${H('raffles-london-owo')}">Raffles at The OWO</a> are neighbors on Whitehall, and they&rsquo;re a real decision. I prefer the rooms at Corinthia: light, fresh, and seven penthouses including the Royal Penthouse, which felt like a London townhouse on the roof. Raffles wins on the public spaces and the feel of the building: the Old War Office, nine restaurants, a butler for every room and daily history tours. Both have incredible gyms and spas; Raffles has the bigger pool. My short version: <a href="/corinthia-london-vs-raffles-london-owo.html">Corinthia for the rooms, Raffles for everything outside them</a>.</p>
+<p><a href="${H('the-savoy-london')}">The Savoy</a> is freshly refurbished, half the rooms face the Thames, and the American Bar is worth an evening on its own. It&rsquo;s a great pick for families and a first trip.</p>
+<p>And then <a href="${H('st-clement-london')}">St. Clement</a>, Nick Jones&rsquo;s new hotel near Somerset House, which surprised me more than anywhere. I half expected the service to be a little too cool. It wasn&rsquo;t: I was whisked inside and felt welcomed immediately, and so many of the team came from the Maybourne group that it shows. Snacks, soft drinks, tea, coffee, laundry and pressing are all included, plus the plushest bath mats and slippers I&rsquo;ve ever had. After 25+ hotels, I couldn&rsquo;t name another that gives you this much for the rate.</p>`, signup: true },
+
+  { h2: 'For families', id: 'families', html: `
+<p><a href="${H('the-goring-london')}">The Goring</a> is the warmest classic in London, still run by the family that built it in 1910, and connecting rooms are guaranteed at booking, which is rare. <a href="${H('rosewood-london')}">Rosewood London</a> in Holborn has big rooms and a great high tea, and it&rsquo;s my pick for a first trip with kids. For multi-generational groups, The Lanesborough&rsquo;s Royal Suite runs up to seven bedrooms.</p>` },
+
+  { h2: 'Cooler neighborhoods: Soho and Fitzrovia', id: 'soho', html: `
+<p>If Mayfair feels too formal, I&rsquo;d look at Kit Kemp&rsquo;s <a href="${H('ham-yard-hotel-london')}">Ham Yard</a>, a calm village between Soho and Mayfair with a rooftop, a cinema and a bowling alley, or <a href="${H('the-soho-hotel-london')}">The Soho Hotel</a>, which is quiet inside with the theaters right outside. <a href="${H('the-newman-london')}">The Newman</a> in Fitzrovia is a modern hotel in a real neighborhood, and it has a rooftop penthouse with its own sauna. <a href="${H('broadwick-soho-london')}">Broadwick Soho</a> is the most fun address on my list, with Warhol pieces on the walls.</p>` },
+
+  { h2: 'The two openings everyone&rsquo;s asking about', id: 'openings', img: '/images/hotels/waldorf-astoria-admiralty-arch/keith-at-the-arch.jpg', alt: 'Keith Pence at Admiralty Arch during a hard-hat tour', cap: 'Me at Admiralty Arch, before it opens', html: `
+<p>I toured both in a hard hat. <a href="${H('waldorf-astoria-london-admiralty-arch')}">Waldorf Astoria Admiralty Arch</a> is a hotel inside the arch at the head of The Mall, with the Royal Suite sitting directly above the central gate, looking straight down to Buckingham Palace. I toured the Admiral and Victory Residences, and you can see <a href="/waldorf-astoria-admiralty-arch-suites-london.html">every suite with its floor plan here</a>. It&rsquo;s the opening I&rsquo;m most excited to send families to.</p>
+<p><a href="${H('cambridge-house-london')}">Cambridge House</a> is a Grade I Piccadilly mansion from the 1750s, empty since 1999, now restored by the Reuben family and run by Auberge. Six signature suites on the Piano Nobile connect into one private floor. Here&rsquo;s my <a href="/waldorf-astoria-admiralty-arch-vs-cambridge-house.html">side-by-side of the two</a>.</p>` },
+
+  { h2: 'How I&rsquo;d book it', id: 'book', html: `
+<p>Booking through me costs the same as booking direct. At most of these hotels I can add daily breakfast, a hotel credit and an upgrade or early check-in when available, and at a few (45 Park Lane, The Dorchester, Admiralty Arch) the upgrade and check-in times are guaranteed. The bigger thing is the room: I&rsquo;ve walked these floors, so I&rsquo;ll tell you which side of the building to be on and which category is worth the jump.</p>
+<p>My full <a href="/london.html">London guide</a> has all 24 hotels side by side, with a map and a compare tool. If you&rsquo;re weighing two or three, send them to me below and I&rsquo;ll tell you which I&rsquo;d book for your dates.</p>` },
+];
+const faq = [
+  ['What is the best luxury hotel in London ?', 'My overall pick is The Dorchester, for the renovated rooms, the service and the quintessential British experience. My personal favorite is The Emory, and the best value right now is St. Clement.'],
+  ['Claridge&rsquo;s or The Connaught ?', 'Claridge&rsquo;s if you want energy and a scene, The Connaught if you want a discreet, members&rsquo;-club feel. If the room itself matters most, I&rsquo;d look at The Dorchester.'],
+  ['Which London hotel is best on Hyde Park ?', 'The Emory for all-suite privacy, Mandarin Oriental Hyde Park for being right on the park, 45 Park Lane for a park view from every room.'],
+  ['What new luxury hotels are opening in London in 2027 ?', 'Waldorf Astoria London Admiralty Arch, opening early 2027, and Cambridge House by Auberge, with first stays from April 2027.'],
+];
+---
+<Notes
+  slug="london-luxury-hotels-trip-report"
+  seoTitle="I Toured 24 London Luxury Hotels: My Honest Picks (2026)"
+  title="I toured 24 of London&rsquo;s best hotels. Here&rsquo;s where I&rsquo;d stay."
+  description="A travel advisor's honest trip report from 24 London luxury hotels: The Dorchester, The Emory, Claridge's, The Connaught, Corinthia, Raffles, St. Clement and the 2027 openings."
+  kicker="Trip report &middot; London &middot; 2026"
+  date="2026-12-04"
+  dateLabel="December 2026"
+  hero="/images/hotels/the-dorchester/exterior-night.jpg"
+  heroAlt="The Dorchester on Park Lane at night"
+  deck="Four stays, twenty site visits and two hard-hat tours. The short version, and who should book what."
+  sections={sections}
+  faq={faq}
+  related={[['/london.html', 'My London guide'], ['/claridges-vs-the-connaught.html', 'Claridge&rsquo;s vs. The Connaught'], ['/notes/italy-luxury-hotels-trip-report.html', 'My Italy trip report']]}
+  formSubject="London trip report inquiry"
+  placeholder="May 2027 · 4 nights · first trip"
+/>

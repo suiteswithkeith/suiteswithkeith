@@ -1,0 +1,112 @@
+---
+import Layout from './Layout.astro';
+const { slug, title, seoTitle, description, kicker, date, dateLabel, hero, heroAlt, deck, sections, faq = [], related = [], formSubject, placeholder } = Astro.props;
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: title.replace(/&rsquo;/g, '’').replace(/&amp;/g, '&'),
+  description,
+  datePublished: date,
+  dateModified: date,
+  image: 'https://suiteswithkeith.com' + hero,
+  author: { '@type': 'Person', name: 'Keith Pence', url: 'https://suiteswithkeith.com/about.html' },
+  publisher: { '@type': 'Organization', name: 'Suites With Keith', url: 'https://suiteswithkeith.com/' },
+  mainEntityOfPage: 'https://suiteswithkeith.com/notes/' + slug + '.html',
+};
+const strip = (s) => s.replace(/<[^>]+>/g, '').replace(/&rsquo;/g, '’').replace(/&amp;/g, '&').replace(/&pound;/g, '£').replace(/&middot;/g, '·').replace(/&eacute;/g, 'é').replace(/&agrave;/g, 'à');
+const faqLd = faq.length ? { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: strip(q), acceptedAnswer: { '@type': 'Answer', text: strip(a) } })) } : null;
+---
+<Layout canonical={'notes/' + slug + '.html'} title={seoTitle} description={description} preload={hero} ctaLabel="Plan this trip with me">
+<script type="application/ld+json" slot="head" set:html={JSON.stringify(ld)} />
+{faqLd && <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />}
+
+<header class="hero" style="min-height:min(70svh,640px);">
+  <img class="hero-img" src={hero} alt={heroAlt} fetchpriority="high" />
+  <div class="container">
+    <p class="eyebrow" set:html={kicker} />
+    <h1 class="display-xl" style="margin-top:18px; max-width:18ch;" set:html={title} />
+    <p class="sub" set:html={deck} />
+    <p class="nt-by">By Keith Pence &middot; {dateLabel}</p>
+  </div>
+</header>
+
+<article class="section nt">
+  <div class="container nt-body">
+    {sections.map((s) => (
+      <>
+        {s.h2 && <h2 class="nt-h2" id={s.id} set:html={s.h2} />}
+        {s.img && <figure class="nt-fig"><img src={s.img} alt={s.alt} loading="lazy" decoding="async" />{s.cap && <figcaption set:html={s.cap} />}</figure>}
+        {s.html && <Fragment set:html={s.html} />}
+        {s.signup && (
+          <aside class="nt-sign" id="newsletter">
+            <span class="eyebrow">The Letter</span>
+            <p class="nt-sign-h">Be first to hear about soft openings and early stays.</p>
+            <p class="nt-sign-p">New openings, the rooms worth asking for, and the occasional rate I can&rsquo;t post publicly. A few times a month, from me.</p>
+            <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="f7386044-3940-49ca-ab13-051728385b6d"></script>
+          </aside>
+        )}
+      </>
+    ))}
+
+    {faq.length > 0 && (
+      <section class="nt-faq">
+        <h2 class="nt-h2">Quick answers</h2>
+        {faq.map(([q, a]) => (<details><summary set:html={q} /><p set:html={a} /></details>))}
+      </section>
+    )}
+
+    {related.length > 0 && (
+      <p class="nt-rel"><b>Keep reading:</b> {related.map(([h, l], i) => (<><a href={h} set:html={l} />{i < related.length - 1 && ' · '}</>))}</p>
+    )}
+  </div>
+</article>
+
+<section class="section inquire band on-shadow" id="inquire" style="scroll-margin-top:70px;">
+  <div class="container">
+    <span class="eyebrow reveal" style="display:block; margin-bottom:16px;">Plan it with me</span>
+    <h2 class="display-l reveal">When are you thinking ?</h2>
+    <p class="deck reveal" style="margin:18px auto 0; max-width:46ch;">Tell me your dates and who&rsquo;s coming. I&rsquo;ll tell you which of these I&rsquo;d book for you, and what I can add.</p>
+    <form class="inquire-form reveal" action="https://formspree.io/f/mjgnadov" method="POST">
+      <input type="hidden" name="_subject" value={formSubject} />
+      <input type="hidden" name="page" value={'notes/' + slug} />
+      <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
+      <div class="step1">
+        <label for="q-when" style="color:var(--band-ash);">When are you thinking ?</label>
+        <input id="q-when" type="text" name="travel_dates" placeholder={placeholder} required autocomplete="off" />
+      </div>
+      <div class="step2">
+        <label for="q-name" style="color:var(--band-ash);">And where do I send the plan ?</label>
+        <input id="q-name" type="text" name="name" placeholder="Name" required autocomplete="name" />
+        <input id="q-email" type="email" name="email" placeholder="Email" required autocomplete="email" />
+        <label for="q-details" style="margin-top:2px; color:var(--band-ash);">Anything else ? Hotels you&rsquo;re weighing, occasion (optional)</label>
+        <input id="q-details" type="text" name="details" placeholder="Couple · anniversary · torn between two" autocomplete="off" />
+        <label style="display:flex; gap:10px; align-items:center; margin-top:6px; color:var(--band-ash); font-size:.9rem;"><input type="checkbox" name="newsletter_opt_in" value="yes" checked style="width:auto; margin:0;" /> Add me to The Letter for early access to new openings</label>
+      </div>
+      <button type="submit" class="btn" data-gtag-label="notes_inquiry_send" data-gtag-location="notes">Send</button>
+      <p class="status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</Layout>
+
+<style>
+  .nt-by { margin-top: 18px; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: rgba(242,239,230,.85); }
+  .nt-body { max-width: 720px; }
+  .nt-body :global(p) { font-size: 1.12rem; line-height: 1.75; margin: 0 0 1.15em; color: var(--ink); }
+  .nt-body :global(ul) { margin: 0 0 1.3em; padding-left: 1.1em; }
+  .nt-body :global(li) { font-size: 1.08rem; line-height: 1.65; margin-bottom: .55em; }
+  .nt-body :global(a) { color: var(--brass, #836229); }
+  .nt-h2 { font-family: var(--display); font-weight: 400; font-size: clamp(1.7rem, 3.4vw, 2.3rem); line-height: 1.15; margin: 2.2em 0 .7em; scroll-margin-top: 80px; }
+  .nt-fig { margin: 1.6em 0; }
+  .nt-fig img { width: 100%; height: auto; display: block; }
+  .nt-fig figcaption { font-size: .85rem; color: var(--ash); margin-top: 8px; }
+  .nt-sign { margin: 2.4em 0; padding: 28px 26px; border: 1px solid var(--brass, #BE975A); background: var(--paper, #FBFAF6); }
+  .nt-sign-h { font-family: var(--display); font-size: 1.6rem !important; line-height: 1.2 !important; margin: 10px 0 8px !important; }
+  .nt-sign-p { font-size: 1rem !important; color: var(--ash) !important; }
+  .nt-faq { margin-top: 2.6em; }
+  .nt-faq details { border-bottom: 1px solid var(--hairline, rgba(0,0,0,.12)); }
+  .nt-faq summary { cursor: pointer; padding: 16px 0; font-family: var(--display); font-size: 1.2rem; list-style: none; }
+  .nt-faq summary::-webkit-details-marker { display: none; }
+  .nt-faq details p { font-size: 1.02rem !important; }
+  .nt-rel { margin-top: 2em; font-size: 1rem !important; }
+</style>
