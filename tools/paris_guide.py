@@ -117,7 +117,7 @@ KNOW = [
     ("Book the big tables ahead.", "Pl&eacute;nitude, Hakuba and the best hotel restaurants fill up. Send me your dates and I&rsquo;ll have the concierge teams line them up with the rooms."),
 ]
 
-RZ, PA = "ritz-paris", "hotel-plaza-athenee-paris"
+RZ, PA, BR, BG = "ritz-paris", "hotel-plaza-athenee-paris", "le-bristol-paris", "bulgari-hotel-paris"
 
 
 def L(slug, text):
@@ -126,33 +126,37 @@ def L(slug, text):
 
 FAQ = [
     ("What is the best hotel in Paris?",
-     f"It depends on the trip. For the definitive milestone stay, {L(RZ, 'the Ritz')}. For the most complete rooms and the best food, {L(CB, 'Cheval Blanc')}. For warm, discreet service and the most walkable address, {L(LM, 'Le Meurice')}, where I stayed. For the Left Bank, {L(LU, 'Lutetia')}. Tell me who&rsquo;s traveling and I&rsquo;ll match you."),
+     f"It depends on the trip. For the definitive milestone stay, {L(RZ, 'the Ritz')}. For the most complete rooms and the best food, {L(CB, 'Cheval Blanc')}. For warm, discreet service and the most walkable address, {L(LM, 'Le Meurice')}, where I stayed. For privacy and the best wellness in the city, {L(BG, 'Bulgari')}. For the Left Bank, {L(LU, 'Lutetia')}. Tell me who&rsquo;s traveling and I&rsquo;ll match you."),
     ("Should I stay on the Left Bank or the Right Bank in Paris?",
      f"For a first trip, the Right Bank: {L(CR, 'the Crillon')} on the Concorde, {L(LM, 'Le Meurice')} on the Tuileries, {L(RZ, 'the Ritz')} on Place Vend&ocirc;me or {L(CB, 'Cheval Blanc')} on the Seine. If you&rsquo;ve done Paris before, try the Left Bank: {L(LU, 'Lutetia')} or {L(JK, 'J.K. Place')}."),
     ("Which Paris hotels have Eiffel Tower views?",
-     f"At {L(LM, 'Le Meurice')}, the Prestige Suite, Eiffel View and the Belle Etoile penthouse terrace. At {L(CR, 'the Crillon')}, the signature suites, including Suite Bernstein&rsquo;s terrace. At {L(CB, 'Cheval Blanc')}, the Eiffel Tower Suites, the top-floor junior suites and Langosteria. At {L(LU, 'Lutetia')}, the two penthouse suites&rsquo; private rooftops. At {L(PA, 'the Plaza Ath&eacute;n&eacute;e')}, partial views from the Avenue Montaigne side. In almost every case it&rsquo;s a suite thing, so tell me early."),
+     f"The surest is {L(BG, 'Bulgari')}, where every Signature Suite and the Penthouse comes with a guaranteed view. For other Bulgari rooms, I know who to ask and request a high floor the day before you arrive. At {L(LM, 'Le Meurice')}, the Prestige Suite, Eiffel View and the Belle Etoile penthouse terrace. At {L(CR, 'the Crillon')}, the signature suites, including Suite Bernstein&rsquo;s terrace. At {L(CB, 'Cheval Blanc')}, the Eiffel Tower Suites, the top-floor junior suites and Langosteria. At {L(LU, 'Lutetia')}, the two penthouse suites&rsquo; private rooftops. At {L(BR, 'Le Bristol')}, the top-floor suites. At {L(PA, 'the Plaza Ath&eacute;n&eacute;e')}, partial views from the Avenue Montaigne side. In almost every case it&rsquo;s a suite thing, so tell me early."),
     ("Which Paris hotel has the best suite?",
-     f"The Belle Etoile Suite at {L(LM, 'Le Meurice')}: a seventh-floor penthouse with a terrace wrapping 360 degrees over the Tuileries, the Eiffel Tower and the rooftops of Paris. Close behind: the private rooftops of {L(LU, 'Lutetia')}&rsquo;s penthouse suites and Suite Bernstein&rsquo;s terrace at {L(CR, 'the Crillon')}. See <a href=\"/le-meurice-belle-etoile-suite-paris.html\">the Belle Etoile Suite</a>."),
+     f"The Belle Etoile Suite at {L(LM, 'Le Meurice')}: a seventh-floor penthouse with a terrace wrapping 360 degrees over the Tuileries, the Eiffel Tower and the rooftops of Paris. Close behind: the Eden Suite at {L(BR, 'Le Bristol')}, with a 1,500-square-foot terrace and its own private spa, the private rooftops of {L(LU, 'Lutetia')}&rsquo;s penthouse suites and Suite Bernstein&rsquo;s terrace at {L(CR, 'the Crillon')}. See <a href=\"/le-meurice-belle-etoile-suite-paris.html\">the Belle Etoile Suite</a>."),
     ("Which Paris hotel is best for shopping?",
-     f"{L(PA, 'The Plaza Ath&eacute;n&eacute;e')}, with the couture houses of Avenue Montaigne outside the door. For fine jewelry, {L(RZ, 'the Ritz')} on Place Vend&ocirc;me. On the Left Bank, {L(LU, 'Lutetia')}, steps from Le Bon March&eacute;, with the Herm&egrave;s flagship next door. {L(CB, 'Cheval Blanc')} sits atop La Samaritaine, with a Dior boutique inside."),
+     f"{L(PA, 'The Plaza Ath&eacute;n&eacute;e')}, with the couture houses of Avenue Montaigne outside the door. For fine jewelry, {L(RZ, 'the Ritz')} on Place Vend&ocirc;me. On the Left Bank, {L(LU, 'Lutetia')}, steps from Le Bon March&eacute;, with the Herm&egrave;s flagship next door. {L(CB, 'Cheval Blanc')} sits atop La Samaritaine, with a Dior boutique inside, and {L(BR, 'Le Bristol')} is on the Faubourg Saint-Honor&eacute;."),
     ("Which Paris hotel is best for privacy?",
-     f"{L(LM, 'Le Meurice')} for discretion at palace scale: polished, personal and never a scene. For something smaller, {L(JK, 'J.K. Place')}: 29 rooms on a quiet residential street, where the team knows you by name. At {L(RZ, 'the Ritz')}, the private Cambon entrance lets you skip the crowds on Vend&ocirc;me."),
+     f"{L(BG, 'Bulgari')}: 76 rooms that feel like a private residence, a discreet reception, and a private entrance, private parking and private floor access for VIPs. {L(LM, 'Le Meurice')} for discretion at palace scale: polished, personal and never a scene. For something smaller, {L(JK, 'J.K. Place')}: 29 rooms on a quiet residential street, where the team knows you by name. At {L(RZ, 'the Ritz')}, the private Cambon entrance lets you skip the crowds on Vend&ocirc;me."),
     ("Which Paris hotel is best to see and be seen?",
      f"{L(PA, 'The Plaza Ath&eacute;n&eacute;e')} on Avenue Montaigne, with its red awnings and buzzing courtyard. For a local, Left Bank crowd, {L(LU, 'Lutetia')}, with live music in the bar Thursday to Saturday."),
     ("Which Paris hotel has the best spa and pool?",
-     f"{L(CB, 'Cheval Blanc')}, with the Dior Spa and a 30-meter pool, the longest hotel pool in Paris. {L(RZ, 'The Ritz')} has the Ritz Club, a gilded pool that looks like a Roman bath. {L(LU, 'Lutetia')}&rsquo;s 55-foot pool and gym are filled with daylight, and {L(JK, 'J.K. Place')} has a pool, sauna and gym, rare for a hotel of 29 rooms."),
+     f"{L(BG, 'Bulgari')} for the most complete wellness: the largest hotel gym I saw in Paris, a red-light bed, an ice bath and private coaching. {L(CB, 'Cheval Blanc')}, with the Dior Spa and a 30-meter pool, the longest hotel pool in Paris. {L(BR, 'Le Bristol')} has its pool up on the sixth floor. {L(RZ, 'The Ritz')} has the Ritz Club, a gilded pool that looks like a Roman bath. {L(LU, 'Lutetia')}&rsquo;s 55-foot pool and gym are filled with daylight, and {L(JK, 'J.K. Place')} has a pool, sauna and gym, rare for a hotel of 29 rooms."),
     ("Which Paris luxury hotels have a pool?",
-     f"{L(CB, 'Cheval Blanc')}, {L(RZ, 'the Ritz')}, {L(LU, 'Lutetia')}, {L(CR, 'the Crillon')} and {L(JK, 'J.K. Place')}. {L(LM, 'Le Meurice')} and {L(PA, 'the Plaza Ath&eacute;n&eacute;e')} don&rsquo;t have one."),
+     f"{L(CB, 'Cheval Blanc')}, {L(BG, 'Bulgari')}, {L(RZ, 'the Ritz')}, {L(BR, 'Le Bristol')} (on the sixth floor), {L(LU, 'Lutetia')}, {L(CR, 'the Crillon')} and {L(JK, 'J.K. Place')}. {L(LM, 'Le Meurice')} and {L(PA, 'the Plaza Ath&eacute;n&eacute;e')} don&rsquo;t have one."),
+    ("Which Paris hotel has the best gym?",
+     f"{L(BG, 'Bulgari')}: the largest hotel gym I saw in Paris, with a red-light bed, an ice bath and private coaching. {L(BR, 'Le Bristol')} recently doubled its gym, adding free weights, a coaching room and reformer Pilates, and {L(LU, 'Lutetia')}&rsquo;s gym is filled with daylight."),
+    ("Which Paris hotels have a garden?",
+     f"{L(BR, 'Le Bristol')} has about 12,000 square feet of garden, open for lunch, dinner and tea from April to October. {L(BG, 'Bulgari')} has one too, rare in the Golden Triangle, and {L(JK, 'J.K. Place')} moves dinner into its courtyard in summer."),
     ("Which Paris hotel is best for a honeymoon?",
      f"{L(RZ, 'The Ritz')}, for the honeymoon that has to be perfect. For a balcony with a view, the signature suite at {L(LU, 'Lutetia')}, the most romantic I saw in Paris. For Paris at its most contemporary, a winter-garden junior suite on the Seine at {L(CB, 'Cheval Blanc')}."),
     ("Which Paris hotel is best for first-time visitors?",
      f"{L(LM, 'Le Meurice')}. It faces the Tuileries, with the Louvre, Place Vend&ocirc;me and the Concorde all on foot; I once walked almost 10 miles in a day from here without needing a taxi. {L(RZ, 'The Ritz')} is the other classic first great Paris trip."),
     ("Which Paris hotel is best for families?",
-     f"{L(LU, 'Lutetia')} guarantees connecting rooms at booking and has a kids&rsquo; program and children&rsquo;s pool hours. About 80 percent of rooms at {L(RZ, 'the Ritz')} connect, and its pool has no restricted hours for children. {L(CB, 'Cheval Blanc')} connects rooms in every combination, and at {L(CR, 'the Crillon')} a suite connects to a room."),
+     f"{L(LU, 'Lutetia')} guarantees connecting rooms at booking and has a kids&rsquo; program and children&rsquo;s pool hours. The Imperial Suite at {L(BR, 'Le Bristol')} opens into a three-bedroom apartment with a kitchen. About 80 percent of rooms at {L(RZ, 'the Ritz')} connect, and its pool has no restricted hours for children. {L(CB, 'Cheval Blanc')} connects rooms in every combination, and at {L(CR, 'the Crillon')} a suite connects to a room."),
     ("Which Paris hotel has the best restaurants?",
-     f"{L(CB, 'Cheval Blanc')}: four restaurants, with six Michelin stars across Pl&eacute;nitude, Hakuba and Le Tout-Paris, plus Langosteria. For a livelier, more local dining room, {L(LU, 'Lutetia')}; for a grill Parisians love, Nonos at {L(CR, 'the Crillon')}; for two Michelin stars under a painted ceiling, Alain Ducasse at {L(LM, 'Le Meurice')}."),
+     f"{L(CB, 'Cheval Blanc')}: four restaurants, with six Michelin stars across Pl&eacute;nitude, Hakuba and Le Tout-Paris, plus Langosteria. For a livelier, more local dining room, {L(LU, 'Lutetia')}; for a grill Parisians love, Nonos at {L(CR, 'the Crillon')}; for two Michelin stars under a painted ceiling, Alain Ducasse at {L(LM, 'Le Meurice')}; for Italian, Niko Romito at {L(BG, 'Bulgari')}."),
     ("Which Paris hotel has the best bar?",
-     f"Bar Hemingway at {L(RZ, 'the Ritz')}: 26 seats, no music and the most storied bar in Paris. For live music and a local crowd, {L(LU, 'Lutetia')}."),
+     f"Bar Hemingway at {L(RZ, 'the Ritz')}: 26 seats, no music and the most storied bar in Paris. For live music, {L(LU, 'Lutetia')}, with a local crowd, or {L(BG, 'Bulgari')}."),
     ("Where is the best afternoon tea in Paris?",
      f"Le Dal&iacute; at {L(LM, 'Le Meurice')}, with pastries by C&eacute;dric Grolet. In winter, the chalet beside the ice rink at {L(PA, 'the Plaza Ath&eacute;n&eacute;e')}."),
     ("Which Paris hotels have balconies or terraces?",
