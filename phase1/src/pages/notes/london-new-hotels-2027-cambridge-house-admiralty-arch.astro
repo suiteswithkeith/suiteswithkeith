@@ -1,0 +1,94 @@
+---
+import Notes from '../../layouts/Notes.astro';
+const H = (s) => '/hotels/' + s + '.html';
+const WA = '/images/hotels/waldorf-astoria-admiralty-arch/';
+const CH = '/images/hotels/cambridge-house/';
+const F = (img, alt, cap) => ({ img, alt, cap });
+const sections = [
+  { html: `
+<p>In November 2026 I put on a hard hat and toured London&rsquo;s two most anticipated hotel openings of 2027: <a href="${H('waldorf-astoria-london-admiralty-arch')}">Waldorf Astoria London Admiralty Arch</a> and <a href="${H('cambridge-house-london')}">Cambridge House</a>, from Auberge Collection. Both are historic landmarks that have sat empty or off-limits for years, both open in early 2027, and they&rsquo;re only about 19 minutes apart on foot.</p>
+<p>I&rsquo;ve walked through a lot of new hotels, and these are the two I&rsquo;m most excited to send people to next year. They&rsquo;re also very different, so here&rsquo;s what I saw, who I think each one is for, and how to get on the books early.</p>
+<p>The short version: <b>Admiralty Arch is royal London, and the opening I&rsquo;m most excited to send families to. Cambridge House is a Piccadilly mansion that feels like a private home, and my pick for a design-led stay or a big celebration.</b></p>
+<p class="nt-note">Just as a heads up: both were still construction sites when I visited. The photos marked &ldquo;my photo&rdquo; are mine; everything else is the hotels&rsquo; own renderings, labeled as such. I&rsquo;ll update this once they open and I&rsquo;ve stayed.</p>` },
+
+  { h2: 'Waldorf Astoria Admiralty Arch: sleeping inside the arch', id: 'admiralty-arch',
+    media: [F(WA + 'keith-at-the-arch.jpg', 'Keith in front of Admiralty Arch before the hotel opens', 'Me at the arch, November 2026 (my photo)'), F(WA + 'view-down-the-mall.jpg', 'The view from a window inside Admiralty Arch straight down The Mall to Buckingham Palace', 'From inside, straight down The Mall to the palace (my photo)')],
+    html: `
+<p>Admiralty Arch was commissioned by King Edward VII in memory of Queen Victoria, and it still stands at the head of The Mall, facing Buckingham Palace. Royal processions pass through it, and the central gate only opens for the sovereign. For most of its life it was a government building, home to senior figures of the Royal Navy, and Winston Churchill had an office here.</p>
+<p>After more than a decade in development, it opens as a Waldorf Astoria in early 2027. There are 114 keys (85 rooms and 29 suites) across six floors in two wings, every room faces outward, and triple glazing means you won&rsquo;t hear the street. Standard rooms are classically British, the Signature Suites each have their own bolder style, and the residences lean contemporary, which is more my personal taste.</p>
+<p>A few things I loved: check-in happens in your room, so there&rsquo;s no queue at a desk. Caf&eacute; Boulud is on the roof with terrace tables looking toward the palace, Clare Smyth&rsquo;s Coreus is on the ground floor, and there&rsquo;s the Peacock Bar plus a speakeasy below.</p>` },
+
+  { h2: 'The suites at Admiralty Arch', id: 'arch-suites',
+    media: [F(WA + 'nelson-suite-terrace.jpg', 'The Nelson Suite roof terrace at Waldorf Astoria Admiralty Arch, rendering', 'The Nelson Suite roof terrace (rendering)'), F(WA + 'residence-bedroom.jpg', 'A residence bedroom at Waldorf Astoria Admiralty Arch, rendering', 'A residence bedroom (rendering)')],
+    html: `
+<ul>
+<li><b>The Royal Suite</b> sits directly above the central arch: 182 m&sup2;, with views down The Mall to Buckingham Palace and over Trafalgar Square, dining for ten, and connecting rooms through either wing. From around &pound;18,000 a night. For a royal procession, there&rsquo;s nothing like it.</li>
+<li><b>The Bridge Suite</b> is the smaller, more accessible way to sleep in the arch itself: 44 m&sup2;, inside the arch&rsquo;s historic passage, designed like the bridge of a ship.</li>
+<li><b>The residences</b> are in the north wing, with their own entrance, private staircase and lift. I toured the Admiral Residence (221 m&sup2;, two bedrooms, the former home of the First Sea Lord) and the Victory Residence, the largest at 279 m&sup2;.</li>
+<li><b>The Nelson Suite</b> is the penthouse, with a skylit bedroom and a private roof terrace bigger than the suite itself.</li>
+</ul>
+<p>I wrote up <a href="/waldorf-astoria-admiralty-arch-suites-london.html">every suite at Admiralty Arch with its floor plan here</a>.</p>
+<p><b>Why it&rsquo;s my family pick:</b> connecting rooms in lots of configurations, from a Grand Deluxe with two Superiors to a Signature Suite as four bedrooms. That&rsquo;s rarer in central London than you&rsquo;d think.</p>`, signup: true },
+
+  { h2: 'Cambridge House: a Piccadilly mansion, reopened', id: 'cambridge-house',
+    media: [F(CH + 'hard-hat-facade.jpg', 'The facade of Cambridge House on Piccadilly during the hard-hat tour', 'The facade on Piccadilly (my photo)'), F(CH + 'hard-hat-gate.jpg', 'The gates of Cambridge House during the hard-hat tour', 'Through the gates, November 2026 (my photo)')],
+    html: `
+<p><a href="${H('cambridge-house-london')}">Cambridge House</a> is a Grade I listed mansion on Piccadilly, begun in the 1750s for the Earl of Egremont. It was the Naval and Military Club for well over a century, until 1999, and has sat empty ever since. The Reuben family restored it, and Auberge Collection will run it.</p>
+<p>The idea is a hotel that doesn&rsquo;t feel like a hotel. You arrive through a private forecourt, and the spaces are called the hall, the study and the gallery, as if it were a private house. In feel, I&rsquo;d put it between the history of The Lanesborough and the modernity of The Chancery Rosewood: the architecture is all heritage, and the furnishings are contemporary. Interiors are by Jean-Louis Deniot and Laura Gonzalez, and the Reuben family&rsquo;s art collection, with works by Richard Prince, Sterling Ruby and Robert Rauschenberg, goes on public view for the first time.</p>
+<p>It opens February 1, 2027, with first stays from April 1.</p>` },
+
+  { h2: 'The Piano Nobile, and the rest of the house', id: 'piano-nobile',
+    media: [F(CH + 'suite-sitting-room.jpg', 'A suite sitting room at Cambridge House, rendering', 'A Piano Nobile suite (rendering)'), F(CH + 'courtyard-dining.jpg', 'Dining in the courtyard at Cambridge House, rendering', 'The courtyard (rendering)')],
+    html: `
+<p>The showpiece is the Piano Nobile: six signature suites, each decorated differently and named for a figure from the house&rsquo;s history, that can all connect into one private floor of about 6,500 square feet with six bedrooms. For a big family or a milestone weekend with friends, that&rsquo;s the one I&rsquo;d ask about. The largest single suite is the Dolphus Suite, about 1,200 square feet with a private terrace over the courtyard.</p>
+<p>Rooms start around &pound;1,250 a night for 400 to 550 square feet. On the Piano Nobile, the Victoria Suite starts around &pound;5,000, mid-tier suites run &pound;10,000 to &pound;15,000, and the top suites &pound;20,000 to &pound;25,000.</p>
+<ul>
+<li><b>Majors</b>, the signature restaurant with Major Food Group, plus the Orangerie for private dining.</li>
+<li><b>The In and Out Bar</b>, the Rose Room and the Bay Room for coffee, all-day dining and a contemporary afternoon tea.</li>
+<li><b>The Reuben Bar</b>, with a cigar lounge.</li>
+<li><b>A Roman bathhouse</b> across three floors underground, built around water rituals.</li>
+<li><b>Shepherd Market</b> right next door, one of the last real villages in Mayfair.</li>
+</ul>` },
+
+  { h2: 'So which one should you book ?', id: 'which', html: `
+<p>They&rsquo;re both going to be special, so it comes down to the trip:</p>
+<ul>
+<li><b>Book Admiralty Arch</b> for families who need connecting rooms, a royal occasion, a first trip to London where you want to walk to the palace, the National Gallery and the West End, or anyone who wants to sleep inside a piece of history.</li>
+<li><b>Book Cambridge House</b> for couples who love design and art, London regulars who&rsquo;ve done the classics, or a big group that wants a whole floor to itself on Piccadilly.</li>
+</ul>
+<p>I put them side by side in <a href="/waldorf-astoria-admiralty-arch-vs-cambridge-house.html">Admiralty Arch vs Cambridge House</a>, and I&rsquo;ve compared each one with the classics: <a href="/waldorf-astoria-admiralty-arch-vs-the-connaught.html">Admiralty Arch vs The Connaught</a> and <a href="/cambridge-house-vs-claridges.html">Cambridge House vs Claridge&rsquo;s</a>. My <a href="/london.html">London guide</a> has every hotel I&rsquo;ve seen.</p>` },
+
+  { h2: 'How to get in early', id: 'book', html: `
+<p>New openings fill fast, especially the suites and the first few months, so I&rsquo;d get your dates in now. Booking through me costs the same as booking direct, and you get:</p>
+<ul>
+<li><b>At Admiralty Arch:</b> a guaranteed upgrade at booking on Grand Deluxe or above, guaranteed 8am check-in, daily breakfast for two and a $100 hotel credit.</li>
+<li><b>At Cambridge House:</b> daily full breakfast for two per bedroom, a &pound;75 hotel credit, and an upgrade, early check-in and late check-out when available.</li>
+</ul>
+<p>I know both teams, so I&rsquo;ll brief them on you before you arrive. Send me your dates below and I&rsquo;ll tell you which one I&rsquo;d book for you guys !</p>` },
+];
+const faq = [
+  ['When does Waldorf Astoria Admiralty Arch open ?', 'In early 2027, after more than a decade in development. I can take bookings now.'],
+  ['When does Cambridge House London open ?', 'February 1, 2027, with first stays from April 1, 2027.'],
+  ['Which is better, Admiralty Arch or Cambridge House ?', 'Admiralty Arch for families, royal London and connecting rooms. Cambridge House for design, art and big groups who want the six-suite Piano Nobile as a private floor.'],
+  ['How much is the Royal Suite at Admiralty Arch ?', 'From around £18,000 a night. It sits directly above the central arch, with views down The Mall to Buckingham Palace.'],
+  ['How much does Cambridge House cost ?', 'Rooms start around £1,250 a night. Piano Nobile suites run from about £5,000 to £25,000.'],
+  ['Who runs Cambridge House ?', 'Auberge Collection, for the Reuben family, who restored the Grade I listed mansion.'],
+];
+---
+<Notes
+  slug="london-new-hotels-2027-cambridge-house-admiralty-arch"
+  seoTitle="New London Hotels 2027: Cambridge House & Waldorf Astoria Admiralty Arch, First Look"
+  title="I toured London&rsquo;s two biggest 2027 openings in a hard hat."
+  description="A first look at London's most anticipated new hotels of 2027, Waldorf Astoria Admiralty Arch and Auberge's Cambridge House: the suites, prices, opening dates and which to book."
+  kicker="First look &middot; London &middot; Opening 2027"
+  date="2026-12-05"
+  dateLabel="December 2026"
+  hero="/images/hotels/waldorf-astoria-admiralty-arch/arch-at-dusk.jpg"
+  heroAlt="Admiralty Arch at dusk at the head of The Mall in London"
+  deck="Waldorf Astoria Admiralty Arch and Cambridge House, both opening early 2027. What&rsquo;s coming, the suites to ask for, and where I&rsquo;d send you."
+  sections={sections}
+  faq={faq}
+  related={[['/hotels/waldorf-astoria-london-admiralty-arch.html', 'Admiralty Arch first look'], ['/hotels/cambridge-house-london.html', 'Cambridge House first look'], ['/notes/london-luxury-hotels-trip-report.html', 'My London trip report'], ['/london.html', 'My London guide']]}
+  formSubject="London 2027 openings inquiry"
+  placeholder="May 2027 · London · 4 nights"
+/>
