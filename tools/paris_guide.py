@@ -23,7 +23,7 @@ CR, LM, CB, LU, JK = ("hotel-de-crillon-paris", "le-meurice-paris", "cheval-blan
 
 AREAS = ["Golden Triangle", "Concorde, Vend&ocirc;me &amp; Tuileries", "Louvre &amp; Pont Neuf", "Left Bank"]
 RZ, PA, BR, BG = "ritz-paris", "hotel-plaza-athenee-paris", "le-bristol-paris", "bulgari-hotel-paris"
-LR = "la-reserve-paris"
+LR, GV = "la-reserve-paris", "four-seasons-george-v-paris"
 
 # order = the order of the hotel-by-hotel section
 H = {
@@ -155,8 +155,20 @@ H = {
                     ("Dark downstairs, bright upstairs.", "The public rooms are moody Empire; the rooms are light and generous.")],
              verdict="My pick for travelers who have done Paris and want it quieter.",
              best_for="Return visitors, discretion, couples"),
+    GV: dict(name="Four Seasons Hotel George V", plain="Four Seasons Hotel George V", anchor="george-v", brand="Four Seasons",
+             area=AREAS[0], where="Avenue George V, 8th", visit=TOURED, lat=48.8689, lng=2.3007,
+             imgs=[], style="Classic palace, renovated 2024",
+             one="The largest Paris palace, freshly renovated, and the one that does everything well.",
+             body="A full renovation finished in December 2024, and it shows. There are 243 rooms, six Michelin stars between Le Cinq and L&rsquo;Orangerie, two spa pools and 70 connecting-room combinations. Every suite above the Deluxe Suite is one of a kind, and partial Eiffel Tower views start in the Deluxe rooms if you know to ask.",
+             right_for="Families, food lovers, Eiffel Tower views",
+             room=("The Premier Suite.", "Its balcony has the same Eiffel Tower view as the Penthouse terrace."),
+             notes=[("Partial Eiffel views aren&rsquo;t on the booking systems.", "I request them directly and the hotel holds the room."),
+                    ("Six Michelin stars.", "Three at Le Cinq, two at L&rsquo;Orangerie."),
+                    ("Seventy ways to connect.", "Guaranteed connecting rooms when you book through me.")],
+             verdict="My pick for the Paris palace that does everything well, especially for families.",
+             best_for="Families, food, Eiffel views"),
 }
-ORDER = [CR, RZ, LM, PA, BG, BR, LR, CB, LU, JK]
+ORDER = [CR, RZ, LM, PA, GV, BG, BR, LR, CB, LU, JK]
 
 VS = [("jk-place-vs-mandarin-oriental-lutetia", JK, LU),
       ("hotel-de-crillon-vs-cheval-blanc-paris", CR, CB),
@@ -166,11 +178,11 @@ VS = [("jk-place-vs-mandarin-oriental-lutetia", JK, LU),
 AWARDS = [
     ("Best for the Left Bank", LU, "The only palace on this side of the river, in a real neighborhood, with Saint-Germain on the doorstep.", [JK]),
     ("Best for being known by name", JK, "Twenty-nine rooms, a coffee with the manager at check-in and no bill at the table unless you ask.", []),
-    ("Best for food lovers", CB, "Four restaurants and six Michelin stars, including Langosteria with the Eiffel Tower in the windows.", [CR]),
+    ("Best for food lovers", CB, "Four restaurants and six Michelin stars, including Langosteria with the Eiffel Tower in the windows.", [GV, CR]),
     ("Best rooms", CB, "Even the entry room has a tub, a private hammam and a walk-in closet.", []),
     ("Best for classic Paris grandeur", CR, "A ducal residence on Place de la Concorde, where no two rooms are alike.", [LM]),
     ("Best for butler service", CR, "Every room and suite has a butler, not just the suites.", []),
-    ("Best for families", LU, "Connecting rooms guaranteed at booking, a kids&rsquo; treasure hunt and children&rsquo;s pool hours.", [RZ, BR]),
+    ("Best for families", LU, "Connecting rooms guaranteed at booking, a kids&rsquo; treasure hunt and children&rsquo;s pool hours.", [GV, RZ, BR]),
     ("Best spa and pool", CB, "The Dior Spa and a 30-meter pool, the longest hotel pool in Paris.", [LU, BG]),
     ("Best for a local scene", LU, "Restaurants and a bar full of Parisians, with live music Thursday to Saturday.", []),
     ("Best for see and be seen", PA, "Avenue Montaigne, the red awnings and a courtyard people dress up for.", []),
@@ -178,6 +190,7 @@ AWARDS = [
     ("Best for privacy", BG, "Seventy-six rooms, a discreet reception, and a private entrance and parking for VIPs.", [LR, JK]),
     ("Best gym", BG, "The largest hotel gym I saw in Paris, with a red-light bed, an ice bath and private coaching.", [BR]),
     ("Best garden", BR, "About 12,000 square feet, with lunch, dinner and tea outside from April to October.", [BG]),
+    ("Best all-rounder", GV, "Freshly renovated, with six Michelin stars, two spa pools, 70 connecting-room options and Eiffel views if you know how to ask.", [CB]),
     ("Best for a second trip to Paris", LR, "Forty rooms, check-in in your suite and a quiet street off the Champs-&Eacute;lys&eacute;es, for when you&rsquo;ve done the big palaces.", [JK]),
     ("Best for a milestone", RZ, "The original grand palace, for the anniversary or honeymoon that has to be perfect.", [CR]),
 ]
@@ -190,7 +203,7 @@ KNOW = [
 ]
 
 RZ, PA, BR, BG = "ritz-paris", "hotel-plaza-athenee-paris", "le-bristol-paris", "bulgari-hotel-paris"
-LR = "la-reserve-paris"
+LR, GV = "la-reserve-paris", "four-seasons-george-v-paris"
 
 
 def L(slug, text):
@@ -203,7 +216,7 @@ FAQ = [
     ("Should I stay on the Left Bank or the Right Bank in Paris?",
      f"For a first trip, the Right Bank: {L(CR, 'the Crillon')} on the Concorde, {L(LM, 'Le Meurice')} on the Tuileries, {L(RZ, 'the Ritz')} on Place Vend&ocirc;me or {L(CB, 'Cheval Blanc')} on the Seine. If you&rsquo;ve done Paris before, try the Left Bank, {L(LU, 'Lutetia')} or {L(JK, 'J.K. Place')}, or the quiet, residential {L(LR, 'La R&eacute;serve')} off the Champs-&Eacute;lys&eacute;es."),
     ("Which Paris hotels have Eiffel Tower views?",
-     f"The surest is {L(BG, 'Bulgari')}, where every Signature Suite and the Penthouse comes with a guaranteed view. For other Bulgari rooms, I know who to ask and request a high floor the day before you arrive. At {L(LM, 'Le Meurice')}, the Prestige Suite, Eiffel View and the Belle Etoile penthouse terrace. At {L(CR, 'the Crillon')}, the signature suites, including Suite Bernstein&rsquo;s terrace. At {L(CB, 'Cheval Blanc')}, the Eiffel Tower Suites, the top-floor junior suites and Langosteria. At {L(LU, 'Lutetia')}, the two penthouse suites&rsquo; private rooftops. At {L(BR, 'Le Bristol')}, the top-floor suites. At {L(LR, 'La R&eacute;serve')}, the avenue-side suites, over the Grand Palais. At {L(PA, 'the Plaza Ath&eacute;n&eacute;e')}, partial views from the Avenue Montaigne side. In almost every case it&rsquo;s a suite thing, so tell me early."),
+     f"The surest is {L(BG, 'Bulgari')}, where every Signature Suite and the Penthouse comes with a guaranteed view. For other Bulgari rooms, I know who to ask and request a high floor the day before you arrive. At {L(LM, 'Le Meurice')}, the Prestige Suite, Eiffel View and the Belle Etoile penthouse terrace. At {L(CR, 'the Crillon')}, the signature suites, including Suite Bernstein&rsquo;s terrace. At {L(CB, 'Cheval Blanc')}, the Eiffel Tower Suites, the top-floor junior suites and Langosteria. At {L(LU, 'Lutetia')}, the two penthouse suites&rsquo; private rooftops. At {L(BR, 'Le Bristol')}, the top-floor suites. At {L(LR, 'La R&eacute;serve')}, the avenue-side suites, over the Grand Palais. At {L(PA, 'the Plaza Ath&eacute;n&eacute;e')}, partial views from the Avenue Montaigne side. At {L(GV, 'the Four Seasons George V')}, the Penthouse and Eiffel suites, the Premier Suite&rsquo;s balcony, and partial views from the Deluxe rooms up, which I request directly. In almost every case it&rsquo;s a suite thing, so tell me early."),
     ("Which Paris hotel has the best suite?",
      f"The Belle Etoile Suite at {L(LM, 'Le Meurice')}: a seventh-floor penthouse with a terrace wrapping 360 degrees over the Tuileries, the Eiffel Tower and the rooftops of Paris. Close behind: the Eden Suite at {L(BR, 'Le Bristol')}, with a 1,500-square-foot terrace and its own private spa, the private rooftops of {L(LU, 'Lutetia')}&rsquo;s penthouse suites and Suite Bernstein&rsquo;s terrace at {L(CR, 'the Crillon')}. See <a href=\"/le-meurice-belle-etoile-suite-paris.html\">the Belle Etoile Suite</a>."),
     ("Which Paris hotel is best for shopping?",
@@ -213,9 +226,9 @@ FAQ = [
     ("Which Paris hotel is best to see and be seen?",
      f"{L(PA, 'The Plaza Ath&eacute;n&eacute;e')} on Avenue Montaigne, with its red awnings and buzzing courtyard. For a local, Left Bank crowd, {L(LU, 'Lutetia')}, with live music in the bar Thursday to Saturday."),
     ("Which Paris hotel has the best spa and pool?",
-     f"{L(BG, 'Bulgari')} for the most complete wellness: the largest hotel gym I saw in Paris, a red-light bed, an ice bath and private coaching. {L(CB, 'Cheval Blanc')}, with the Dior Spa and a 30-meter pool, the longest hotel pool in Paris. {L(BR, 'Le Bristol')} has its pool up on the sixth floor. {L(RZ, 'The Ritz')} has the Ritz Club, a gilded pool that looks like a Roman bath. {L(LU, 'Lutetia')}&rsquo;s 55-foot pool and gym are filled with daylight, and {L(JK, 'J.K. Place')} has a pool, sauna and gym, rare for a hotel of 29 rooms."),
+     f"{L(BG, 'Bulgari')} for the most complete wellness: the largest hotel gym I saw in Paris, a red-light bed, an ice bath and private coaching. {L(CB, 'Cheval Blanc')}, with the Dior Spa and a 30-meter pool, the longest hotel pool in Paris. {L(GV, 'The George V')} has two spa pools, one at 38&deg;C and one at 32&deg;C. {L(BR, 'Le Bristol')} has its pool up on the sixth floor. {L(RZ, 'The Ritz')} has the Ritz Club, a gilded pool that looks like a Roman bath. {L(LU, 'Lutetia')}&rsquo;s 55-foot pool and gym are filled with daylight, and {L(JK, 'J.K. Place')} has a pool, sauna and gym, rare for a hotel of 29 rooms."),
     ("Which Paris luxury hotels have a pool?",
-     f"{L(CB, 'Cheval Blanc')}, {L(BG, 'Bulgari')}, {L(RZ, 'the Ritz')}, {L(BR, 'Le Bristol')} (on the sixth floor), {L(LR, 'La R&eacute;serve')} (open 24 hours), {L(LU, 'Lutetia')}, {L(CR, 'the Crillon')} and {L(JK, 'J.K. Place')}. {L(LM, 'Le Meurice')} and {L(PA, 'the Plaza Ath&eacute;n&eacute;e')} don&rsquo;t have one."),
+     f"{L(CB, 'Cheval Blanc')}, {L(GV, 'the Four Seasons George V')} (two), {L(BG, 'Bulgari')}, {L(RZ, 'the Ritz')}, {L(BR, 'Le Bristol')} (on the sixth floor), {L(LR, 'La R&eacute;serve')} (open 24 hours), {L(LU, 'Lutetia')}, {L(CR, 'the Crillon')} and {L(JK, 'J.K. Place')}. {L(LM, 'Le Meurice')} and {L(PA, 'the Plaza Ath&eacute;n&eacute;e')} don&rsquo;t have one."),
     ("Which Paris hotel has the best gym?",
      f"{L(BG, 'Bulgari')}: the largest hotel gym I saw in Paris, with a red-light bed, an ice bath and private coaching. {L(BR, 'Le Bristol')} recently doubled its gym, adding free weights, a coaching room and reformer Pilates, and {L(LU, 'Lutetia')}&rsquo;s gym is filled with daylight."),
     ("Which Paris hotels have a garden?",
@@ -225,9 +238,9 @@ FAQ = [
     ("Which Paris hotel is best for first-time visitors?",
      f"{L(LM, 'Le Meurice')}. It faces the Tuileries, with the Louvre, Place Vend&ocirc;me and the Concorde all on foot; I once walked almost 10 miles in a day from here without needing a taxi. {L(RZ, 'The Ritz')} is the other classic first great Paris trip."),
     ("Which Paris hotel is best for families?",
-     f"{L(LU, 'Lutetia')} guarantees connecting rooms at booking and has a kids&rsquo; program and children&rsquo;s pool hours. The Imperial Suite at {L(BR, 'Le Bristol')} opens into a three-bedroom apartment with a kitchen. About 80 percent of rooms at {L(RZ, 'the Ritz')} connect, and its pool has no restricted hours for children. {L(CB, 'Cheval Blanc')} connects rooms in every combination, and at {L(CR, 'the Crillon')} a suite connects to a room."),
+     f"{L(LU, 'Lutetia')} guarantees connecting rooms at booking and has a kids&rsquo; program and children&rsquo;s pool hours. {L(GV, 'The Four Seasons George V')} has 70 connecting-room combinations, and through me the connecting rooms are guaranteed. The Imperial Suite at {L(BR, 'Le Bristol')} opens into a three-bedroom apartment with a kitchen. About 80 percent of rooms at {L(RZ, 'the Ritz')} connect, and its pool has no restricted hours for children. {L(CB, 'Cheval Blanc')} connects rooms in every combination, and at {L(CR, 'the Crillon')} a suite connects to a room."),
     ("Which Paris hotel has the best restaurants?",
-     f"{L(CB, 'Cheval Blanc')}: four restaurants, with six Michelin stars across Pl&eacute;nitude, Hakuba and Le Tout-Paris, plus Langosteria. For a livelier, more local dining room, {L(LU, 'Lutetia')}; for a grill Parisians love, Nonos at {L(CR, 'the Crillon')}; for two Michelin stars under a painted ceiling, Alain Ducasse at {L(LM, 'Le Meurice')}; for Italian, Niko Romito at {L(BG, 'Bulgari')}."),
+     f"{L(CB, 'Cheval Blanc')}: four restaurants, with six Michelin stars across Pl&eacute;nitude, Hakuba and Le Tout-Paris, plus Langosteria. {L(GV, 'The Four Seasons George V')} matches it with six stars of its own, at Le Cinq and L&rsquo;Orangerie. For a livelier, more local dining room, {L(LU, 'Lutetia')}; for a grill Parisians love, Nonos at {L(CR, 'the Crillon')}; for two Michelin stars under a painted ceiling, Alain Ducasse at {L(LM, 'Le Meurice')}; for Italian, Niko Romito at {L(BG, 'Bulgari')}."),
     ("Which Paris hotel has the best bar?",
      f"Bar Hemingway at {L(RZ, 'the Ritz')}: 26 seats, no music and the most storied bar in Paris. For live music, {L(LU, 'Lutetia')}, with a local crowd, or {L(BG, 'Bulgari')}."),
     ("Where is the best afternoon tea in Paris?",
@@ -294,7 +307,7 @@ def hero_intro():
 <div class="reveal">
 <p class="deck" style="max-width:44ch;">The first Paris decision isn&rsquo;t which hotel. It&rsquo;s which side of the river.</p>
 <p class="body-2" style="margin-top:18px; max-width:56ch;">The Right Bank is classic Paris: the Concorde, the Tuileries, the Louvre and the great palaces. The Left Bank, Saint-Germain and the 7th, is where Paris feels like a neighborhood, with markets, caf&eacute;s and fewer tour buses.</p>
-<p class="body-2" style="margin-top:18px; max-width:56ch;">In December 2026 I stayed at Le Meurice and toured the H&ocirc;tel de Crillon, the Ritz, the Plaza Ath&eacute;n&eacute;e, Le Bristol, Bulgari, La R&eacute;serve, Cheval Blanc, Mandarin Oriental Lutetia and J.K. Place. Here is where I would send my own clients, and why.</p>
+<p class="body-2" style="margin-top:18px; max-width:56ch;">In December 2026 I stayed at Le Meurice and toured the H&ocirc;tel de Crillon, the Ritz, the Plaza Ath&eacute;n&eacute;e, Le Bristol, the Four Seasons George V, Bulgari, La R&eacute;serve, Cheval Blanc, Mandarin Oriental Lutetia and J.K. Place. Here is where I would send my own clients, and why.</p>
 {az()}
 </div>
 <div class="reveal" style="display:flex; flex-direction:column; gap:10px;">
@@ -392,7 +405,7 @@ def hotel_blocks():
                 f' <dl class="kv" style="margin-top:26px;">{kv}</dl> <p style="margin-top:24px;"><a class="btn btn-ghost" href="{url(s)}">{btn}</a></p> </div> </div>{notes} </div>\n')
     return ('<section class="section" id="hotels" style="scroll-margin-top:70px;">\n<div class="container">\n'
             '<div class="sec-head reveal"><span class="eyebrow">Hotel by hotel</span><h2 class="display-l">Where I would stay in Paris</h2>\n'
-            '<p class="deck" style="margin-top:16px; max-width:50ch;">Ten very different hotels, each matched to the traveler it suits.</p></div>'
+            '<p class="deck" style="margin-top:16px; max-width:50ch;">Eleven very different hotels, each matched to the traveler it suits.</p></div>'
             '<div class="mv" data-hide=".hp-list" style="margin-top:26px;"></div>\n'
             f'<div class="hp-list">\n{out}</div>\n</div>\n</section>\n')
 
@@ -443,7 +456,7 @@ def strip(t):
 def head():
     h = LONDON[:LONDON.find('<nav class="nav"')]
     title = "Where to Stay in Paris: Luxury Hotel Guide (2026) | Suites With Keith"
-    desc = ("Where to stay in Paris, from Keith's December 2026 stays and site visits: the Ritz, Crillon, Plaza Athénée, Bulgari, "
+    desc = ("Where to stay in Paris, from Keith's December 2026 stays and site visits: the Ritz, Crillon, Plaza Athénée, George V, Bulgari, "
             "Le Bristol, La Réserve, Cheval Blanc, Lutetia, J.K. Place and Le Meurice compared, Left Bank or Right, best-for picks, a map and FAQs.")
     img = "https://suiteswithkeith.com" + src("mandarin-oriental-lutetia/rooftop-view")
     h = re.sub(r"<title>.*?</title>", f"<title>{title}</title>", h)
@@ -454,7 +467,7 @@ def head():
     h = re.sub(r'(<meta property="og:image" content=")[^"]*', lambda m: m.group(1) + img, h)
     h = re.sub(r'(<link rel="preload" as="image" href=")[^"]*', lambda m: m.group(1) + src("mandarin-oriental-lutetia/rooftop-view"), h)
     art = {"@context": "https://schema.org", "@type": "Article", "headline": "Where to Stay in Paris: Luxury Hotel Guide (2026)",
-           "description": "Keith's Paris hotel guide from his December 2026 stays and site visits: Ritz Paris, Hôtel de Crillon, Hôtel Plaza Athénée, Bulgari Hotel Paris, Le Bristol Paris, La Réserve Paris, Cheval Blanc Paris, Mandarin Oriental Lutetia, J.K. Place Paris and Le Meurice. Who each one suits and whether to choose the Left Bank or the Right.",
+           "description": "Keith's Paris hotel guide from his December 2026 stays and site visits: Ritz Paris, Hôtel de Crillon, Hôtel Plaza Athénée, Four Seasons Hotel George V, Bulgari Hotel Paris, Le Bristol Paris, La Réserve Paris, Cheval Blanc Paris, Mandarin Oriental Lutetia, J.K. Place Paris and Le Meurice. Who each one suits and whether to choose the Left Bank or the Right.",
            "image": img, "datePublished": "2026-12-03",
            "author": {"@type": "Person", "name": "Keith Pence", "url": "https://suiteswithkeith.com/about.html"},
            "publisher": {"@type": "Organization", "name": "Suites With Keith", "url": "https://suiteswithkeith.com/"},

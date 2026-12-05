@@ -46,6 +46,11 @@
    "lat": 48.8693,
    "lng": 2.315,
    "label": "La Réserve"
+  },
+  "four-seasons-george-v-paris": {
+   "lat": 48.8689,
+   "lng": 2.3007,
+   "label": "Four Seasons George V"
   }
  },
  "water": [
