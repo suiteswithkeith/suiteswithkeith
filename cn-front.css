@@ -124,3 +124,6 @@ body.cn-front .cn-perks > div { margin-top: 0 !important; }
   body.cn-front .cn-body p:first-child::first-letter { font-size: 76px; padding: 6px 10px 0 0; }
   body.cn-front .cn-perks { margin-top: 40px; }
 }
+
+/* Space between the perks box and a dark band that follows the article directly */
+body.cn-front article.cn-col + .section.band { margin-top: clamp(48px, 7vw, 88px); }
