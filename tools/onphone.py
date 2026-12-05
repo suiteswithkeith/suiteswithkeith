@@ -31,5 +31,7 @@ for page, (h2, note, vids) in PAGES.items():
            f'<h2 class="display-l">{h2}</h2> </div> <div class="swk-reel n{len(vids)}">{figs}</div>{notep} </div> </section> ')
     anchor = '<section class="section" id="head-to-heads"'
     assert anchor in s, page
+    prev = s[:s.find(anchor)].rfind('<section')
+    if 'band' in s[prev:prev+200]: sec = sec.replace(' style="padding-top:0;"', '', 1)
     s = s.replace(anchor, sec + anchor, 1)
     open(p, 'w').write(s); print('ok', page)
