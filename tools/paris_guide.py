@@ -157,7 +157,7 @@ H = {
              best_for="Return visitors, discretion, couples"),
     GV: dict(name="Four Seasons Hotel George V", plain="Four Seasons Hotel George V", anchor="george-v", brand="Four Seasons",
              area=AREAS[0], where="Avenue George V, 8th", visit=TOURED, lat=48.8689, lng=2.3007,
-             imgs=["four-seasons-george-v-paris/facade", "four-seasons-george-v-paris/room"], style="Classic palace, renovated 2024",
+             imgs=["four-seasons-george-v-paris/facade", "four-seasons-george-v-paris/suite-salon"], style="Classic palace, renovated 2024",
              one="The largest Paris palace, freshly renovated, and the one that does everything well.",
              body="A full renovation finished in December 2024, and it shows. There are 243 rooms, six Michelin stars between Le Cinq and L&rsquo;Orangerie, two spa pools and 70 connecting-room combinations. Every suite above the Deluxe Suite is one of a kind, and partial Eiffel Tower views start in the Deluxe rooms if you know to ask.",
              right_for="Families, food lovers, Eiffel Tower views",
