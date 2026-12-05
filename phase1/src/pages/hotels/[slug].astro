@@ -2,6 +2,8 @@
 import Layout from '../../layouts/Layout.astro';
 import hotels from '../../data/hotels.json';
 import { clientQuoteFor } from '../../data/clientquotes.js';
+import { testimonial } from '../../data/testimonials.js';
+import Testimonial from '../../components/Testimonial.astro';
 
 export function getStaticPaths() {
   return hotels
@@ -10,6 +12,8 @@ export function getStaticPaths() {
 }
 const { h } = Astro.props;
 const cq = clientQuoteFor(h.slug);
+// Optional "From a client" card: hotels.json client_review names an id in data/testimonials.js.
+const tm = h.client_review && testimonial(h.client_review);
 const heroSrc = h.hero_img ? `/images/${h.img_dir}/${h.hero_img}` : '';
 const img2Src = `/images/${h.img_dir}/${h.img2}`;
 const statLine = [h.stat1_num ? `${h.stat1_num} ${h.stat1_label}` : '', `${h.stat2_num} ${h.stat2_label}`]
@@ -37,6 +41,7 @@ const reviewSchema = h.review && JSON.stringify({
 >
 {h.draft && <meta slot="head" name="robots" content="noindex" />}
 {reviewSchema && <Fragment slot="head" set:html={`<script type="application/ld+json">${reviewSchema}</script>`} />}
+{tm && <link slot="head" rel="stylesheet" href="/testimonial.css" />}
 
 <header class="hero" style="min-height:min(72svh,680px);">
   {h.hero_video && <video class="hero-img" autoplay loop muted playsinline preload="metadata" poster={h.hero_poster} style={h.hero_pos ? `object-position:${h.hero_pos}` : undefined} aria-label={`${h.plain_name}, ${h.island}`}><source src={h.hero_video} type="video/mp4" /></video>}
@@ -75,6 +80,7 @@ const reviewSchema = h.review && JSON.stringify({
         <p style="margin-top:18px;"><a class="btn" href="#inquire" data-gtag-label="perks_box" data-gtag-location="hotel_top">Check my dates and perks</a></p>
       </div>
     )}
+    {tm && <div style="margin-top:40px;"><Testimonial t={tm} short hotel /></div>}
   </div>
 </section>
 

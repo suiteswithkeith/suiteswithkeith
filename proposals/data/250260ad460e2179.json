@@ -1,0 +1,397 @@
+{
+ "_readme": "Client-safe source for proposals/250260ad460e2179.html (Molly and Joe, Lake Como and the Dolomites, July 2027). This repo is public: no client emails or phones, no hotel rates, no internal notes. Edit, then run: python3 tools/render_itinerary.py 250260ad460e2179",
+ "meta": {
+  "slug": "250260ad460e2179",
+  "build": "final",
+  "page_title": "Molly & Joe · Lake Como & the Dolomites",
+  "hero_names": "Molly & Joe",
+  "hero_place": "Lake Como & the Dolomites",
+  "hero_eyebrow": "Private Itinerary · Prepared by Keith Pence, Suites With Keith",
+  "hero_line": "Passalacqua · Forestis · Gardena Grödnerhof · July 25 to August 2, 2027",
+  "hero_image": "../images/lake-como/general/riva-wake-film.jpg",
+  "hero_alt": "A Riva's wake on Lake Como, shot on film",
+  "intro_eyebrow": "Prepared for Molly and Joe",
+  "timezone": "Europe/Rome",
+  "hello": "Molly and Joe, here is the whole trip in one place, the same plan that lives in your SWK Trips app, laid out for a bigger screen. All three hotels are booked. The boat day, your drive across, the wine day and the guided hike are in the works, and each one will switch to confirmed here as it's locked in.",
+  "how_to_read": "Tap any day below to jump straight to it. Every address opens in Google Maps and every phone number is tap to call. Anything marked Being arranged is in progress with me.",
+  "updated": "2026-12-05"
+ },
+ "hotels": [
+  {
+   "name": "Passalacqua",
+   "short_name": "Passalacqua",
+   "label": "Lake Como, 3 nights",
+   "address": "Via Besana 59, 22010 Moltrasio",
+   "maps_query": "Passalacqua, Via Besana 59, 22010 Moltrasio, Italy",
+   "phone_voice": "+39 031 44311",
+   "website": "https://www.passalacqua.it/",
+   "check_in": "2027-07-25",
+   "check_out": "2027-07-28",
+   "nights": 3,
+   "room": "Grand Room in the Palazz",
+   "room_details": "King bed, about 540 sq ft, marble bathroom. Daily breakfast for two, a USD 100 hotel credit, and an upgrade, early check-in and late check-out when available",
+   "confirmation": "CI6668H8"
+  },
+  {
+   "name": "Forestis Dolomites",
+   "short_name": "Forestis",
+   "label": "Brixen, 3 nights",
+   "address": "Palmschoss 22, 39042 Brixen",
+   "maps_query": "Forestis, Palmschoss 22, 39042 Brixen, Italy",
+   "phone_voice": "+39 0472 521008",
+   "website": "https://www.forestis.it/",
+   "check_in": "2027-07-28",
+   "check_out": "2027-07-31",
+   "nights": 3,
+   "room": "Tower Suite, half board",
+   "room_details": "Floor-to-ceiling windows onto the peaks, tiled stove, bathtub and walk-in shower. Breakfast and dinner daily, a USD 100 hotel credit, and an upgrade, early check-in and late check-out when available",
+   "confirmation": "30944SH321864"
+  },
+  {
+   "name": "Gardena Grödnerhof Hotel & Spa",
+   "short_name": "Gardena",
+   "label": "Ortisei, 2 nights",
+   "address": "Via Vidalong 3, 39046 Ortisei",
+   "maps_query": "Gardena Grödnerhof Hotel & Spa, Via Vidalong 3, 39046 Ortisei, Italy",
+   "phone_voice": "+39 0471 796315",
+   "website": "https://www.gardena.it/",
+   "check_in": "2027-07-31",
+   "check_out": "2027-08-02",
+   "nights": 2,
+   "room": "Seceda Suite",
+   "room_details": "About 800 sq ft with a separate living room, fireplace, private sauna and a balcony over the village and mountains. Daily breakfast for two, a USD 100 hotel credit, a welcome amenity from Anna Stuben, and an upgrade, early check-in and late check-out when available",
+   "confirmation": "22884SH047551"
+  }
+ ],
+ "days": [
+  {
+   "date": "2027-07-25",
+   "strip_label": "Arrive, Lake Como",
+   "title": "Ibiza to Lake Como",
+   "summary": "A short flight from Ibiza to Milan, then up to the lake for a slow first evening at Passalacqua.",
+   "events": [
+    {
+     "time": "Morning",
+     "type": "transport",
+     "title": "Fly Ibiza to Milan",
+     "status": "client_self_arranged",
+     "details": "Your own booking. Send me the flight number once it's set so your driver or car can be timed to your landing."
+    },
+    {
+     "time": "On landing",
+     "type": "transport",
+     "title": "Getting to Passalacqua",
+     "status": "pending",
+     "pending_label": "Being arranged",
+     "details": "About an hour from Malpensa or Linate. Two ways to do it, and I'm pricing both:",
+     "bullets": [
+      "A private driver straight to the hotel, with a car delivered to Passalacqua on July 28 for the Dolomites",
+      "Or pick up your own rental car at the Milan airport and keep it all the way to Venice airport"
+     ],
+     "keith_todo": "Imago quoting MXP/LIN transfer, Elite quoting the car options."
+    },
+    {
+     "time": "From 3:00 PM",
+     "type": "hotel",
+     "title": "Check in at Passalacqua, Grand Room in the Palazz",
+     "location": "Via Besana 59, 22010 Moltrasio",
+     "maps_query": "Passalacqua, Via Besana 59, 22010 Moltrasio, Italy",
+     "phone": "+39 031 44311",
+     "confirmation": "CI6668H8",
+     "status": "confirmed",
+     "keith_note": "Start slow. A swim, a spritz in the garden, and dinner at the hotel is the perfect first night after Ibiza."
+    }
+   ]
+  },
+  {
+   "date": "2027-07-26",
+   "strip_label": "On the water",
+   "title": "A day on Lake Como",
+   "summary": "A private boat day on the lake, with swim stops and lunch at a lakeside spot along the way.",
+   "events": [
+    {
+     "time": "Late morning",
+     "type": "boat",
+     "title": "Private boat day on Lake Como",
+     "status": "pending",
+     "pending_label": "Being arranged",
+     "details": "I'll set this up with my boat partner on the lake. Picked up at the hotel's dock, a loop past the villas of Tremezzina and Bellagio, a swim, and lunch on the water's edge before cruising back.",
+     "keith_todo": "Book via Lake Como Experiences once they confirm the day and boat (Riva vs. something simpler)."
+    },
+    {
+     "time": "Evening",
+     "type": "free",
+     "title": "Dinner at the hotel or in the village",
+     "status": "info",
+     "details": "I'm happy to book dinner anywhere on the lake. Just tell me the vibe you're after."
+    }
+   ]
+  },
+  {
+   "date": "2027-07-27",
+   "strip_label": "Lake day",
+   "title": "An open day on the lake",
+   "summary": "Nothing scheduled. Tennis, the pool and the gardens at Passalacqua, or out to explore.",
+   "events": [
+    {
+     "time": "Open",
+     "type": "free",
+     "title": "Ideas for the day",
+     "status": "info",
+     "bullets": [
+      "A morning match on Passalacqua's clay court before it warms up",
+      "The pool and terraced gardens for the afternoon",
+      "Villa del Balbianello or Bellagio by water taxi",
+      "A hike up from the lake to the villages above Moltrasio for the views"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-07-28",
+   "strip_label": "To the Dolomites",
+   "title": "The scenic way to Forestis",
+   "summary": "Over the Maloja Pass into Switzerland, lunch in St. Moritz, then on through the mountains to Forestis above Brixen.",
+   "events": [
+    {
+     "time": "By noon",
+     "type": "hotel",
+     "title": "Check out of Passalacqua",
+     "status": "info"
+    },
+    {
+     "time": "Around 9:00 AM",
+     "type": "transport",
+     "title": "Drive to Forestis via St. Moritz",
+     "status": "pending",
+     "pending_label": "Being arranged",
+     "details": "A slow, beautiful day. Up the lake to Chiavenna, over the Maloja Pass to St. Moritz for lunch, then east through the Swiss mountains and down into South Tyrol. Roughly 5 to 6 hours of driving with stops. By your own car or with a private driver, I'll lay out both.",
+     "keith_todo": "Confirm car can cross into Switzerland and has the Swiss vignette."
+    },
+    {
+     "time": "Midday",
+     "type": "lunch",
+     "title": "Lunch in St. Moritz",
+     "status": "pending",
+     "pending_label": "To come",
+     "details": "I'll send a couple of lunch spots with a lake view to choose from."
+    },
+    {
+     "time": "From 3:00 PM",
+     "type": "hotel",
+     "title": "Check in at Forestis, Tower Suite",
+     "location": "Palmschoss 22, 39042 Brixen",
+     "maps_query": "Forestis, Palmschoss 22, 39042 Brixen, Italy",
+     "phone": "+39 0472 521008",
+     "confirmation": "30944SH321864",
+     "status": "confirmed",
+     "keith_note": "Dinner is included every night. Catch the sunset over the Odle peaks from the fire pit before you go in."
+    }
+   ]
+  },
+  {
+   "date": "2027-07-29",
+   "strip_label": "Big hike",
+   "title": "A big day in the mountains",
+   "summary": "Your own hike from Forestis, with my route notes for the day.",
+   "events": [
+    {
+     "time": "Early start",
+     "type": "tour",
+     "title": "Self-guided hike",
+     "status": "pending",
+     "pending_label": "Route notes to come",
+     "details": "I'll send the exact route, where to park and which lifts to take. Two I'm weighing for you:",
+     "bullets": [
+      {
+       "text": "The loop around Sass de Putia from Passo delle Erbe, about 30 minutes from the hotel",
+       "maps_query": "Passo delle Erbe, Italy"
+      },
+      {
+       "text": "The Adolf Munkel trail under the Odle peaks in Val di Funes",
+       "maps_query": "Zannes, Val di Funes, Italy"
+      }
+     ]
+    },
+    {
+     "time": "Afternoon",
+     "type": "free",
+     "title": "The spa at Forestis",
+     "status": "info",
+     "details": "The indoor-outdoor pool and saunas are the reward after a long day on the trail."
+    }
+   ]
+  },
+  {
+   "date": "2027-07-30",
+   "strip_label": "Wine day",
+   "title": "South Tyrol wine",
+   "summary": "A private day out among the vineyards of the Isarco valley, some of the best white wine in Italy, a short drive from the hotel.",
+   "events": [
+    {
+     "time": "Late morning",
+     "type": "tour",
+     "title": "Private wine day with a driver",
+     "status": "pending",
+     "pending_label": "Being arranged",
+     "details": "Two or three small producers with a private guide and driver so nobody has to drive, and lunch at a winery. The valley is known for crisp, mountain whites like Kerner, Sylvaner and Grüner Veltliner.",
+     "bullets": [
+      {
+       "text": "Likely including Abbazia di Novacella, the 12th-century abbey winery just outside Brixen",
+       "maps_query": "Abbazia di Novacella, Varna, Italy"
+      }
+     ]
+    },
+    {
+     "time": "Evening",
+     "type": "dinner",
+     "title": "Dinner at Forestis",
+     "status": "info",
+     "details": "Included in your half board."
+    }
+   ]
+  },
+  {
+   "date": "2027-07-31",
+   "strip_label": "To Ortisei",
+   "title": "On to Val Gardena",
+   "summary": "An easy hour's drive from Forestis to Ortisei, with the afternoon to wander the village.",
+   "events": [
+    {
+     "time": "By 11:00 AM",
+     "type": "hotel",
+     "title": "Check out of Forestis",
+     "status": "info",
+     "details": "Ask for late check-out at the front desk if you'd like a last swim. It's one of your perks, subject to availability."
+    },
+    {
+     "time": "Midday",
+     "type": "transport",
+     "title": "Drive to Ortisei",
+     "status": "info",
+     "details": "About an hour by car."
+    },
+    {
+     "time": "From 4:00 PM",
+     "type": "hotel",
+     "title": "Check in at Gardena Grödnerhof, Seceda Suite",
+     "location": "Via Vidalong 3, 39046 Ortisei",
+     "maps_query": "Gardena Grödnerhof Hotel & Spa, Via Vidalong 3, 39046 Ortisei, Italy",
+     "phone": "+39 0471 796315",
+     "confirmation": "22884SH047551",
+     "status": "confirmed",
+     "keith_note": "A bottle of local sparkling wine and treats from Anna Stuben, the hotel's Michelin-starred restaurant, will be waiting in your suite."
+    }
+   ]
+  },
+  {
+   "date": "2027-08-01",
+   "strip_label": "Guided hike",
+   "title": "Hut to hut with a guide",
+   "summary": "A full day in the high Dolomites with a private mountain guide, 8 miles or more, with lunch at a mountain hut.",
+   "events": [
+    {
+     "time": "Morning pickup",
+     "type": "tour",
+     "title": "Private guided hike from Gardena",
+     "status": "pending",
+     "pending_label": "Being arranged",
+     "details": "A proper, challenging day for strong hikers: the best views around Seceda and the Puez-Odle peaks, quieter trails away from the crowds, and lunch at a rifugio along the way. Your guide meets you at the hotel."
+    },
+    {
+     "time": "Evening",
+     "type": "dinner",
+     "title": "Last night in the mountains",
+     "status": "info",
+     "details": "Happy to book dinner at Anna Stuben or in the village. Let me know."
+    }
+   ]
+  },
+  {
+   "date": "2027-08-02",
+   "strip_label": "Depart",
+   "title": "Home from Venice",
+   "summary": "Check out of Gardena and down to Venice airport, about 2.5 to 3 hours by road.",
+   "events": [
+    {
+     "time": "By noon",
+     "type": "hotel",
+     "title": "Check out of Gardena Grödnerhof",
+     "status": "info"
+    },
+    {
+     "time": "Timed to your flight",
+     "type": "transport",
+     "title": "Ortisei to Venice airport",
+     "status": "pending",
+     "pending_label": "Being arranged",
+     "details": "Drive yourselves and drop the car at the airport, or leave the car in Ortisei and take a private driver down. Allow 3 hours plus time to return a car."
+    }
+   ]
+  }
+ ],
+ "good_to_know": [
+  {
+   "title": "Your flights",
+   "text": "You're booking Ibiza to Milan and Venice home. Send me the flight numbers once they're set and I'll time everything on the ground around them."
+  },
+  {
+   "title": "Car or driver",
+   "text": "A car is the easy way to see the Dolomites, and a driver makes the arrival and the lake simpler. I'm pricing both, including a car delivered to Passalacqua the morning you leave, and we'll pick together."
+  },
+  {
+   "title": "Crossing into Switzerland",
+   "text": "The drive via St. Moritz crosses into Switzerland and back. Bring your passports in the car. If you drive, I'll make sure the car is cleared for Switzerland and has the Swiss road sticker."
+  },
+  {
+   "title": "Cancellation dates",
+   "text": "Passalacqua is free to cancel until July 3, Gardena until July 10, and Forestis until June 29, 2027."
+  },
+  {
+   "title": "Check-in and check-out",
+   "text": "Passalacqua 3:00 PM in and noon out. Forestis 3:00 PM in and 11:00 AM out. Gardena 4:00 PM in and noon out. Early check-in and late check-out are perks at all three when rooms allow."
+  }
+ ],
+ "contacts": [
+  {
+   "name": "Passalacqua",
+   "note": "July 25 to 28",
+   "lines": [
+    {
+     "label": "Call",
+     "tel": "+39 031 44311"
+    }
+   ]
+  },
+  {
+   "name": "Forestis Dolomites",
+   "note": "July 28 to 31",
+   "lines": [
+    {
+     "label": "Call",
+     "tel": "+39 0472 521008"
+    }
+   ]
+  },
+  {
+   "name": "Gardena Grödnerhof",
+   "note": "July 31 to August 2",
+   "lines": [
+    {
+     "label": "Call",
+     "tel": "+39 0471 796315"
+    }
+   ]
+  }
+ ],
+ "keith": {
+  "name": "Keith Pence",
+  "title": "Travel Advisor, Suites With Keith (Fora)",
+  "phone": "+1.415.272.4316",
+  "email": "keith.pence@fora.travel",
+  "website": "suiteswithkeith.com",
+  "instagram": "suiteswithkeith",
+  "headline": "I am here if anything comes up",
+  "note": "I've stayed at all three of these hotels, and the teams at each know you're coming. Text me any time during the trip, for anything at all."
+ }
+}

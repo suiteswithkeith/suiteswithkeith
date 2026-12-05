@@ -302,6 +302,8 @@ def parse_std(src, hero):
     kv_rows = re.findall(r"<dt>(.*?)</dt><dd[^>]*>(.*?)</dd>", kv.group(1), re.S) if kv else []
     perks = re.search(r'<div[^>]*border:1px solid var\(--brass\)[^>]*>.*?</div>', s1, re.S)
     perks = perks.group(0) if perks else ""
+    client = re.search(r'<figure class="swk-tm".*?</figure>', s1, re.S)  # "From a client" card
+    client = client.group(0) if client else ""
 
     # Section two: the review intro.
     sec2 = re.compile(r'\s*<section class="section">\s*<div class="container">(.*?)'
@@ -321,7 +323,8 @@ def parse_std(src, hero):
     end = tail.end() if tail else sec2.end()
 
     return {"end": end, "tail_open": not tail, "verdict": verdict,
-            "kv": [(text(a), b.strip()) for a, b in kv_rows], "perks": perks, "intro": intro, "moved": moved}
+            "kv": [(text(a), b.strip()) for a, b in kv_rows], "perks": perks, "client": client, "intro": intro,
+            "moved": moved}
 
 
 def pick_slides(p, ov):
@@ -496,6 +499,7 @@ def build(slug):
 <p class="cn-standfirst">{standfirst}</p>{deck_html}
 <dl class="cn-facts cn-facts-{len(facts)}">{facts_html}</dl>
 <div class="cn-body">{p["intro"]}</div>
+{p.get("client", "")}
 {perks_html}
 </article>
 {reopen}'''
