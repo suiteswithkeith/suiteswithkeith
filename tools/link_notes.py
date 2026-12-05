@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Add 'Read my trip report' links to destination guides, and list /notes/ pages in the sitemap.
-Idempotent: re-run after a guide page is rebuilt. Usage: python3 tools/link_notes.py"""
+"""List /notes/ pages in the sitemap. Guide-page links are OFF: Keith wants these pages live for
+search but not linked from the rest of the site (Dec 5 2026). Set GUIDE_LINKS = True to add the
+'Read my trip report' links back. Idempotent. Usage: python3 tools/link_notes.py"""
 import os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from notes_content import PAGES
 
+GUIDE_LINKS = False
 N = '/notes/%s.html'
 LINKS = {
     'napa-sonoma.html': [('napa-sonoma-luxury-hotels-ranked-trip-report', 'Read my Napa &amp; Sonoma trip report: all nine, ranked')],
@@ -28,7 +30,8 @@ for f, links in LINKS.items():
     block = '<p class="body-2 nt-links" style="margin-top:16px; max-width:58ch;">%s</p>' % a
     i = s.index('intro-grid'); m = re.compile(r'<p class="deck"[^>]*>.*?</p>', re.S).search(s, i)
     assert m, f
-    s = s[:m.end()] + block + s[m.end():]
+    if GUIDE_LINKS:
+        s = s[:m.end()] + block + s[m.end():]
     open(p, 'w', encoding='utf-8').write(s); print('linked', f)
 
 p = os.path.join(ROOT, 'sitemap.xml'); s = open(p, encoding='utf-8').read(); add = ''
