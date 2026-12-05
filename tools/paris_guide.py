@@ -164,8 +164,8 @@ H = {
              room=("The Premier Suite.", "Its balcony has the same Eiffel Tower view as the Penthouse terrace."),
              notes=[("Partial Eiffel views aren&rsquo;t on the booking systems.", "I request them directly and the hotel holds the room."),
                     ("Six Michelin stars.", "Three at Le Cinq, two at L&rsquo;Orangerie."),
-                    ("Seventy ways to connect.", "Guaranteed connecting rooms when you book through me.")],
-             verdict="My pick for the Paris palace that does everything well, especially for families.",
+                    ("Best for families.", "Through me, 30% off the second room, with connecting rooms guaranteed.")],
+             verdict="My top pick in Paris for families, and the palace that does everything well.",
              best_for="Families, food, Eiffel views"),
 }
 ORDER = [CR, RZ, LM, PA, GV, BG, BR, LR, CB, LU, JK]
@@ -182,7 +182,7 @@ AWARDS = [
     ("Best rooms", CB, "Even the entry room has a tub, a private hammam and a walk-in closet.", []),
     ("Best for classic Paris grandeur", CR, "A ducal residence on Place de la Concorde, where no two rooms are alike.", [LM]),
     ("Best for butler service", CR, "Every room and suite has a butler, not just the suites.", []),
-    ("Best for families", LU, "Connecting rooms guaranteed at booking, a kids&rsquo; treasure hunt and children&rsquo;s pool hours.", [GV, RZ, BR]),
+    ("Best for families", GV, "Seventy connecting-room combinations, and through me, 30% off the second room with connecting rooms guaranteed.", [LU, BR]),
     ("Best spa and pool", CB, "The Dior Spa and a 30-meter pool, the longest hotel pool in Paris.", [LU, BG]),
     ("Best for a local scene", LU, "Restaurants and a bar full of Parisians, with live music Thursday to Saturday.", []),
     ("Best for see and be seen", PA, "Avenue Montaigne, the red awnings and a courtyard people dress up for.", []),
@@ -238,7 +238,7 @@ FAQ = [
     ("Which Paris hotel is best for first-time visitors?",
      f"{L(LM, 'Le Meurice')}. It faces the Tuileries, with the Louvre, Place Vend&ocirc;me and the Concorde all on foot; I once walked almost 10 miles in a day from here without needing a taxi. {L(RZ, 'The Ritz')} is the other classic first great Paris trip."),
     ("Which Paris hotel is best for families?",
-     f"{L(LU, 'Lutetia')} guarantees connecting rooms at booking and has a kids&rsquo; program and children&rsquo;s pool hours. {L(GV, 'The Four Seasons George V')} has 70 connecting-room combinations, and through me the connecting rooms are guaranteed. The Imperial Suite at {L(BR, 'Le Bristol')} opens into a three-bedroom apartment with a kitchen. About 80 percent of rooms at {L(RZ, 'the Ritz')} connect, and its pool has no restricted hours for children. {L(CB, 'Cheval Blanc')} connects rooms in every combination, and at {L(CR, 'the Crillon')} a suite connects to a room."),
+     f"{L(GV, 'The Four Seasons George V')}, my top pick: 70 connecting-room combinations, and booking through me gets you 30% off the second room with connecting rooms guaranteed. {L(LU, 'Lutetia')} also guarantees connecting rooms at booking and has a kids&rsquo; program and children&rsquo;s pool hours. The Imperial Suite at {L(BR, 'Le Bristol')} opens into a three-bedroom apartment with a kitchen. About 80 percent of rooms at {L(RZ, 'the Ritz')} connect, and its pool has no restricted hours for children. {L(CB, 'Cheval Blanc')} connects rooms in every combination, and at {L(CR, 'the Crillon')} a suite connects to a room."),
     ("Which Paris hotel has the best restaurants?",
      f"{L(CB, 'Cheval Blanc')}: four restaurants, with six Michelin stars across Pl&eacute;nitude, Hakuba and Le Tout-Paris, plus Langosteria. {L(GV, 'The Four Seasons George V')} matches it with six stars of its own, at Le Cinq and L&rsquo;Orangerie. For a livelier, more local dining room, {L(LU, 'Lutetia')}; for a grill Parisians love, Nonos at {L(CR, 'the Crillon')}; for two Michelin stars under a painted ceiling, Alain Ducasse at {L(LM, 'Le Meurice')}; for Italian, Niko Romito at {L(BG, 'Bulgari')}."),
     ("Which Paris hotel has the best bar?",
