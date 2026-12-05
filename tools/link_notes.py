@@ -12,7 +12,7 @@ LINKS = {
     'santorini-hotels-ranked.html': [('santorini-luxury-hotels-ranked-trip-report', 'Read my Santorini trip report: who I&rsquo;d send where'),
                                      ('best-luxury-hotels-greece-top-10', 'My 10 favorite hotels in Greece'),
                                      ('greek-islands-trip-report-what-i-learned', 'What a month in the Cyclades taught me')],
-    'amalfi-coast.html': [('amalfi-coast-luxury-hotels-ranked-trip-report', 'Read my Amalfi Coast trip report: seven hotels, ranked'),
+    'amalfi-coast.html': [('amalfi-coast-luxury-hotels-ranked-trip-report', 'Read my Amalfi Coast trip report: six hotels, ranked'),
                           ('hotel-santa-caterina-amalfi-review-trip-report', 'My Santa Caterina stay')],
     'dolomites.html': [('dolomites-luxury-hotels-ranked-trip-report', 'Read my Dolomites trip report: five hotels, ranked'),
                        ('forestis-dolomites-review-trip-report', 'My Forestis stay')],

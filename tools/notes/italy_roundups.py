@@ -4,12 +4,12 @@ LABEL = 'December 2026'
 AMALFI = dict(
     slug='amalfi-coast-luxury-hotels-ranked-trip-report',
     seoTitle='Amalfi Coast Luxury Hotels Ranked: Santa Caterina, Il San Pietro, Villa Treville and More',
-    title='Seven Amalfi Coast hotels, ranked, and who I would send to each.',
-    description="A travel advisor's honest Amalfi Coast roundup from October 2026: Hotel Santa Caterina, Il San Pietro di Positano, Villa Treville, Borgo Santandrea, Miramalfi, Palazzo Avino and Le Sirenuse, with the room to book at each.",
+    title='Six Amalfi Coast hotels, ranked, and who I would send to each.',
+    description="A travel advisor's honest Amalfi Coast roundup from October 2026: Hotel Santa Caterina, Il San Pietro di Positano, Villa Treville, Borgo Santandrea, Miramalfi and Palazzo Avino, with the room to book at each.",
     kicker='Trip report &middot; Amalfi Coast &middot; October 2026',
     date=DATE, dateLabel=LABEL,
     hero='/images/hotels/santa-caterina/hero-arched-terrace.jpg', heroAlt='An arched terrace over the sea at Hotel Santa Caterina, Amalfi',
-    deck='Where I stayed and what I toured in Positano, Amalfi and Ravello, including the stay that went wrong.',
+    deck='Where I stayed and what I toured in Positano, Amalfi and Ravello, and the room I would book at each.',
     formSubject='Amalfi Coast trip report inquiry', placeholder='May 2027 · 5 nights · honeymoon',
     sections=[
         dict(body="""
@@ -26,7 +26,7 @@ Alright, here we go:
         dict(h2='1. Hotel Santa Caterina, Amalfi', id='santa-caterina', img='/images/hotels/santa-caterina/lido-from-above.jpg', alt='The beach club at Hotel Santa Caterina seen from the gardens above', cap='The walk down to the beach club', body="""
 I wrote [a whole post on Santa Caterina](/notes/hotel-santa-caterina-amalfi-review-trip-report.html), so I won't repeat myself too much, but it's still the hotel that stuck with me the most ... family run since 1904, staff who've been there 15 to 20+ years, dialing 260 for a bucket of ice, and gardens on the way down to the beach club that feel like a fairy tale.
 
-I'd highly recommend booking a Deluxe Double Sea View at minimum, and in particular, request room 45 (where I stayed, in a little building just to the left of the main hotel ... so private and serene, truly a dream). If you want something more modern, I'd look into Casa Marchesa, a short walk from the main hotel, which has 12 or so very private rooms plus a 3 bedroom villa. I wouldn't say the walk between the two is that difficult, unless you have mobility issues, in which case I'd be hesitant to go to Amalfi in the first place.
+I'd highly recommend booking a Deluxe Double Sea View at minimum, and in particular, request room 45 (where I stayed, in a little building just to the left of the main hotel ... so private and serene, truly a dream). If you want something more modern, I'd look into Casa Marchesa, about 250m from the main hotel, which has 12 or so very private rooms plus a 3 bedroom villa. I wouldn't say the walk between the two is that difficult, unless you have mobility issues, in which case I'd be hesitant to go to Amalfi in the first place.
 
 I just loved [this hotel](h:hotel-santa-caterina-amalfi), and I understand why it's so special to so many people. When I go back, I'm definitely doing 5 nights (and I'd say you should do 4 nights at minimum here, and at pretty much anywhere on this list, just because of the effort to get there, plus how relaxing it is once you are).
 """),
@@ -36,7 +36,7 @@ I just loved [this hotel](h:hotel-santa-caterina-amalfi), and I understand why i
         ], body="""
 [Il San Pietro](h:il-san-pietro-di-positano) is so iconic, and for good reason. It truly was an impressive property.
 
-Every room has a sea view. That's important to note when you compare prices with Le Sirenuse, for instance: yes, you can get in the door at Le Sirenuse for $1,000 less per night, but you'd be looking at the loud pool with no privacy, whereas at Il San Pietro you have a full sea view at that price point.
+Every room has a full sea view, which is important to note when you compare prices along the coast, where entry level rooms elsewhere often face a pool or a courtyard.
 
 The rooms are very nicely kept (nautical, bright, blues and whites and tiles), and no one can look down on you, which is rarer on this coast than you'd think. Some rooms face the sunrise and some face the sunset, so tell your advisor which you want ... the base rooms are fantastic, and Signature and Prestige just get you more space. Because there are only a limited number of base rooms, those tend to go early, so if you don't book well in advance, you may be priced out of this property altogether. For any of these hotels, I'd honestly recommend booking 2027 before the end of 2026 if you want a specific room category.
 
@@ -93,23 +93,6 @@ I'm not sure how to describe it, but the vibe was just a bit awkward for me ... 
 
 **Who would I send here ?** People who want something a bit more secluded and really value an authentic Italian village that isn't overrun by day trippers (that's the selling point), and maybe don't have the budget to be right on the coast. It could make a good combo with a coastal hotel, 3 nights + 3 nights IMO.
 """),
-        dict(h2='7. Le Sirenuse, Positano', id='le-sirenuse', img='/images/hotels/le-sirenuse/dome-from-above.jpg', alt='The dome of Positano from Le Sirenuse', cap='The lookout over the dome is incredible', body="""
-I had a pretty disappointing stay at [Le Sirenuse](h:le-sirenuse-positano), so I want to be fair here ... it's a really cool, lively property right in the middle of Positano, the art is stunning, the lookout over the dome is incredible, and the breakfast is out of this world. The rooftop pool is, of course, iconic. If you want to walk out your door into town and see and be seen, this is the one.
-
-Here's what happened though ... I arrived at the hotel around 1:30pm and had planned to check out the new beach club they have been promoting extensively. When I checked in, I asked about heading there, and they said it wasn't possible, as the free boat transfer stopped running at 12pm for the day. I only had one night, and I think the beach club is a major selling point of the property, so I asked if there was any way to get there. They told me I could get a water taxi, which probably would have been 350 to 500 euros, and by the time I got there, around 3pm, I'd only have an hour before the free shuttle started bringing people back. So instead, they suggested lunch on the terrace and said they'd look into a water taxi for me ... I never heard back, and unfortunately didn't get to see the beach club, so I can't comment on it.
-
-I got to the terrace restaurant and sat there without being acknowledged for 10 minutes. Eventually someone came and poured me water, but no menu was given to me and the table wasn't set. Then came the menu prices. I've never seen a $50 club sandwich in my life, and while I very clearly understand where we are in the world, it felt like a lot.
-
-After lunch, I went to my room, which overlooked the pool, had very little privacy and was quite loud out on the patio. I opened the in-room materials and saw they had an evening sunset cruise on their beautiful new motor yacht, so I messaged the team and asked to join. Their response ? We're so sorry, it's full, but we can add you to a waitlist. It would have been nice to know about this a week or so beforehand so I could have booked it in advance. I looked through all of my emails, and nothing had been noted about any of the inclusions. So I booked my own boat with a local partner of mine, and ended up having such a nice evening with the captain, who was so, so kind. Of course, as we set off around 5pm, I got a text from the hotel saying, "great news ! We have a spot for you on our boat tonight," at which point it was too late.
-
-For me, and I think this would be my biggest concern if I sent clients here, I sort of just felt like a number, and nothing about my stay was particularly personalized ... it was a culture of "we're sorry, we can't help you," rather than proactively finding solutions.
-
-At check out, no one asked me about my stay, and when I wrote to them about the above, and later spoke to them on the phone, they weren't especially accountable about it all. They apologized and left it at that.
-
-If you do book it, only book a true sea view room or suite ... the rest face the courtyard or sit right on top of the pool, which, as noted, is loud. I could also hear everything going on in the hallway outside my door (doors closing, housekeeping talking), so sound proofing is quite minimal.
-
-**Who would I send here ?** Honestly, I wouldn't proactively send clients here, but if someone has their heart set on staying in town (which for me isn't really a selling point, tbh, but my preferences are of course different from others') or really wants an Amalfi Coast hotel with a lively vibe, this would be for you. I also liked the little handmade gifts left in the room at turndown. But for me, this stay was a miss, unfortunately.
-"""),
         dict(h2='What I missed', id='what-i-missed', body="""
 I know there are some hotels missing from this list. I unfortunately didn't get to see [Caruso](h:belmond-hotel-caruso-ravello), as it was sold out for an exclusive use event during my time in Amalfi. I know people also love Casa Angelina in Praiano, and there's an Anantara in Amalfi too, but I tend to gravitate towards family owned hotels in general, and particularly so in Italy, where there are soooo many fantastic ones. My inclination is that Caruso is slightly more elevated than Palazzo Avino, which is right next door, and its rooms are considerably larger, which is worth noting when comparing prices between the two.
 
@@ -118,7 +101,7 @@ You can find my full breakdown, with a map and every hotel side by side, in my [
     ],
     faq=[
         ['What is the best luxury hotel on the Amalfi Coast ?', "Hotel Santa Caterina in Amalfi is the one that stuck with me most: family run since 1904, with remarkable gardens and staff. Il San Pietro di Positano and Villa Treville are a close second and third."],
-        ['Il San Pietro or Le Sirenuse ?', "Il San Pietro. Every room has a full sea view and real privacy, the beach club keeps the sun late, and a lot is included. Le Sirenuse is in the middle of Positano and lively, but entry rooms face the pool or courtyard, and my own stay was disappointing."],
+        ['Il San Pietro or Villa Treville ?', "They are tied for me. Il San Pietro has about 55 rooms, the tennis court and a long list of inclusions. Villa Treville has 16 rooms and suites, more privacy and is probably slightly better value."],
         ['Which Amalfi Coast hotel has the best beach ?', "Borgo Santandrea has a real pebble beach with a shoreline, which is rare. Il San Pietro and Villa Treville have beach clubs on the rocks that hold the sun into the evening."],
         ['What is the best value luxury hotel on the Amalfi Coast ?', "Miramalfi in Amalfi, where every room faces the sea, and Palazzo Avino in Ravello if you do not need to be on the water."],
         ['When is the best time to visit the Amalfi Coast ?', "May is the sweet spot now. September has become busier than summer, and in the fall most hotels lose the sun on the water by late afternoon."],
