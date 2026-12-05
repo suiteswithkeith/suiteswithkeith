@@ -41,6 +41,11 @@
    "lat": 48.868,
    "lng": 2.3009,
    "label": "Bulgari Paris"
+  },
+  "la-reserve-paris": {
+   "lat": 48.8693,
+   "lng": 2.315,
+   "label": "La Réserve"
   }
  },
  "water": [

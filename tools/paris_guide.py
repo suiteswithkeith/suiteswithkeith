@@ -23,6 +23,7 @@ CR, LM, CB, LU, JK = ("hotel-de-crillon-paris", "le-meurice-paris", "cheval-blan
 
 AREAS = ["Golden Triangle", "Concorde, Vend&ocirc;me &amp; Tuileries", "Louvre &amp; Pont Neuf", "Left Bank"]
 RZ, PA, BR, BG = "ritz-paris", "hotel-plaza-athenee-paris", "le-bristol-paris", "bulgari-hotel-paris"
+LR = "la-reserve-paris"
 
 # order = the order of the hotel-by-hotel section
 H = {
@@ -142,8 +143,20 @@ H = {
                     ("Bulgari or the Plaza?", "Both are in the Golden Triangle. The Plaza is the scene; Bulgari is the private residence.")],
              verdict="My pick for privacy, wellness and a guaranteed Eiffel Tower view.",
              best_for="Privacy, wellness, Eiffel views"),
+    LR: dict(name="La R&eacute;serve Paris", plain="La Réserve Paris", anchor="la-reserve", brand="La R&eacute;serve",
+             area=AREAS[0], where="Avenue Gabriel, 8th", visit=TOURED, lat=48.8693, lng=2.3150,
+             imgs=["la-reserve-paris/salon", "la-reserve-paris/suite-doorway"], style="Empire mansion by Jacques Garcia",
+             one="The palace experience in a boutique setting: 40 rooms in a former private mansion, with more than 200 staff.",
+             body="This was the Duc de Morny&rsquo;s mansion, then Pierre Cardin&rsquo;s, and it still feels like a private house. Check-in happens in your suite, every guest has a butler, and the 16-meter pool is open 24 hours. The Empire salons are dark and rich; the rooms upstairs are bright and spacious, each with a tub, double vanity and separate shower.",
+             right_for="Return visitors, discretion, couples",
+             room=("An avenue-side suite.", "They face the Grand Palais, with the Eiffel Tower beyond. The two-bedroom suite has the full panorama."),
+             notes=[("Le Gabriel.", "Three Michelin stars and just 24 seats, weekdays only. I book it with the room."),
+                    ("A pool that never closes.", "Sixteen meters, open around the clock, a gift for jet lag."),
+                    ("Dark downstairs, bright upstairs.", "The public rooms are moody Empire; the rooms are light and generous.")],
+             verdict="My pick for travelers who have done Paris and want it quieter.",
+             best_for="Return visitors, discretion, couples"),
 }
-ORDER = [CR, RZ, LM, PA, BG, BR, CB, LU, JK]
+ORDER = [CR, RZ, LM, PA, BG, BR, LR, CB, LU, JK]
 
 VS = [("jk-place-vs-mandarin-oriental-lutetia", JK, LU),
       ("hotel-de-crillon-vs-cheval-blanc-paris", CR, CB),
@@ -162,9 +175,10 @@ AWARDS = [
     ("Best for a local scene", LU, "Restaurants and a bar full of Parisians, with live music Thursday to Saturday.", []),
     ("Best for see and be seen", PA, "Avenue Montaigne, the red awnings and a courtyard people dress up for.", []),
     ("Best for Eiffel Tower views", BG, "Guaranteed in every Signature Suite and the Penthouse, and for other rooms I know exactly who to ask.", [CR, BR]),
-    ("Best for privacy", BG, "Seventy-six rooms, a discreet reception, and a private entrance and parking for VIPs.", [JK]),
+    ("Best for privacy", BG, "Seventy-six rooms, a discreet reception, and a private entrance and parking for VIPs.", [LR, JK]),
     ("Best gym", BG, "The largest hotel gym I saw in Paris, with a red-light bed, an ice bath and private coaching.", [BR]),
     ("Best garden", BR, "About 12,000 square feet, with lunch, dinner and tea outside from April to October.", [BG]),
+    ("Best for a second trip to Paris", LR, "Forty rooms, check-in in your suite and a quiet street off the Champs-&Eacute;lys&eacute;es, for when you&rsquo;ve done the big palaces.", [JK]),
     ("Best for a milestone", RZ, "The original grand palace, for the anniversary or honeymoon that has to be perfect.", [CR]),
 ]
 
@@ -176,6 +190,7 @@ KNOW = [
 ]
 
 RZ, PA, BR, BG = "ritz-paris", "hotel-plaza-athenee-paris", "le-bristol-paris", "bulgari-hotel-paris"
+LR = "la-reserve-paris"
 
 
 def L(slug, text):
@@ -186,21 +201,21 @@ FAQ = [
     ("What is the best hotel in Paris?",
      f"It depends on the trip. For the definitive milestone stay, {L(RZ, 'the Ritz')}. For the most complete rooms and the best food, {L(CB, 'Cheval Blanc')}. For warm, discreet service and the most walkable address, {L(LM, 'Le Meurice')}, where I stayed. For privacy and the best wellness in the city, {L(BG, 'Bulgari')}. For the Left Bank, {L(LU, 'Lutetia')}. Tell me who&rsquo;s traveling and I&rsquo;ll match you."),
     ("Should I stay on the Left Bank or the Right Bank in Paris?",
-     f"For a first trip, the Right Bank: {L(CR, 'the Crillon')} on the Concorde, {L(LM, 'Le Meurice')} on the Tuileries, {L(RZ, 'the Ritz')} on Place Vend&ocirc;me or {L(CB, 'Cheval Blanc')} on the Seine. If you&rsquo;ve done Paris before, try the Left Bank: {L(LU, 'Lutetia')} or {L(JK, 'J.K. Place')}."),
+     f"For a first trip, the Right Bank: {L(CR, 'the Crillon')} on the Concorde, {L(LM, 'Le Meurice')} on the Tuileries, {L(RZ, 'the Ritz')} on Place Vend&ocirc;me or {L(CB, 'Cheval Blanc')} on the Seine. If you&rsquo;ve done Paris before, try the Left Bank, {L(LU, 'Lutetia')} or {L(JK, 'J.K. Place')}, or the quiet, residential {L(LR, 'La R&eacute;serve')} off the Champs-&Eacute;lys&eacute;es."),
     ("Which Paris hotels have Eiffel Tower views?",
-     f"The surest is {L(BG, 'Bulgari')}, where every Signature Suite and the Penthouse comes with a guaranteed view. For other Bulgari rooms, I know who to ask and request a high floor the day before you arrive. At {L(LM, 'Le Meurice')}, the Prestige Suite, Eiffel View and the Belle Etoile penthouse terrace. At {L(CR, 'the Crillon')}, the signature suites, including Suite Bernstein&rsquo;s terrace. At {L(CB, 'Cheval Blanc')}, the Eiffel Tower Suites, the top-floor junior suites and Langosteria. At {L(LU, 'Lutetia')}, the two penthouse suites&rsquo; private rooftops. At {L(BR, 'Le Bristol')}, the top-floor suites. At {L(PA, 'the Plaza Ath&eacute;n&eacute;e')}, partial views from the Avenue Montaigne side. In almost every case it&rsquo;s a suite thing, so tell me early."),
+     f"The surest is {L(BG, 'Bulgari')}, where every Signature Suite and the Penthouse comes with a guaranteed view. For other Bulgari rooms, I know who to ask and request a high floor the day before you arrive. At {L(LM, 'Le Meurice')}, the Prestige Suite, Eiffel View and the Belle Etoile penthouse terrace. At {L(CR, 'the Crillon')}, the signature suites, including Suite Bernstein&rsquo;s terrace. At {L(CB, 'Cheval Blanc')}, the Eiffel Tower Suites, the top-floor junior suites and Langosteria. At {L(LU, 'Lutetia')}, the two penthouse suites&rsquo; private rooftops. At {L(BR, 'Le Bristol')}, the top-floor suites. At {L(LR, 'La R&eacute;serve')}, the avenue-side suites, over the Grand Palais. At {L(PA, 'the Plaza Ath&eacute;n&eacute;e')}, partial views from the Avenue Montaigne side. In almost every case it&rsquo;s a suite thing, so tell me early."),
     ("Which Paris hotel has the best suite?",
      f"The Belle Etoile Suite at {L(LM, 'Le Meurice')}: a seventh-floor penthouse with a terrace wrapping 360 degrees over the Tuileries, the Eiffel Tower and the rooftops of Paris. Close behind: the Eden Suite at {L(BR, 'Le Bristol')}, with a 1,500-square-foot terrace and its own private spa, the private rooftops of {L(LU, 'Lutetia')}&rsquo;s penthouse suites and Suite Bernstein&rsquo;s terrace at {L(CR, 'the Crillon')}. See <a href=\"/le-meurice-belle-etoile-suite-paris.html\">the Belle Etoile Suite</a>."),
     ("Which Paris hotel is best for shopping?",
      f"{L(PA, 'The Plaza Ath&eacute;n&eacute;e')}, with the couture houses of Avenue Montaigne outside the door. For fine jewelry, {L(RZ, 'the Ritz')} on Place Vend&ocirc;me. On the Left Bank, {L(LU, 'Lutetia')}, steps from Le Bon March&eacute;, with the Herm&egrave;s flagship next door. {L(CB, 'Cheval Blanc')} sits atop La Samaritaine, with a Dior boutique inside, and {L(BR, 'Le Bristol')} is on the Faubourg Saint-Honor&eacute;."),
     ("Which Paris hotel is best for privacy?",
-     f"{L(BG, 'Bulgari')}: 76 rooms that feel like a private residence, a discreet reception, and a private entrance, private parking and private floor access for VIPs. {L(LM, 'Le Meurice')} for discretion at palace scale: polished, personal and never a scene. For something smaller, {L(JK, 'J.K. Place')}: 29 rooms on a quiet residential street, where the team knows you by name. At {L(RZ, 'the Ritz')}, the private Cambon entrance lets you skip the crowds on Vend&ocirc;me."),
+     f"{L(BG, 'Bulgari')}: 76 rooms that feel like a private residence, a discreet reception, and a private entrance, private parking and private floor access for VIPs. {L(LM, 'Le Meurice')} for discretion at palace scale: polished, personal and never a scene. For something smaller, {L(JK, 'J.K. Place')}: 29 rooms on a quiet residential street, where the team knows you by name. At {L(RZ, 'the Ritz')}, the private Cambon entrance lets you skip the crowds on Vend&ocirc;me. And at {L(LR, 'La R&eacute;serve')}, check-in happens privately in your suite, on a quiet street beside the &Eacute;lys&eacute;e Palace."),
     ("Which Paris hotel is best to see and be seen?",
      f"{L(PA, 'The Plaza Ath&eacute;n&eacute;e')} on Avenue Montaigne, with its red awnings and buzzing courtyard. For a local, Left Bank crowd, {L(LU, 'Lutetia')}, with live music in the bar Thursday to Saturday."),
     ("Which Paris hotel has the best spa and pool?",
      f"{L(BG, 'Bulgari')} for the most complete wellness: the largest hotel gym I saw in Paris, a red-light bed, an ice bath and private coaching. {L(CB, 'Cheval Blanc')}, with the Dior Spa and a 30-meter pool, the longest hotel pool in Paris. {L(BR, 'Le Bristol')} has its pool up on the sixth floor. {L(RZ, 'The Ritz')} has the Ritz Club, a gilded pool that looks like a Roman bath. {L(LU, 'Lutetia')}&rsquo;s 55-foot pool and gym are filled with daylight, and {L(JK, 'J.K. Place')} has a pool, sauna and gym, rare for a hotel of 29 rooms."),
     ("Which Paris luxury hotels have a pool?",
-     f"{L(CB, 'Cheval Blanc')}, {L(BG, 'Bulgari')}, {L(RZ, 'the Ritz')}, {L(BR, 'Le Bristol')} (on the sixth floor), {L(LU, 'Lutetia')}, {L(CR, 'the Crillon')} and {L(JK, 'J.K. Place')}. {L(LM, 'Le Meurice')} and {L(PA, 'the Plaza Ath&eacute;n&eacute;e')} don&rsquo;t have one."),
+     f"{L(CB, 'Cheval Blanc')}, {L(BG, 'Bulgari')}, {L(RZ, 'the Ritz')}, {L(BR, 'Le Bristol')} (on the sixth floor), {L(LR, 'La R&eacute;serve')} (open 24 hours), {L(LU, 'Lutetia')}, {L(CR, 'the Crillon')} and {L(JK, 'J.K. Place')}. {L(LM, 'Le Meurice')} and {L(PA, 'the Plaza Ath&eacute;n&eacute;e')} don&rsquo;t have one."),
     ("Which Paris hotel has the best gym?",
      f"{L(BG, 'Bulgari')}: the largest hotel gym I saw in Paris, with a red-light bed, an ice bath and private coaching. {L(BR, 'Le Bristol')} recently doubled its gym, adding free weights, a coaching room and reformer Pilates, and {L(LU, 'Lutetia')}&rsquo;s gym is filled with daylight."),
     ("Which Paris hotels have a garden?",
@@ -220,7 +235,7 @@ FAQ = [
     ("Which Paris hotels have balconies or terraces?",
      f"{L(LU, 'Lutetia')}&rsquo;s signature suite balcony and penthouse rooftops, Suite Bernstein&rsquo;s terrace at {L(CR, 'the Crillon')} and the Belle Etoile terrace at {L(LM, 'Le Meurice')}. At {L(PA, 'the Plaza Ath&eacute;n&eacute;e')}, only the sixth floor has balconies you can step onto; below it they&rsquo;re Juliet balconies. {L(CB, 'Cheval Blanc')}&rsquo;s junior suites have enclosed winter gardens."),
     ("Which Paris hotels have a bathtub in every room?",
-     f"{L(CB, 'Cheval Blanc')} (with a private hammam too), {L(LU, 'Lutetia')} and {L(RZ, 'the Ritz')}. At {L(CR, 'the Crillon')} every room but two 7th-floor suites has one. {L(JK, 'J.K. Place')} has only four, so tell me if a bath matters."),
+     f"{L(CB, 'Cheval Blanc')} (with a private hammam too), {L(LR, 'La R&eacute;serve')} (with a double vanity and separate shower), {L(LU, 'Lutetia')} and {L(RZ, 'the Ritz')}. At {L(CR, 'the Crillon')} every room but two 7th-floor suites has one. {L(JK, 'J.K. Place')} has only four, so tell me if a bath matters."),
     ("Which Paris hotel is best at Christmas?",
      f"{L(PA, 'The Plaza Ath&eacute;n&eacute;e')}, where the courtyard becomes an ice rink with a chalet you can book for a table or a private party. At {L(RZ, 'the Ritz')}, the b&ucirc;che de No&euml;l from Le Comptoir and a festive class at the Escoffier school, which books up early."),
     ("Which Paris hotel is best in summer?",
@@ -279,7 +294,7 @@ def hero_intro():
 <div class="reveal">
 <p class="deck" style="max-width:44ch;">The first Paris decision isn&rsquo;t which hotel. It&rsquo;s which side of the river.</p>
 <p class="body-2" style="margin-top:18px; max-width:56ch;">The Right Bank is classic Paris: the Concorde, the Tuileries, the Louvre and the great palaces. The Left Bank, Saint-Germain and the 7th, is where Paris feels like a neighborhood, with markets, caf&eacute;s and fewer tour buses.</p>
-<p class="body-2" style="margin-top:18px; max-width:56ch;">In December 2026 I stayed at Le Meurice and toured the H&ocirc;tel de Crillon, the Ritz, the Plaza Ath&eacute;n&eacute;e, Le Bristol, Bulgari, Cheval Blanc, Mandarin Oriental Lutetia and J.K. Place. Here is where I would send my own clients, and why.</p>
+<p class="body-2" style="margin-top:18px; max-width:56ch;">In December 2026 I stayed at Le Meurice and toured the H&ocirc;tel de Crillon, the Ritz, the Plaza Ath&eacute;n&eacute;e, Le Bristol, Bulgari, La R&eacute;serve, Cheval Blanc, Mandarin Oriental Lutetia and J.K. Place. Here is where I would send my own clients, and why.</p>
 {az()}
 </div>
 <div class="reveal" style="display:flex; flex-direction:column; gap:10px;">
@@ -377,7 +392,7 @@ def hotel_blocks():
                 f' <dl class="kv" style="margin-top:26px;">{kv}</dl> <p style="margin-top:24px;"><a class="btn btn-ghost" href="{url(s)}">{btn}</a></p> </div> </div>{notes} </div>\n')
     return ('<section class="section" id="hotels" style="scroll-margin-top:70px;">\n<div class="container">\n'
             '<div class="sec-head reveal"><span class="eyebrow">Hotel by hotel</span><h2 class="display-l">Where I would stay in Paris</h2>\n'
-            '<p class="deck" style="margin-top:16px; max-width:50ch;">Nine very different hotels, each matched to the traveler it suits.</p></div>'
+            '<p class="deck" style="margin-top:16px; max-width:50ch;">Ten very different hotels, each matched to the traveler it suits.</p></div>'
             '<div class="mv" data-hide=".hp-list" style="margin-top:26px;"></div>\n'
             f'<div class="hp-list">\n{out}</div>\n</div>\n</section>\n')
 
@@ -429,7 +444,7 @@ def head():
     h = LONDON[:LONDON.find('<nav class="nav"')]
     title = "Where to Stay in Paris: Luxury Hotel Guide (2026) | Suites With Keith"
     desc = ("Where to stay in Paris, from Keith's December 2026 stays and site visits: the Ritz, Crillon, Plaza Athénée, Bulgari, "
-            "Le Bristol, Cheval Blanc, Lutetia, J.K. Place and Le Meurice compared, Left Bank or Right, best-for picks, a map and FAQs.")
+            "Le Bristol, La Réserve, Cheval Blanc, Lutetia, J.K. Place and Le Meurice compared, Left Bank or Right, best-for picks, a map and FAQs.")
     img = "https://suiteswithkeith.com" + src("mandarin-oriental-lutetia/rooftop-view")
     h = re.sub(r"<title>.*?</title>", f"<title>{title}</title>", h)
     h = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m.group(1) + html.escape(desc, quote=True), h)
@@ -439,7 +454,7 @@ def head():
     h = re.sub(r'(<meta property="og:image" content=")[^"]*', lambda m: m.group(1) + img, h)
     h = re.sub(r'(<link rel="preload" as="image" href=")[^"]*', lambda m: m.group(1) + src("mandarin-oriental-lutetia/rooftop-view"), h)
     art = {"@context": "https://schema.org", "@type": "Article", "headline": "Where to Stay in Paris: Luxury Hotel Guide (2026)",
-           "description": "Keith's Paris hotel guide from his December 2026 stays and site visits: Ritz Paris, Hôtel de Crillon, Hôtel Plaza Athénée, Bulgari Hotel Paris, Le Bristol Paris, Cheval Blanc Paris, Mandarin Oriental Lutetia, J.K. Place Paris and Le Meurice. Who each one suits and whether to choose the Left Bank or the Right.",
+           "description": "Keith's Paris hotel guide from his December 2026 stays and site visits: Ritz Paris, Hôtel de Crillon, Hôtel Plaza Athénée, Bulgari Hotel Paris, Le Bristol Paris, La Réserve Paris, Cheval Blanc Paris, Mandarin Oriental Lutetia, J.K. Place Paris and Le Meurice. Who each one suits and whether to choose the Left Bank or the Right.",
            "image": img, "datePublished": "2026-12-03",
            "author": {"@type": "Person", "name": "Keith Pence", "url": "https://suiteswithkeith.com/about.html"},
            "publisher": {"@type": "Organization", "name": "Suites With Keith", "url": "https://suiteswithkeith.com/"},
