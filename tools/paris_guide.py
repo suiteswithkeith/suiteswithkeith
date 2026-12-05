@@ -234,7 +234,7 @@ FAQ = [
     ("Which Paris hotels have a garden?",
      f"{L(BR, 'Le Bristol')} has about 12,000 square feet of garden, open for lunch, dinner and tea from April to October. {L(BG, 'Bulgari')} has one too, rare in the Golden Triangle, and {L(JK, 'J.K. Place')} moves dinner into its courtyard in summer."),
     ("Which Paris hotel is best for a honeymoon?",
-     f"{L(RZ, 'The Ritz')}, for the honeymoon that has to be perfect. For a balcony with a view, the signature suite at {L(LU, 'Lutetia')}, the most romantic I saw in Paris. For Paris at its most contemporary, a winter-garden junior suite on the Seine at {L(CB, 'Cheval Blanc')}."),
+     f"{L(LM, 'Le Meurice')}, where couples I&rsquo;ve sent have loved it. {L(RZ, 'The Ritz')}, for the honeymoon that has to be perfect. For an Eiffel balcony, the Premi&egrave;re Suite at {L(GV, 'the George V')}. For a balcony with a view, the signature suite at {L(LU, 'Lutetia')}, the most romantic I saw in Paris. For Paris at its most contemporary, a winter-garden junior suite on the Seine at {L(CB, 'Cheval Blanc')}. See my full list of <a href=\"/best-honeymoon-hotels-paris.html\">the best honeymoon hotels in Paris</a>."),
     ("Which Paris hotel is best for first-time visitors?",
      f"{L(LM, 'Le Meurice')}. It faces the Tuileries, with the Louvre, Place Vend&ocirc;me and the Concorde all on foot; I once walked almost 10 miles in a day from here without needing a taxi. {L(RZ, 'The Ritz')} is the other classic first great Paris trip."),
     ("Which Paris hotel is best for families?",
