@@ -1,8 +1,11 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Ask from '../components/Ask.astro';
+import Testimonials from '../components/Testimonials.astro';
 import '../styles/swk-article.css';
 import body from '../data/planning-with-swk-body.html?raw';
+// The testimonial section sits inside the article, where the body marks it.
+const [bodyTop, bodyRest] = body.split('<!-- testimonials -->');
 ---
 <Layout
   canonical="planning-with-swk.html"
@@ -11,7 +14,10 @@ import body from '../data/planning-with-swk-body.html?raw';
   preload="/images/proposals/lake-como/passalacqua/garden-car-film.jpg"
   current="guides"
 >
-<Fragment set:html={body} />
+<link slot="head" rel="stylesheet" href="/testimonial.css" />
+<Fragment set:html={bodyTop} />
+<Testimonials />
+<Fragment set:html={bodyRest} />
 <Ask
   subject="Inquiry — Planning with SWK"
   page="planning-with-swk"

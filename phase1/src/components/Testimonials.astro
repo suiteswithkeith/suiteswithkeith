@@ -1,0 +1,18 @@
+---
+// A block of client testimonial cards. Pass the entries to show (defaults to
+// all of data/testimonials.js); one card runs full width, two or more sit in a
+// two-column grid on wide screens. Needs /testimonial.css on the page.
+import Testimonial from './Testimonial.astro';
+import { testimonials } from '../data/testimonials.js';
+interface Props { items?: any[]; label?: string }
+const { items = testimonials, label } = Astro.props;
+const heading = label ?? (items.length > 1 ? 'From clients' : 'From a client');
+---
+{items.length > 0 && (
+<section class="swk-tms" aria-label={heading}>
+  <p class="swk-tm-label">{heading}</p>
+  <div class={items.length > 1 ? 'swk-tms-grid is-multi' : 'swk-tms-grid'}>
+    {items.map((t) => <Testimonial t={t} label="" />)}
+  </div>
+</section>
+)}

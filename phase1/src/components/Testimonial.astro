@@ -1,0 +1,18 @@
+---
+// One client testimonial card (Plaster & Shadow: lime fill, hairline border,
+// square corners, no shadow). Needs /testimonial.css on the page.
+//   t         an entry from data/testimonials.js
+//   short     show t.short instead of the full quote
+//   hotel     also show t.hotel_line (for that hotel's own page)
+//   label     stamp above the quote; pass '' for none
+interface Props { t: any; short?: boolean; hotel?: boolean; label?: string }
+const { t, short = false, hotel = false, label = 'From a client' } = Astro.props;
+const q = short && t.short ? t.short : t.quote;
+const cite = [t.name, t.stay, t.date].filter(Boolean).join(' &middot; ');
+---
+<figure class="swk-tm">
+  {label && <p class="swk-tm-label" set:html={label} />}
+  <blockquote class="swk-tm-quote"><p set:html={`&ldquo;${q}&rdquo;`} /></blockquote>
+  {hotel && t.hotel_line && <p class="swk-tm-aside" set:html={`&ldquo;${t.hotel_line}&rdquo;`} />}
+  <figcaption class="swk-tm-cite" set:html={cite} />
+</figure>
