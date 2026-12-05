@@ -17,6 +17,9 @@ from notes_content import PAGES  # noqa: E402
 SKELETON = 'notes/italy-luxury-hotels-trip-report.html'
 CID = ' data-astro-cid-tumvicw4'
 SITE = 'https://suiteswithkeith.com'
+# Own form posting to the swk-subscribe worker. The beehiiv loader only renders one form per page
+# and the footer already has one, so a second embed in the article stays empty.
+SIGNUP_FORM = '<form data-nt-sign novalidate style="display:flex; margin:18px 0 0; max-width:460px; border:1px solid var(--ink); background:none;"><input type="email" name="email" aria-label="Email address" autocomplete="email" placeholder="Your email" required style="flex:1 1 auto; width:auto; min-width:0; margin:0; border:0; border-radius:0; box-shadow:none; background:#fff; padding:12px 14px; font:400 16px Newsreader,Georgia,serif; color:var(--ink);"><button type="submit" style="flex:0 0 auto; width:auto; margin:0; border:0; border-radius:0; background:#4A5040; color:#F2EFE6; padding:0 18px; font-family:\'Instrument Serif\',Georgia,serif; text-transform:uppercase; letter-spacing:.12em; font-size:13px; cursor:pointer;">Subscribe</button><input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute; left:-9999px; width:1px; height:1px; opacity:0;"></form><p data-nt-sign-msg aria-live="polite" style="font-size:.95rem !important; margin:10px 0 0 !important; min-height:1em; color:var(--ash) !important;"></p><script>(function(){var f=document.querySelector("form[data-nt-sign]");if(!f)return;var m=f.parentNode.querySelector("[data-nt-sign-msg]");f.addEventListener("submit",function(e){e.preventDefault();var i=f.elements.email,b=f.querySelector("button"),v=(i.value||"").trim();if(!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(v)){m.textContent="Please enter a valid email.";i.focus();return}b.disabled=true;fetch("https://swk-subscribe.keith-pence.workers.dev",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:v,source:"notes",page:location.pathname,website:f.elements.website.value})}).then(function(r){if(!r.ok)throw new Error(r.status);f.style.display="none";m.textContent="You\\u2019re in. Thank you for reading.";try{var k="swk_nl_v1",s=JSON.parse(localStorage.getItem(k)||"{}");s.subscribed=true;localStorage.setItem(k,JSON.stringify(s))}catch(x){}}).catch(function(){b.disabled=false;m.textContent="Something went wrong. Please try again."})})})();</script>'
 OWN = {'notes/%s.html' % p['slug'] for p in PAGES}
 
 
@@ -161,7 +164,7 @@ def render_html(p):
         if s.get('html'):
             b.append(s['html'])
         if s.get('signup'):
-            b.append('<aside class="nt-sign" id="newsletter"%s> <span class="eyebrow"%s>The Letter</span> <p class="nt-sign-h"%s>Be first to hear about soft openings and early stays.</p> <p class="nt-sign-p"%s>New openings, the rooms worth asking for, and the occasional rate I can&rsquo;t post publicly. A few times a month, from me.</p> <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="f7386044-3940-49ca-ab13-051728385b6d"></script> </aside>' % (CID, CID, CID, CID))
+            b.append('<aside class="nt-sign" id="newsletter"%s> <span class="eyebrow"%s>The Letter</span> <p class="nt-sign-h"%s>Be first to hear about soft openings and early stays.</p> <p class="nt-sign-p"%s>New openings, the rooms worth asking for, and the occasional rate I can&rsquo;t post publicly. A few times a month, from me.</p> %s </aside>' % (CID, CID, CID, CID, SIGNUP_FORM))
     if p['faq']:
         b.append(' <section class="nt-faq"%s> <h2 class="nt-h2"%s>Quick answers</h2> ' % (CID, CID))
         for q, a in p['faq']:
