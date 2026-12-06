@@ -28,6 +28,7 @@
 /* Field notes */
 #field-notes { padding-bottom: clamp(44px, 5vw, 64px); }
 #collection { padding-top: clamp(44px, 5vw, 64px); }
+.hero--video ~ .container { position: relative; background: var(--plaster); box-shadow: 0 0 0 100vmax var(--plaster); clip-path: inset(-1px -100vmax); }
 .fn-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
 .fn-card { display: flex; flex-direction: column; gap: 14px; color: var(--ink); text-decoration: none; }
 .fn-card img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; margin-bottom: 6px; transition: filter var(--dur-2) var(--ease); }
