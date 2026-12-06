@@ -50,6 +50,9 @@ ROOMS = [
 # ---- Keith's picks ----------------------------------------------------------------------------
 # key, chip label, title, winner, winner image, why, [(slug, one-liner)], extra link
 PICKS = [
+    ("allround", "All-rounder", "The best all-rounder", GV, "four-seasons-george-v-paris/lobby-roses",
+     "Freshly renovated, with six Michelin stars, two spa pools, 70 connecting-room options and Eiffel views if you know how to ask.",
+     [(CB, "The best rooms in Paris, with the Seine outside.")], None),
     ("rooms", "Best rooms", "The best rooms", GV, "four-seasons-george-v-paris/room",
      "For classic Paris, the Four Seasons. Even the entry rooms are huge, freshly renovated and calm, with a real sitting area.",
      [(CB, "The modern pick: 45 m&sup2; from the first room, with a hammam, a tub and the Seine outside."),
@@ -100,6 +103,15 @@ PICKS = [
      "Forty rooms on a quiet street off the Champs-&Eacute;lys&eacute;es, for when you&rsquo;ve done the big palaces.",
      [(JK, "Live like a local in the 7th, known by name."),
       (LU, "The only palace on the Left Bank, in a real neighborhood.")], None),
+    ("leftbank", "Left Bank", "The best on the Left Bank", LU, "mandarin-oriental-lutetia/left-bank-street",
+     "The only palace on this side of the river, in a real neighborhood, with Saint-Germain on the doorstep.",
+     [(JK, "Twenty-nine rooms in the 7th, a coffee with the manager at check-in.")], None),
+    ("scene", "See &amp; be seen", "The best to see and be seen", PA, "hotel-plaza-athenee-paris/courtyard-ice-rink",
+     "Avenue Montaigne, the red awnings and a courtyard people dress up for.",
+     [(LU, "Restaurants and a bar full of Parisians, with live music Thursday to Saturday.")], None),
+    ("garden", "Garden", "The best garden", BR, "le-bristol-paris/facade",
+     "About 12,000 square feet, with lunch, dinner and tea outside from April to October.",
+     [(BG, "A garden, rare in the Golden Triangle.")], None),
     ("bar", "Bars", "The best bar", RZ, "ritz-paris/library",
      "Bar Hemingway: 26 seats, no music and the most storied bar in Paris.",
      [(LU, "Live music and a local crowd."),

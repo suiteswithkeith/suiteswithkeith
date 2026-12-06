@@ -371,17 +371,9 @@ def glance():
 
 
 def best_of():
-    style = re.search(r"<style>\.aw-grid\{.*?</style>", LONDON, re.S).group(0)
-    cards = ""
-    for cat, s, why, ru in AWARDS:
-        also = (' <span class="aw-ru">Also great: ' + ", ".join(f'<a href="{url(x)}">{H[x]["name"]}</a>' for x in ru) + "</span>") if ru else ""
-        cards += (f'<div class="aw"><span class="aw-cat">{cat}</span><a class="aw-win" href="{url(s)}">{H[s]["name"]}</a>'
-                  f'<p class="aw-why">{why}</p>{also}</div>')
-    return (style + '<section class="section" id="best-of" style="scroll-margin-top:70px;"><div class="container">'
-            '<div class="sec-head reveal"><span class="eyebrow">Keith&rsquo;s Paris awards</span>'
-            '<h2 class="display-l">The best Paris hotel for&hellip;</h2><p class="deck" style="margin-top:16px; max-width:56ch;">'
-            'My picks from every hotel I&rsquo;ve stayed at or walked through, category by category.</p></div>'
-            f'<div class="aw-grid">{cards}</div></div></section>')
+    # The category picker shared with paris-palace-hotels-compared.html (tools/guide_picks.py).
+    from guide_picks import section
+    return section("Paris")
 
 
 def hotel_blocks():
