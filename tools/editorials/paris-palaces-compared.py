@@ -9,6 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import paris_guide as g  # noqa: E402
+import compare_kit as kit  # noqa: E402
 
 CR, RZ, LM, PA, GV, BG, BR, LR, CB, LU, JK = g.CR, g.RZ, g.LM, g.PA, g.GV, g.BG, g.BR, g.LR, g.CB, g.LU, g.JK
 NAME = {s: g.H[s]["name"] for s in g.ORDER}
@@ -39,41 +40,13 @@ ROOMS = [
      "Book the Superior (30 m&sup2;) and through me it&rsquo;s upgraded to a Deluxe at booking."),
     (LM, "Classic", "Superior Room", 35, 35, "guaranteed", 2100,
      "Book the Classic (30 m&sup2;) and through me it&rsquo;s upgraded to a Superior at booking."),
-    (CR, "Premier", "Premier Room", 35, 35, "same", 2000,
+    (CR, "Deluxe", "Premier Room", 35, 35, "same", 2000,
      "On my rate the Premier costs the same as the Deluxe (32 m&sup2;), so I book the Premier. Every room comes with a butler."),
     (LU, "Grand Superior", "Grand Superior Room", 26, 38, "arrival", 2100,
      "The entry rooms vary a lot in size. For about $200 more, I&rsquo;d book the Deluxe, at 36 to 49 m&sup2;."),
     (JK, "Superior", "Superior Room", 31, 31, "arrival", 1200,
      "With only 29 rooms, upgrades are rare, so book the room you want. The Master J.K. is about 46 m&sup2;."),
 ]
-HOW = {"guaranteed": "Upgrade guaranteed at booking", "arrival": "Upgrade on arrival, when available",
-       "same": "Next room up at the same price"}
-SCALE = 52  # m2 at 100% bar width
-
-
-def sqft(m): return round(m * 10.764 / 5) * 5
-
-
-def room_rows():
-    out = ""
-    for s, book, get, lo, hi, how, price, note in ROOMS:
-        size = f"{lo}&ndash;{hi} m&sup2;" if lo != hi else f"{lo} m&sup2;"
-        ft = f"{sqft(lo)}&ndash;{sqft(hi)} sq ft" if lo != hi else f"{sqft(lo)} sq ft"
-        got = (f'Book the {book}, sleep in the <b>{get}</b>' if book.split()[0] != get.split()[0] or how != "arrival"
-               else f'<b>{get}</b>')
-        if how == "same":
-            got = f'Book the <b>{get}</b> at the Deluxe price'
-        out += (f'<div class="rg-row reveal"><a class="rg-hotel" href="{U(s)}"><img src="{g.first_img(s) or IMG("le-meurice-paris/room")}" alt="" loading="lazy" decoding="async">'
-                f'<span><span class="rg-name">{NAME[s]}</span><span class="rg-price">From about ${price:,} a night</span></span></a>'
-                f'<div class="rg-main"><div class="rg-bar" role="img" aria-label="{NAME[s]}: {size.replace("&ndash;", " to ").replace("&sup2;", "²")}">'
-                f'<span class="rg-fill" style="width:{lo / SCALE * 100:.1f}%"></span>'
-                + (f'<span class="rg-range" style="left:{lo / SCALE * 100:.1f}%;width:{(hi - lo) / SCALE * 100:.1f}%"></span>' if hi > lo else "")
-                + f'<span class="rg-size" style="left:{hi / SCALE * 100:.1f}%">{size}<i>{ft}</i></span></div>'
-                f'<p class="rg-got">{got} <span class="rg-how rg-{how}">{HOW[how]}</span></p>'
-                f'<p class="rg-note">{note}</p></div></div>')
-    return out
-
-
 # ---- Keith's picks ----------------------------------------------------------------------------
 # key, chip label, title, winner, winner image, why, [(slug, one-liner)], extra link
 PICKS = [
@@ -138,81 +111,14 @@ PICKS = [
 ]
 
 
-def picks():
-    chips = "".join(f'<button type="button" class="pk-chip{" on" if i == 0 else ""}" data-k="{k}" aria-pressed="{"true" if i == 0 else "false"}">{lab}</button>'
-                    for i, (k, lab, *_r) in enumerate(PICKS))
-    panels = ""
-    for i, (k, lab, title, s, img, why, ru, extra) in enumerate(PICKS):
-        rus = "".join(f'<a class="pk-ru" href="{U(x)}"><img src="{g.first_img(x) or IMG("le-meurice-paris/room")}" alt="" loading="lazy" decoding="async">'
-                      f'<span><b>{NAME[x]}</b><span>{t}</span></span></a>' for x, t in ru)
-        more = f'<p class="pk-more"><a href="{extra[0]}">{extra[1]} &rarr;</a></p>' if extra else ""
-        panels += (f'<article class="pk-panel{" on" if i == 0 else ""}" data-k="{k}" id="pick-{k}">'
-                   f'<a class="pk-img" href="{U(s)}"><img src="{IMG(img)}" alt="{g.H[s]["plain"]}" loading="lazy" decoding="async"></a>'
-                   f'<div class="pk-txt"><span class="pk-cat">{title}</span><h3 class="pk-win"><a href="{U(s)}">{NAME[s]}</a></h3>'
-                   f'<p class="pk-why">{why}</p><p class="pk-also">Also great</p><div class="pk-rus">{rus}</div>{more}</div></article>')
-    return (f'<div class="pk-chips" role="toolbar" aria-label="Choose a category">{chips}</div><div class="pk-panels">{panels}</div>')
-
-
-CSS = """<style>
-.rg-key{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:22px;font-size:.85rem;color:var(--ash)}
-.rg-key span{display:inline-flex;align-items:center;gap:8px}
-.rg-key i{display:inline-block;width:22px;height:8px;background:var(--brass)}.rg-key i.r{background:repeating-linear-gradient(90deg,var(--brass) 0 3px,transparent 3px 6px)}
-.rg-list{margin-top:34px;border-top:1px solid rgba(0,0,0,.12)}
-.rg-row{display:grid;grid-template-columns:minmax(220px,300px) 1fr;gap:16px 36px;padding:24px 0;border-bottom:1px solid rgba(0,0,0,.12);align-items:start}
-.rg-hotel{display:flex;gap:14px;align-items:center;text-decoration:none;color:inherit}
-.rg-hotel img{width:72px;height:72px;object-fit:cover;flex:none}
-.rg-name{display:block;font-family:var(--display);font-size:1.3rem;line-height:1.15}
-.rg-hotel:hover .rg-name{text-decoration:underline;text-decoration-color:var(--brass);text-underline-offset:3px}
-.rg-price{display:block;font-size:.85rem;color:var(--ash);margin-top:6px;letter-spacing:.02em}
-.rg-bar{position:relative;height:12px;background:rgba(0,0,0,.06);margin:10px 130px 0 0}
-.rg-fill{position:absolute;left:0;top:0;bottom:0;background:var(--brass)}
-.rg-range{position:absolute;top:0;bottom:0;background:repeating-linear-gradient(90deg,var(--brass) 0 3px,transparent 3px 6px)}
-.rg-size{position:absolute;top:50%;transform:translateY(-50%);padding-left:12px;white-space:nowrap;font-family:var(--display);font-size:1.15rem}
-.rg-size i{font-style:normal;font-family:var(--body);font-size:.75rem;color:var(--ash);margin-left:8px}
-.rg-got{margin-top:16px;font-size:.98rem}
-.rg-how{display:inline-block;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;padding:3px 8px;margin-left:6px;border:1px solid currentColor;vertical-align:2px}
-.rg-guaranteed,.rg-same{color:#6b5a2e}.rg-arrival{color:var(--ash)}
-.rg-note{margin-top:8px;font-size:.92rem;color:var(--ash);max-width:62ch;line-height:1.55}
-.rg-fine{margin-top:20px;font-size:.82rem;color:var(--ash);max-width:70ch}
-@media(max-width:760px){.rg-row{grid-template-columns:1fr}.rg-hotel img{width:56px;height:56px}.rg-bar{margin-right:118px}.rg-size i{display:block;margin:2px 0 0}}
-.pk-chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:28px}
-.pk-chip{font:inherit;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;padding:10px 16px;border:1px solid rgba(0,0,0,.18);background:transparent;color:inherit;cursor:pointer}
-.pk-chip:hover{border-color:var(--brass)}.pk-chip.on{background:var(--ink,#1d1b17);border-color:var(--ink,#1d1b17);color:#f4f1ea}
-.pk-panels{margin-top:28px}
-.pk-panel{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
-.js-pk .pk-panel{display:none}.js-pk .pk-panel.on{display:grid;animation:pkin .35s ease}
-.pk-panel+.pk-panel{margin-top:56px}.js-pk .pk-panel+.pk-panel{margin-top:0}
-@keyframes pkin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-.pk-img img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
-.pk-cat{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--brass)}
-.pk-win{font-family:var(--display);font-weight:400;font-size:clamp(2rem,4vw,2.8rem);line-height:1.1;margin-top:10px}
-.pk-win a{color:inherit;text-decoration:none}.pk-win a:hover{text-decoration:underline;text-decoration-color:var(--brass);text-underline-offset:4px}
-.pk-why{margin-top:14px;font-size:1.05rem;line-height:1.6;max-width:44ch}
-.pk-also{margin-top:26px;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ash)}
-.pk-rus{margin-top:10px;border-top:1px solid rgba(0,0,0,.12)}
-.pk-ru{display:flex;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid rgba(0,0,0,.12);text-decoration:none;color:inherit}
-.pk-ru img{width:52px;height:52px;object-fit:cover;flex:none}
-.pk-ru b{display:block;font-family:var(--display);font-weight:400;font-size:1.1rem}
-.pk-ru span span{display:block;font-size:.88rem;color:var(--ash);line-height:1.45;margin-top:2px}
-.pk-ru:hover b{text-decoration:underline;text-decoration-color:var(--brass);text-underline-offset:3px}
-.pk-more{margin-top:18px}.pk-more a{color:var(--brass);font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;text-decoration:none}
-@media(max-width:760px){.pk-chips{flex-wrap:nowrap;overflow-x:auto;margin-left:calc(-1*var(--gutter,20px));margin-right:calc(-1*var(--gutter,20px));padding:0 var(--gutter,20px) 6px;scrollbar-width:none}
-.pk-chip{flex:none}.pk-panel{grid-template-columns:1fr}}
-</style>"""
-
-JS = """<script>(function(){var r=document.getElementById('pk');if(!r)return;r.classList.add('js-pk');
-function show(k,push){r.querySelectorAll('.pk-chip').forEach(function(c){var on=c.dataset.k===k;c.classList.toggle('on',on);c.setAttribute('aria-pressed',on)});
-r.querySelectorAll('.pk-panel').forEach(function(p){p.classList.toggle('on',p.dataset.k===k)});if(push)history.replaceState(null,'','#pick-'+k);}
-r.querySelectorAll('.pk-chip').forEach(function(c){c.addEventListener('click',function(){show(c.dataset.k,true)})});
-var h=location.hash.replace('#pick-','');if(h&&r.querySelector('.pk-panel[data-k="'+h+'"]'))show(h,false);})();</script>"""
-
-ROOMS_HTML = (CSS + '<section class="section" id="rooms" style="scroll-margin-top:70px;"><div class="container" style="max-width:1080px;">'
+THUMB = lambda s: g.first_img(s) or IMG("le-meurice-paris/room")
+ROOMS_HTML = (kit.CSS + '<section class="section" id="rooms" style="scroll-margin-top:70px;"><div class="container" style="max-width:1080px;">'
               '<div class="sec-head reveal"><span class="eyebrow">The room you actually get</span>'
               '<h2 class="display-l">What the entry price buys you</h2>'
               '<p class="deck" style="margin-top:16px; max-width:56ch;">The cheapest room at each hotel, after the upgrade you get booking through me, '
               'biggest first. The hotels&rsquo; own sizes, and a sample March night for two.</p></div>'
               '<div class="rg-key reveal"><span><i></i>Room size</span><span><i class="r"></i>Size range within the category</span></div>'
-              f'<div class="rg-list">{room_rows()}</div>'
+              + kit.rooms(ROOMS, lambda s: NAME[s], U, THUMB, scale=52) +
               '<p class="rg-fine">Prices are a sample one-night stay for two in March 2027 on my rates, rounded, and they move with the dates and the season. '
               'Every rate through me includes daily breakfast for two. Sizes are the hotels&rsquo; own; 1 m&sup2; is about 10.8 sq ft.</p>'
               '</div></section>')
@@ -221,7 +127,7 @@ PICKS_HTML = ('<section class="section" id="picks" style="scroll-margin-top:70px
               '<div class="sec-head reveal"><span class="eyebrow">Keith&rsquo;s picks</span>'
               '<h2 class="display-l">The best Paris hotel for&hellip;</h2>'
               '<p class="deck" style="margin-top:16px; max-width:52ch;">Pick what matters most. One winner, and the others I&rsquo;d happily send you to.</p></div>'
-              f'{picks()}</div></section>' + JS)
+              + kit.picks(PICKS, lambda s: NAME[s], U, THUMB, IMG) + '</div></section>' + kit.JS)
 
 PAGE = {
     "slug": "paris-palace-hotels-compared",
