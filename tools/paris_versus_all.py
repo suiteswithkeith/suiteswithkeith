@@ -132,7 +132,7 @@ VERSUS = {
         "title": "Four Seasons George V or Le Meurice Paris | Suites With Keith",
         "description": "Four Seasons George V or Le Meurice? Keith compares them from his December 2026 visits, including his own stay at Le Meurice: rooms, location, service, dining and families.",
         "h1_a": "The George V", "h1_b": "Le Meurice?",
-        "deck": "Two classic Paris palaces. I stayed at Le Meurice, on the Tuileries, and toured the George V in the Golden Triangle. The difference comes down to space and where you want to walk.",
+        "deck": "Two classic Paris palaces. I stayed at both: Le Meurice on the Tuileries and the George V in the Golden Triangle. The difference comes down to space and where you want to walk.",
         "preload": img(GV, "room"),
         "choose": [
             gv_choose("If you want space, pools and food",
@@ -152,7 +152,7 @@ VERSUS = {
             "Families": "Better for couples and walkers",
         }),
         "verdict": {"h2": "More room, or the better address?", "paras": [
-            "Le Meurice is where I stayed, and for a first trip or a couple who wants to walk everywhere, it&rsquo;s still the one I&rsquo;d book. The location on the Tuileries and the service are hard to beat, and it&rsquo;s about $700 a night less to get in the door.",
+            "I&rsquo;ve stayed at both, and for a first trip or a couple who wants to walk everywhere, Le Meurice is still the one I&rsquo;d book. The location on the Tuileries and the service are hard to beat, and it&rsquo;s about $700 a night less to get in the door.",
             "The George V is the one for space. Its entry room is far bigger, it has pools where Le Meurice has none, and for families it&rsquo;s my top pick in Paris.",
         ]},
         "subject": "George V vs Le Meurice Inquiry",

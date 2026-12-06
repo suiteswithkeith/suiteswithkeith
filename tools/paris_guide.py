@@ -44,7 +44,7 @@ H = {
     LM: dict(name="Le Meurice", plain="Le Meurice", anchor="le-meurice", brand="Dorchester Collection",
              area=AREAS[1], where="Rue de Rivoli, on the Tuileries, 1st", visit=STAYED, lat=48.8651, lng=2.3283,
              imgs=[], style="Classic palace (Dorchester Collection)",
-             one="Where I stayed in Paris: the Dorchester Collection classic facing the Tuileries, and the people are what make it.",
+             one="One of my Paris stays: the Dorchester Collection classic facing the Tuileries, and the people are what make it.",
              body="Le Meurice is where I based myself for this Paris trip, on the rue de Rivoli with the Tuileries across the street. My clients return again and again, and it&rsquo;s the team that does it: dinner to my room in 20 minutes, a next-level turndown, a stunning breakfast room. From the door I walked to the Crillon, Cheval Blanc, Lutetia and J.K. Place and back without a taxi.",
              right_for="Classicists, first palace stays, anyone who wants the Tuileries outside the window",
              room=None, notes=[("Twenty-minute room service.", "Dinner arrived 20 minutes after I ordered it, my first night."),
@@ -156,7 +156,7 @@ H = {
              verdict="My pick for travelers who have done Paris and want it quieter.",
              best_for="Return visitors, discretion, couples"),
     GV: dict(name="Four Seasons Hotel George V", plain="Four Seasons Hotel George V", anchor="george-v", brand="Four Seasons",
-             area=AREAS[0], where="Avenue George V, 8th", visit=TOURED, lat=48.8689, lng=2.3007,
+             area=AREAS[0], where="Avenue George V, 8th", visit=STAYED, lat=48.8689, lng=2.3007,
              imgs=["four-seasons-george-v-paris/courtyard-table", "four-seasons-george-v-paris/suite-salon"], style="Classic palace, renovated 2024",
              one="The largest Paris palace, freshly renovated, and the one that does everything well.",
              body="A full renovation finished in December 2024, and it shows. There are 243 rooms, six Michelin stars between Le Cinq and L&rsquo;Orangerie, two spa pools and 70 connecting-room combinations. Every suite above the Deluxe Suite is one of a kind, and partial Eiffel Tower views start in the Deluxe rooms if you know to ask.",
@@ -168,7 +168,7 @@ H = {
              verdict="My top pick in Paris for families, and the palace that does everything well.",
              best_for="Families, food, Eiffel views"),
     FQ: dict(name="Fouquet&rsquo;s Paris", plain="Fouquet's Paris", anchor="fouquets", brand="Barri&egrave;re",
-             area=AREAS[0], where="Champs-&Eacute;lys&eacute;es and Avenue George V, 8th", visit=TOURED, lat=48.8722, lng=2.3009,
+             area=AREAS[0], where="Champs-&Eacute;lys&eacute;es and Avenue George V, 8th", visit=STAYED, lat=48.8722, lng=2.3009,
              imgs=["hotel-barriere-fouquets-paris/champs-elysees-view", "hotel-barriere-fouquets-paris/facade", "hotel-barriere-fouquets-paris/harcourt-suite-living"], style="Glamorous palace by Jacques Garcia",
              one="The newest Paris palace, on the corner of the Champs-&Eacute;lys&eacute;es, and the best value of them all.",
              body="Fouquet&rsquo;s joined the official Paris palaces in June 2026. The first room is 37 square meters, upgraded at booking through me, and a sample night starts from about $1,400, the lowest of any palace. There&rsquo;s a just-renovated spa with a 15-meter pool, the famous brasserie downstairs, and oval top-floor windows that frame the Arc de Triomphe.",
@@ -326,7 +326,7 @@ def hero_intro():
 <div class="reveal">
 <p class="deck" style="max-width:44ch;">The first Paris decision isn&rsquo;t which hotel. It&rsquo;s which side of the river.</p>
 <p class="body-2" style="margin-top:18px; max-width:56ch;">The Right Bank is classic Paris: the Concorde, the Tuileries, the Louvre and the great palaces. The Left Bank, Saint-Germain and the 7th, is where Paris feels like a neighborhood, with markets, caf&eacute;s and fewer tour buses.</p>
-<p class="body-2" style="margin-top:18px; max-width:56ch;">In December 2026 I stayed at Le Meurice and toured the H&ocirc;tel de Crillon, the Ritz, the Plaza Ath&eacute;n&eacute;e, Le Bristol, the Four Seasons George V, Bulgari, La R&eacute;serve, Cheval Blanc, Mandarin Oriental Lutetia and J.K. Place. Here is where I would send my own clients, and why.</p>
+<p class="body-2" style="margin-top:18px; max-width:56ch;">In December 2026 I stayed at Le Meurice, the Four Seasons George V and Fouquet&rsquo;s, and toured the H&ocirc;tel de Crillon, the Ritz, the Plaza Ath&eacute;n&eacute;e, Le Bristol, Bulgari, La R&eacute;serve, Cheval Blanc, Mandarin Oriental Lutetia and J.K. Place. Here is where I would send my own clients, and why.</p>
 {az()}
 </div>
 <div class="reveal" style="display:flex; flex-direction:column; gap:10px;">
