@@ -23,7 +23,17 @@
       .swk-app img{display:block;width:100%;height:auto;border:1px solid var(--hairline);border-radius:22px;box-shadow:0 14px 34px rgba(22,23,18,.12)}
       .swk-app figcaption{margin-top:12px;font-family:var(--stamp);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--ash-3);text-align:center}
       .swk-app-note{font-size:.9rem;color:var(--ash-3);margin-top:10px}
+      .swk-rateline--photo{grid-template-columns:200px 1fr auto;grid-template-rows:auto 1fr;gap:8px 24px}
+      .swk-rate-photo{grid-row:1 / span 2;align-self:start;display:block;overflow:hidden;border-radius:3px;background:var(--plaster-deep)}
+      .swk-rate-photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .5s ease}
+      .swk-rate-photo:hover img{transform:scale(1.03)}
+      .swk-rateline--photo .swk-rate-name{align-self:baseline}
+      .swk-rateline.swk-rateline--photo .swk-rate-note{grid-column:2 / -1}
       @media (max-width:640px){
+        .swk-rateline--photo{grid-template-columns:1fr auto;grid-template-rows:none}
+        .swk-rate-photo{grid-column:1 / -1;grid-row:auto;margin-bottom:8px}
+        .swk-rate-photo img{aspect-ratio:16/10}
+        .swk-rateline.swk-rateline--photo .swk-rate-note{grid-column:1 / -1}
         .swk-app{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:68%;overflow-x:auto;scroll-snap-type:x mandatory;margin-left:-28px;margin-right:-28px;padding:0 28px 18px}
         .swk-app figure{scroll-snap-align:center}
       }
@@ -62,22 +72,26 @@
       <p>Here's roughly what one page of a proposal looks like, taken from a Santorini trip. Rates are per night for early October, quoted at the time and indicative. They move, and I re-price before anything is booked.</p>
 
       <div class="swk-rates">
-        <div class="swk-rateline">
+        <div class="swk-rateline swk-rateline--photo">
+          <a class="swk-rate-photo" href="/hotels/andronis-boutique-santorini.html" aria-label="My review of Andronis Boutique"><img src="/images/planning/rate-andronis-boutique.jpg" alt="A terrace with a plunge pool at Andronis Boutique, looking down the caldera from Oia" width="960" height="720" loading="lazy" decoding="async"></a>
           <span class="swk-rate-name">Andronis Boutique</span>
           <span class="swk-rate-figure">$960 / night</span>
           <p class="swk-rate-note"><span class="swk-rate-meta">Oia · Plunge pool in every room</span><br>The standout of the group at this rate, with one room left at it when I priced the trip. That kind of detail is exactly why arrival order matters.</p>
         </div>
-        <div class="swk-rateline">
+        <div class="swk-rateline swk-rateline--photo">
+          <a class="swk-rate-photo" href="/hotels/andronis-luxury-suites-santorini.html" aria-label="My review of Andronis Luxury Suites"><img src="/images/planning/rate-andronis-luxury-suites.jpg" alt="A cave suite at Andronis Luxury Suites, the terrace doors open to the caldera" width="960" height="715" loading="lazy" decoding="async"></a>
           <span class="swk-rate-name">Andronis Luxury Suites</span>
           <span class="swk-rate-figure">$910 / night</span>
           <p class="swk-rate-note"><span class="swk-rate-meta">Oia · Plunge pool in every room</span><br>Sister property, same standard, slightly better value.</p>
         </div>
-        <div class="swk-rateline">
+        <div class="swk-rateline swk-rateline--photo">
+          <a class="swk-rate-photo" href="/hotels/canaves-ena-santorini.html" aria-label="My review of Canaves Ena"><img src="/images/planning/rate-canaves-ena.jpg" alt="The whitewashed entrance to Canaves Ena in Oia, the caldera to the left" width="960" height="634" loading="lazy" decoding="async"></a>
           <span class="swk-rate-name">Canaves Ena</span>
           <span class="swk-rate-figure">$865 / night</span>
           <p class="swk-rate-note"><span class="swk-rate-meta">Oia · Most rooms with plunge pool</span><br>Around $1,250 for a room that has the pool. Worth knowing before you compare headline rates.</p>
         </div>
-        <div class="swk-rateline">
+        <div class="swk-rateline swk-rateline--photo">
+          <a class="swk-rate-photo" href="/hotels/grace-santorini.html" aria-label="My review of Grace, Auberge Collection"><img src="/images/planning/rate-grace.jpg" alt="Grace Hotel on the cliff at Imerovigli, its pool above the caldera" width="960" height="635" loading="lazy" decoding="async"></a>
           <span class="swk-rate-name">Grace, Auberge Collection</span>
           <span class="swk-rate-figure">$1,500 / night</span>
           <p class="swk-rate-note"><span class="swk-rate-meta">Imerovigli · Service-led</span><br>The most polished service on the caldera, priced accordingly.</p>
