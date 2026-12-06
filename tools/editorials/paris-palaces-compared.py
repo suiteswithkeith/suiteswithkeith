@@ -11,7 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import paris_guide as g  # noqa: E402
 import compare_kit as kit  # noqa: E402
 
-CR, RZ, LM, PA, GV, BG, BR, LR, CB, LU, JK = g.CR, g.RZ, g.LM, g.PA, g.GV, g.BG, g.BR, g.LR, g.CB, g.LU, g.JK
+CR, RZ, LM, PA, GV, BG, BR, LR, CB, LU, JK, FQ = g.CR, g.RZ, g.LM, g.PA, g.GV, g.BG, g.BR, g.LR, g.CB, g.LU, g.JK, g.FQ
 NAME = {s: g.H[s]["name"] for s in g.ORDER}
 NAME[LU] = "Mandarin Oriental Lutetia"
 
@@ -38,6 +38,8 @@ ROOMS = [
      "Forty rooms, and even the first one is 40 m&sup2; with a tub, a double vanity and a separate shower."),
     (PA, "Superior", "Deluxe Room", 38, 38, "guaranteed", 2200,
      "Book the Superior (30 m&sup2;) and through me it&rsquo;s upgraded to a Deluxe at booking."),
+    (FQ, "Superior", "Deluxe Room", 37, 37, "guaranteed", 1400,
+     "Book the Superior and through me it&rsquo;s upgraded to a Deluxe at booking. The lowest price of any palace on the list, by about $600."),
     (LM, "Classic", "Superior Room", 35, 35, "guaranteed", 2100,
      "Book the Classic (30 m&sup2;) and through me it&rsquo;s upgraded to a Superior at booking."),
     (CR, "Deluxe", "Premier Room", 35, 35, "same", 2000,
@@ -108,7 +110,8 @@ PICKS = [
      [(JK, "Twenty-nine rooms in the 7th, a coffee with the manager at check-in.")], None),
     ("scene", "See &amp; be seen", "The best to see and be seen", PA, "hotel-plaza-athenee-paris/courtyard-ice-rink",
      "Avenue Montaigne, the red awnings and a courtyard people dress up for.",
-     [(LU, "Restaurants and a bar full of Parisians, with live music Thursday to Saturday.")], None),
+     [(LU, "Restaurants and a bar full of Parisians, with live music Thursday to Saturday."),
+      (FQ, "The brasserie on the Champs-&Eacute;lys&eacute;es, with live music on weekend evenings.")], None),
     ("garden", "Garden", "The best garden", BR, "le-bristol-paris/facade",
      "About 12,000 square feet, with lunch, dinner and tea outside from April to October.",
      [(BG, "A garden, rare in the Golden Triangle.")], None),
@@ -116,9 +119,10 @@ PICKS = [
      "Bar Hemingway: 26 seats, no music and the most storied bar in Paris.",
      [(LU, "Live music and a local crowd."),
       (BG, "Live music in the Golden Triangle.")], None),
-    ("value", "Value", "The best value", JK, "jk-place-paris/master-jk",
-     "Palace-level service in 29 rooms, from about $1,200 a night with breakfast, about half what the palaces charge.",
-     [(LR, "The least expensive palace on my list, and the first room is already 40 m&sup2;."),
+    ("value", "Value", "The best value", FQ, "hotel-barriere-fouquets-paris/champs-elysees-view",
+     "The newest palace and the best priced, from about $1,400 a night through me, with a 37 m&sup2; first room upgraded at booking, breakfast and a dining credit.",
+     [(JK, "Palace-level service in 29 rooms, from about $1,200, though not a palace."),
+      (LR, "From about $2,000, and the first room is already 40 m&sup2;."),
       (CB, "45 m&sup2; for about $500 less than the Four Seasons.")], None),
 ]
 
@@ -162,7 +166,7 @@ PAGE = {
     "intro": [
         "At the Four Seasons the entry price is near the top of the list, but the room is huge, almost a junior suite with a proper sofa. "
         "Elsewhere you can pay nearly as much for a room where two people and their luggage are a squeeze. And booking through me often changes the answer: "
-        "at five of these hotels the room you book is upgraded the moment you book it.",
+        "at six of these hotels the room you book is upgraded the moment you book it.",
         "So here&rsquo;s every hotel side by side: the room you actually sleep in, how big it is and roughly what it costs. Then my pick for each kind of trip.",
     ],
     "sections": [
@@ -170,7 +174,7 @@ PAGE = {
             {"label": "Biggest entry room", "name": "Four Seasons George V", "href": U(GV), "text": ", 38 to 50 m&sup2; after the upgrade through me."},
             {"label": "Best rooms, modern", "name": "Cheval Blanc", "href": U(CB), "text": ", 45 m&sup2; from the first room, for about $500 less."},
             {"label": "Best atmosphere", "name": "H&ocirc;tel de Crillon", "href": U(CR), "text": ", then Lutetia, the Ritz, Le Meurice and La R&eacute;serve."},
-            {"label": "Best value", "name": "J.K. Place", "href": U(JK), "text": ", palace service in 29 rooms, from about $1,200."},
+            {"label": "Best value", "name": "Fouquet&rsquo;s", "href": U(FQ), "text": ", the newest palace, from about $1,400 with a 37 m&sup2; room upgraded at booking."},
         ]},
         {"kind": "raw", "html": ROOMS_HTML},
         {"kind": "raw", "html": PICKS_HTML},
@@ -183,10 +187,10 @@ PAGE = {
          "The Four Seasons George V. Booked through me, the Superior is upgraded to a Deluxe at booking, 38 to 50 m&sup2; (about 410 to 540 sq ft). "
          "Cheval Blanc&rsquo;s entry room is 45 m&sup2; before any upgrade, and Le Bristol&rsquo;s is 45 m&sup2; after the upgrade through me."),
         ("Do you get an upgrade booking a Paris palace through an advisor?",
-         "At the Ritz, Le Meurice, the Plaza Ath&eacute;n&eacute;e, the Four Seasons George V and Le Bristol, booking through me upgrades your room "
+         "At the Ritz, Le Meurice, the Plaza Ath&eacute;n&eacute;e, the Four Seasons George V, Le Bristol and Fouquet&rsquo;s, booking through me upgrades your room "
          "one category at the time of booking, guaranteed. At the Crillon the next room up costs the same on my rate. Elsewhere you get an upgrade on arrival when one is free, plus breakfast for two every day."),
         ("How much does a night at a Paris palace cost?",
-         "For a sample March night for two through me: from about $2,000 at La R&eacute;serve and the Crillon, about $2,100 to $2,300 at Le Meurice, Lutetia, the Plaza Ath&eacute;n&eacute;e, Cheval Blanc and Bulgari, "
+         "For a sample March night for two through me: from about $1,400 at Fouquet&rsquo;s, the best-priced palace; about $2,000 at La R&eacute;serve and the Crillon, about $2,100 to $2,300 at Le Meurice, Lutetia, the Plaza Ath&eacute;n&eacute;e, Cheval Blanc and Bulgari, "
          "about $2,500 at Le Bristol, about $2,800 at the Four Seasons George V and about $3,100 at the Ritz. J.K. Place starts at about $1,200."),
         ("Which Paris hotel has the best lobby and restaurants?",
          "For atmosphere, the H&ocirc;tel de Crillon, then Lutetia, the Ritz, Le Meurice and La R&eacute;serve. For food alone, Cheval Blanc and the Four Seasons George V, with six Michelin stars each."),

@@ -16,7 +16,7 @@ import paris_guide as g  # noqa: E402
 
 PAIRS = json.loads((ROOT / "tools/maps/vs-pages.json").read_text())
 START, END = "<!-- swk:compare -->", "<!-- /swk:compare -->"
-SHORT = {g.CR: "the Crillon", g.RZ: "the Ritz", g.LM: "Le Meurice", g.PA: "the Plaza Ath&eacute;n&eacute;e", g.GV: "the George V",
+SHORT = {g.CR: "the Crillon", g.RZ: "the Ritz", g.LM: "Le Meurice", g.PA: "the Plaza Ath&eacute;n&eacute;e", g.GV: "the George V", g.FQ: "Fouquet&rsquo;s",
          g.BG: "Bulgari", g.BR: "Le Bristol", g.LR: "La R&eacute;serve", g.CB: "Cheval Blanc", g.LU: "Lutetia", g.JK: "J.K. Place"}
 CSS = ("<style>.swk-cmp{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:0 32px;margin-top:26px;border-top:1px solid rgba(0,0,0,.12)}"
        ".swk-cmp a{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid rgba(0,0,0,.12);color:inherit;text-decoration:none;font-family:var(--display);font-size:1.12rem}"

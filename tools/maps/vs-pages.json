@@ -800,5 +800,49 @@
  "la-reserve-vs-jk-place-paris": [
   "la-reserve-paris",
   "jk-place-paris"
+ ],
+ "four-seasons-george-v-vs-fouquets-paris": [
+  "four-seasons-george-v-paris",
+  "hotel-barriere-fouquets-paris"
+ ],
+ "ritz-vs-fouquets-paris": [
+  "ritz-paris",
+  "hotel-barriere-fouquets-paris"
+ ],
+ "le-meurice-vs-fouquets-paris": [
+  "le-meurice-paris",
+  "hotel-barriere-fouquets-paris"
+ ],
+ "plaza-athenee-vs-fouquets-paris": [
+  "hotel-plaza-athenee-paris",
+  "hotel-barriere-fouquets-paris"
+ ],
+ "crillon-vs-fouquets-paris": [
+  "hotel-de-crillon-paris",
+  "hotel-barriere-fouquets-paris"
+ ],
+ "cheval-blanc-vs-fouquets-paris": [
+  "cheval-blanc-paris",
+  "hotel-barriere-fouquets-paris"
+ ],
+ "bulgari-vs-fouquets-paris": [
+  "bulgari-hotel-paris",
+  "hotel-barriere-fouquets-paris"
+ ],
+ "le-bristol-vs-fouquets-paris": [
+  "le-bristol-paris",
+  "hotel-barriere-fouquets-paris"
+ ],
+ "la-reserve-vs-fouquets-paris": [
+  "la-reserve-paris",
+  "hotel-barriere-fouquets-paris"
+ ],
+ "lutetia-vs-fouquets-paris": [
+  "mandarin-oriental-lutetia-paris",
+  "hotel-barriere-fouquets-paris"
+ ],
+ "jk-place-vs-fouquets-paris": [
+  "jk-place-paris",
+  "hotel-barriere-fouquets-paris"
  ]
 }
