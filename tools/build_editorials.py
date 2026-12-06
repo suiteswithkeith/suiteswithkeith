@@ -245,6 +245,8 @@ def build(p):
             parts.append(prose(s))
         elif kind == "tiles":
             parts.append(tiles(s))
+        elif kind == "raw":
+            parts.append(s["html"])
     parts.append(faq(p["faq"]))
     sticky = f'<a href="#inquire" class="btn sticky-cta" data-gtag-label="start_planning" data-gtag-location="sticky_mobile">{p.get("sticky", "Help me choose")}</a>\n'
     return head + " ".join(parts) + inquire(p) + FOOTER + sticky + SCRIPTS
