@@ -1,4 +1,3 @@
-images/hotels/cambridge-house/hard-hat-facade.jpg
 images/hotels/claridges/exterior-christmas.jpg
 images/hotels/corinthia-london/view-bridges.jpg
 images/hotels/corinthia-london/view-london-eye.jpg
