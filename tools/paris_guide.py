@@ -173,7 +173,12 @@ ORDER = [CR, RZ, LM, PA, GV, BG, BR, LR, CB, LU, JK]
 VS = [("jk-place-vs-mandarin-oriental-lutetia", JK, LU),
       ("hotel-de-crillon-vs-cheval-blanc-paris", CR, CB),
       ("mandarin-oriental-lutetia-vs-cheval-blanc-paris", LU, CB),
-      ("mandarin-oriental-lutetia-vs-hotel-de-crillon", LU, CR)]
+      ("mandarin-oriental-lutetia-vs-hotel-de-crillon", LU, CR),
+      ("four-seasons-george-v-vs-cheval-blanc-paris", GV, CB),
+      ("four-seasons-george-v-vs-ritz-paris", GV, RZ),
+      ("four-seasons-george-v-vs-le-meurice-paris", GV, LM),
+      ("four-seasons-george-v-vs-le-bristol-paris", GV, BR),
+      ("four-seasons-george-v-vs-crillon-paris", GV, CR)]
 
 AWARDS = [
     ("Best for the Left Bank", LU, "The only palace on this side of the river, in a real neighborhood, with Saint-Germain on the doorstep.", [JK]),

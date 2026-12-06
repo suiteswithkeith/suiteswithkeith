@@ -51,6 +51,11 @@
    "lat": 48.8689,
    "lng": 2.3007,
    "label": "Four Seasons George V"
+  },
+  "ritz-paris": {
+   "lat": 48.8681,
+   "lng": 2.329,
+   "label": "Ritz Paris"
   }
  },
  "water": [

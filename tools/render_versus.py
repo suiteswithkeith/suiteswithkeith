@@ -16,9 +16,10 @@ Notes on escaping, matching the deployed Astro output:
 import json, os, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TPL_SLUG = 'four-seasons-astir-palace-vs-one-and-only-aesthesis'
+TPL_SLUG = os.environ.get('VS_TPL', 'four-seasons-astir-palace-vs-one-and-only-aesthesis')
 
 tpl = open(f'{ROOT}/{TPL_SLUG}.html').read()
+ARROW_SEP = '&nbsp;' if '</span>&nbsp;&rarr;</a>' in tpl else ' '
 versus = json.load(open(f'{ROOT}/phase1/src/data/versus.json'))
 T = versus[TPL_SLUG]
 
@@ -28,6 +29,12 @@ def esc_text(s):
 def esc_attr(s):
     return s.replace('&', '&#38;')
 
+def fig(c):
+    if not c.get('img'):
+        return ''
+    return (f'<figure style="margin:24px 0 0;"><img src="{c["img"]}" alt="{c["alt"]}" width="{c.get("w", 1400)}" height="{c.get("h", 934)}" '
+            f'loading="lazy" decoding="async" style="aspect-ratio:16/10; object-fit:cover; width:100%;"></figure>')
+
 def build(v, slug):
     url = f"https://suiteswithkeith.com/{slug}.html"
     headline = v['title'].split(' | ')[0]
@@ -36,15 +43,16 @@ def build(v, slug):
         "headline": headline,
         "description": v['description'],
         "image": "https://suiteswithkeith.com" + v.get('ld_image', 'undefined'),
-        "author": {"@type": "Person", "name": "Keith Pence"},
+        "author": {"@type": "Person", "name": "Keith Pence", "url": "https://suiteswithkeith.com/about.html"},
         "publisher": {"@type": "Organization", "name": "Suites With Keith",
                       "logo": {"@type": "ImageObject", "url": "https://suiteswithkeith.com/favicon-32.png"}},
-        "mainEntityOfPage": {"@type": "WebPage", "@id": url}
+        "mainEntityOfPage": {"@type": "WebPage", "@id": url},
+        **({"dateModified": v["date"], "datePublished": v["date"]} if v.get("date") else {})
     }, ensure_ascii=False, separators=(',', ':'))
 
     choose = ''.join(
         f'<div class="choose-col"> <span class="eyebrow">{c["eyebrow"]}</span> <h3>{c["h3"]}</h3> '
-        f'<p class="lead">{c["lead"]}</p>  </div>'
+        f'<p class="lead">{c["lead"]}</p> {fig(c)} </div>'
         for c in v['choose'])
 
     th_a, th_b = v['h1_a'], v['h1_b'].rstrip('?')
@@ -58,8 +66,8 @@ def build(v, slug):
         for p in v['verdict']['paras'])
 
     related = ''.join(
-        f'<a href="{r["href"]}" style="font-size:.72rem; font-weight:400; letter-spacing:.2em; '
-        f'text-transform:uppercase; color:var(--brass); text-decoration:none; font-family: \'Instrument Serif\', Didot, Georgia, serif;"><span>{r["label"]}</span>&nbsp;&rarr;</a>'
+        f'<a href="{r["href"]}" style="font-size:13px; font-weight:400; letter-spacing:.2em; '
+        f'text-transform:uppercase; color:var(--brass); text-decoration:none; font-family: \'Instrument Serif\', Didot, Georgia, serif;"><span>{r["label"]}</span>{ARROW_SEP}&rarr;</a>'
         for r in v['related'])
 
     return dict(url=url, ld=ld, choose=choose, thead=thead, rows=rows,
@@ -85,7 +93,14 @@ def render(slug):
     swap(f'content="{esc_attr(T["title"])}"', f'content="{esc_attr(v["title"])}"')
     swap(f'href="https://suiteswithkeith.com/{TPL_SLUG}.html"', f'href="{b["url"]}"')
     swap(f'content="https://suiteswithkeith.com/{TPL_SLUG}.html"', f'content="{b["url"]}"')
-    swap(t['ld'], b['ld'])
+    # Article JSON-LD: replace the template's block wholesale (its fields drift over time)
+    import re as _re
+    ld_pat = r'(<script type="application/ld\+json">)\{"@context":"https://schema.org","@type":"Article".*?(</script>)'
+    assert _re.search(ld_pat, out), "Article JSON-LD not found"
+    out = _re.sub(ld_pat, lambda m: m.group(1) + b['ld'] + m.group(2), out, count=1, flags=_re.S)
+
+    if T.get('preload') and v.get('preload') and f'href="{T["preload"]}"' in out:
+        swap(f'<link rel="preload" as="image" href="{T["preload"]}"', f'<link rel="preload" as="image" href="{v["preload"]}"')
 
     # header
     swap(f'<p class="eyebrow reveal">{T["eyebrow"]}</p>', f'<p class="eyebrow reveal">{v["eyebrow"]}</p>')

@@ -596,5 +596,209 @@
  "mandarin-oriental-lutetia-vs-hotel-de-crillon": [
   "mandarin-oriental-lutetia-paris",
   "hotel-de-crillon-paris"
+ ],
+ "four-seasons-george-v-vs-ritz-paris": [
+  "four-seasons-george-v-paris",
+  "ritz-paris"
+ ],
+ "four-seasons-george-v-vs-le-bristol-paris": [
+  "four-seasons-george-v-paris",
+  "le-bristol-paris"
+ ],
+ "four-seasons-george-v-vs-le-meurice-paris": [
+  "four-seasons-george-v-paris",
+  "le-meurice-paris"
+ ],
+ "four-seasons-george-v-vs-plaza-athenee-paris": [
+  "four-seasons-george-v-paris",
+  "hotel-plaza-athenee-paris"
+ ],
+ "four-seasons-george-v-vs-crillon-paris": [
+  "four-seasons-george-v-paris",
+  "hotel-de-crillon-paris"
+ ],
+ "four-seasons-george-v-vs-cheval-blanc-paris": [
+  "four-seasons-george-v-paris",
+  "cheval-blanc-paris"
+ ],
+ "four-seasons-george-v-vs-bulgari-paris": [
+  "four-seasons-george-v-paris",
+  "bulgari-hotel-paris"
+ ],
+ "four-seasons-george-v-vs-la-reserve-paris": [
+  "four-seasons-george-v-paris",
+  "la-reserve-paris"
+ ],
+ "four-seasons-george-v-vs-lutetia-paris": [
+  "four-seasons-george-v-paris",
+  "mandarin-oriental-lutetia-paris"
+ ],
+ "four-seasons-george-v-vs-jk-place-paris": [
+  "four-seasons-george-v-paris",
+  "jk-place-paris"
+ ],
+ "ritz-vs-le-meurice-paris": [
+  "ritz-paris",
+  "le-meurice-paris"
+ ],
+ "ritz-vs-plaza-athenee-paris": [
+  "ritz-paris",
+  "hotel-plaza-athenee-paris"
+ ],
+ "ritz-vs-crillon-paris": [
+  "ritz-paris",
+  "hotel-de-crillon-paris"
+ ],
+ "ritz-vs-cheval-blanc-paris": [
+  "ritz-paris",
+  "cheval-blanc-paris"
+ ],
+ "ritz-vs-bulgari-paris": [
+  "ritz-paris",
+  "bulgari-hotel-paris"
+ ],
+ "ritz-vs-le-bristol-paris": [
+  "ritz-paris",
+  "le-bristol-paris"
+ ],
+ "ritz-vs-la-reserve-paris": [
+  "ritz-paris",
+  "la-reserve-paris"
+ ],
+ "ritz-vs-lutetia-paris": [
+  "ritz-paris",
+  "mandarin-oriental-lutetia-paris"
+ ],
+ "ritz-vs-jk-place-paris": [
+  "ritz-paris",
+  "jk-place-paris"
+ ],
+ "le-meurice-vs-plaza-athenee-paris": [
+  "le-meurice-paris",
+  "hotel-plaza-athenee-paris"
+ ],
+ "le-meurice-vs-crillon-paris": [
+  "le-meurice-paris",
+  "hotel-de-crillon-paris"
+ ],
+ "le-meurice-vs-cheval-blanc-paris": [
+  "le-meurice-paris",
+  "cheval-blanc-paris"
+ ],
+ "le-meurice-vs-bulgari-paris": [
+  "le-meurice-paris",
+  "bulgari-hotel-paris"
+ ],
+ "le-meurice-vs-le-bristol-paris": [
+  "le-meurice-paris",
+  "le-bristol-paris"
+ ],
+ "le-meurice-vs-la-reserve-paris": [
+  "le-meurice-paris",
+  "la-reserve-paris"
+ ],
+ "le-meurice-vs-lutetia-paris": [
+  "le-meurice-paris",
+  "mandarin-oriental-lutetia-paris"
+ ],
+ "le-meurice-vs-jk-place-paris": [
+  "le-meurice-paris",
+  "jk-place-paris"
+ ],
+ "plaza-athenee-vs-crillon-paris": [
+  "hotel-plaza-athenee-paris",
+  "hotel-de-crillon-paris"
+ ],
+ "plaza-athenee-vs-cheval-blanc-paris": [
+  "hotel-plaza-athenee-paris",
+  "cheval-blanc-paris"
+ ],
+ "plaza-athenee-vs-bulgari-paris": [
+  "hotel-plaza-athenee-paris",
+  "bulgari-hotel-paris"
+ ],
+ "plaza-athenee-vs-le-bristol-paris": [
+  "hotel-plaza-athenee-paris",
+  "le-bristol-paris"
+ ],
+ "plaza-athenee-vs-la-reserve-paris": [
+  "hotel-plaza-athenee-paris",
+  "la-reserve-paris"
+ ],
+ "plaza-athenee-vs-lutetia-paris": [
+  "hotel-plaza-athenee-paris",
+  "mandarin-oriental-lutetia-paris"
+ ],
+ "plaza-athenee-vs-jk-place-paris": [
+  "hotel-plaza-athenee-paris",
+  "jk-place-paris"
+ ],
+ "crillon-vs-bulgari-paris": [
+  "hotel-de-crillon-paris",
+  "bulgari-hotel-paris"
+ ],
+ "crillon-vs-le-bristol-paris": [
+  "hotel-de-crillon-paris",
+  "le-bristol-paris"
+ ],
+ "crillon-vs-la-reserve-paris": [
+  "hotel-de-crillon-paris",
+  "la-reserve-paris"
+ ],
+ "crillon-vs-jk-place-paris": [
+  "hotel-de-crillon-paris",
+  "jk-place-paris"
+ ],
+ "cheval-blanc-vs-bulgari-paris": [
+  "cheval-blanc-paris",
+  "bulgari-hotel-paris"
+ ],
+ "cheval-blanc-vs-le-bristol-paris": [
+  "cheval-blanc-paris",
+  "le-bristol-paris"
+ ],
+ "cheval-blanc-vs-la-reserve-paris": [
+  "cheval-blanc-paris",
+  "la-reserve-paris"
+ ],
+ "cheval-blanc-vs-jk-place-paris": [
+  "cheval-blanc-paris",
+  "jk-place-paris"
+ ],
+ "bulgari-vs-le-bristol-paris": [
+  "bulgari-hotel-paris",
+  "le-bristol-paris"
+ ],
+ "bulgari-vs-la-reserve-paris": [
+  "bulgari-hotel-paris",
+  "la-reserve-paris"
+ ],
+ "bulgari-vs-lutetia-paris": [
+  "bulgari-hotel-paris",
+  "mandarin-oriental-lutetia-paris"
+ ],
+ "bulgari-vs-jk-place-paris": [
+  "bulgari-hotel-paris",
+  "jk-place-paris"
+ ],
+ "le-bristol-vs-la-reserve-paris": [
+  "le-bristol-paris",
+  "la-reserve-paris"
+ ],
+ "le-bristol-vs-lutetia-paris": [
+  "le-bristol-paris",
+  "mandarin-oriental-lutetia-paris"
+ ],
+ "le-bristol-vs-jk-place-paris": [
+  "le-bristol-paris",
+  "jk-place-paris"
+ ],
+ "la-reserve-vs-lutetia-paris": [
+  "la-reserve-paris",
+  "mandarin-oriental-lutetia-paris"
+ ],
+ "la-reserve-vs-jk-place-paris": [
+  "la-reserve-paris",
+  "jk-place-paris"
  ]
 }
