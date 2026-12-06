@@ -35,7 +35,7 @@ EXTRA_CSS = (
     ".ed-pull{border-left:2px solid var(--brass);padding-left:20px;margin-top:28px;font-family:var(--display);font-size:1.35rem;line-height:1.45}"
     ".ed-pull cite{display:block;font-family:var(--body);font-style:normal;font-size:.85rem;color:var(--ash);margin-top:8px}"
     ".ed-skip{margin-top:clamp(40px,6vw,64px)}"
-    "@media(max-width:719px){.ed-hero .hero-img{grid-template-columns:1fr!important}.ed-hero .hero-img img:not(:first-child){display:none}}"
+    "@media(max-width:719px){.ed-hero .hero-img{grid-template-columns:1fr!important}.ed-hero .hero-img{grid-template-rows:1fr!important}.ed-hero .hero-img img:not(:first-child){display:none!important}}"
     "</style>\n"
 )
 
