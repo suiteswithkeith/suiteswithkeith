@@ -10,6 +10,11 @@ Usage:
   python3 tools/film_grade.py IN.jpg --inplace                  # overwrite (originals kept in images/_originals/)
   python3 tools/film_grade.py IN.jpg --compare DIR              # write side-by-side before/after
   --strength 0.0-1.0 blends the grade with the original (default 1.0)
+  --auto     sets strength from the photo's brightness: bright, flat daylight
+             shots get the full grade, photos that are already dark and moody
+             get less, and very dark ones are skipped.
+
+London/Paris daylight set (Dec 2026): see tools/film_grade_list.txt
 """
 import argparse
 import os
@@ -56,6 +61,14 @@ def grade(img, strength=1.0, seed=7):
     return Image.fromarray((x * 255 + 0.5).astype(np.uint8))
 
 
+def auto_strength(img):
+    # Median catches flat, bright daylight; the 25th percentile stops a bright
+    # grey sky from earning a full grade when the ground below is already dark.
+    a = np.asarray(img.convert("L").resize((200, 200)))
+    m, p25 = float(np.median(a)), float(np.percentile(a, 25))
+    return max(0.0, min(1.0, (m - 90) / 60, (p25 - 35) / 60))
+
+
 def save_like(src_path, im, dst_path):
     ext = os.path.splitext(dst_path)[1].lower()
     if ext == ".webp":
@@ -73,12 +86,17 @@ def main():
     p.add_argument("--inplace", action="store_true")
     p.add_argument("--compare")
     p.add_argument("--strength", type=float, default=1.0)
+    p.add_argument("--auto", action="store_true")
     args = p.parse_args()
 
     for f in args.files:
-        src = Image.open(f)
-        icc = src.info.get("icc_profile")
-        g = grade(src, args.strength)
+        backup = os.path.join(ORIGINALS, os.path.relpath(f, "images"))
+        src = Image.open(backup if os.path.exists(backup) else f)
+        strength = auto_strength(src) if args.auto else args.strength
+        if strength < 0.15:
+            print("skipped (already dark)", f, file=sys.stderr)
+            continue
+        g = grade(src, strength)
         if args.compare:
             os.makedirs(args.compare, exist_ok=True)
             before = src.convert("RGB")
@@ -91,15 +109,12 @@ def main():
             os.makedirs(args.out, exist_ok=True)
             save_like(f, g, os.path.join(args.out, os.path.basename(f)))
         if args.inplace:
-            backup = os.path.join(ORIGINALS, os.path.relpath(f, "images"))
+            # Keep the untouched original and always grade from it, so a rerun never re-grades.
             if not os.path.exists(backup):
                 os.makedirs(os.path.dirname(backup), exist_ok=True)
                 shutil.copy2(f, backup)
-                base = Image.open(f)
-            else:
-                base = Image.open(backup)   # always grade from the original, never re-grade
-            save_like(f, grade(base, args.strength), f)
-        print("graded", f, file=sys.stderr)
+            save_like(f, g, f)
+        print(f"graded {f} (strength {strength:.2f})", file=sys.stderr)
 
 
 if __name__ == "__main__":
