@@ -1,0 +1,24 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Ask from '../components/Ask.astro';
+import '../styles/swk-article.css';
+import body from '../data/hotel-takeover-body.html?raw';
+---
+<Layout
+  canonical="hotel-takeover.html"
+  title="How a Hotel Takeover Works | Suites With Keith"
+  description="Already booked your hotel? I can often be added to the reservation as your advisor. Same room, same dates, same rate, with my perks added and no fee."
+  preload="/images/hotels/the-dorchester/suite-living-welcome.jpg"
+  current="services"
+>
+<Fragment set:html={body} />
+<Ask
+  subject="Inquiry: Hotel takeover"
+  page="hotel-takeover"
+  eyebrow="Already booked"
+  heading="Which hotel, and when?"
+  placeholder="Le Sirenuse, June 12 to 16"
+  deck="The hotel and your dates are enough to start. I&rsquo;ll ask the property and come back with a straight answer."
+  dark
+/>
+</Layout>
