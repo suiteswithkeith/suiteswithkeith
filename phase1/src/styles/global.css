@@ -354,7 +354,7 @@ textarea.input { resize: vertical; min-height: 7.5em; line-height: 1.55; }
 }
 
 /* ── footer ── */
-footer.site { border-top: 1px solid var(--hairline); padding: clamp(44px, 6vw, 72px) 0 96px; }
+footer.site { border-top: 1px solid var(--hairline); padding: clamp(40px, 5vw, 64px) 0 48px; }
 .foot-grid { display: grid; gap: 34px; grid-template-columns: 1fr; }
 @media (min-width: 760px) { .foot-grid { grid-template-columns: 1.4fr 1fr 1fr; } }
 footer.site .wordmark { font-size: 1.3rem; color: var(--ink); }

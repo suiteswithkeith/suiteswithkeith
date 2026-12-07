@@ -51,7 +51,7 @@ PAGE = {
              "body": ["The hotel the word &ldquo;ritzy&rdquo; comes from. Bar Hemingway, the Ritz Club pool that looks like a Roman bath, the private Cambon entrance and a century of legends on Place Vend&ocirc;me. Even the entry rooms have two sinks, a tub and a separate shower."],
              "kv": [("Right for", "The honeymoon that has to be perfect"),
                     ("Room I&rsquo;d book", ROOM("An Executive Suite or above.", "That&rsquo;s where separate living rooms start."))],
-             "notes": [("Pair it with Versailles.", "Many couples add a few nights at Airelles Ch&acirc;teau de Versailles."),
+             "notes": [("Pair it with Versailles.", "Many couples add a few nights at Airelles Ch&acirc;teau de Versailles, where I&rsquo;ve stayed."),
                        ("Bar Hemingway.", "Twenty-six seats and no music. Go once.")],
              "verdict": "The definitive milestone stay in Paris."},
             {"id": "cheval-blanc", "href": H("cheval-blanc-paris"),

@@ -356,7 +356,7 @@ PAIRS += [
      "The Ritz is for the milestone where the name is part of the gift: Place Vend&ocirc;me, Bar Hemingway and four staff for every guest. Nothing else feels quite like it.",
      "Fouquet&rsquo;s costs about $1,700 a night less to get in, and through me the Superior is upgraded to a Deluxe at booking, with breakfast, a food and drink credit and an 8am check-in. It&rsquo;s livelier, with the brasserie downstairs and the Champs-&Eacute;lys&eacute;es outside, and it has a pool too.",
      "April, 4 nights, birthday"),
-    (LM, FQ, "Two Right Bank palaces with opposite moods. I stayed at Le Meurice, on the Tuileries; Fouquet&rsquo;s is the lively one on the Champs-&Eacute;lys&eacute;es.",
+    (LM, FQ, "Two Right Bank palaces with opposite moods. I stayed at both: Le Meurice is the quiet one on the Tuileries; Fouquet&rsquo;s is the lively one on the Champs-&Eacute;lys&eacute;es.",
      "If you want classic Paris on foot", "If you want energy and a pool",
      "Hushed, or lively?",
      "Le Meurice is the one for walkers and for classic Paris: the Tuileries across the street, the Louvre a few minutes away, and a team that brings my clients back again and again.",
