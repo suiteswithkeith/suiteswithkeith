@@ -37,7 +37,7 @@ PAGE = {
         {"kind": "prose", "eyebrow": "Where the money goes", "title": "What the rate actually buys", "id_prefix": "buys", "items": [
             ("p", "A sample March night for two starts from about $2,900. Here&rsquo;s what sits inside that number."),
             ("h2", ("01", "The palace, after hours")),
-            ("p", "In the evening, after the palace closed to the public, we walked through the Hall of Mirrors with nobody else in it, then into Marie Antoinette&rsquo;s private apartments, rooms the public never sees. Arranging a visit like that privately costs around &euro;10,000 an hour. The next morning a guide took us through the Petit Trianon, Marie Antoinette&rsquo;s own house. What&rsquo;s included depends on your package and the season, and I confirm the program when I book."),
+            ("p", "In the evening, after the palace closed to the public, we walked through the Hall of Mirrors with nobody else in it, then into Marie Antoinette&rsquo;s private apartments, rooms the public never sees. Arranging a visit like that privately costs around &euro;10,000. The next morning a guide took us through the Petit Trianon, Marie Antoinette&rsquo;s own house. What&rsquo;s included depends on your package and the season, and I confirm the program when I book."),
             ("fig", {"src": D + "keith-hall-of-mirrors.jpg", "alt": "Keith alone in the Hall of Mirrors after closing", "cap": "The Hall of Mirrors, after closing."}),
             ("h2", ("02", "Things you&rsquo;d pay for elsewhere")),
             ("ul", [
