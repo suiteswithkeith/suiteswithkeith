@@ -4,7 +4,7 @@
 Same pipeline as tools/paris_data.py (versus.json + .astro stubs + tools/maps/vs-pages.json), without
 touching hotels.json. Then render and add maps:
 
-    python3 tools/paris_versus_all.py
+    python3 tools/paris_versus_all.py [slug-substring ...]   (e.g. fouquets: only those pages)
     VS_TPL=hotel-de-crillon-vs-cheval-blanc-paris python3 tools/render_versus.py <slug> ...
     python3 tools/maps/insert.py $PWD/tools/maps/regions/out-paris.json
 
@@ -89,7 +89,7 @@ VERSUS = {
         }),
         "verdict": {"h2": "The legend, or the better room?", "paras": [
             "If the trip is about the Ritz itself, the name, Place Vend&ocirc;me and a drink at Bar Hemingway, nothing else will do, and it&rsquo;s worth every bit of the price for a milestone.",
-            "For everyone else, the George V gives you more for less: the entry room is bigger, the food is better and families have the easiest time of any palace in Paris. TheyThey&rsquo;re a 20-minute walk apart, so you can stay at one and have a drink at the other.rsquo;re about half an hour apart on foot, so you can stay at one and have a drink at the other.",
+            "For everyone else, the George V gives you more for less: the entry room is bigger, the food is better and families have the easiest time of any palace in Paris. They&rsquo;re about half an hour apart on foot, so you can stay at one and have a drink at the other.",
         ]},
         "subject": "George V vs Ritz Paris Inquiry",
         "hotel": "Four Seasons George V / Ritz Paris",
@@ -132,7 +132,7 @@ VERSUS = {
         "title": "Four Seasons George V or Le Meurice Paris | Suites With Keith",
         "description": "Four Seasons George V or Le Meurice? Keith compares them from his December 2026 visits, including his own stay at Le Meurice: rooms, location, service, dining and families.",
         "h1_a": "The George V", "h1_b": "Le Meurice?",
-        "deck": "Two classic Paris palaces. I stayed at Le Meurice, on the Tuileries, and toured the George V in the Golden Triangle. The difference comes down to space and where you want to walk.",
+        "deck": "Two classic Paris palaces. I stayed at both: Le Meurice on the Tuileries and the George V in the Golden Triangle. The difference comes down to space and where you want to walk.",
         "preload": img(GV, "room"),
         "choose": [
             gv_choose("If you want space, pools and food",
@@ -152,7 +152,7 @@ VERSUS = {
             "Families": "Better for couples and walkers",
         }),
         "verdict": {"h2": "More room, or the better address?", "paras": [
-            "Le Meurice is where I stayed, and for a first trip or a couple who wants to walk everywhere, it&rsquo;s still the one I&rsquo;d book. The location on the Tuileries and the service are hard to beat, and it&rsquo;s about $700 a night less to get in the door.",
+            "I&rsquo;ve stayed at both, and for a first trip or a couple who wants to walk everywhere, Le Meurice is still the one I&rsquo;d book. The location on the Tuileries and the service are hard to beat, and it&rsquo;s about $700 a night less to get in the door.",
             "The George V is the one for space. Its entry room is far bigger, it has pools where Le Meurice has none, and for families it&rsquo;s my top pick in Paris.",
         ]},
         "subject": "George V vs Le Meurice Inquiry",
@@ -385,17 +385,51 @@ VERSUS = {
         "hotel": "Four Seasons George V / J.K. Place Paris",
         "placeholder": "October, 5 nights, couple",
     },
+    "four-seasons-george-v-vs-fouquets-paris": {
+        "hotels": [GV, "hotel-barriere-fouquets-paris"],
+        "title": "Four Seasons George V or Fouquet's Paris | Suites With Keith",
+        "description": "Four Seasons George V or Fouquet's Paris? Keith compares the Avenue George V neighbors from his December 2026 visits: the room you actually get, prices, dining, pools and families.",
+        "h1_a": "The George V", "h1_b": "Fouquet&rsquo;s?",
+        "deck": "Neighbors on Avenue George V. One is the freshly renovated palace that does everything well; the other is the glamorous palace on the corner of the Champs-&Eacute;lys&eacute;es, at about half the price.",
+        "preload": img(GV, "room"),
+        "choose": [
+            gv_choose("If you want the best of everything",
+                      "Bigger rooms, six Michelin stars, two spa pools and the easiest family set-up in Paris, all freshly renovated."),
+            {"eyebrow": "Choose Fouquet&rsquo;s", "h3": "If you want the glamour for half the price",
+             "lead": "Red-and-gold glamour on the Champs-&Eacute;lys&eacute;es, the famous brasserie downstairs, a 15-meter pool and the best price of any palace on my list.",
+             "img": img("hotel-barriere-fouquets-paris", "champs-elysees-view"), "alt": "The Arc de Triomphe and the Champs-&Eacute;lys&eacute;es through an oval window at Fouquet&rsquo;s Paris", "w": 1600, "h": 1066},
+        ],
+        "rows": rows({
+            "Where": "Avenue George V at the Champs-&Eacute;lys&eacute;es, 8th",
+            "Style": "Glamorous red-and-gold palace by Jacques Garcia",
+            "Size": "101 rooms and suites",
+            "Room you get": "Superior upgraded to Deluxe at booking, 37 m&sup2;",
+            "Price": "From about $1,400 a night",
+            "Dining": "Brasserie Fouquet&rsquo;s, on the Champs-&Eacute;lys&eacute;es since 1899, and Joy",
+            "Spa": "A 15-meter heated pool, hammam and ice room",
+            "Families": "Kids&rsquo; welcome gifts and menus; babysitting on request",
+        }),
+        "verdict": {"h2": "Everything, or the value?", "paras": [
+            "If budget isn&rsquo;t the question, I&rsquo;d book the George V: the rooms are bigger and freshly done, there are six Michelin stars in the building and families have it easier than at any other palace in Paris.",
+            "Fouquet&rsquo;s costs about half as much, from about $1,400 against $2,800 for a sample March night, and both upgrade you at booking through me. You get the brasserie, the Champs-&Eacute;lys&eacute;es at the door and a pool, and Le Cinq is just down the avenue for a big dinner.",
+        ]},
+        "subject": "George V vs Fouquet's Inquiry",
+        "hotel": "Four Seasons George V / Fouquet's Paris",
+        "placeholder": "March, 4 nights, couple",
+    },
 }
 
 LABELS = {GV: "the George V", "ritz-paris": "the Ritz", "le-bristol-paris": "Le Bristol", "le-meurice-paris": "Le Meurice",
           "hotel-plaza-athenee-paris": "the Plaza Ath&eacute;n&eacute;e", "hotel-de-crillon-paris": "the Crillon",
           "cheval-blanc-paris": "Cheval Blanc", "bulgari-hotel-paris": "Bulgari", "la-reserve-paris": "La R&eacute;serve",
-          "mandarin-oriental-lutetia-paris": "Lutetia", "jk-place-paris": "J.K. Place"}
+          "mandarin-oriental-lutetia-paris": "Lutetia", "jk-place-paris": "J.K. Place",
+          "hotel-barriere-fouquets-paris": "Fouquet&rsquo;s"}
 REVIEW_LABEL = {GV: "Four Seasons George V review", "ritz-paris": "Ritz Paris review", "le-bristol-paris": "Le Bristol Paris review",
                 "le-meurice-paris": "Le Meurice review", "hotel-plaza-athenee-paris": "H&ocirc;tel Plaza Ath&eacute;n&eacute;e review",
                 "hotel-de-crillon-paris": "H&ocirc;tel de Crillon review", "cheval-blanc-paris": "Cheval Blanc Paris review",
                 "bulgari-hotel-paris": "Bulgari Hotel Paris review", "la-reserve-paris": "La R&eacute;serve Paris review",
-                "mandarin-oriental-lutetia-paris": "Mandarin Oriental Lutetia review", "jk-place-paris": "J.K. Place Paris review"}
+                "mandarin-oriental-lutetia-paris": "Mandarin Oriental Lutetia review", "jk-place-paris": "J.K. Place Paris review",
+                "hotel-barriere-fouquets-paris": "Fouquet&rsquo;s Paris review"}
 
 # ---- every other pair, from tools/paris_pairs.py ---------------------------------------------
 import sys  # noqa: E402
@@ -465,7 +499,10 @@ def related_for(slug, a, b, n):
 def main():
     vs = json.loads(VJ.read_text())
     pages = json.loads(VSP.read_text())
+    only = sys.argv[1:]  # optional substrings: write just the matching slugs, leaving the rest of versus.json as rendered
     for n, (slug, v) in enumerate(VERSUS.items()):
+        if only and not any(o in slug for o in only):
+            continue
         a, b = v["hotels"]
         entry = {"eyebrow": "Head-to-head &middot; Paris", "stamp": STAMP, "footnote": FOOT, "date": "2026-12-06"}
         entry.update({k: val for k, val in v.items() if k != "hotels"})
@@ -476,7 +513,7 @@ def main():
             f"---\nimport Versus from '../layouts/Versus.astro';\n---\n<Versus slug=\"{slug}\" />\n")
     VJ.write_text(json.dumps(vs, indent=1, ensure_ascii=False) + "\n")
     VSP.write_text(json.dumps(pages, indent=1, ensure_ascii=False) + "\n")
-    print("\n".join(VERSUS))
+    print("\n".join(k for k in VERSUS if not only or any(o in k for o in only)))
 
 
 if __name__ == "__main__":

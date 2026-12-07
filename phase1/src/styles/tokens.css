@@ -88,9 +88,9 @@
   --container-max: 1180px;
   --container:     var(--container-max);
   --gutter:        clamp(20px, 4vw, 40px);
-  --section-rhythm-desktop: 96px;
-  --section-rhythm-mobile:  60px;
-  --section-rhythm: clamp(var(--section-rhythm-mobile), 9vw, var(--section-rhythm-desktop));
+  --section-rhythm-desktop: 80px;
+  --section-rhythm-mobile:  40px;
+  --section-rhythm: clamp(var(--section-rhythm-mobile), 6vw, var(--section-rhythm-desktop));
   --grid-gap: 44px;
 
   /* ── shape: sharp corners, no drop shadows ── */

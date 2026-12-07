@@ -56,6 +56,11 @@
    "lat": 48.8681,
    "lng": 2.329,
    "label": "Ritz Paris"
+  },
+  "hotel-barriere-fouquets-paris": {
+   "lat": 48.8722,
+   "lng": 2.3009,
+   "label": "Fouquet's"
   }
  },
  "water": [

@@ -236,7 +236,7 @@ p a:not(.btn):not(.read-link):hover {
 
 /* ---------- Section headings ---------- */
 .section {
-  padding: 96px 0;
+  padding: clamp(40px, 6vw, 80px) 0;
 }
 
 .section-heading {
@@ -996,7 +996,7 @@ a.proposal-card:hover { box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12); transform: 
 }
 
 @media (max-width: 600px) {
-  .section { padding: 64px 0; }
+  .section { padding: 40px 0; }
   .guide-grid,
   .collections-grid,
   .services-grid,

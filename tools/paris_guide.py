@@ -23,7 +23,7 @@ CR, LM, CB, LU, JK = ("hotel-de-crillon-paris", "le-meurice-paris", "cheval-blan
 
 AREAS = ["Golden Triangle", "Concorde, Vend&ocirc;me &amp; Tuileries", "Louvre &amp; Pont Neuf", "Left Bank"]
 RZ, PA, BR, BG = "ritz-paris", "hotel-plaza-athenee-paris", "le-bristol-paris", "bulgari-hotel-paris"
-LR, GV = "la-reserve-paris", "four-seasons-george-v-paris"
+LR, GV, FQ = "la-reserve-paris", "four-seasons-george-v-paris", "hotel-barriere-fouquets-paris"
 
 # order = the order of the hotel-by-hotel section
 H = {
@@ -44,7 +44,7 @@ H = {
     LM: dict(name="Le Meurice", plain="Le Meurice", anchor="le-meurice", brand="Dorchester Collection",
              area=AREAS[1], where="Rue de Rivoli, on the Tuileries, 1st", visit=STAYED, lat=48.8651, lng=2.3283,
              imgs=[], style="Classic palace (Dorchester Collection)",
-             one="Where I stayed in Paris: the Dorchester Collection classic facing the Tuileries, and the people are what make it.",
+             one="One of my Paris stays: the Dorchester Collection classic facing the Tuileries, and the people are what make it.",
              body="Le Meurice is where I based myself for this Paris trip, on the rue de Rivoli with the Tuileries across the street. My clients return again and again, and it&rsquo;s the team that does it: dinner to my room in 20 minutes, a next-level turndown, a stunning breakfast room. From the door I walked to the Crillon, Cheval Blanc, Lutetia and J.K. Place and back without a taxi.",
              right_for="Classicists, first palace stays, anyone who wants the Tuileries outside the window",
              room=None, notes=[("Twenty-minute room service.", "Dinner arrived 20 minutes after I ordered it, my first night."),
@@ -156,7 +156,7 @@ H = {
              verdict="My pick for travelers who have done Paris and want it quieter.",
              best_for="Return visitors, discretion, couples"),
     GV: dict(name="Four Seasons Hotel George V", plain="Four Seasons Hotel George V", anchor="george-v", brand="Four Seasons",
-             area=AREAS[0], where="Avenue George V, 8th", visit=TOURED, lat=48.8689, lng=2.3007,
+             area=AREAS[0], where="Avenue George V, 8th", visit=STAYED, lat=48.8689, lng=2.3007,
              imgs=["four-seasons-george-v-paris/courtyard-table", "four-seasons-george-v-paris/suite-salon"], style="Classic palace, renovated 2024",
              one="The largest Paris palace, freshly renovated, and the one that does everything well.",
              body="A full renovation finished in December 2024, and it shows. There are 243 rooms, six Michelin stars between Le Cinq and L&rsquo;Orangerie, two spa pools and 70 connecting-room combinations. Every suite above the Deluxe Suite is one of a kind, and partial Eiffel Tower views start in the Deluxe rooms if you know to ask.",
@@ -167,8 +167,20 @@ H = {
                     ("Best for families.", "Through me, 30% off the second room, with connecting rooms guaranteed.")],
              verdict="My top pick in Paris for families, and the palace that does everything well.",
              best_for="Families, food, Eiffel views"),
+    FQ: dict(name="Fouquet&rsquo;s Paris", plain="Fouquet's Paris", anchor="fouquets", brand="Barri&egrave;re",
+             area=AREAS[0], where="Champs-&Eacute;lys&eacute;es and Avenue George V, 8th", visit=STAYED, lat=48.8722, lng=2.3009,
+             imgs=["hotel-barriere-fouquets-paris/champs-elysees-view", "hotel-barriere-fouquets-paris/facade", "hotel-barriere-fouquets-paris/harcourt-suite-living"], style="Glamorous palace by Jacques Garcia",
+             one="The newest Paris palace, on the corner of the Champs-&Eacute;lys&eacute;es, and the best value of them all.",
+             body="Fouquet&rsquo;s joined the official Paris palaces in June 2026. The first room is 37 square meters, upgraded at booking through me, and a sample night starts from about $1,400, the lowest of any palace. There&rsquo;s a just-renovated spa with a 15-meter pool, the famous brasserie downstairs, and oval top-floor windows that frame the Arc de Triomphe.",
+             right_for="Value-smart palace stays, first trips, a pool in the city",
+             room=("A Prestige Champs-&Eacute;lys&eacute;es room.", "Book the Deluxe through me and the upgrade puts you on the avenue."),
+             notes=[("The best price of any palace.", "From about $1,400 for a sample March night for two."),
+                    ("A real pool.", "Fifteen meters, heated, with a hammam and an ice room."),
+                    ("It&rsquo;s lively.", "The Champs-&Eacute;lys&eacute;es is busy outside the door; that&rsquo;s the energy.")],
+             verdict="My pick for a palace stay at the best price in Paris.",
+             best_for="Value, a pool, the Champs-&Eacute;lys&eacute;es"),
 }
-ORDER = [CR, RZ, LM, PA, GV, BG, BR, LR, CB, LU, JK]
+ORDER = [CR, RZ, LM, PA, GV, FQ, BG, BR, LR, CB, LU, JK]
 
 VS = [("jk-place-vs-mandarin-oriental-lutetia", JK, LU),
       ("hotel-de-crillon-vs-cheval-blanc-paris", CR, CB),
@@ -208,7 +220,7 @@ KNOW = [
 ]
 
 RZ, PA, BR, BG = "ritz-paris", "hotel-plaza-athenee-paris", "le-bristol-paris", "bulgari-hotel-paris"
-LR, GV = "la-reserve-paris", "four-seasons-george-v-paris"
+LR, GV, FQ = "la-reserve-paris", "four-seasons-george-v-paris", "hotel-barriere-fouquets-paris"
 
 
 def L(slug, text):
@@ -233,7 +245,7 @@ FAQ = [
     ("Which Paris hotel has the best spa and pool?",
      f"{L(BG, 'Bulgari')} for the most complete wellness: the largest hotel gym I saw in Paris, a red-light bed, an ice bath and private coaching. {L(CB, 'Cheval Blanc')}, with the Dior Spa and a 30-meter pool, the longest hotel pool in Paris. {L(GV, 'The George V')} has two spa pools, one at 38&deg;C and one at 32&deg;C. {L(BR, 'Le Bristol')} has its pool up on the sixth floor. {L(RZ, 'The Ritz')} has the Ritz Club, a gilded pool that looks like a Roman bath. {L(LU, 'Lutetia')}&rsquo;s 55-foot pool and gym are filled with daylight, and {L(JK, 'J.K. Place')} has a pool, sauna and gym, rare for a hotel of 29 rooms."),
     ("Which Paris luxury hotels have a pool?",
-     f"{L(CB, 'Cheval Blanc')}, {L(GV, 'the Four Seasons George V')} (two), {L(BG, 'Bulgari')}, {L(RZ, 'the Ritz')}, {L(BR, 'Le Bristol')} (on the sixth floor), {L(LR, 'La R&eacute;serve')} (open 24 hours), {L(LU, 'Lutetia')}, {L(CR, 'the Crillon')} and {L(JK, 'J.K. Place')}. {L(LM, 'Le Meurice')} and {L(PA, 'the Plaza Ath&eacute;n&eacute;e')} don&rsquo;t have one."),
+     f"{L(CB, 'Cheval Blanc')}, {L(GV, 'the Four Seasons George V')} (two), {L(BG, 'Bulgari')}, {L(RZ, 'the Ritz')}, {L(BR, 'Le Bristol')} (on the sixth floor), {L(LR, 'La R&eacute;serve')} (open 24 hours), {L(LU, 'Lutetia')}, {L(CR, 'the Crillon')}, {L(FQ, 'Fouquet&rsquo;s')} (15 meters) and {L(JK, 'J.K. Place')}. {L(LM, 'Le Meurice')} and {L(PA, 'the Plaza Ath&eacute;n&eacute;e')} don&rsquo;t have one."),
     ("Which Paris hotel has the best gym?",
      f"{L(BG, 'Bulgari')}: the largest hotel gym I saw in Paris, with a red-light bed, an ice bath and private coaching. {L(BR, 'Le Bristol')} recently doubled its gym, adding free weights, a coaching room and reformer Pilates, and {L(LU, 'Lutetia')}&rsquo;s gym is filled with daylight."),
     ("Which Paris hotels have a garden?",
@@ -262,6 +274,8 @@ FAQ = [
      f"{L(LU, 'Mandarin Oriental Lutetia')}. It&rsquo;s the only hotel on the Left Bank with France&rsquo;s Palace distinction."),
     ("Is there a smaller alternative to the Paris palaces?",
      f"{L(JK, 'J.K. Place Paris')}: palace-level service in 29 rooms on the Left Bank, for less than the palaces charge."),
+    ("What is the best-value palace hotel in Paris?",
+     f"{L(FQ, 'Fouquet&rsquo;s')}, the newest palace, on the corner of the Champs-&Eacute;lys&eacute;es. A sample March night for two starts from about $1,400 through me, with a 37-square-meter first room upgraded at booking, breakfast and a dining credit."),
     ("Which Paris hotel has a butler for every room?",
      f"{L(CR, 'The H&ocirc;tel de Crillon')}. Every room and suite has butler service."),
 ]
@@ -312,7 +326,7 @@ def hero_intro():
 <div class="reveal">
 <p class="deck" style="max-width:44ch;">The first Paris decision isn&rsquo;t which hotel. It&rsquo;s which side of the river.</p>
 <p class="body-2" style="margin-top:18px; max-width:56ch;">The Right Bank is classic Paris: the Concorde, the Tuileries, the Louvre and the great palaces. The Left Bank, Saint-Germain and the 7th, is where Paris feels like a neighborhood, with markets, caf&eacute;s and fewer tour buses.</p>
-<p class="body-2" style="margin-top:18px; max-width:56ch;">In December 2026 I stayed at Le Meurice and toured the H&ocirc;tel de Crillon, the Ritz, the Plaza Ath&eacute;n&eacute;e, Le Bristol, the Four Seasons George V, Bulgari, La R&eacute;serve, Cheval Blanc, Mandarin Oriental Lutetia and J.K. Place. Here is where I would send my own clients, and why.</p>
+<p class="body-2" style="margin-top:18px; max-width:56ch;">In December 2026 I stayed at Le Meurice, the Four Seasons George V and Fouquet&rsquo;s, and toured the H&ocirc;tel de Crillon, the Ritz, the Plaza Ath&eacute;n&eacute;e, Le Bristol, Bulgari, La R&eacute;serve, Cheval Blanc, Mandarin Oriental Lutetia and J.K. Place. Here is where I would send my own clients, and why.</p>
 {az()}
 </div>
 <div class="reveal" style="display:flex; flex-direction:column; gap:10px;">
@@ -453,7 +467,7 @@ def strip(t):
 def head():
     h = LONDON[:LONDON.find('<nav class="nav"')]
     title = "Where to Stay in Paris: Luxury Hotel Guide (2026) | Suites With Keith"
-    desc = ("Where to stay in Paris, from Keith's December 2026 stays and site visits: the Ritz, Crillon, Plaza Athénée, George V, Bulgari, "
+    desc = ("Where to stay in Paris, from Keith's December 2026 stays and site visits: the Ritz, Crillon, Plaza Athénée, George V, Fouquet's, Bulgari, "
             "Le Bristol, La Réserve, Cheval Blanc, Lutetia, J.K. Place and Le Meurice compared, Left Bank or Right, best-for picks, a map and FAQs.")
     img = "https://suiteswithkeith.com" + src("mandarin-oriental-lutetia/rooftop-view")
     h = re.sub(r"<title>.*?</title>", f"<title>{title}</title>", h)
