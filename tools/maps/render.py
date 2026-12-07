@@ -296,7 +296,7 @@ def render(cfg, a, b, names=None, single=False, span=None):
             x, y = P(w['lat'], w['lng']); t = w['name']; size = round(22*FS); tw = text_w(t, size)
             r = (x-tw/2, y-size, x+tw/2, y+4)
             if L.free(r): L.add(r); wl.append(f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="middle" font-size="{size}" font-style="italic" fill="#46697c">{esc(t)}</text>')
-        elif 'line' in w and w.get('kind') == 'river':
+        elif 'line' in w and w.get('kind') == 'river' and w.get('label', True):
             pts = [q for q in w['line'] if P.inside(q[0], q[1], -40)]
             if len(pts) >= 2:
                 i = len(pts)//2; p1, p2 = P(*pts[max(0, i-1)]), P(*pts[min(len(pts)-1, i)])

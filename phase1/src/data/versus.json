@@ -15767,5 +15767,100 @@
     "label": "My Paris guide"
    }
   ]
+ },
+ "airelles-le-grand-controle-vs-waldorf-astoria-versailles": {
+  "title": "Le Grand Contrôle or Waldorf Astoria Versailles – Trianon Palace | Suites With Keith",
+  "description": "Le Grand Contrôle or the Waldorf Astoria Trianon Palace? Keith stayed at Airelles' 15-room hotel inside the palace gates. Here's how the two Versailles hotels differ.",
+  "eyebrow": "Head-to-head &middot; Versailles",
+  "h1_a": "Le Grand Contr&ocirc;le",
+  "h1_b": "Trianon Palace?",
+  "deck": "The two luxury hotels at the Palace of Versailles, and they aren&rsquo;t really the same kind of trip. One is fifteen rooms inside the palace gates where the whole stay is staged for you; the other is a classic grand hotel at the edge of the park.",
+  "stamp": "My December 2026 stay &middot; Trianon Palace not visited",
+  "preload": "/images/hotels/airelles-versailles-le-grand-controle/palace-orangerie-sunset.jpg",
+  "choose": [
+   {
+    "eyebrow": "Choose Le Grand Contr&ocirc;le",
+    "h3": "If Versailles is the whole point of the trip",
+    "lead": "Fifteen rooms in a 1681 building beside the Orangerie, after-hours visits to the Hall of Mirrors and the Queen&rsquo;s apartments, the Royal Feast, and a staff that plays the eighteenth century from the moment you arrive.",
+    "img": "/images/hotels/airelles-versailles-le-grand-controle/palace-orangerie-sunset.jpg",
+    "alt": "The Orangerie parterre and the Palace of Versailles at sunset, from Le Grand Contrôle",
+    "w": 1400,
+    "h": 934
+   },
+   {
+    "eyebrow": "Choose the Trianon Palace",
+    "h3": "If you want a grand hotel, a big spa and a gentler price",
+    "lead": "A 1910 palace hotel with 199 rooms at the edge of the park by the Trianon gate, a 2,000&nbsp;m&sup2; Guerlain spa with a pool, and rooms from a fraction of Le Grand Contr&ocirc;le&rsquo;s rate. A comfortable base for Versailles rather than a way to live inside it."
+   }
+  ],
+  "rows": [
+   [
+    "Where",
+    "Inside the palace gates, beside the Orangerie",
+    "At the edge of the park, by the Trianon gate"
+   ],
+   [
+    "Size",
+    "15 rooms and suites",
+    "199 rooms and suites, in two wings"
+   ],
+   [
+    "The experience",
+    "A staged eighteenth-century stay, start to finish",
+    "A classic grand hotel"
+   ],
+   [
+    "Palace access",
+    "After-hours visits arranged by the hotel",
+    "Standard palace tickets"
+   ],
+   [
+    "Dining",
+    "Two Alain Ducasse restaurants, including the Royal Feast",
+    "Michelin-recognized dining"
+   ],
+   [
+    "Spa",
+    "A small spa and a pool under the building",
+    "A 2,000&nbsp;m&sup2; Guerlain spa with a pool"
+   ],
+   [
+    "The rooms",
+    "About 80% original or period furniture",
+    "Reviews call them dated; a refresh is planned for 2027"
+   ],
+   [
+    "From",
+    "About $2,900 a night",
+    "About $300 a night"
+   ]
+  ],
+  "footnote": "Both are bookable through me at the same rate as booking direct, with breakfast for two every day. Prices are a sample March night for two and move with the dates.",
+  "verdict": {
+   "h2": "Not really the same trip.",
+   "paras": [
+    "Le Grand Contr&ocirc;le isn&rsquo;t a hotel near Versailles, it&rsquo;s a way of staying in it. The after-hours palace, the Royal Feast and a staff in character are what you&rsquo;re paying for, and for what&rsquo;s included I think it&rsquo;s a great deal. Two nights is the right length.",
+    "The Trianon Palace is the choice when Versailles is a day out from Paris and you want a comfortable room, a big spa and a sensible rate. I haven&rsquo;t stayed there; that side of the table comes from the hotel and my Fora partner data, so ask me and I&rsquo;ll tell you what I&rsquo;m hearing from clients."
+   ]
+  },
+  "subject": "Le Grand Contrôle vs Trianon Palace Inquiry",
+  "hotel": "Le Grand Contrôle / Waldorf Astoria Versailles – Trianon Palace",
+  "placeholder": "May, 2 nights, a couple",
+  "related": [
+   {
+    "href": "/hotels/airelles-versailles-le-grand-controle.html",
+    "label": "Le Grand Contr&ocirc;le review"
+   },
+   {
+    "href": "/paris-palace-hotels-compared.html",
+    "label": "Every Paris palace, compared"
+   },
+   {
+    "href": "/paris.html",
+    "label": "My Paris guide"
+   }
+  ],
+  "ld_image": "/images/hotels/airelles-versailles-le-grand-controle/palace-orangerie-sunset.jpg",
+  "date": "2026-12-07"
  }
 }

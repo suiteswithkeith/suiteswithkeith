@@ -216,6 +216,7 @@ KNOW = [
     ("Pick a bank first.", "The Right Bank around the Concorde, the Tuileries and the Louvre is classic Paris: the palaces, the big sights and the shopping. The Left Bank, Saint-Germain and the 7th, is residential and local, with cafés, markets and a slower pace."),
     ("Match the hotel to the visit.", "First-timers usually love a classic Right Bank palace. Return visitors often prefer the Left Bank, where you can live like a Parisian for a few days."),
     ("Eiffel views are a suite thing.", "At most of these hotels a full Eiffel Tower view is confirmed only in certain suites. If it&rsquo;s the dream, tell me early and I&rsquo;ll book the right one."),
+    ("Add a night or two at Versailles.", "Le Grand Contr&ocirc;le, Airelles&rsquo; fifteen-room hotel inside the palace gates, pairs beautifully with a Paris stay. Two nights there is perfect. <a href=\"/hotels/airelles-versailles-le-grand-controle.html\">My review</a>."),
     ("Book the big tables ahead.", "Pl&eacute;nitude, Hakuba and the best hotel restaurants fill up. Send me your dates and I&rsquo;ll have the concierge teams line them up with the rooms."),
 ]
 
@@ -250,6 +251,8 @@ FAQ = [
      f"{L(BG, 'Bulgari')}: the largest hotel gym I saw in Paris, with a red-light bed, an ice bath and private coaching. {L(BR, 'Le Bristol')} recently doubled its gym, adding free weights, a coaching room and reformer Pilates, and {L(LU, 'Lutetia')}&rsquo;s gym is filled with daylight."),
     ("Which Paris hotels have a garden?",
      f"{L(BR, 'Le Bristol')} has about 12,000 square feet of garden, open for lunch, dinner and tea from April to October. {L(BG, 'Bulgari')} has one too, rare in the Golden Triangle, and {L(JK, 'J.K. Place')} moves dinner into its courtyard in summer."),
+    ("Should I stay at Versailles instead of doing a day trip?",
+     "If Versailles matters to you, yes. At <a href=\"/hotels/airelles-versailles-le-grand-controle.html\">Airelles Le Grand Contr&ocirc;le</a>, the only hotel inside the palace grounds, you see the Hall of Mirrors after closing, the Petit Trianon without the crowds and dinner at Alain Ducasse&rsquo;s Royal Feast. I stayed in December 2026, and two nights is the right length. Here&rsquo;s <a href=\"/is-le-grand-controle-versailles-worth-it.html\">whether it&rsquo;s worth it</a>, and how it compares with <a href=\"/airelles-le-grand-controle-vs-waldorf-astoria-versailles.html\">the Waldorf Astoria Trianon Palace</a>."),
     ("Which Paris hotel is best for a honeymoon?",
      f"{L(LM, 'Le Meurice')}, where couples I&rsquo;ve sent have loved it. {L(RZ, 'The Ritz')}, for the honeymoon that has to be perfect. For an Eiffel balcony, the Premi&egrave;re Suite at {L(GV, 'the George V')}. For a balcony with a view, the signature suite at {L(LU, 'Lutetia')}, the most romantic I saw in Paris. For Paris at its most contemporary, a winter-garden junior suite on the Seine at {L(CB, 'Cheval Blanc')}. See my full list of <a href=\"/best-honeymoon-hotels-paris.html\">the best honeymoon hotels in Paris</a>."),
     ("Which Paris hotel is best for first-time visitors?",
@@ -311,7 +314,7 @@ def az():
 def hero_intro():
     toc = "".join(f'<a class="toc-link" href="#{a}">{t}</a>\n' for a, t in [
         ("all-hotels", "Every hotel, at a glance"), ("best-of", "Best for&hellip;"), ("hotels", "The hotels"),
-        ("know", "Know before you go"), ("compare", "Head-to-head"), ("faq", "Paris FAQ")])
+        ("versailles", "Beyond Paris: Versailles"), ("know", "Know before you go"), ("compare", "Head-to-head"), ("faq", "Paris FAQ")])
     return f'''<header class="hero" style="min-height:min(78svh,720px);">
 <img class="hero-img" src="{src('mandarin-oriental-lutetia/rooftop-view')}" alt="The Eiffel Tower and Les Invalides from a penthouse rooftop at Mandarin Oriental Lutetia" width="1400" height="934" fetchpriority="high">
 <div class="container">
@@ -421,6 +424,23 @@ def hotel_blocks():
             f'<div class="hp-list">\n{out}</div>\n</div>\n</section>\n')
 
 
+def versailles():
+    d = "/images/hotels/airelles-versailles-le-grand-controle/"
+    links = "".join(f'<a href="{h}" style="display:inline-block; margin:10px 28px 0 0; font-size:13px; letter-spacing:.2em; text-transform:uppercase; color:var(--brass); text-decoration:none;">{t} &rarr;</a>'
+                    for h, t in [("/hotels/airelles-versailles-le-grand-controle.html", "Read my review"),
+                                 ("/is-le-grand-controle-versailles-worth-it.html", "Is it worth it?"),
+                                 ("/airelles-le-grand-controle-vs-waldorf-astoria-versailles.html", "Or the Trianon Palace")])
+    return ('<style>.vx{display:grid;gap:clamp(24px,4vw,56px);align-items:center}@media(min-width:860px){.vx{grid-template-columns:1.1fr 1fr}}'
+            '.vx img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}</style>'
+            '<section class="section" id="versailles" style="scroll-margin-top:70px;">\n<div class="container">\n<div class="vx reveal">'
+            f'<figure style="margin:0;"><img src="{d}palace-orangerie-sunset.jpg" alt="The Palace of Versailles above the Orangerie at sunset" width="1600" height="1066" loading="lazy" decoding="async"></figure>'
+            '<div><span class="eyebrow">Beyond Paris</span><h2 class="display-l" style="margin-top:12px;">A night inside <i>Versailles</i></h2>'
+            '<p class="body-2" style="margin-top:18px; max-width:52ch;">Airelles Le Grand Contr&ocirc;le is fifteen rooms inside the gates of the palace, a 1681 house furnished with 18th-century originals. '
+            'After closing you walk the Hall of Mirrors with nobody else in it, the next morning a guide takes you through the Petit Trianon, and dinner is Alain Ducasse&rsquo;s Royal Feast, '
+            'where you&rsquo;re given a name for the night. I stayed in December 2026. Add two nights before or after Paris; for what&rsquo;s included, I think it&rsquo;s a great deal.</p>'
+            f'<div style="margin-top:8px;">{links}</div></div></div>\n</div>\n</section>\n')
+
+
 def know():
     rows = "".join(f'<div class="kv-row"><dt>{i:02d}</dt><dd><b>{b}</b> <span class="body-2">{t}</span></dd></div>'
                    for i, (b, t) in enumerate(KNOW, 1))
@@ -515,7 +535,7 @@ def nav():
 
 
 def main():
-    page = (head() + nav() + hero_intro() + glance() + best_of() + hotel_blocks() + know() + compare() + faq()
+    page = (head() + nav() + hero_intro() + glance() + best_of() + hotel_blocks() + versailles() + know() + compare() + faq()
             + inquire() + tail())
     # One hotel list per page: the glance list keeps the map toggle (see one_hotel_list.py).
     sys.path.insert(0, str(Path(__file__).resolve().parent))
