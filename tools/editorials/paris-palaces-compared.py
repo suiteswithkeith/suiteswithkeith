@@ -82,7 +82,7 @@ PICKS = [
       (BR, "The Imperial Suite opens into a three-bedroom apartment with a kitchen.")], None),
     ("food", "Food", "The best for food lovers", CB, "cheval-blanc-paris/seine-pont-neuf",
      "Four restaurants and six Michelin stars, including Langosteria with the Eiffel Tower in the windows.",
-     [(GV, "Six stars of its own, at Le Cinq and L&rsquo;Orangerie."),
+     [(GV, "Six stars of its own, at Le Cinq, L&rsquo;Orangerie and Le George."),
       (CR, "Nonos, the grill Parisians love.")], None),
     ("spa", "Spa &amp; pool", "The best spa and pool", CB, "cheval-blanc-paris/dior-spa-pool",
      "The Dior Spa and a 30-meter pool, the longest hotel pool in Paris.",

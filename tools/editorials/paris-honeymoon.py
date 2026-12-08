@@ -68,7 +68,7 @@ PAGE = {
              "img": I("four-seasons-george-v-paris/eiffel-view", "The Eiffel Tower from the Penthouse terrace at the Four Seasons George V"),
              "img2": I("four-seasons-george-v-paris/courtyard-table", "A table for two at Le Cinq by the courtyard"),
              "eyebrow": "04 &middot; Avenue George V &middot; 8th", "name": "Four Seasons Hotel George V", "tagline": "An Eiffel balcony, and six Michelin stars",
-             "body": ["Freshly renovated, with six Michelin stars between Le Cinq and L&rsquo;Orangerie, two spa pools and towels and robes that are lightly scented. The insider move for couples is the Premi&egrave;re Suite: its balcony has the same Eiffel Tower view as the Penthouse terrace. Partial views start in the Deluxe rooms, and they aren&rsquo;t on the booking systems, so I request them directly."],
+             "body": ["Freshly renovated, with six Michelin stars across Le Cinq, L&rsquo;Orangerie and Le George, two spa pools and towels and robes that are lightly scented. The insider move for couples is the Premi&egrave;re Suite: its balcony has the same Eiffel Tower view as the Penthouse terrace. Partial views start in the Deluxe rooms, and they aren&rsquo;t on the booking systems, so I request them directly."],
              "kv": [("Right for", "Couples who want the Eiffel Tower, great food and polish"),
                     ("Room I&rsquo;d book", ROOM("The Premi&egrave;re Suite.", "The Penthouse view from its balcony, for far less than the Penthouse."))],
              "notes": [("Breakfast at Le Cinq.", "Served every day until 11, in a three-Michelin-star dining room."),

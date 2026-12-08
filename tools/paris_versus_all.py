@@ -36,7 +36,7 @@ G = {
     "Size": "243 rooms and suites",
     "Room you get": "Superior upgraded to Deluxe at booking, 38&ndash;50 m&sup2;",
     "Price": "From about $2,800 a night",
-    "Dining": "Six Michelin stars, at Le Cinq and L&rsquo;Orangerie",
+    "Dining": "Six Michelin stars, at Le Cinq, L&rsquo;Orangerie and Le George",
     "Spa": "Two spa pools, at 38&deg;C and 32&deg;C",
     "Families": "70 connecting combinations; 30% off a second room through me",
 }
@@ -50,7 +50,7 @@ def gv_choose(h3, lead, pic=None):
 
 
 def rows(other, keys=("Where", "Style", "Size", "Room you get", "Price", "Dining", "Spa", "Families")):
-    gv_style = "Classic French palace, renovated in 2024"
+    gv_style = "Classic French palace, renovated in 2025"
     out = []
     for k in keys:
         a = gv_style if k == "Style" else G.get(k, "")
