@@ -152,6 +152,8 @@
   function injectHotelBand() {
     if (!/^\/hotels\//.test(location.pathname)) return;
     if (document.querySelector('.swkx-card')) return;
+    /* hotels that aren't in the Fora client portal opt out */
+    if (document.querySelector('meta[name="swk-no-portal"]')) return;
     var inquire = document.getElementById('inquire');
     if (!inquire || !inquire.parentNode) return;
 

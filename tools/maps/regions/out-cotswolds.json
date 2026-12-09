@@ -1,0 +1,34 @@
+{
+ "region": "cotswolds",
+ "title_hint": "The Cotswolds, from Southrop and Lechlade to Kingham and out to Eynsham, west of Oxford",
+ "mode": "drive",
+ "notes": "One file for the Cotswolds hotels (Thyme in Southrop, Daylesford near Kingham, Estelle Manor at Eynsham Park). Hotel and town coordinates are known_coords; road and river lines are approximate town-to-town courses.",
+ "hotels": {
+  "thyme-cotswolds": {"lat": 51.7213, "lng": -1.7118, "label": "Thyme", "source": "known_coords"},
+  "estelle-manor-cotswolds": {"lat": 51.8035, "lng": -1.4215, "label": "Estelle Manor", "source": "known_coords"},
+  "daylesford-cotswolds": {"lat": 51.9356, "lng": -1.6575, "label": "Daylesford", "source": "known_coords"}
+ },
+ "water": [
+  {"name": "River Thames", "kind": "river", "width_m": 60, "line": [[51.69, -1.75], [51.692, -1.692], [51.70, -1.60], [51.715, -1.50], [51.745, -1.36], [51.755, -1.27]]},
+  {"name": "River Windrush", "kind": "river", "width_m": 30, "line": [[51.88, -1.76], [51.85, -1.71], [51.81, -1.64], [51.79, -1.53], [51.775, -1.46], [51.74, -1.40]], "label": false}
+ ],
+ "parks": [],
+ "roads": [
+  {"name": "A40", "line": [[51.77, -1.29], [51.787, -1.43], [51.80, -1.55], [51.808, -1.635], [51.83, -1.75], [51.86, -1.88]], "label": true, "major": true},
+  {"name": "A361", "line": [[51.692, -1.692], [51.75, -1.66], [51.808, -1.635], [51.87, -1.62], [51.941, -1.546]], "label": true, "major": false},
+  {"name": "A424", "line": [[51.808, -1.635], [51.87, -1.69], [51.930, -1.722]], "label": false, "major": false}
+ ],
+ "landmarks": [
+  {"name": "Burford", "lat": 51.8095, "lng": -1.6365, "icon": "village", "importance": 1},
+  {"name": "Stow-on-the-Wold", "lat": 51.930, "lng": -1.722, "icon": "village", "importance": 1},
+  {"name": "Bibury", "lat": 51.7578, "lng": -1.8326, "icon": "village", "importance": 2},
+  {"name": "Lechlade", "lat": 51.692, "lng": -1.692, "icon": "village", "importance": 2},
+  {"name": "Chipping Norton", "lat": 51.941, "lng": -1.546, "icon": "village", "importance": 2},
+  {"name": "Witney", "lat": 51.785, "lng": -1.485, "icon": "village", "importance": 2},
+  {"name": "Oxford", "lat": 51.752, "lng": -1.2577, "icon": "dome", "importance": 1},
+  {"name": "The Wild Rabbit, Kingham", "lat": 51.912, "lng": -1.627, "icon": "village", "importance": 2}
+ ],
+ "areas": [
+  {"name": "Cotswolds", "lat": 51.85, "lng": -1.78}
+ ]
+}

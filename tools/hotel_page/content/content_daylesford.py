@@ -1,0 +1,92 @@
+import sys; import os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))+'/'
+from build_paris_hotel import build, add_photos
+import re as _re
+LADDER=lambda intro, items, note: (f'<p>{intro}</p><ul class="hq-ladder">'+''.join(f'<li><b>{n}</b>'+(f' <span>{sz}</span>' if sz else '')+f' &middot; {t}</li>' for n,sz,t in items)+f'</ul><p class="hq-note">{note}</p>')
+SLUG='daylesford-cotswolds'
+C=dict(
+ slug=SLUG, name="Daylesford Stays", short="Daylesford", sticky="Daylesford", map_label="Daylesford",
+ city='Cotswolds', visit='Visited December 2026', locality='Kingham, Gloucestershire, UK', region='cotswolds', date='2026-12-09',
+ title="Daylesford Stays Review: Cottages, Fowler's House and The Wild Rabbit | Suites With Keith",
+ desc="Keith's review of Daylesford Stays from his December 2026 visit: about 35 restored estate cottages around Daylesford, Kingham and Oddington, hotel-style service, Fowler's House for twelve and rooms above The Wild Rabbit. His top pick in the Cotswolds.",
+ street='Daylesford, near Kingham', eyebrow='Daylesford &amp; Kingham, Gloucestershire', h1="Daylesford",
+ by_href='/cotswolds.html', by_label='My Cotswolds hotel guide',
+ stand='Restored estate cottages, the best pubs in the Cotswolds and a team that plans around you. <i>My top pick in the Cotswolds.</i>',
+ facts=[('Setting','Cottages around Daylesford, Kingham, the farm and Oddington'),('Style','Victorian estate cottages, minimal and deeply considered'),('Stays','About 35 cottages, plus rooms above the pubs'),('Perfect for','Honeymoons, families and groups who want their own house')],
+ body=[
+  "Daylesford is the organic farm and food brand Lady Bamford started on her family&rsquo;s estate near Kingham, and Daylesford Stays is its collection of places to sleep: about 35 cottages spread across Daylesford village, Kingham, the farm and Oddington, plus rooms above its pubs, The Wild Rabbit in Kingham and the Fox at Oddington.",
+  "The cottages were built for the estate&rsquo;s workers about 150 years ago, in the style of much older Cotswold buildings, and were later used as staff housing. They became holiday cottages during Covid, and Lady Bamford chose most of the furnishings herself; some of the wood and wicker came from the family&rsquo;s other estate. The result is the most quietly beautiful design I saw in the Cotswolds: honey-colored stone, old beams, linen, quilts and good art, minimal but considered down to the last detail.",
+  "What makes it more than a cottage rental is the service. Before you arrive, the team books your dinners, the spa and day trips; while you&rsquo;re there, they&rsquo;re on WhatsApp for anything you need, and their Land Rovers do the transfers. If you&rsquo;d rather be left alone, you can be: the hotel side is there when you want it. Housekeeping in the cottages is optional, half or full service, while the rooms above the pubs come with daily housekeeping and turndown.",
+  "Every cottage stands on its own, so you get real privacy. Wisteria is the smallest, a one-bedroom with all the character of the bigger houses, and the one I&rsquo;d book for a honeymoon. Thatch Cottage in Kingham is genuinely old, with low ceilings and three bedrooms, and is one of the first to go at Christmas. Fowler&rsquo;s House is the largest, with five bedrooms for twelve; Old House next door sleeps eight more, so the two together take a group of twenty.",
+  "I had lunch at The Wild Rabbit, which is everything a Cotswold pub should be: lanterns and greenery for Christmas, a big stone fireplace and Windsor chairs by the windows. That&rsquo;s the point of staying here. You get your own house, and some of the best pubs in the country a few minutes away.",
+ ],
+ extra=('<div style="margin-top:40px; border-left:2px solid var(--brass); padding:4px 0 4px clamp(16px,3vw,24px);"><p class="stamp plain" style="font-weight:400; color:var(--brass); margin:0 0 8px;">Why it&rsquo;s my top pick</p>'
+        '<p style="margin:0;">It feels the most genuinely Cotswolds of anywhere I stayed or toured: British-owned, set in real villages, and quietly perfect inside. You get a house of your own with hotel-level planning behind it, and for what you get, it&rsquo;s the best value of the big names in the area. Pair it with a few nights in London on the way in.</p></div>'),
+ perks=['The right cottage matched to your group, from Wisteria to Fowler&rsquo;s House',
+        'Dinners, the spa and day trips planned with the team before you arrive',
+        'VIP recognition from a team I know',
+        'Price available upon request'],
+ band="Book through me and you get someone who has walked the cottages and knows the team. I match the cottage to your group, plan the dinners and outings with them before you arrive, and I&rsquo;m your direct line while you&rsquo;re there.",
+ stood=[
+  ("A house of your own.","Every cottage stands alone, so there are no shared walls."),
+  ("Design that doesn&rsquo;t try too hard.","Stone, beams, linen and quilts, chosen piece by piece."),
+  ("Hotel-style planning.","Dinners, spa and outings booked before you arrive, and WhatsApp while you&rsquo;re there."),
+  ("The Wild Rabbit.","A proper Cotswold pub in Kingham, with rooms upstairs."),
+  ("Fowler&rsquo;s House.","Five bedrooms for twelve, and twenty with Old House next door."),
+  ("Wisteria for two.","The smallest cottage, and my honeymoon pick."),
+ ],
+ know=[
+  ("Two nights minimum, three is better.","Three nights lets you slow down. Christmas is a five-night package and books up early."),
+  ("No air conditioning.","These are historic buildings; portable units go in during summer heat."),
+  ("Housekeeping is optional in the cottages.","Choose half or full service. The pub rooms get daily housekeeping and turndown."),
+  ("Accessibility is limited.","Rose Cottage is on the ground floor, and Old School House has a ground-floor bedroom."),
+  ("Daylesford, Thyme or Estelle?","Daylesford is my top pick; Thyme is a family village in Southrop; Estelle is the full-service members&rsquo; estate. My <a href=\"/cotswolds.html\">Cotswolds guide</a> compares all three."),
+ ],
+ cta="Wisteria for two, or Fowler&rsquo;s House for the whole family? Tell me your dates and I&rsquo;ll plan it.",
+ faq=[
+  ("Which Daylesford cottage should I book?", LADDER("A few I&rsquo;d start with:",[
+    ("Wisteria","1 bedroom","The smallest, with all the character of the larger cottages. For honeymoons."),
+    ("Thatch Cottage","3 bedrooms","In Kingham, genuinely old, with low ceilings and lots of quirks."),
+    ("Rose Cottage","","All on the ground floor, the most accessible."),
+    ("Fowler&rsquo;s House","5 bedrooms","The largest, sleeping twelve."),
+    ("Fowler&rsquo;s House + Old House","","Side by side, for groups of up to twenty.")],
+    "Tell me who&rsquo;s traveling and I&rsquo;ll match the cottage.")),
+  ("Is Daylesford a hotel?","<p>Not exactly. It&rsquo;s about 35 self-contained cottages plus rooms above its pubs, with a guest team that plans dinners, the spa and outings before you arrive and is on WhatsApp during your stay. You get as much or as little of that as you want.</p>"),
+  ("How many nights should I stay at Daylesford?","<p>The minimum is usually two nights; I&rsquo;d do three so you&rsquo;re not rushing. Christmas is a five-night package.</p>"),
+  ("Is housekeeping included at Daylesford?","<p>In the cottages it&rsquo;s optional, half or full service. The rooms above the pubs, like The Wild Rabbit, get daily housekeeping and turndown.</p>"),
+  ("Can a big group stay together at Daylesford?","<p>Yes. Fowler&rsquo;s House sleeps twelve across five bedrooms, and with Old House next door you can take twenty.</p>"),
+  ("Do Daylesford cottages have air conditioning?","<p>No. They&rsquo;re historic buildings, so portable units are brought in during summer heat.</p>"),
+  ("Where is Daylesford?","<p>Near Kingham and Stow-on-the-Wold in the north Cotswolds, with cottages in Daylesford village, Kingham, on the farm and in Oddington.</p>"),
+  ("How much does Daylesford cost?","<p>Price available upon request. Tell me your dates and group and I&rsquo;ll send you a quote.</p>"),
+ ],
+)
+build(C)
+add_photos(SLUG,"Daylesford Stays",[
+ ('daylesford-house-defender-side','A Daylesford Land Rover outside one of the estate houses',"A bronze Land Rover Defender with Daylesford Stays livery parked in front of a gabled Cotswold stone house"),
+ ('fowlers-house-porch','Fowler&rsquo;s House, the largest of the cottages',"The stone Gothic porch of Fowler's House with its name plate and clipped yews in planters"),
+ ('kitchen-long-table','Dinner for twelve, set by the fire wall',"A long wooden table set for twelve under a glass lantern, a stone wall behind and a lit Christmas tree"),
+ ('sitting-room-gallery-wall','The sitting room and its gallery wall',"A linen sofa beneath a gallery wall of framed prints between old timber posts"),
+ ('bay-window-armchair-2','A ticking-stripe armchair in a stone bay',"A striped armchair and an Anglepoise lamp in a stone bay window looking over fields"),
+ ('gothic-windows-fields','Gothic windows over the fields',"Two sash windows under carved Gothic stone arches looking out over fields and a dry-stone wall"),
+ ('window-garden-terrace','From the bedroom, the garden and the fields',"Three sash windows framing a gravel terrace, clipped box balls and open fields"),
+ ('twin-room-skylight','A twin room under the eaves, with old quilts',"Twin beds under a skylight and old beams with patchwork quilts and chicken prints"),
+ ('sitting-room-botanicals','Botanical prints and a deep linen sofa',"Framed botanical prints above a linen sofa in a cottage sitting room"),
+ ('daylesford-drive','The drive through the estate',"A gravel drive between dry-stone walls and tall trees on the Daylesford estate"),
+ ('wild-rabbit-facade','The Wild Rabbit, Kingham',"The ivy-covered stone front of The Wild Rabbit pub in Kingham with a Union flag"),
+ ('wild-rabbit-dining-lanterns','Lunch at The Wild Rabbit, lanterns lit',"The Wild Rabbit dining room with Windsor chairs, lanterns with greenery and steel windows onto the garden"),
+ ('wild-rabbit-dining-tree','Windsor chairs and the Christmas tree outside',"Windsor chairs around round tables before tall windows and a lit Christmas tree in the garden"),
+ ('wild-rabbit-fireplace','The fire at The Wild Rabbit',"A roaring fire in a stone fireplace hung with greenery and old pottery jugs"),
+ ('wild-rabbit-table-for-two','A table for two by the window',"A round wooden table set for two by the window with green glasses and pepper mills"),
+ ('wild-rabbit-lounge-window-seats','Window seats in the lounge',"Stone walls, beams and cushioned window seats in The Wild Rabbit lounge"),
+ ('wild-rabbit-bedroom','A room above the pub',"A bedroom above The Wild Rabbit with stone walls, a beam, a wicker pendant and a linen armchair"),
+], ['kitchen-long-table','bay-window-armchair-2','wild-rabbit-fireplace','twin-room-skylight'])
+
+BLOCK=('<section class="section" id="compare" style="scroll-margin-top:70px;"><div class="container"><div class="sec-head reveal"><span class="eyebrow">Also in the Cotswolds</span>'
+       '<h2 class="display-l">Compare Daylesford</h2><p class="deck" style="margin-top:14px; max-width:52ch;">Deciding where to stay in the Cotswolds? The places I&rsquo;ve stayed at and toured, side by side.</p></div>'
+       '<div class="swk-cmp"><a href="/hotels/thyme-cotswolds.html">Thyme, in Southrop<span>&rarr;</span></a><a href="/hotels/estelle-manor-cotswolds.html">Estelle Manor, near Oxford<span>&rarr;</span></a></div>'
+       '<p class="swk-cmp-all"><a href="/cotswolds.html">Every Cotswolds hotel I recommend &rarr;</a></p></div></section>')
+_f=R+f'hotels/{SLUG}.html'; _s=open(_f).read()
+_s=_re.sub(r'<section class="section" id="compare".*?</section>',lambda m:BLOCK,_s,count=1,flags=_re.S)
+# Daylesford isn't in the Fora client portal: no portal card
+_s=_s.replace('</title>','</title><meta name="swk-no-portal" content="1">',1)
+open(_f,'w').write(_s)
