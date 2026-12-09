@@ -1,0 +1,99 @@
+{
+ "region": "estate",
+ "mode": "drive",
+ "hotels": {
+  "pin": {
+   "lat": 51.9356,
+   "lng": -1.6575,
+   "label": "Daylesford farm"
+  }
+ },
+ "water": [],
+ "parks": [],
+ "roads": [
+  {
+   "name": "A436",
+   "line": [
+    [
+     51.93003,
+     -1.721608
+    ],
+    [
+     51.935061,
+     -1.68664
+    ],
+    [
+     51.936139,
+     -1.6575
+    ],
+    [
+     51.940092,
+     -1.621075
+    ]
+   ],
+   "label": true,
+   "major": false
+  },
+  {
+   "name": "To Kingham",
+   "line": [
+    [
+     51.9356,
+     -1.6575
+    ],
+    [
+     51.927515,
+     -1.647301
+    ],
+    [
+     51.91943,
+     -1.637102
+    ],
+    [
+     51.913232,
+     -1.627194
+    ]
+   ],
+   "label": false,
+   "major": false
+  }
+ ],
+ "landmarks": [
+  {
+   "name": "Daylesford village",
+   "lat": 51.937846,
+   "lng": -1.644387,
+   "icon": "village",
+   "importance": 1
+  },
+  {
+   "name": "The Wild Rabbit, Kingham",
+   "lat": 51.913232,
+   "lng": -1.627194,
+   "icon": "village",
+   "importance": 1
+  },
+  {
+   "name": "Kingham station",
+   "lat": 51.902362,
+   "lng": -1.629088,
+   "icon": "monument",
+   "importance": 1
+  },
+  {
+   "name": "The Fox, Lower Oddington",
+   "lat": 51.933624,
+   "lng": -1.685912,
+   "icon": "village",
+   "importance": 1
+  },
+  {
+   "name": "Stow-on-the-Wold",
+   "lat": 51.93003,
+   "lng": -1.721608,
+   "icon": "church",
+   "importance": 1
+  }
+ ],
+ "areas": []
+}

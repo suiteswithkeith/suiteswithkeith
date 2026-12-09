@@ -102,3 +102,6 @@ BLOCK=('<section class="section" id="compare" style="scroll-margin-top:70px;"><d
        '<p class="swk-cmp-all"><a href="/cotswolds.html">Every Cotswolds hotel I recommend &rarr;</a></p></div></section>')
 _f=R+f'hotels/{SLUG}.html'; _s=open(_f).read()
 open(_f,'w').write(_re.sub(r'<section class="section" id="compare".*?</section>',lambda m:BLOCK,_s,count=1,flags=_re.S))
+
+# my illustrated estate map, after Where it sits
+sys.path.insert(0, R+'tools/maps'); import estate; estate.insert(SLUG)

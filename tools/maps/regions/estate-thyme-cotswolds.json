@@ -1,0 +1,210 @@
+{
+ "region": "estate",
+ "mode": "walk",
+ "hotels": {
+  "pin": {
+   "lat": 51.7213,
+   "lng": -1.7118,
+   "label": "Reception"
+  }
+ },
+ "water": [
+  {
+   "name": "River Leach",
+   "kind": "river",
+   "width_m": 30,
+   "line": [
+    [
+     51.723636,
+     -1.70629
+    ],
+    [
+     51.722378,
+     -1.707015
+    ],
+    [
+     51.72112,
+     -1.70658
+    ],
+    [
+     51.719503,
+     -1.707015
+    ]
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "name": "Kitchen gardens",
+   "polygon": [
+    [
+     51.720761,
+     -1.71354
+    ],
+    [
+     51.720761,
+     -1.71093
+    ],
+    [
+     51.719773,
+     -1.71093
+    ],
+    [
+     51.719773,
+     -1.71354
+    ]
+   ]
+  }
+ ],
+ "roads": [
+  {
+   "name": "Southrop village",
+   "line": [
+    [
+     51.723142,
+     -1.71789
+    ],
+    [
+     51.723186,
+     -1.7147
+    ],
+    [
+     51.723231,
+     -1.7118
+    ],
+    [
+     51.723321,
+     -1.7089
+    ],
+    [
+     51.723456,
+     -1.706
+    ]
+   ],
+   "label": false,
+   "major": false
+  }
+ ],
+ "landmarks": [
+  {
+   "name": "Ox Barn",
+   "lat": 51.72139,
+   "lng": -1.712453,
+   "icon": "village",
+   "importance": 1
+  },
+  {
+   "name": "Tithe Barn",
+   "lat": 51.721525,
+   "lng": -1.710785,
+   "icon": "church",
+   "importance": 1
+  },
+  {
+   "name": "Cookery school",
+   "lat": 51.721345,
+   "lng": -1.71006,
+   "icon": "village",
+   "importance": 1
+  },
+  {
+   "name": "Garden Rooms",
+   "lat": 51.720896,
+   "lng": -1.709842,
+   "icon": "garden",
+   "importance": 1
+  },
+  {
+   "name": "Courtyard &amp; The Dairy",
+   "lat": 51.721794,
+   "lng": -1.711655,
+   "icon": "village",
+   "importance": 1
+  },
+  {
+   "name": "Farmhouse",
+   "lat": 51.722647,
+   "lng": -1.710785,
+   "icon": "village",
+   "importance": 1
+  },
+  {
+   "name": "Pear Tree",
+   "lat": 51.722872,
+   "lng": -1.70948,
+   "icon": "village",
+   "importance": 1
+  },
+  {
+   "name": "Lodge",
+   "lat": 51.722378,
+   "lng": -1.713975,
+   "icon": "village",
+   "importance": 1
+  },
+  {
+   "name": "Cedar of Lebanon",
+   "lat": 51.722333,
+   "lng": -1.712815,
+   "icon": "garden",
+   "importance": 1
+  },
+  {
+   "name": "Hollyhock",
+   "lat": 51.722647,
+   "lng": -1.714918,
+   "icon": "village",
+   "importance": 1
+  },
+  {
+   "name": "Meadow Spa",
+   "lat": 51.721569,
+   "lng": -1.71412,
+   "icon": "fountain",
+   "importance": 1
+  },
+  {
+   "name": "Pool &amp; Orchid House",
+   "lat": 51.721704,
+   "lng": -1.715425,
+   "icon": "beach",
+   "importance": 1
+  },
+  {
+   "name": "Tennis",
+   "lat": 51.722153,
+   "lng": -1.71615,
+   "icon": "viewpoint",
+   "importance": 1
+  },
+  {
+   "name": "The Swan",
+   "lat": 51.722872,
+   "lng": -1.716585,
+   "icon": "village",
+   "importance": 1
+  },
+  {
+   "name": "Old Walls",
+   "lat": 51.721525,
+   "lng": -1.717165,
+   "icon": "village",
+   "importance": 1
+  },
+  {
+   "name": "Orchard",
+   "lat": 51.720222,
+   "lng": -1.71238,
+   "icon": "garden",
+   "importance": 1
+  },
+  {
+   "name": "Church",
+   "lat": 51.721929,
+   "lng": -1.708682,
+   "icon": "church",
+   "importance": 1
+  }
+ ],
+ "areas": []
+}

@@ -90,3 +90,6 @@ _s=_re.sub(r'<section class="section" id="compare".*?</section>',lambda m:BLOCK,
 # Daylesford isn't in the Fora client portal: no portal card
 _s=_s.replace('</title>','</title><meta name="swk-no-portal" content="1">',1)
 open(_f,'w').write(_s)
+
+# my illustrated estate map, after Where it sits
+sys.path.insert(0, R+'tools/maps'); import estate; estate.insert(SLUG)

@@ -1,0 +1,185 @@
+{
+ "region": "estate",
+ "mode": "walk",
+ "hotels": {
+  "pin": {
+   "lat": 51.8035,
+   "lng": -1.4215,
+   "label": "The Manor House"
+  }
+ },
+ "water": [],
+ "parks": [
+  {
+   "name": "Parkland",
+   "polygon": [
+    [
+     51.806375,
+     -1.417723
+    ],
+    [
+     51.806375,
+     -1.415399
+    ],
+    [
+     51.804847,
+     -1.415399
+    ],
+    [
+     51.804847,
+     -1.417723
+    ]
+   ]
+  },
+  {
+   "name": "Woodland",
+   "polygon": [
+    [
+     51.805656,
+     -1.42702
+    ],
+    [
+     51.806554,
+     -1.423243
+    ],
+    [
+     51.805476,
+     -1.422372
+    ],
+    [
+     51.804847,
+     -1.425858
+    ]
+   ]
+  }
+ ],
+ "roads": [
+  {
+   "name": "North Drive",
+   "line": [
+    [
+     51.806554,
+     -1.4215
+    ],
+    [
+     51.804578,
+     -1.4215
+    ],
+    [
+     51.803859,
+     -1.4215
+    ]
+   ],
+   "label": true,
+   "major": false
+  }
+ ],
+ "landmarks": [
+  {
+   "name": "Walled Garden",
+   "lat": 51.804353,
+   "lng": -1.418595,
+   "icon": "garden",
+   "importance": 1
+  },
+  {
+   "name": "The Glasshouse",
+   "lat": 51.803904,
+   "lng": -1.418522,
+   "icon": "garden",
+   "importance": 1
+  },
+  {
+   "name": "The Clubhouse",
+   "lat": 51.804219,
+   "lng": -1.419975,
+   "icon": "village",
+   "importance": 1
+  },
+  {
+   "name": "The Muse",
+   "lat": 51.803859,
+   "lng": -1.419611,
+   "icon": "shop",
+   "importance": 1
+  },
+  {
+   "name": "Stables",
+   "lat": 51.80341,
+   "lng": -1.418595,
+   "icon": "village",
+   "importance": 1
+  },
+  {
+   "name": "Redwood Lodge",
+   "lat": 51.802647,
+   "lng": -1.422517,
+   "icon": "village",
+   "importance": 1
+  },
+  {
+   "name": "Padel courts",
+   "lat": 51.803904,
+   "lng": -1.423171,
+   "icon": "viewpoint",
+   "importance": 1
+  },
+  {
+   "name": "Fallow House",
+   "lat": 51.803769,
+   "lng": -1.424914,
+   "icon": "village",
+   "importance": 1
+  },
+  {
+   "name": "Bluebell House",
+   "lat": 51.8035,
+   "lng": -1.423824,
+   "icon": "village",
+   "importance": 1
+  },
+  {
+   "name": "Hollyhock",
+   "lat": 51.803096,
+   "lng": -1.42397,
+   "icon": "village",
+   "importance": 1
+  },
+  {
+   "name": "The Farriers",
+   "lat": 51.802961,
+   "lng": -1.424841,
+   "icon": "village",
+   "importance": 1
+  },
+  {
+   "name": "Woodland Cabins",
+   "lat": 51.802781,
+   "lng": -1.425568,
+   "icon": "village",
+   "importance": 1
+  },
+  {
+   "name": "Eynsham Baths",
+   "lat": 51.802422,
+   "lng": -1.423897,
+   "icon": "column",
+   "importance": 1
+  },
+  {
+   "name": "Archery",
+   "lat": 51.805117,
+   "lng": -1.423679,
+   "icon": "viewpoint",
+   "importance": 1
+  },
+  {
+   "name": "Woodland loop",
+   "lat": 51.80606,
+   "lng": -1.422517,
+   "icon": "garden",
+   "importance": 1
+  }
+ ],
+ "areas": []
+}
