@@ -39,6 +39,12 @@ MAX_SLIDES = 8
 DISCLOSURE = ("Every hotel on Suites With Keith is one I&rsquo;ve stayed at or toured in person. "
               "If you book through me, you pay the same rate as booking direct.")
 
+# Pages for hotels Keith hasn't stayed at yet, where he knows the team personally.
+SOFT_DISCLOSURE = {
+    "four-seasons-mykonos": "I haven&rsquo;t stayed at Four Seasons Mykonos yet, but I know the team here personally, so they&rsquo;ll know you&rsquo;re coming. If you book through me, you pay the same rate as booking direct.",
+    "one-and-only-kea": "I haven&rsquo;t stayed at One&amp;Only Kea yet, but I know the team here personally, so they&rsquo;ll know you&rsquo;re coming. If you book through me, you pay the same rate as booking direct.",
+}
+
 # Hand-set values for pages where the automatic pick was not good enough.
 # Any key left out falls back to what the page itself says.
 _extra = Path(__file__).with_name("cn_extra_slides.json")
@@ -496,7 +502,7 @@ def build(slug):
     front = f'''<header class="cn-title"><div class="container">
 <p class="cn-eyebrow">{kind} &middot; {_esc(place, quote=False)}</p>
 <h1 class="cn-h1">{h1}</h1>
-{'<p class="cn-disclosure">' + DISCLOSURE + '</p>' if firsthand else ''}
+{'<p class="cn-disclosure">' + SOFT_DISCLOSURE.get(slug, DISCLOSURE) + '</p>' if firsthand else ''}
 </div></header>
 {carousel}
 <div class="container cn-byline-wrap"><div class="cn-byline"><span>{byline}</span>{rank_html}</div></div>
