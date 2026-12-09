@@ -69,6 +69,17 @@ C=dict(
 )
 build(C)
 add_photos(SLUG,"Daylesford Stays",[
+ ('wisteria-bedroom-beams','Wisteria&rsquo;s bedroom, lit low under the old timbers','A wide bed with linen and velvet cushions against a wool headboard, oak posts and wall lights above, a casement window to one side in a Daylesford cottage'),
+ ('wisteria-sitting-room-bay','Wisteria&rsquo;s sitting room, the bay onto the garden','A linen sofa with a Wisteria cushion in a bay of arched casement windows, an Anglepoise lamp and a lantern on the stone wall'),
+ ('wisteria-bedroom-arch-window','The bedroom window under a curved oak brace, a painted horse on the sill','A casement window framed by heavy curtains under a curved oak roof brace, an old painted wooden horse on the sill above a patchwork quilt'),
+ ('wisteria-bath-bamford','Bamford by the bath, on a ledge of Cotswold stone','Three green Bamford bottles on a stone ledge beside a white bath, a folded Bamford towel on an old timber bench'),
+ ('wisteria-kitchen','The kitchen, open shelves against the stone','A cottage kitchen lit low, open shelves of white china, an Aga, a gingham blind and a window onto a stone wall'),
+ ('wisteria-hall-stairs','The hall, the kitchen glowing beyond','An oak plank door and a staircase with rough birch spindles under a woven wicker pendant, the kitchen lit beyond'),
+ ('wisteria-headboard','Linen, wool and old timbers','Close on a bed of white linen and velvet cushions against a wool headboard and oak posts'),
+ ('wisteria-gothic-porch','Wisteria&rsquo;s Gothic porch, a wreath on the door',"A pointed stone porch with a sage-green door and a winter wreath, Wisteria's slate name plate beside it"),
+ ('village-cottage-bay-lamp','A Daylesford cottage, a lamp on in the bay','A Victorian stone cottage with a slate porch and a lit lamp in the bay window behind a bare tree and a gravel path'),
+ ('cottage-roofline-rosemary','Moss on the stone tiles, rosemary under the windows','Golden ironstone walls, mossy stone-tiled roofs and Gothic bay windows above rosemary and lavender'),
+ ('village-cottages-wall','The cottages behind a dry-stone wall','A row of gabled stone estate cottages behind a dry-stone wall and clipped yew hedges'),
  ('daylesford-house-defender-side','A Daylesford Land Rover outside one of the estate houses',"A bronze Land Rover Defender with Daylesford Stays livery parked in front of a gabled Cotswold stone house"),
  ('fowlers-house-porch','Fowler&rsquo;s House, the largest of the cottages',"The stone Gothic porch of Fowler's House with its name plate and clipped yews in planters"),
  ('kitchen-long-table','Dinner for twelve, set by the fire wall',"A long wooden table set for twelve under a glass lantern, a stone wall behind and a lit Christmas tree"),
@@ -79,12 +90,14 @@ add_photos(SLUG,"Daylesford Stays",[
  ('twin-room-skylight','A twin room under the eaves, with old quilts',"Twin beds under a skylight and old beams with patchwork quilts and chicken prints"),
  ('daylesford-drive','The drive through the estate',"A gravel drive between dry-stone walls and tall trees on the Daylesford estate"),
  ('wild-rabbit-facade','The Wild Rabbit, Kingham',"The ivy-covered stone front of The Wild Rabbit pub in Kingham with a Union flag"),
+ ('wild-rabbit-terrace-christmas','The Wild Rabbit&rsquo;s terrace, dressed for Christmas','Ironstone walls, wisteria and evergreen garlands on the terrace of The Wild Rabbit, a Union flag above and cottages across the road'),
+ ('wild-rabbit-dinner','Dinner at The Wild Rabbit','Pork with squash purée and greens on a Wild Rabbit plate, a poppy-seed loaf and a pot of broccoli behind'),
  ('the-fox-dining-lanterns','The Fox at Lower Oddington, lanterns lit',"The Fox dining room with Windsor chairs, lanterns with greenery and steel windows onto the garden"),
  ('the-fox-dining-tree','Windsor chairs at The Fox, the Christmas tree outside',"Windsor chairs around round tables before tall windows and a lit Christmas tree in the garden"),
  ('the-fox-fireplace','The fire at The Fox',"A roaring fire in a stone fireplace hung with greenery and old pottery jugs"),
  ('the-fox-table-for-two','A table for two by the window at The Fox',"A round wooden table set for two by the window with green glasses and pepper mills"),
  ('the-fox-lounge-window-seats','Window seats in the lounge at The Fox',"Stone walls, beams and cushioned window seats in the lounge at The Fox"),
-], ['sitting-room-gallery-wall','gothic-windows-fields','the-fox-fireplace','twin-room-skylight'])
+], ['wisteria-bedroom-beams','wisteria-sitting-room-bay','wisteria-bath-bamford','village-cottage-bay-lamp'])
 
 BLOCK=('<section class="section" id="compare" style="scroll-margin-top:70px;"><div class="container"><div class="sec-head reveal"><span class="eyebrow">Also in the Cotswolds</span>'
        '<h2 class="display-l">Compare Daylesford</h2><p class="deck" style="margin-top:14px; max-width:52ch;">Deciding where to stay in the Cotswolds? The places I&rsquo;ve stayed at and toured, side by side.</p></div>'

@@ -1,10 +1,118 @@
 {
- "cottage-window-night": {
-  "detected": -0.41,
-  "applied": -0.41,
-  "lines": 25,
+ "wisteria-sitting-room-bay": {
+  "detected": 1.96,
+  "applied": 1.96,
+  "lines": 14,
+  "size": [
+   1600,
+   1067
+  ]
+ },
+ "wisteria-bedroom-beams": {
+  "detected": 0.0,
+  "applied": 0.0,
+  "lines": 5,
+  "size": [
+   1600,
+   1066
+  ]
+ },
+ "wisteria-bedroom-arch-window": {
+  "detected": 0.0,
+  "applied": 0.0,
+  "lines": 4,
+  "size": [
+   1600,
+   1066
+  ]
+ },
+ "wisteria-bath-bamford": {
+  "detected": 0.0,
+  "applied": 0.0,
+  "lines": 1,
+  "size": [
+   1600,
+   1066
+  ]
+ },
+ "wisteria-headboard": {
+  "detected": 0.0,
+  "applied": 0.0,
+  "lines": 1,
+  "size": [
+   1066,
+   1600
+  ]
+ },
+ "wisteria-kitchen": {
+  "detected": -1.32,
+  "applied": -1.32,
+  "lines": 7,
   "size": [
    1067,
+   1600
+  ]
+ },
+ "wisteria-hall-stairs": {
+  "detected": 4.71,
+  "applied": 4.71,
+  "lines": 13,
+  "size": [
+   1066,
+   1600
+  ]
+ },
+ "wisteria-gothic-porch": {
+  "detected": 2.56,
+  "applied": 2.56,
+  "lines": 6,
+  "size": [
+   1067,
+   1600
+  ]
+ },
+ "cottage-roofline-rosemary": {
+  "detected": -0.89,
+  "applied": -0.89,
+  "lines": 12,
+  "size": [
+   1067,
+   1600
+  ]
+ },
+ "village-cottage-bay-lamp": {
+  "detected": 0.0,
+  "applied": 0.0,
+  "lines": 0,
+  "size": [
+   1600,
+   1066
+  ]
+ },
+ "village-cottages-wall": {
+  "detected": 0.0,
+  "applied": 0.0,
+  "lines": 1,
+  "size": [
+   1600,
+   1066
+  ]
+ },
+ "wild-rabbit-terrace-christmas": {
+  "detected": 0.0,
+  "applied": 0.0,
+  "lines": 2,
+  "size": [
+   1600,
+   1066
+  ]
+ },
+ "wild-rabbit-dinner": {
+  "detected": 0.0,
+  "applied": 0.0,
+  "lines": 0,
+  "size": [
+   1066,
    1600
   ]
  }
