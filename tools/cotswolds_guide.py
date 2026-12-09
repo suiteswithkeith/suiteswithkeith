@@ -22,14 +22,14 @@ AREAS = ["North Cotswolds", "South Cotswolds", "Near Oxford"]
 H = {
     DY: dict(name="Daylesford Stays", plain="Daylesford Stays", anchor="daylesford", brand="Daylesford",
              area=AREAS[0], where="Daylesford, Kingham &amp; Oddington", visit=STAYED, lat=51.9356, lng=-1.6575,
-             imgs=["daylesford-cotswolds/kitchen-long-table", "daylesford-cotswolds/bay-window-armchair-2", "daylesford-cotswolds/wild-rabbit-fireplace"],
+             imgs=["daylesford-cotswolds/kitchen-long-table", "daylesford-cotswolds/bay-window-armchair-2", "daylesford-cotswolds/the-fox-fireplace"],
              style="Restored estate cottages, with hotel-style service",
              one="My top pick in the Cotswolds: a cottage of your own, beautifully done, with The Wild Rabbit down the road.",
              body="About 35 Victorian estate cottages around Daylesford, Kingham, the farm and Oddington, plus rooms above The Wild Rabbit and the Fox. Lady Bamford chose most of the furnishings, and it shows: stone, beams, linen and quilts, minimal but considered down to the last detail. Every cottage stands on its own, and a guest team plans your dinners, spa and outings before you arrive, then answers on WhatsApp while you&rsquo;re there. If you&rsquo;d rather be left alone, you can be.",
              right_for="Honeymoons, families and groups who want a house of their own, food lovers",
              room=("Wisteria for two, Fowler&rsquo;s House for a group.", "Wisteria is the smallest cottage, with all the character of the big ones. Fowler&rsquo;s House sleeps twelve, and twenty with Old House next door."),
              notes=[("A house of your own.", "No shared walls, and real privacy."),
-                    ("The best pubs in the Cotswolds.", "I had lunch at The Wild Rabbit; the Fox at Oddington is the other."),
+                    ("The best pubs in the Cotswolds.", "The Wild Rabbit in Kingham and The Fox at Lower Oddington."),
                     ("Housekeeping is optional.", "Half or full service in the cottages; the pub rooms get daily turndown."),
                     ("Three nights is right.", "Two is the minimum, Christmas is a five-night package.")],
              verdict="The most genuinely Cotswolds stay I found, and my first recommendation.",
@@ -101,7 +101,7 @@ FAQ = [
     ("Which Cotswolds hotel has the best spa?",
      f"{L(ES, 'Estelle Manor')}&rsquo;s Eynsham Baths, a Roman-inspired bathhouse. {L(TH, 'Thyme')} has a smaller spa using its own Bertioli range, with treatments in a cottage."),
     ("Where is the best pub in the Cotswolds?",
-     f"I had lunch at The Wild Rabbit in Kingham, part of {L(DY, 'Daylesford')}, and it&rsquo;s everything a Cotswold pub should be. At {L(TH, 'Thyme')}, The Swan on the Southrop village green."),
+     f"{L(DY, 'Daylesford')}&rsquo;s two: The Wild Rabbit in Kingham, where I had lunch, and The Fox at Lower Oddington, with its big stone fireplace. At {L(TH, 'Thyme')}, The Swan on the Southrop village green."),
     ("How many nights should I spend in the Cotswolds?",
      "Three. Two is the minimum at most of these, and it feels rushed once you add a long lunch, a walk and the spa."),
     ("How far are the Cotswolds from London?",
@@ -119,7 +119,7 @@ HERO = "daylesford-cotswolds/daylesford-house-defender-side"
 
 def hero_intro():
     toc = "".join(f'<a class="toc-link" href="#{a}">{t}</a>\n' for a, t in [
-        ("all-hotels", "Every stay, at a glance"), ("best-of", "Best for&hellip;"),
+        ("all-hotels", "Every stay, at a glance"),
         ("how-they-compare", "How the three compare"), ("know", "Know before you go"), ("faq", "Cotswolds FAQ")])
     return f'''<header class="hero" style="min-height:min(78svh,720px);">
 <img class="hero-img" src="{P.src(HERO)}" alt="A Daylesford Stays Land Rover in front of a gabled Cotswold stone house" width="1600" height="1066" fetchpriority="high">
@@ -220,7 +220,7 @@ def head():
 
 
 def main():
-    page = (head() + P.nav() + hero_intro() + P.glance() + best_of() + P.hotel_blocks() + how_compare() + P.know()
+    page = (head() + P.nav() + hero_intro() + P.glance() + P.hotel_blocks() + how_compare() + P.know()
             + P.faq() + P.inquire() + P.tail())
     page = fix_text(page).replace('{"country": "Paris"', '{"country": "Cotswolds"')
     from one_hotel_list import fix

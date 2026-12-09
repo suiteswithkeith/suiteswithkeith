@@ -62,14 +62,15 @@ ESTATES = {
                    ('Woodland', [(-380, 240), (-120, 340), (-60, 220), (-300, 150)])],
             roads=[('North Drive', [(0, 340), (0, 120), (0, 40)], True)])),
     'daylesford-cotswolds': dict(
-        span=(10500, 9000), title='Around Daylesford', walk_note='Nearby',
+        span=(13500, 10500), title='Around Daylesford', walk_note='From the farm, by car',
         deck='The cottages are spread across Daylesford, Kingham, the farm and Oddington, a few minutes apart by car, with the pubs in between.',
         cfg=build(51.9356, -1.6575, 'Daylesford farm', [
             ('Daylesford village', 900, 250, 'village'), ('The Wild Rabbit, Kingham', 2080, -2490, 'village'),
             ('Kingham station', 1950, -3700, 'monument'), ('The Fox, Lower Oddington', -1950, -220, 'village'),
-            ('Stow-on-the-Wold', -4400, -620, 'church')],
-            roads=[('A436', [(-4400, -620), (-2000, -60), (0, 60), (2500, 500)], True),
-                   ('To Kingham', [(0, 0), (700, -900), (1400, -1800), (2080, -2490)], False)], mode='drive')),
+            ('Bledington', -1000, -3600, 'village'), ('Stow-on-the-Wold', -4400, -620, 'church')],
+            roads=[('A436', [(-4400, -620), (-2000, -60), (0, 60), (2500, 500), (5500, 900)], True),
+                   ('B4450', [(-4300, -900), (-2600, -2600), (-1000, -3600), (900, -3300), (2080, -2490)], True),
+                   ('', [(0, 0), (700, -900), (1400, -1800), (2080, -2490)], False)], mode='drive')),
 }
 
 

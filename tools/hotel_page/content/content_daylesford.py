@@ -18,7 +18,7 @@ C=dict(
   "The cottages were built for the estate&rsquo;s workers about 150 years ago, in the style of much older Cotswold buildings, and were later used as staff housing. They became holiday cottages during Covid, and Lady Bamford chose most of the furnishings herself; some of the wood and wicker came from the family&rsquo;s other estate. The result is the most quietly beautiful design I saw in the Cotswolds: honey-colored stone, old beams, linen, quilts and good art, minimal but considered down to the last detail.",
   "What makes it more than a cottage rental is the service. Before you arrive, the team books your dinners, the spa and day trips; while you&rsquo;re there, they&rsquo;re on WhatsApp for anything you need, and their Land Rovers do the transfers. If you&rsquo;d rather be left alone, you can be: the hotel side is there when you want it. Housekeeping in the cottages is optional, half or full service, while the rooms above the pubs come with daily housekeeping and turndown.",
   "Every cottage stands on its own, so you get real privacy. Wisteria is the smallest, a one-bedroom with all the character of the bigger houses, and the one I&rsquo;d book for a honeymoon. Thatch Cottage in Kingham is genuinely old, with low ceilings and three bedrooms, and is one of the first to go at Christmas. Fowler&rsquo;s House is the largest, with five bedrooms for twelve; Old House next door sleeps eight more, so the two together take a group of twenty.",
-  "I had lunch at The Wild Rabbit, which is everything a Cotswold pub should be: lanterns and greenery for Christmas, a big stone fireplace and Windsor chairs by the windows. That&rsquo;s the point of staying here. You get your own house, and some of the best pubs in the country a few minutes away.",
+  "I had lunch at The Wild Rabbit in Kingham and spent time at The Fox in Lower Oddington, which is everything a Cotswold pub should be: lanterns and greenery for Christmas, a big stone fireplace and Windsor chairs by the windows. That&rsquo;s the point of staying here. You get your own house, and some of the best pubs in the country a few minutes away.",
  ],
  extra=('<div style="margin-top:40px; border-left:2px solid var(--brass); padding:4px 0 4px clamp(16px,3vw,24px);"><p class="stamp plain" style="font-weight:400; color:var(--brass); margin:0 0 8px;">Why it&rsquo;s my top pick</p>'
         '<p style="margin:0;">It feels the most genuinely Cotswolds of anywhere I stayed or toured: British-owned, set in real villages, and quietly perfect inside. You get a house of your own with hotel-level planning behind it, and for what you get, it&rsquo;s the best value of the big names in the area. Pair it with a few nights in London on the way in.</p></div>'),
@@ -31,7 +31,7 @@ C=dict(
   ("A house of your own.","Every cottage stands alone, so there are no shared walls."),
   ("Design that doesn&rsquo;t try too hard.","Stone, beams, linen and quilts, chosen piece by piece."),
   ("Hotel-style planning.","Dinners, spa and outings booked before you arrive, and WhatsApp while you&rsquo;re there."),
-  ("The Wild Rabbit.","A proper Cotswold pub in Kingham, with rooms upstairs."),
+  ("The pubs.","The Wild Rabbit in Kingham and The Fox at Lower Oddington, both with rooms upstairs."),
   ("Fowler&rsquo;s House.","Five bedrooms for twelve, and twenty with Old House next door."),
   ("Wisteria for two.","The smallest cottage, and my honeymoon pick."),
  ],
@@ -70,16 +70,14 @@ add_photos(SLUG,"Daylesford Stays",[
  ('gothic-windows-fields','Gothic windows over the fields',"Two sash windows under carved Gothic stone arches looking out over fields and a dry-stone wall"),
  ('window-garden-terrace','From the bedroom, the garden and the fields',"Three sash windows framing a gravel terrace, clipped box balls and open fields"),
  ('twin-room-skylight','A twin room under the eaves, with old quilts',"Twin beds under a skylight and old beams with patchwork quilts and chicken prints"),
- ('sitting-room-botanicals','Botanical prints and a deep linen sofa',"Framed botanical prints above a linen sofa in a cottage sitting room"),
  ('daylesford-drive','The drive through the estate',"A gravel drive between dry-stone walls and tall trees on the Daylesford estate"),
  ('wild-rabbit-facade','The Wild Rabbit, Kingham',"The ivy-covered stone front of The Wild Rabbit pub in Kingham with a Union flag"),
- ('wild-rabbit-dining-lanterns','Lunch at The Wild Rabbit, lanterns lit',"The Wild Rabbit dining room with Windsor chairs, lanterns with greenery and steel windows onto the garden"),
- ('wild-rabbit-dining-tree','Windsor chairs and the Christmas tree outside',"Windsor chairs around round tables before tall windows and a lit Christmas tree in the garden"),
- ('wild-rabbit-fireplace','The fire at The Wild Rabbit',"A roaring fire in a stone fireplace hung with greenery and old pottery jugs"),
- ('wild-rabbit-table-for-two','A table for two by the window',"A round wooden table set for two by the window with green glasses and pepper mills"),
- ('wild-rabbit-lounge-window-seats','Window seats in the lounge',"Stone walls, beams and cushioned window seats in The Wild Rabbit lounge"),
- ('wild-rabbit-bedroom','A room above the pub',"A bedroom above The Wild Rabbit with stone walls, a beam, a wicker pendant and a linen armchair"),
-], ['kitchen-long-table','bay-window-armchair-2','wild-rabbit-fireplace','twin-room-skylight'])
+ ('the-fox-dining-lanterns','The Fox at Lower Oddington, lanterns lit',"The Fox dining room with Windsor chairs, lanterns with greenery and steel windows onto the garden"),
+ ('the-fox-dining-tree','Windsor chairs at The Fox, the Christmas tree outside',"Windsor chairs around round tables before tall windows and a lit Christmas tree in the garden"),
+ ('the-fox-fireplace','The fire at The Fox',"A roaring fire in a stone fireplace hung with greenery and old pottery jugs"),
+ ('the-fox-table-for-two','A table for two by the window at The Fox',"A round wooden table set for two by the window with green glasses and pepper mills"),
+ ('the-fox-lounge-window-seats','Window seats in the lounge at The Fox',"Stone walls, beams and cushioned window seats in the lounge at The Fox"),
+], ['kitchen-long-table','bay-window-armchair-2','the-fox-fireplace','twin-room-skylight'])
 
 BLOCK=('<section class="section" id="compare" style="scroll-margin-top:70px;"><div class="container"><div class="sec-head reveal"><span class="eyebrow">Also in the Cotswolds</span>'
        '<h2 class="display-l">Compare Daylesford</h2><p class="deck" style="margin-top:14px; max-width:52ch;">Deciding where to stay in the Cotswolds? The places I&rsquo;ve stayed at and toured, side by side.</p></div>'
@@ -93,3 +91,5 @@ open(_f,'w').write(_s)
 
 # my illustrated estate map, after Where it sits
 sys.path.insert(0, R+'tools/maps'); import estate; estate.insert(SLUG)
+# one map only on Daylesford: the region map is replaced by Around Daylesford
+import single as _single; _p=R+f'hotels/{SLUG}.html'; _t=_single.strip_old(open(_p).read()); open(_p,'w').write(_t)
