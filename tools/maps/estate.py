@@ -64,7 +64,7 @@ ESTATES = {
     'daylesford-cotswolds': dict(
         span=(7600, 5000), center=(-100, -1400), center_m=(-300, -1300), title='Around Daylesford', walk_note='From the farm',
         times=[('Daylesford village cottages', '5 min walk'), ('Kingham &amp; The Wild Rabbit', '5 min drive, 40 min walk'), ('The Fox &amp; Coachman&rsquo;s House', 'about 6 min drive'), ('Kingham station', 'about 8 min drive')],
-        deck='The cottages are spread across Daylesford village and the farm (Heritage House is right by the shop), Kingham (Slade House and the village cottages) and Lower Oddington (Coachman&rsquo;s House, next to The Fox). The village cottages sit just across the lane from the farm shop and the Bamford spa, a five-minute walk. Kingham and The Wild Rabbit are about 40 minutes away on foot across the fields, or five in the car, and The Fox is a short drive west.',
+        deck='The cottages are spread across Daylesford village and the farm, Kingham (the village cottages and Slade House) and Lower Oddington (Coachman&rsquo;s House, opposite The Fox). The village cottages sit just across the lane from the farm shop and the Bamford spa, a five-minute walk. Kingham and The Wild Rabbit are about 40 minutes away on foot across the fields, or five in the car, and The Fox is a short drive west.',
         cfg=build(51.9386, -1.6505, 'Daylesford farm', [
             ('Daylesford village cottages', -560, 300, 'village'), ('Kingham &amp; The Wild Rabbit', 1395, -2105, 'village'),
             ('Kingham station', 1145, -3255, 'monument'), ('The Fox &amp; Coachman&rsquo;s House', -1900, -900, 'village'), ('Slade House', 1750, -1650, 'village')],
