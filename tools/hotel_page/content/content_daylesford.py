@@ -6,9 +6,9 @@ LADDER=lambda intro, items, note: (f'<p>{intro}</p><ul class="hq-ladder">'+''.jo
 SLUG='daylesford-cotswolds'
 C=dict(
  slug=SLUG, name="Daylesford Stays", short="Daylesford", sticky="Daylesford", map_label="Daylesford",
- city='Cotswolds', visit='Visited December 2026', locality='Kingham, Gloucestershire, UK', region='cotswolds', date='2026-12-09',
+ city='Cotswolds', visit='Stayed December 2026', locality='Kingham, Gloucestershire, UK', region='cotswolds', date='2026-12-09',
  title="Daylesford Stays Review: Cottages, Fowler's House and The Wild Rabbit | Suites With Keith",
- desc="Keith's review of Daylesford Stays from his December 2026 visit: about 35 restored estate cottages around Daylesford, Kingham and Oddington, hotel-style service, Fowler's House for twelve and rooms above The Wild Rabbit. His top pick in the Cotswolds.",
+ desc="Keith's review of Daylesford Stays from his December 2026 stay: about 35 restored estate cottages around Daylesford, Kingham and Oddington, hotel-style service, Fowler's House for twelve and rooms above The Wild Rabbit. His top pick in the Cotswolds.",
  street='Daylesford, near Kingham', eyebrow='Daylesford &amp; Kingham, Gloucestershire', h1="Daylesford",
  by_href='/cotswolds.html', by_label='My Cotswolds hotel guide',
  stand='Restored estate cottages, the best pubs in the Cotswolds and a team that plans around you. <i>My top pick in the Cotswolds.</i>',

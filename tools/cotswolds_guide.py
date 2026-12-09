@@ -21,7 +21,7 @@ AREAS = ["North Cotswolds", "South Cotswolds", "Near Oxford"]
 
 H = {
     DY: dict(name="Daylesford Stays", plain="Daylesford Stays", anchor="daylesford", brand="Daylesford",
-             area=AREAS[0], where="Daylesford, Kingham &amp; Oddington", visit=VISITED, lat=51.9356, lng=-1.6575,
+             area=AREAS[0], where="Daylesford, Kingham &amp; Oddington", visit=STAYED, lat=51.9356, lng=-1.6575,
              imgs=["daylesford-cotswolds/kitchen-long-table", "daylesford-cotswolds/bay-window-armchair-2", "daylesford-cotswolds/wild-rabbit-fireplace"],
              style="Restored estate cottages, with hotel-style service",
              one="My top pick in the Cotswolds: a cottage of your own, beautifully done, with The Wild Rabbit down the road.",
@@ -126,7 +126,7 @@ def hero_intro():
 <div class="container">
 <p class="eyebrow">Destination guide &middot; England</p>
 <h1 class="display-xl" style="margin-top:18px;">The Cotswolds,<br><em>where to stay</em></h1>
-<p class="sub">The three Cotswolds stays I visited in December 2026, who each one is for, and how they compare.</p>
+<p class="sub">The three Cotswolds stays I saw in December 2026, who each one is for, and how they compare.</p>
 <div class="hero-ctas"><a class="btn" href="#inquire" data-gtag-label="start_planning" data-gtag-location="guide_hero">Plan my Cotswolds stay</a></div>
 </div>
 </header>
@@ -134,7 +134,7 @@ def hero_intro():
 <div class="container intro-grid">
 <div class="reveal">
 <p class="deck" style="max-width:44ch;">The Cotswolds aren&rsquo;t a city where one great hotel does it all. The question is what kind of country stay you want.</p>
-<p class="body-2" style="margin-top:18px; max-width:56ch;">A cottage of your own with the pub down the lane, a small family-run village built around food and gardens, or a full-service estate with four restaurants and a spa. In December 2026 I stayed at Thyme, visited Daylesford&rsquo;s cottages and had lunch at The Wild Rabbit, and toured Estelle Manor and its private houses.</p>
+<p class="body-2" style="margin-top:18px; max-width:56ch;">A cottage of your own with the pub down the lane, a small family-run village built around food and gardens, or a full-service estate with four restaurants and a spa. In December 2026 I stayed at Daylesford and Thyme, had lunch at The Wild Rabbit, and toured Estelle Manor and its private houses.</p>
 <p class="body-2" style="margin-top:18px; max-width:56ch;">My top pick is <a href="/hotels/daylesford-cotswolds.html">Daylesford</a>. Here&rsquo;s why, and who should book the others.</p>
 {P.az()}
 </div>
