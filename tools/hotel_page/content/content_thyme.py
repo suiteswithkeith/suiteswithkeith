@@ -79,6 +79,8 @@ add_photos(SLUG,"Thyme, Southrop",[
  ('bath-under-beams','A bath under the beams',"A green roll-top bath beneath a sloping beamed ceiling and dark printed wallpaper"),
  ('attic-suite','A bright attic room',"A pale attic room under exposed beams with armchairs and a hallway beyond"),
  ('window-seat-garden','A window seat over the garden',"A window seat with floral cushions looking out over the garden through a sash window"),
+ ('barn-restaurant-arch','The barn&rsquo;s arched glass doors, the bar glowing inside',"A tall arched window and glass doors in a Cotswold stone barn at Thyme, a candlelit bar visible inside behind lavender"),
+ ('cottage-window-night','A cottage window after dark, lamp on and candles lit',"Looking in through a cottage window at night at Thyme, a lamp, flowers and candles on the table under old beams, fairy lights outside"),
  ('english-oak-bed-front','English Oak: the four-poster',"A four-poster bed hung in a dark green oak-leaf print with white bedding in the English Oak suite"),
  ('english-oak-bedroom-wide','The oak-leaf print, wall to canopy',"The English Oak bedroom with matching oak-leaf wallpaper, canopy and armchairs, lamps lit"),
  ('english-oak-sitting-room','The sitting room',"The English Oak sitting room with a gilt mirror, wall sconces and a printed armchair"),
