@@ -63,11 +63,11 @@ ESTATES = {
             roads=[('North Drive', [(0, 340), (0, 120), (0, 40)], True)])),
     'daylesford-cotswolds': dict(
         span=(7600, 5000), center=(-100, -1400), center_m=(-300, -1300), title='Around Daylesford', walk_note='From the farm',
-        times=[('Daylesford village cottages', '5 min walk'), ('Kingham &amp; The Wild Rabbit', '5 min drive, 40 min walk'), ('The Fox, Lower Oddington', 'about 6 min drive'), ('Kingham station', 'about 8 min drive')],
-        deck='The cottages are spread across Daylesford village, the farm, Kingham and Oddington. The village cottages sit just across the lane from the farm shop and the Bamford spa, a five-minute walk. Kingham and The Wild Rabbit are about 40 minutes away on foot across the fields, or five in the car, and The Fox is a short drive west.',
+        times=[('Daylesford village cottages', '5 min walk'), ('Kingham &amp; The Wild Rabbit', '5 min drive, 40 min walk'), ('The Fox &amp; Coachman&rsquo;s House', 'about 6 min drive'), ('Kingham station', 'about 8 min drive')],
+        deck='The cottages are spread across Daylesford village and the farm (Heritage House is right by the shop), Kingham (Slade House and the village cottages) and Lower Oddington (Coachman&rsquo;s House, next to The Fox). The village cottages sit just across the lane from the farm shop and the Bamford spa, a five-minute walk. Kingham and The Wild Rabbit are about 40 minutes away on foot across the fields, or five in the car, and The Fox is a short drive west.',
         cfg=build(51.9386, -1.6505, 'Daylesford farm', [
             ('Daylesford village cottages', -560, 300, 'village'), ('Kingham &amp; The Wild Rabbit', 1395, -2105, 'village'),
-            ('Kingham station', 1145, -3255, 'monument'), ('The Fox, Lower Oddington', -1900, -900, 'village')],
+            ('Kingham station', 1145, -3255, 'monument'), ('The Fox &amp; Coachman&rsquo;s House', -1900, -900, 'village'), ('Slade House', 1750, -1650, 'village')],
             roads=[('A436', [(-4200, -750), (-2600, -650), (-1500, -300), (-700, 500), (600, 900), (4200, 1300)], True),
                    ('B4450', [(-4200, -1900), (-2200, -2700), (-185, -3125), (700, -2700), (1395, -2105)], True),
                    ('Daylesford Rd', [(-560, 300), (0, 0), (700, -850), (1300, -1500), (1580, -1790), (1395, -2105)], True),

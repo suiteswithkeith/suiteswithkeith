@@ -158,9 +158,16 @@
    "importance": 1
   },
   {
-   "name": "The Fox, Lower Oddington",
+   "name": "The Fox &amp; Coachman&rsquo;s House",
    "lat": 51.930515,
    "lng": -1.678185,
+   "icon": "village",
+   "importance": 1
+  },
+  {
+   "name": "Slade House",
+   "lat": 51.923778,
+   "lng": -1.625001,
    "icon": "village",
    "importance": 1
   }
