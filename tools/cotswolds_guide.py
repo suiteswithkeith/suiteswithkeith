@@ -136,6 +136,7 @@ def hero_intro():
 <p class="deck" style="max-width:44ch;">The Cotswolds aren&rsquo;t a city where one great hotel does it all. The question is what kind of country stay you want.</p>
 <p class="body-2" style="margin-top:18px; max-width:56ch;">A cottage of your own with the pub down the lane, a small family-run village built around food and gardens, or a full-service estate with four restaurants and a spa. In December 2026 I stayed at Daylesford and Thyme, had lunch at The Wild Rabbit and dinner at The Fox, and toured Estelle Manor and its private houses.</p>
 <p class="body-2" style="margin-top:18px; max-width:56ch;">What I didn&rsquo;t expect was the people. Everywhere I went the service was warm and genuinely welcoming. Say thank you and you get a &ldquo;that&rsquo;s ok&rdquo; back, which warms my heart every time. The Brits are warm, funny people, maybe my favorite in Europe, right behind the Greeks.</p>
+<p class="body-2" style="margin-top:18px; max-width:56ch;">And there&rsquo;s something I love about the UK in winter. In France, when it&rsquo;s gray, it&rsquo;s depressing. In the UK, it just works. The Cotswolds and London really are year-round: summer here is peak happiness, but the coziness of the countryside around Christmas is hard to replicate. I didn&rsquo;t find my Jude Law this trip, but there&rsquo;s always next year.</p>
 <p class="body-2" style="margin-top:18px; max-width:56ch;">My top pick is <a href="/hotels/daylesford-cotswolds.html">Daylesford</a>. Here&rsquo;s why, and who should book the others.</p>
 {P.az()}
 </div>
