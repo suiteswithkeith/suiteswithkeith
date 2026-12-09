@@ -15,6 +15,11 @@ Usage:  python3 tools/render_collection.py
 """
 import html, json, pathlib, re, sys
 
+
+def _esc(s, quote=True):
+    """Escape for HTML without double-encoding entities already in the source (&rsquo; -> &amp;rsquo;)."""
+    return html.escape(html.unescape(s), quote=quote)
+
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 SLUG = 'napa-sonoma-collection'
 CID = 'data-astro-cid-nsc0f2a1'
@@ -125,7 +130,7 @@ def render_toc(toc, more):
     for t in toc:
         hotels = ''.join(f'<a class="gc-link" href="{h}" {CID}>{n}&nbsp;&rarr;</a>' for n, h in t['hotels'])
         cards.append(
-            f'<div class="gc-toc-card reveal" {CID}> <img src="{t["img"]}" alt="{html.escape(html.unescape(t["name"]), quote=True)}" width="{t["w"]}" height="{t["h"]}" loading="lazy" decoding="async" {CID}> '
+            f'<div class="gc-toc-card reveal" {CID}> <img src="{t["img"]}" alt="{_esc((t["name"]), quote=True)}" width="{t["w"]}" height="{t["h"]}" loading="lazy" decoding="async" {CID}> '
             f'<div {CID}> <span class="gc-num" {CID}>{t["num"]}</span> <h3 {CID}>{t["name"]}</h3> <p {CID}>{t["p"]}</p> '
             f'<span class="gc-hotels" {CID}>{hotels}</span> </div> </div>')
     cards.append(
@@ -187,9 +192,9 @@ def main():
 
     out = greece
     head_swaps = [
-        ('<title>The Greece Collection | Luxury Greece Honeymoon Guide</title>', f'<title>{html.escape(layout["title"])}</title>'),
-        ('content="Issue No. 01 of The Greece Collection — a firsthand luxury travel and honeymoon guide to the Cyclades, featuring 38 hotels and seven destination guides."', f'content="{html.escape(layout["description"])}"'),
-        ('content="The Greece Collection | Luxury Greece Honeymoon Guide"', f'content="{html.escape(layout["title"])}"'),
+        ('<title>The Greece Collection | Luxury Greece Honeymoon Guide</title>', f'<title>{_esc(layout["title"])}</title>'),
+        ('content="Issue No. 01 of The Greece Collection — a firsthand luxury travel and honeymoon guide to the Cyclades, featuring 38 hotels and seven destination guides."', f'content="{_esc(layout["description"])}"'),
+        ('content="The Greece Collection | Luxury Greece Honeymoon Guide"', f'content="{_esc(layout["title"])}"'),
         ('greece-collection.html', f'{SLUG}.html'),
         ('/video/greece-collection-hero-poster.jpg" fetchpriority', f'{layout["preload"]}" fetchpriority'),
         ('https://suiteswithkeith.com/images/islands/cover.jpg', 'https://suiteswithkeith.com/images/napa/collection-cover.jpg'),

@@ -20,6 +20,11 @@ import re
 import sys
 from pathlib import Path
 
+
+def _esc(s, quote=True):
+    """Escape for HTML without double-encoding entities already in the source (&rsquo; -> &amp;rsquo;)."""
+    return html.escape(html.unescape(s), quote=quote)
+
 ROOT = Path(__file__).resolve().parent.parent
 LIVE = "--live" in sys.argv
 OUT = ROOT / "hotels" if LIVE else ROOT / "hotels" / "_preview"
@@ -188,10 +193,10 @@ def place_bits(slug, name, kind, loc, facts_raw):
         place = f"{hp[-1]}, London" if hp else "London"
     for word in CITY_WORDS.get(city, [city]):
         if re.search(rf"\b{re.escape(word)}\b", name):
-            h1 = re.sub(rf"\b{re.escape(word)}\b", f"<i>{word}</i>", html.escape(name, quote=False), count=1)
+            h1 = re.sub(rf"\b{re.escape(word)}\b", f"<i>{word}</i>", _esc(name, quote=False), count=1)
             break
     else:
-        h1 = f"{html.escape(name, quote=False)}, <i>{city}</i>"
+        h1 = f"{_esc(name, quote=False)}, <i>{city}</i>"
     return place, h1
 
 
@@ -374,7 +379,7 @@ def slide_html(f, n, total):
     if "video" in f:
         v = re.sub(r'class="hero-img"', 'class="cn-video"', f["video"])
         return f'<figure class="cn-slide is-video" {label} data-caption=""{hidden}>{v}</figure>'
-    cap_attr = html.escape(text(f["cap"]), quote=True)
+    cap_attr = _esc(text(f["cap"]), quote=True)
     load = 'fetchpriority="high" decoding="async"' if n == 0 else 'loading="lazy" decoding="async"'
     style = f' style="object-position:{f["pos"]}"' if f.get("pos") else ""
     cls = "cn-slide is-portrait" if f["h"] > f["w"] else "cn-slide"
@@ -415,15 +420,15 @@ def build(slug):
     kind = "Review" if (p["kind"] in ("Suite", "Hotel record") and visit) else p["kind"]
     if not firsthand:
         notes.append("not marked as visited: no disclosure line")
-    byline = "By Keith Pence" + (f" &middot; {html.escape(visit)}" if visit else "")
+    byline = "By Keith Pence" + (f" &middot; {_esc(visit)}" if visit else "")
 
     rank_html = ""
     if "My ranking" in kv:
         a = re.search(r'href="([^"]+)"', kv["My ranking"])
         rank = re.sub(r"\s*·\s*[^·]*guide$", "", text(kv["My ranking"]))
         rank = ov.get("rank", rank)
-        rank_html = (f'<a href="{a.group(1)}">{html.escape(rank, quote=False)}</a>' if a
-                     else f'<span class="cn-rank">{html.escape(rank, quote=False)}</span>')
+        rank_html = (f'<a href="{a.group(1)}">{_esc(rank, quote=False)}</a>' if a
+                     else f'<span class="cn-rank">{_esc(rank, quote=False)}</span>')
     else:
         notes.append("no ranking line on page (byline right side empty)")
 
@@ -448,7 +453,7 @@ def build(slug):
         facts = facts[:4]
         if len(facts) < 4:
             notes.append(f"only {len(facts)} key facts on page")
-    facts_html = "".join(f"<div><dt>{html.escape(k, quote=False)}</dt><dd>{html.escape(v, quote=False)}</dd></div>"
+    facts_html = "".join(f"<div><dt>{_esc(k, quote=False)}</dt><dd>{_esc(v, quote=False)}</dd></div>"
                          for k, v in facts)
 
     p["slug"] = slug
@@ -475,7 +480,7 @@ def build(slug):
                   f'<button type="button" class="cn-arw cn-next" aria-label="Next photo">{CHEV_NEXT}</button>'
                   if total > 1 else "")
         counter = f'<p class="cn-counter">01 / {total:02d}</p>' if total > 1 else ""
-        carousel = f'''<section class="cn-carousel" aria-roledescription="carousel" aria-label="Photos of {html.escape(name, quote=True)}">
+        carousel = f'''<section class="cn-carousel" aria-roledescription="carousel" aria-label="Photos of {_esc(name, quote=True)}">
 <div class="cn-stage">
 {"".join(slide_html(f, n, total) for n, f in enumerate(slides))}
 {arrows}
@@ -489,7 +494,7 @@ def build(slug):
     else:
         reopen = f'<section class="section"> <div class="container"> {p["moved"]} </div> </section>' if p["moved"] else ""
     front = f'''<header class="cn-title"><div class="container">
-<p class="cn-eyebrow">{kind} &middot; {html.escape(place, quote=False)}</p>
+<p class="cn-eyebrow">{kind} &middot; {_esc(place, quote=False)}</p>
 <h1 class="cn-h1">{h1}</h1>
 {'<p class="cn-disclosure">' + DISCLOSURE + '</p>' if firsthand else ''}
 </div></header>
@@ -576,13 +581,13 @@ def write_index(done, skipped):
         rows.append(f'<h2>{g} <span>{len(groups[g])} pages</span></h2><ul>')
         for d in groups[g]:
             note = "; ".join(d["notes"])
-            rows.append(f'<li><a href="/hotels/_preview/{d["slug"]}.html">{html.escape(d["name"])}</a>'
-                        f'<span class="m">{d["slides"]} slides &middot; {html.escape(d["byline"])}</span>'
-                        f'<span class="n">{html.escape(note)}</span></li>')
+            rows.append(f'<li><a href="/hotels/_preview/{d["slug"]}.html">{_esc(d["name"])}</a>'
+                        f'<span class="m">{d["slides"]} slides &middot; {_esc(d["byline"])}</span>'
+                        f'<span class="n">{_esc(note)}</span></li>')
         rows.append("</ul>")
     if skipped:
         rows.append(f"<h2>Not built <span>{len(skipped)} pages</span></h2><ul>")
-        rows += [f'<li><a href="/hotels/{s}.html">{s}</a><span class="n">{html.escape(why)}</span></li>'
+        rows += [f'<li><a href="/hotels/{s}.html">{s}</a><span class="n">{_esc(why)}</span></li>'
                  for s, why in skipped]
         rows.append("</ul>")
     page = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
