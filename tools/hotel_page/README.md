@@ -55,3 +55,6 @@ This is how the Paris and Versailles hotel reviews were built in December 2026. 
   - anything Keith marks private
 - When something is uncertain (included tours, restaurant names), hedge it on the page ("I confirm it when I book"). If Keith hasn't visited a hotel, say so clearly.
 - Before publishing, check every new page in a screenshot at desktop and phone width.
+
+## Video clips ("in motion" rows)
+Keith's own short phone clips go in a row of silent looping videos via `tools/hotel_page/motion.py` (see its docstring for the ffmpeg encode). Call `motion.insert(page, clips, title, deck, after_id=... or before_id=...)`; re-running replaces the row.

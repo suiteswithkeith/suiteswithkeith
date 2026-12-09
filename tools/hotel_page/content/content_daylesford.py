@@ -117,20 +117,7 @@ sys.path.insert(0, R+'tools/maps'); import estate; estate.insert(SLUG)
 import single as _single; _p=R+f'hotels/{SLUG}.html'; _t=_single.strip_old(open(_p).read()); open(_p,'w').write(_t)
 _t=open(_p).read(); open(_p,'w').write(_t.replace(' Have Keith handle this for me"','"'))
 # Short looping clips Keith shot at Daylesford, after the estate map
-CLIPS=[('daylesford-lanes','The lanes on the drive in'),('daylesford-defender','A Daylesford Defender, ready to go'),
-       ('daylesford-cottage-door','Home for the night'),('the-fox-fire','The fire at The Fox'),('daylesford-fire-garlands','Garlands up for Christmas')]
-MOTION=('<style>.swk-motion{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(200px,1fr);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;-webkit-overflow-scrolling:touch}'
- '@media(max-width:759px){.swk-motion{grid-auto-columns:62%}}.swk-motion figure{margin:0;scroll-snap-align:start}'
- '.swk-motion video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#e9e4d8}'
- '.swk-motion figcaption{margin-top:8px;font-size:.88rem;color:var(--ash,#6b675c)}</style>'
- '<section class="section" id="in-motion" style="padding-top:0;"><div class="container"><div class="sec-head reveal"><span class="eyebrow">On my phone</span>'
- '<h2 class="display-l">Daylesford, in motion</h2><p class="deck" style="margin-top:14px;">A few seconds of my stay: the lanes in, the Defender, the cottage and the fires.</p></div>'
- '<div class="swk-motion">'+''.join(f'<figure><video muted loop playsinline preload="none" poster="/video/{v}-poster.jpg" data-src="/video/{v}.mp4" aria-label="{c}"></video><figcaption>{c}</figcaption></figure>' for v,c in CLIPS)+'</div></div></section>'
- '<script>(function(){var r=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;var vs=document.querySelectorAll(".swk-motion video");'
- 'function go(v){if(!v.src){v.src=v.dataset.src}if(!r){var p=v.play();if(p&&p.catch)p.catch(function(){})}}'
- 'if(!("IntersectionObserver" in window)){vs.forEach(go);return}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)go(e.target);else if(!e.target.paused)e.target.pause()})},{rootMargin:"200px"});vs.forEach(function(v){io.observe(v)})})();</script> ')
-_t=open(_p).read()
-_t=_re.sub(r'<style>\.swk-motion.*?</script> ','',_t,flags=_re.S)
-_i=_t.find('id="the-estate"'); _j=_t.find('</section>',_i)+10
-_t=_t[:_j]+' '+MOTION+_t[_j:]
-open(_p,'w').write(_t)
+import sys as _sys; _sys.path.insert(0, R+'tools/hotel_page'); import motion
+motion.insert(_p, [('daylesford-lanes','The lanes on the drive in'),('daylesford-defender','A Daylesford Defender, ready to go'),
+       ('daylesford-cottage-door','Home for the night'),('the-fox-fire','The fire at The Fox'),('daylesford-fire-garlands','Garlands up for Christmas')],
+       'Daylesford, in motion', 'A few seconds of my stay: the lanes in, the Defender, the cottage and the fires.', 'the-estate')
