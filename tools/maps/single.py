@@ -27,15 +27,15 @@ def section(cfg, slug, name):
     lim = 1900 if mode == 'walk' else 9000
     picks = [(d, n) for d, n in near if d < lim][:5]
     if mode == 'walk':
-        items = ' &middot; '.join(f'<i>{html.escape(html.unescape(n))} <span>{walk_min(d)} min</span></i>' for d, n in picks)
+        items = ''.join(f'<li><b>{html.escape(html.unescape(n))}</b><span>{walk_min(d)} min</span></li>' for d, n in picks)
         deck = 'Where it sits, and what&rsquo;s an easy walk from the door.'
         lead = 'On foot'
     else:
-        items = ' &middot; '.join(html.escape(html.unescape(n)) for d, n in picks)
+        items = ''.join(f'<li><b>{html.escape(html.unescape(n))}</b></li>' for d, n in picks)
         deck = 'Where it sits, and what&rsquo;s nearby.'
         lead = 'Nearby'
-    walks = f'<p class="wm-walks"><b>{lead}:</b> {items}</p>' if picks else ''
-    css = CSS + '<style>.wm-walks{margin:18px 0 0;line-height:1.7;font-size:.98rem}.wm-walks b{font-weight:400;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--brass,#836229);margin-right:6px}.wm-walks i{font-style:normal;white-space:nowrap}.wm-walks span{color:var(--ash,#6b675c);font-size:.88rem}</style>'
+    walks = f'<div class="wm-times"><p>{lead}</p><ul>{items}</ul></div>' if picks else ''
+    css = CSS + '<style>.wm-times{margin:22px 0 0}.wm-times>p{margin:0 0 6px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--brass,#836229)}.wm-times ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;column-gap:40px}@media(min-width:760px){.wm-times ul{grid-template-columns:1fr 1fr}}.wm-times li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:9px 0;border-top:1px solid rgba(131,98,41,.18);font-size:.98rem;line-height:1.35}.wm-times b{font-weight:400}.wm-times span{color:var(--ash,#6b675c);font-size:.88rem;text-align:right;white-space:nowrap}</style>'
     return (css + f'<section class="section" id="where-it-sits" style="padding-top:0; scroll-margin-top:70px;"><div class="container"><div class="sec-head reveal"><span class="eyebrow">Where it sits</span>'
             f'<h2 class="display-l">The neighborhood</h2><p class="deck" style="margin-top:14px;">{deck}</p></div><div class="wm-card">{svg}{svg_m}{walks}</div>'
             f'<p class="body-2" style="margin-top:10px; font-size:.8rem; color:var(--ash);">Illustrated map, not to scale. Walking times are approximate.</p></div></section> ')
