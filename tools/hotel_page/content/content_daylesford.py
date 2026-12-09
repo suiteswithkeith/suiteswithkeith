@@ -4,6 +4,7 @@ from build_paris_hotel import build, add_photos
 import re as _re
 LADDER=lambda intro, items, note: (f'<p>{intro}</p><ul class="hq-ladder">'+''.join(f'<li><b>{n}</b>'+(f' <span>{sz}</span>' if sz else '')+f' &middot; {t}</li>' for n,sz,t in items)+f'</ul><p class="hq-note">{note}</p>')
 SLUG='daylesford-cotswolds'
+HOW='<div style="margin-top:40px;"><p class="stamp plain" style="font-weight:400; color:var(--brass); margin:0 0 14px;">How a Daylesford stay works</p><dl class="kv" style="margin:0;"><div class="kv-row"><dt>Arriving</dt><dd>Check-in is guaranteed from 4 pm. You drive into Daylesford Farm and follow the signs for the Farm Cottages, and someone from the team meets you in the car park and checks you in. Coming by train to Kingham, they&rsquo;ll arrange the transfer.</dd></div><div class="kv-row"><dt>Concierge</dt><dd>On WhatsApp from 7 am to 10 pm, or by phone, for dinner reservations, days out and anything in the cottage.</dd></div><div class="kv-row"><dt>Getting around</dt><dd>A Daylesford Defender takes you around the estate, to the spa or out on a tour of the Cotswolds.</dd></div><div class="kv-row"><dt>Delivered to your door</dt><dd>Groceries from the organic farm shop, canap&eacute;s and champagne, even the tableware for a dinner party, all brought to the cottage.</dd></div><div class="kv-row"><dt>The spa</dt><dd>The Bamford Wellness Spa is on Daylesford Farm, with treatments, classes and the Bamford Club.</dd></div><div class="kv-row"><dt>What&rsquo;s on</dt><dd>A calendar of supper clubs, live music, quiz nights, cookery courses and craft workshops.</dd></div><div class="kv-row"><dt>The pubs</dt><dd>The Wild Rabbit in Kingham, The Fox at Lower Oddington, The Three Horseshoes and The Bell. The Wild Rabbit&rsquo;s kitchen is closed Monday and Tuesday, with bar snacks only.</dd></div><div class="kv-row"><dt>Leaving</dt><dd>Just leave the key in the box at the cottage.</dd></div></dl></div>'
 C=dict(
  slug=SLUG, name="Daylesford Stays", short="Daylesford", sticky="Daylesford", map_label="Daylesford",
  city='Cotswolds', visit='Stayed December 2026', locality='Kingham, Gloucestershire, UK', region='cotswolds', date='2026-12-09',
@@ -16,11 +17,11 @@ C=dict(
  body=[
   "Daylesford is the organic farm and food brand Lady Bamford started on her family&rsquo;s estate near Kingham, and Daylesford Stays is its collection of places to sleep: about 35 cottages spread across Daylesford village, Kingham, the farm and Oddington, plus rooms above its pubs, The Wild Rabbit in Kingham and the Fox at Oddington.",
   "The cottages were built for the estate&rsquo;s workers about 150 years ago, in the style of much older Cotswold buildings, and were later used as staff housing. They became holiday cottages during Covid, and Lady Bamford chose most of the furnishings herself; some of the wood and wicker came from the family&rsquo;s other estate. The result is the most quietly beautiful design I saw in the Cotswolds: honey-colored stone, old beams, linen, quilts and good art, minimal but considered down to the last detail.",
-  "What makes it more than a cottage rental is the service. Before you arrive, the team books your dinners, the spa and day trips; while you&rsquo;re there, they&rsquo;re on WhatsApp for anything you need, and their Land Rovers do the transfers. If you&rsquo;d rather be left alone, you can be: the hotel side is there when you want it. Housekeeping in the cottages is optional, half or full service, while the rooms above the pubs come with daily housekeeping and turndown.",
+  "What makes it more than a cottage rental is the service. Before you arrive, the team books your dinners, the spa and day trips; while you&rsquo;re there, the concierge is on WhatsApp from 7 am to 10 pm, and a Daylesford Defender takes you wherever you&rsquo;re going. If you&rsquo;d rather be left alone, you can be: the hotel side is there when you want it. Housekeeping in the cottages is optional, half or full service, while the rooms above the pubs come with daily housekeeping and turndown.",
   "Every cottage stands on its own, so you get real privacy. Wisteria is the smallest, a one-bedroom with all the character of the bigger houses, and the one I&rsquo;d book for a honeymoon. Thatch Cottage in Kingham is genuinely old, with low ceilings and three bedrooms, and is one of the first to go at Christmas. Fowler&rsquo;s House is the largest, with five bedrooms for twelve; Old House next door sleeps eight more, so the two together take a group of twenty.",
   "I had lunch at The Wild Rabbit in Kingham and spent time at The Fox in Lower Oddington, which is everything a Cotswold pub should be: lanterns and greenery for Christmas, a big stone fireplace and Windsor chairs by the windows. That&rsquo;s the point of staying here. You get your own house, and some of the best pubs in the country a few minutes away.",
  ],
- extra=('<div style="margin-top:40px; border-left:2px solid var(--brass); padding:4px 0 4px clamp(16px,3vw,24px);"><p class="stamp plain" style="font-weight:400; color:var(--brass); margin:0 0 8px;">Why it&rsquo;s my top pick</p>'
+ extra=(HOW+'<div style="margin-top:40px; border-left:2px solid var(--brass); padding:4px 0 4px clamp(16px,3vw,24px);"><p class="stamp plain" style="font-weight:400; color:var(--brass); margin:0 0 8px;">Why it&rsquo;s my top pick</p>'
         '<p style="margin:0;">It feels the most genuinely Cotswolds of anywhere I stayed or toured: British-owned, set in real villages, and quietly perfect inside. You get a house of your own with hotel-level planning behind it, and for what you get, it&rsquo;s the best value of the big names in the area. Pair it with a few nights in London on the way in.</p></div>'),
  perks=['The right cottage matched to your group, from Wisteria to Fowler&rsquo;s House',
         'Dinners, the spa and day trips planned with the team before you arrive',
@@ -36,7 +37,9 @@ C=dict(
   ("Wisteria for two.","The smallest cottage, and my honeymoon pick."),
  ],
  know=[
+  ("Check-in from 4 pm.","Guaranteed, with the team meeting you at the Farm Cottages car park."),
   ("Two nights minimum, three is better.","Three nights lets you slow down. Christmas is a five-night package and books up early."),
+  ("The Wild Rabbit is quieter early in the week.","Its kitchen is closed Monday and Tuesday, with bar snacks only. I book around it."),
   ("No air conditioning.","These are historic buildings; portable units go in during summer heat."),
   ("Housekeeping is optional in the cottages.","Choose half or full service. The pub rooms get daily housekeeping and turndown."),
   ("Accessibility is limited.","Rose Cottage is on the ground floor, and Old School House has a ground-floor bedroom."),
@@ -77,7 +80,7 @@ add_photos(SLUG,"Daylesford Stays",[
  ('the-fox-fireplace','The fire at The Fox',"A roaring fire in a stone fireplace hung with greenery and old pottery jugs"),
  ('the-fox-table-for-two','A table for two by the window at The Fox',"A round wooden table set for two by the window with green glasses and pepper mills"),
  ('the-fox-lounge-window-seats','Window seats in the lounge at The Fox',"Stone walls, beams and cushioned window seats in the lounge at The Fox"),
-], ['kitchen-long-table','bay-window-armchair-2','the-fox-fireplace','twin-room-skylight'])
+], ['sitting-room-gallery-wall','gothic-windows-fields','the-fox-fireplace','twin-room-skylight'])
 
 BLOCK=('<section class="section" id="compare" style="scroll-margin-top:70px;"><div class="container"><div class="sec-head reveal"><span class="eyebrow">Also in the Cotswolds</span>'
        '<h2 class="display-l">Compare Daylesford</h2><p class="deck" style="margin-top:14px; max-width:52ch;">Deciding where to stay in the Cotswolds? The places I&rsquo;ve stayed at and toured, side by side.</p></div>'

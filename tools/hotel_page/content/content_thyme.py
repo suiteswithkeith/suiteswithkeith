@@ -68,7 +68,7 @@ C=dict(
 build(C)
 add_photos(SLUG,"Thyme, Southrop",[
  ('english-oak-exterior-cedar-dusk','English Oak at dusk, under the old cedar',"The English Oak suite's oak-framed French doors at dusk, lamps lit inside and a cedar rising over the slate roof"),
- ('manor-garden-facade','The manor house, where the owners live',"The ivy-covered Cotswold stone manor house at Thyme across a green lawn with clipped topiary"),
+ ('manor-garden-facade','One of the estate&rsquo;s stone cottages, across the lawn',"An ivy-covered Cotswold stone cottage at Thyme across a green lawn with clipped topiary"),
  ('barn-arch-lantern','The arched barn doors, lit for the evening',"A Cotswold stone barn with a tall arched opening, a lantern lit above glass doors and clipped bay trees either side"),
  ('reception','Reception, in one of the farm buildings',"The stone reception building at Thyme with a wreath on the door and lanterns either side"),
  ('lounge-lamp-fireplace','The lounge, where the fire is always lit',"A lamp-lit lounge with a window seat and a fire burning in the grate"),
@@ -93,7 +93,7 @@ add_photos(SLUG,"Thyme, Southrop",[
  ('terrace-fire-pit','A fire pit on the terrace',"White wrought-iron chairs around a round fire pit on a gravel terrace beside a hedge"),
  ('cedar-tree','The cedar of Lebanon, more than 400 years old',"A huge spreading cedar of Lebanon on a lawn under a grey sky"),
  ('gate-at-dusk','The garden gate at dusk',"A wooden garden gate between tall hedges at dusk, the lit barn arch beyond"),
-], ['english-oak-bedroom-wide','bed-pink-floral','lounge-lamp-fireplace','cedar-tree'])
+], ['english-oak-bedroom-wide','attic-suite','lounge-lamp-fireplace','terrace-fire-pit'])
 
 # compare block (builder emits the Plaza one)
 BLOCK=('<section class="section" id="compare" style="scroll-margin-top:70px;"><div class="container"><div class="sec-head reveal"><span class="eyebrow">Also in the Cotswolds</span>'
