@@ -137,9 +137,9 @@ AWARDS = [
        ]),
   dict(group="specialty", slug="best-for-families", award="Best for Families",
        hotel="Grand Hotel Tremezzo", loc="Tremezzo, Lake Como",
-       img="/images/lake-como/grand-hotel-tremezzo/garden-pool.jpg",
-       alt="Fringed umbrellas over the pool in the tiered gardens at Grand Hotel Tremezzo",
-       cap="The pool in the tiered gardens",
+       img="/images/lake-como/grand-hotel-tremezzo/speedboat-film.jpg",
+       alt="A wooden speedboat at the Grand Hotel Tremezzo dock on Lake Como, shot on film",
+       cap="The hotel boat at the dock, shot on film",
        review="/hotels/grand-hotel-tremezzo-lake-como.html",
        guide=("/best-luxury-hotels-italy-families-teens.html", "Italy with teenagers"),
        verdict=[
