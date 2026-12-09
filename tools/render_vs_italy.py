@@ -13,6 +13,11 @@ and <a href="/hotels/...">...</a> links as on the reference page).
 """
 import glob, html, json, os, re, sys
 
+
+def _esc(s, quote=True):
+    """Escape for HTML without double-encoding entities already in the source (&rsquo; -> &amp;rsquo;)."""
+    return html.escape(html.unescape(s), quote=quote)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SPEC = f'{ROOT}/tools/versus-italy'
 part = lambda n: open(f'{SPEC}/_{n}.html').read()
@@ -23,7 +28,7 @@ LINK = ('style="font-size:.72rem; font-weight:400; letter-spacing:.2em; '
 
 
 def attr(s):
-    return html.escape(s, quote=True)
+    return _esc(s, quote=True)
 
 
 def plain(h):
