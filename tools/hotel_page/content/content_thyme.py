@@ -107,3 +107,9 @@ open(_f,'w').write(_re.sub(r'<section class="section" id="compare".*?</section>'
 
 # my illustrated estate map, after Where it sits
 sys.path.insert(0, R+'tools/maps'); import estate; estate.insert(SLUG)
+# Keith's short looping clips, after the estate map
+import sys as _sys; _sys.path.insert(0, R+'tools/hotel_page'); import motion
+motion.insert(R+f'hotels/{SLUG}.html', [('thyme-the-swan-lights','The Swan, lit up for Christmas'),('thyme-english-oak-doors','English Oak&rsquo;s oak doors, under the cedar'),
+       ('thyme-english-oak-canopy','The English Oak canopy bed, lamps on'),('thyme-english-oak-headboard','Green on green in English Oak'),
+       ('thyme-floral-bedroom','A floral bedroom in pink'),('thyme-bath-beams','A bath under the old beams'),('thyme-restaurant-wine-wall','Tables set by the wine wall')],
+       'Thyme, in motion', 'A few seconds from my stay: The Swan at night, the new English Oak suite and the rooms.', 'the-estate')

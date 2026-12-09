@@ -104,3 +104,8 @@ open(_f,'w').write(_re.sub(r'<section class="section" id="compare".*?</section>'
 
 # my illustrated estate map, after Where it sits
 sys.path.insert(0, R+'tools/maps'); import estate; estate.insert(SLUG)
+# Keith's short looping clips, after the estate map
+import sys as _sys; _sys.path.insert(0, R+'tools/hotel_page'); import motion
+motion.insert(R+f'hotels/{SLUG}.html', [('estelle-manor-dusk','The Manor House at dusk'),('estelle-walled-garden-gate','Through the gate into the walled garden'),
+       ('estelle-walled-garden-rooms','The walled garden rooms, lights coming on'),('estelle-glasshouse','The Glasshouse, full for lunch')],
+       'Estelle Manor, in motion', 'A few seconds from my tour: the Manor House, the walled garden and the Glasshouse.', 'the-estate')

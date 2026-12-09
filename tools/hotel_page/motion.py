@@ -9,7 +9,7 @@ Re-running replaces the existing row.
 """
 import re
 
-CSS = ('<style>.swk-motion{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(150px,250px);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;-webkit-overflow-scrolling:touch}'
+CSS = ('<style>.swk-motion{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(130px,250px);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;-webkit-overflow-scrolling:touch}'
        '@media(max-width:759px){.swk-motion{grid-auto-columns:62%}}.swk-motion figure{margin:0;scroll-snap-align:start}'
        '.swk-motion video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#e9e4d8}'
        '.swk-motion figcaption{margin-top:8px;font-size:.88rem;color:var(--ash,#6b675c)}</style>')
