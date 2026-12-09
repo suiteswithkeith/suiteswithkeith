@@ -63,7 +63,7 @@ ESTATES = {
             roads=[('North Drive', [(0, 340), (0, 120), (0, 40)], True)])),
     'daylesford-cotswolds': dict(
         span=(7600, 5000), center=(-100, -1400), center_m=(-300, -1300), title='Around Daylesford', walk_note='From the farm',
-        times=[('Daylesford village cottages', '5 min walk'), ('Kingham &amp; The Wild Rabbit', '5 min drive, 40 min walk'), ('The Fox &amp; Coachman&rsquo;s House', 'about 6 min drive'), ('Kingham station', 'about 8 min drive')],
+        times=[('Daylesford village cottages', '5 min walk'), ('Kingham &amp; The Wild Rabbit', '5 min drive &middot; 40 min walk'), ('The Fox &amp; Coachman&rsquo;s House', 'about 6 min drive'), ('Kingham station', 'about 8 min drive')],
         deck='The cottages are spread across Daylesford village and the farm, Kingham (the village cottages and Slade House) and Lower Oddington (Coachman&rsquo;s House, opposite The Fox). The village cottages sit just across the lane from the farm shop and the Bamford spa, a five-minute walk. Kingham and The Wild Rabbit are about 40 minutes away on foot across the fields, or five in the car, and The Fox is a short drive west.',
         cfg=build(51.9386, -1.6505, 'Daylesford farm', [
             ('Daylesford village cottages', -560, 300, 'village'), ('Kingham &amp; The Wild Rabbit', 1395, -2105, 'village'),
@@ -89,15 +89,15 @@ def section(slug):
     RM.set_canvas(600, 760, 1.55); svg_m, _, _ = RM.render(cfg, 'pin', 'pin', {'pin': pin}, single=True, span=e['span'][1])
     RM.set_canvas(1000, 620, 1.0)
     if e.get('times'):
-        items = ' &middot; '.join(f'<i>{n} <span>{t}</span></i>' for n, t in e['times'])
+        items = ''.join(f'<li><b>{n}</b><span>{t}</span></li>' for n, t in e['times'])
     elif cfg['mode'] == 'walk':
-        items = ' &middot; '.join(f'<i>{html.escape(html.unescape(n))} <span>{max(1, round(d * 1.3 / 80))} min</span></i>' for d, n in near[:8])
+        items = ''.join(f'<li><b>{html.escape(html.unescape(n))}</b><span>{max(1, round(d * 1.3 / 80))} min</span></li>' for d, n in near[:8])
     else:
-        items = ' &middot; '.join(f'<i>{html.escape(html.unescape(n))} <span>{max(2, round(d * 1.4 / 700))} min drive</span></i>' for d, n in near[:6])
-    css = CSS + '<style>.wm-walks{margin:18px 0 0;line-height:1.7;font-size:.98rem}.wm-walks b{font-weight:400;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--brass,#836229);margin-right:6px}.wm-walks i{font-style:normal;white-space:nowrap}.wm-walks span{color:var(--ash,#6b675c);font-size:.88rem}</style>'
+        items = ''.join(f'<li><b>{html.escape(html.unescape(n))}</b><span>{max(2, round(d * 1.4 / 700))} min drive</span></li>' for d, n in near[:6])
+    css = CSS + '<style>.wm-times{margin:22px 0 0}.wm-times>p{margin:0 0 6px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--brass,#836229)}.wm-times ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;column-gap:40px}@media(min-width:760px){.wm-times ul{grid-template-columns:1fr 1fr}}.wm-times li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:9px 0;border-top:1px solid rgba(131,98,41,.18);font-size:.98rem;line-height:1.35}.wm-times b{font-weight:400}.wm-times span{color:var(--ash,#6b675c);font-size:.88rem;text-align:right;white-space:nowrap}</style>'
     return (css + f'<section class="section" id="the-estate" style="padding-top:0; scroll-margin-top:70px;"><div class="container"><div class="sec-head reveal"><span class="eyebrow">Getting around</span>'
             f'<h2 class="display-l">{e["title"]}</h2><p class="deck" style="margin-top:14px;">{e["deck"]}</p></div><div class="wm-card">{svg}{svg_m}'
-            f'<p class="wm-walks"><b>{e["walk_note"]}:</b> {items}</p></div>'
+            f'<div class="wm-times"><p>{e["walk_note"]}</p><ul>{items}</ul></div></div>'
             '<p class="body-2" style="margin-top:10px; font-size:.8rem; color:var(--ash);">My own illustrated map, not to scale. Times are approximate.</p></div></section> ')
 
 
