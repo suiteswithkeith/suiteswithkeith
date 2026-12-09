@@ -186,7 +186,7 @@ def render(cfg, a, b, names=None, single=False, span=None):
     min_span = {'walk': 1500, 'drive': 9000, 'boat': 1800}.get(mode, 1500)
     if mode == 'walk' and dist > 3500: min_span = 3000
     if single: min_span = span or {'walk': 2400, 'drive': 12000, 'boat': 2400}.get(mode, 2400)
-    P = Proj([pa] if single else [pa, pb], mode, min_span)
+    P = Proj(([tuple(cfg['center'])] if cfg.get('center') else [pa]) if single else [pa, pb], mode, min_span)
     bb = P.bbox()
     o = []
     o.append(f'<rect width="{W}" height="{H}" fill="{PAPER}"/>')

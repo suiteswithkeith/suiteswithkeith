@@ -62,15 +62,17 @@ ESTATES = {
                    ('Woodland', [(-380, 240), (-120, 340), (-60, 220), (-300, 150)])],
             roads=[('North Drive', [(0, 340), (0, 120), (0, 40)], True)])),
     'daylesford-cotswolds': dict(
-        span=(13500, 10500), title='Around Daylesford', walk_note='From the farm, by car',
-        deck='The cottages are spread across Daylesford, Kingham, the farm and Oddington, a few minutes apart by car, with the pubs in between.',
-        cfg=build(51.9356, -1.6575, 'Daylesford farm', [
-            ('Daylesford village', 900, 250, 'village'), ('The Wild Rabbit, Kingham', 2080, -2490, 'village'),
-            ('Kingham station', 1950, -3700, 'monument'), ('The Fox, Lower Oddington', -1950, -220, 'village'),
-            ('Bledington', -1000, -3600, 'village'), ('Stow-on-the-Wold', -4400, -620, 'church')],
-            roads=[('A436', [(-4400, -620), (-2000, -60), (0, 60), (2500, 500), (5500, 900)], True),
-                   ('B4450', [(-4300, -900), (-2600, -2600), (-1000, -3600), (900, -3300), (2080, -2490)], True),
-                   ('', [(0, 0), (700, -900), (1400, -1800), (2080, -2490)], False)], mode='drive')),
+        span=(7600, 5000), center=(-100, -1400), center_m=(-300, -1300), title='Around Daylesford', walk_note='From the farm',
+        times=[('Daylesford village cottages', '5 min walk'), ('Kingham &amp; The Wild Rabbit', '5 min drive, 40 min walk'), ('The Fox, Lower Oddington', 'about 6 min drive'), ('Kingham station', 'about 8 min drive')],
+        deck='The cottages are spread across Daylesford village, the farm, Kingham and Oddington. The village cottages sit just across the lane from the farm shop and the Bamford spa, a five-minute walk. Kingham and The Wild Rabbit are about 40 minutes away on foot across the fields, or five in the car, and The Fox is a short drive west.',
+        cfg=build(51.9386, -1.6505, 'Daylesford farm', [
+            ('Daylesford village cottages', -560, 300, 'village'), ('Kingham &amp; The Wild Rabbit', 1395, -2105, 'village'),
+            ('Kingham station', 1145, -3255, 'monument'), ('The Fox, Lower Oddington', -1900, -900, 'village')],
+            roads=[('A436', [(-4200, -750), (-2600, -650), (-1500, -300), (-700, 500), (600, 900), (4200, 1300)], True),
+                   ('B4450', [(-4200, -1900), (-2200, -2700), (-185, -3125), (700, -2700), (1395, -2105)], True),
+                   ('Daylesford Rd', [(-560, 300), (0, 0), (700, -850), (1300, -1500), (1580, -1790), (1395, -2105)], True),
+                   ('', [(1395, -2105), (1300, -2600), (1145, -3255)], False),
+                   ('', [(-760, 560), (-560, 300)], False)], mode='drive')),
 }
 
 
@@ -79,11 +81,16 @@ def section(slug):
     cfg = json.loads(json.dumps(e['cfg']))
     json.dump(cfg, open(D + f'regions/estate-{slug}.json', 'w'), indent=1, ensure_ascii=False)
     cfg['coastal'] = False
+    _pl = (e['cfg']['hotels']['pin']['lat'], e['cfg']['hotels']['pin']['lng'])
+    if e.get('center'): cfg['center'] = list(ll(*_pl, *e['center']))
     pin = cfg['hotels']['pin']['label']
     RM.set_canvas(1000, 620, 1.0); svg, _, near = RM.render(cfg, 'pin', 'pin', {'pin': pin}, single=True, span=e['span'][0])
+    if e.get('center_m'): cfg['center'] = list(ll(*_pl, *e['center_m']))
     RM.set_canvas(600, 760, 1.55); svg_m, _, _ = RM.render(cfg, 'pin', 'pin', {'pin': pin}, single=True, span=e['span'][1])
     RM.set_canvas(1000, 620, 1.0)
-    if cfg['mode'] == 'walk':
+    if e.get('times'):
+        items = ' &middot; '.join(f'<i>{n} <span>{t}</span></i>' for n, t in e['times'])
+    elif cfg['mode'] == 'walk':
         items = ' &middot; '.join(f'<i>{html.escape(html.unescape(n))} <span>{max(1, round(d * 1.3 / 80))} min</span></i>' for d, n in near[:8])
     else:
         items = ' &middot; '.join(f'<i>{html.escape(html.unescape(n))} <span>{max(2, round(d * 1.4 / 700))} min drive</span></i>' for d, n in near[:6])
