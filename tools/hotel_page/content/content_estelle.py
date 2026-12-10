@@ -75,8 +75,6 @@ C=dict(
 build(C)
 add_photos(SLUG,"Estelle Manor",[
  ('manor-house-dusk','The Manor House at dusk, every window lit',"The Jacobean-style stone facade of Estelle Manor at dusk with its windows lit"),
- ('manor-house-entrance-bow','The front door at Christmas',"The stone porch of Estelle Manor with a large burgundy bow and lit Christmas trees either side"),
- ('manor-house-fountain-facade','The garden front and the fountain',"The garden facade of Estelle Manor behind a lit stone fountain"),
  ('manor-window-garden-view','From inside the manor, over the garden',"A tall bay window inside the manor looking out over the lawns"),
  ('manor-window-seat','A window seat in the manor',"A cushioned window seat in a stone-mullioned window inside the manor"),
  ('walled-garden-gate','Through the gate to the Walled Garden rooms',"An open gate in a brick wall leading to the walled garden rooms"),
@@ -93,7 +91,7 @@ add_photos(SLUG,"Estelle Manor",[
  ('hollyhock-vanities','Double marble vanities',"Marble double vanities with oval mirrors in a Hollyhock bathroom"),
  ('hollyhock-shower-detail','Shadows across the shower',"Bath products on a marble ledge in a walk-in shower, with sunlight and shadow"),
  ('bedroom-blue-headboard','A guest room in navy and florals',"A guest room bed with a navy headboard and a floral lamp"),
-], ['manor-house-fountain-facade','hollyhock-living-room','hollyhock-four-poster','stables-archway'])
+], ['manor-window-garden-view','hollyhock-living-room','hollyhock-four-poster','stables-archway'])
 
 BLOCK=('<section class="section" id="compare" style="scroll-margin-top:70px;"><div class="container"><div class="sec-head reveal"><span class="eyebrow">Also in the Cotswolds</span>'
        '<h2 class="display-l">Compare Estelle Manor</h2><p class="deck" style="margin-top:14px; max-width:52ch;">Deciding where to stay in the Cotswolds? The places I&rsquo;ve stayed at and toured, side by side.</p></div>'

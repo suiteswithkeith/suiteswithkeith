@@ -49,7 +49,7 @@ H = {
              best_for="Couples, food and nature lovers"),
     ES: dict(name="Estelle Manor", plain="Estelle Manor", anchor="estelle-manor", brand="Estelle &middot; members&rsquo; club",
              area=AREAS[2], where="Eynsham Park, west of Oxford", visit=TOURED, lat=51.8035, lng=-1.4215,
-             imgs=["estelle-manor-cotswolds/manor-house-dusk", "estelle-manor-cotswolds/hollyhock-living-room", "estelle-manor-cotswolds/manor-house-entrance-bow"],
+             imgs=["estelle-manor-cotswolds/manor-house-dusk", "estelle-manor-cotswolds/hollyhock-living-room", "estelle-manor-cotswolds/stables-archway"],
              style="A Grade II-listed members&rsquo; estate, with everything on site",
              one="The full-service estate: four restaurants, a Roman-inspired spa, a kids&rsquo; club and private houses with a butler.",
              body="Estelle opened in 2023 at Eynsham Park, just west of Oxford, and runs as a members&rsquo; club: no outside day guests, and hotel guests get the run of the estate. There are 108 keys across the manor, walled garden, stables, woodland cabins and three private houses, four restaurants (French-leaning, traditional Chinese, Japanese and the family-friendly Glasshouse), the Eynsham Baths spa and padel. It&rsquo;s the liveliest of the three, with a London crowd.",
