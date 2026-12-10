@@ -83,8 +83,10 @@ POSTS = [
          img="images/lake-como/grand-hotel-tremezzo/floating-pool-film.jpg"),
 ]
 
+PORTAL = "https://trips.foratravel.com/suites-with-keith/book"
+
 QUICK_LINKS = [
-    ("Plan a trip with me", "/planning-with-swk.html#inquire", "plan", True),
+    ("Working with SWK", "/planning-with-swk.html", "working_with_swk", True),
     ("The best hotels of 2026", "/best-of-2026.html", "best_of_2026", False),
     ("The Greece Collection", "/greece-collection.html", "greece_collection", False),
     ("Where to stay in Italy", "/italy.html", "italy", False),
@@ -162,6 +164,13 @@ a{color:inherit}
 .ig-h1{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(2.1rem,8vw,2.8rem);line-height:1.04;margin:14px 0 0}
 .ig-h1 em{font-style:italic}
 .ig-sub{margin:12px auto 0;max-width:34ch;font-size:1.02rem;line-height:1.55;color:#65665C}
+.ig-book{display:block;margin:0 20px 10px;padding:22px 22px 20px;background:#161712;color:#F2EFE6;text-decoration:none;text-align:center}
+.ig-book-k{display:block;font-family:'Instrument Serif',Georgia,serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#BE975A}
+.ig-book-h{display:block;margin-top:6px;font-family:'Instrument Serif',Georgia,serif;font-size:1.9rem;line-height:1.05}
+.ig-book-h em{font-style:italic}
+.ig-book-p{display:block;margin:10px auto 0;max-width:34ch;font-size:.98rem;line-height:1.5;color:#9A9B90}
+.ig-book-go{display:inline-block;margin-top:16px;padding:12px 18px;background:#4A5040;font-family:'Instrument Serif',Georgia,serif;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#F2EFE6}
+.ig-book:hover .ig-book-go{background:#3B4033}
 .ig-links{display:grid;gap:8px;padding:0 20px 32px}
 .ig-btn{display:block;padding:15px 18px;border:1px solid rgba(22,23,18,.32);text-align:center;text-decoration:none;font-family:'Instrument Serif',Georgia,serif;font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:#1F201A;background:#FBFAF6}
 .ig-btn:hover{border-color:#1F201A}
@@ -191,6 +200,12 @@ a{color:inherit}
     <h1 class="ig-h1">From the <em>grid</em></h1>
     <p class="ig-sub">Tap any post to read the full review, guide or comparison.</p>
   </header>
+  <a class="ig-book" href="{portal}" target="_blank" rel="noopener" data-gtag-label="ig_hotel_only_booking" data-gtag-location="ig_banner">
+    <span class="ig-book-k">Complimentary</span>
+    <span class="ig-book-h">Hotel-only <em>booking</em></span>
+    <span class="ig-book-p">Book your hotel yourself in my client portal, still booked through me. No planning fee.</span>
+    <span class="ig-book-go">Open the booking portal &rarr;</span>
+  </a>
   <nav class="ig-links" aria-label="Start here">
 {links}
   </nav>
@@ -212,7 +227,7 @@ def main():
     THUMB_DIR.mkdir(parents=True, exist_ok=True)
     tiles = "\n".join("    " + tile(p, i) for i, p in enumerate(POSTS))
     links = "\n".join("    " + quick(*q) for q in QUICK_LINKS)
-    html = PAGE.replace("{links}", links).replace("{tiles}", tiles).replace("{count}", str(len(POSTS)))
+    html = PAGE.replace("{links}", links).replace("{tiles}", tiles).replace("{count}", str(len(POSTS))).replace("{portal}", PORTAL)
     (ROOT / "ig.html").write_text(html, encoding="utf-8")
     print(f"ig.html written with {len(POSTS)} posts")
 
