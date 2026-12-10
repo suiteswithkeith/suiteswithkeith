@@ -76,6 +76,10 @@ STYLE = """
 .bo-by{margin-top:22px;font-family:var(--stamp);font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted-on-dark)}
 .bo-stats{display:flex;flex-wrap:wrap;gap:16px 44px;margin-top:48px;padding-top:24px;border-top:1px solid var(--hairline-on-dark);font-family:var(--stamp);font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted-on-dark)}
 .bo-stats b{font-weight:400;color:var(--brass-light)}
+.bo-hero-grid{display:grid;grid-template-columns:7fr 5fr;gap:64px;align-items:center}
+.bo-hero-media{margin:0}
+.bo-hero-media img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 45%}
+.bo-hero-media figcaption{font-family:var(--stamp);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted-on-dark);margin-top:12px}
 .bo-intro{max-width:720px}
 .bo-intro p{font-size:1.15rem;line-height:1.75;margin:0 0 1.1em;color:var(--ink)}
 .bo-index{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px;border-top:1px solid var(--hairline)}
@@ -112,7 +116,11 @@ STYLE = """
 .bo-close p{font-size:1.12rem;line-height:1.75;margin:0 0 1.1em}
 .bo-close a{color:var(--brass)}
 @media(max-width:900px){
- .bo-hero{padding:64px 0 56px}
+ .bo-hero{padding:0 0 56px}
+ .bo-hero-grid{grid-template-columns:1fr;gap:36px}
+ .bo-hero-media{order:-1;margin:0 calc(50% - 50vw)}
+ .bo-hero-media img{aspect-ratio:4/5;max-height:82vh}
+ .bo-hero-media figcaption{padding:0 20px}
  .bo-index{grid-template-columns:1fr}
  .bo-award{grid-template-columns:1fr;gap:28px;padding:48px 0}
  .bo-award.flip .bo-media{order:0}
@@ -167,12 +175,18 @@ head = f'''<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta nam
 
 hero = f'''
 <header class="bo-hero on-shadow">
-  <div class="container">
+  <div class="container bo-hero-grid">
+    <div class="bo-hero-text">
     <p class="eyebrow">Suites With Keith &middot; The 2026 awards</p>
     <h1>The best hotels <em>of 2026</em></h1>
     <p class="sub">More than 150 hotels this year. These are the ones I&rsquo;d fly back for, and the few that caught me completely off guard.</p>
     <p class="bo-by">By Keith Pence &middot; December 2026</p>
     <div class="bo-stats"><span><b>150+</b> hotels seen</span><span><b>{len(AWARDS)}</b> awards</span><span><b>One</b> award per hotel</span></div>
+    </div>
+    <figure class="bo-hero-media">
+      <img src="/images/hotels/airelles-versailles-le-grand-controle/keith-hall-of-mirrors.jpg" alt="Keith Pence in the Hall of Mirrors at the Palace of Versailles" width="1066" height="1600" loading="eager" fetchpriority="high" decoding="async">
+      <figcaption>The Hall of Mirrors, after hours with Le Grand Contr&ocirc;le</figcaption>
+    </figure>
   </div>
 </header>
 <section class="section" id="intro">
