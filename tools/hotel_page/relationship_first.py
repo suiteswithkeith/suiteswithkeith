@@ -47,7 +47,7 @@ def apply(path, hotel, headline, pitch, between=(), compact_photos=True):
     perks = re.findall(r'<li[^>]*>.*?<span>(.*?)</span></li>', old)
     # quote from the dark band, then drop the band
     q = ''
-    m = re.search(r'<section class="section band on-shadow"><div class="container" style="max-width:820px; text-align:center;">\s*<img src="/images/personal/keith-headshot-square.jpg".*?</section>\n?', s, re.S)
+    m = re.search(r'<section class="section band on-shadow">\s*<div class="container" style="max-width:820px; text-align:center;">\s*<img src="/images/personal/keith-headshot-square.jpg".*?</section>\n?', s, re.S)
     if m:
         qm = re.search(r'<blockquote[^>]*>(.*?)</blockquote><figcaption[^>]*>(.*?)</figcaption>', m.group(0), re.S)
         if qm:
