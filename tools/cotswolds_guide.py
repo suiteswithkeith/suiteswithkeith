@@ -203,9 +203,9 @@ def fix_text(s):
 
 def head():
     h = P.head()
-    title = "Where to Stay in the Cotswolds: Daylesford, Thyme and Estelle Manor (2026) | Suites With Keith"
-    desc = ("Where to stay in the Cotswolds, from Keith's December 2026 visits: Daylesford Stays, Thyme and Estelle Manor compared, "
-            "who each is for, best-for picks, a map and FAQs.")
+    title = "Where to Stay in the Cotswolds: Luxury Hotel Guide (2026) | Suites With Keith"
+    desc = ("The best luxury hotels in the Cotswolds, from Keith's December 2026 stays: Daylesford, Thyme and Estelle Manor compared, "
+            "who each suits, a map and FAQs.")
     img = "https://suiteswithkeith.com" + P.src(HERO)
     h = re.sub(r"<title>.*?</title>", f"<title>{title}</title>", h)
     h = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m.group(1) + desc, h)
