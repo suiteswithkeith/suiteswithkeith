@@ -4,7 +4,7 @@ H = "/hotels/"
 PAGE = {
     "slug": "paris-hotels-eiffel-tower-view",
     "date": "2026-12-10",
-    "title": "Paris Luxury Hotels with an Eiffel Tower View (2027) | Suites With Keith",
+    "title": "Paris Luxury Hotels with an Eiffel Tower View (2027)",
     "headline": "Paris luxury hotels with an Eiffel Tower view, and the exact rooms that have it",
     "description": "Which Paris luxury hotels have Eiffel Tower views, and which rooms actually see it: Bulgari, the Four Seasons George V, Le Meurice, Le Bristol, the Crillon, Plaza Athénée, Cheval Blanc and more, from a travel advisor who toured them in December 2026.",
     "og_image": I + "bulgari-hotel-paris/eiffel-view.jpg",

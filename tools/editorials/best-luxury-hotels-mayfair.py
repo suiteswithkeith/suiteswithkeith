@@ -4,7 +4,7 @@ H = "/hotels/"
 PAGE = {
     "slug": "best-luxury-hotels-mayfair",
     "date": "2026-12-10",
-    "title": "The Best Luxury Hotels in Mayfair, London (2027) | Suites With Keith",
+    "title": "The Best Luxury Hotels in Mayfair, London (2027)",
     "headline": "The best luxury hotels in Mayfair, from a travel advisor who toured them all",
     "description": "The best luxury hotels in Mayfair, London, from a travel advisor who stayed and toured in November 2026: Claridge's, The Connaught, The Dorchester, 45 Park Lane, The Chancery Rosewood and Mandarin Oriental Mayfair, and who each one suits.",
     "og_image": I + "claridges/exterior-christmas.jpg",

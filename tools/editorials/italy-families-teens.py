@@ -1,7 +1,7 @@
 PAGE = {
     "slug": "best-luxury-hotels-italy-families-teens",
     "date": "2026-11-22",
-    "title": "The Best Luxury Hotels in Italy for Families with Teenagers | Suites With Keith",
+    "title": "The Best Luxury Hotels in Italy for Families with Teenagers",
     "headline": "The best luxury hotels in Italy for families with teenagers",
     "description": "Where to stay in Italy with teenagers: luxury hotels with two- and three-bedroom suites and villas, pools, tennis, boats and mountains, in Venice, Lake Como, Florence, Tuscany, the Amalfi Coast, the Riviera and the Dolomites, plus the couples' hotels to skip.",
     "og_image": "/images/hotels/airelles-palladio-venice/garden-pool.jpg",

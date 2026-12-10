@@ -5,7 +5,7 @@ DOGE = "/hotels/airelles-palladio-venice-suite-del-doge.html"
 PAGE = {
     "slug": "is-airelles-palladio-venice-worth-it",
     "date": "2026-11-22",
-    "title": "Is Airelles Palladio Venice Worth the Premium? An Honest Answer | Suites With Keith",
+    "title": "Is Airelles Palladio Venice Worth the Premium? An Honest Answer",
     "headline": "Is Airelles Palladio Venice worth the premium?",
     "description": "Is Airelles Palladio in Venice worth what it costs? A travel advisor who toured it in October 2026 breaks down what the rate includes, how it compares with Aman, the Cipriani, the Danieli and Orient Express, and who should book something else.",
     "og_image": D + "garden-pool.jpg",

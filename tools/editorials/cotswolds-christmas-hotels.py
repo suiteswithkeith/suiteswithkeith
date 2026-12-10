@@ -8,7 +8,7 @@ IT = "/images/hotels/thyme-cotswolds/"
 PAGE = {
     "slug": "cotswolds-christmas-hotels",
     "date": "2026-12-10",
-    "title": "Christmas in the Cotswolds: Where to Stay (2027) | Suites With Keith",
+    "title": "Christmas in the Cotswolds: Where to Stay (2027)",
     "headline": "Christmas in the Cotswolds: the luxury hotels and cottages I'd book",
     "description": "Where to spend Christmas in the Cotswolds, from a travel advisor who was there in December 2026: Daylesford's Christmas cottages, Thyme in Southrop and Estelle Manor, plus when to book and how to pair it with London.",
     "og_image": ID + "wild-rabbit-terrace-christmas.jpg",

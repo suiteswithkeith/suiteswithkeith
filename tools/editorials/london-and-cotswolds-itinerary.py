@@ -7,7 +7,7 @@ L = "/images/hotels/"
 PAGE = {
     "slug": "london-and-cotswolds-itinerary",
     "date": "2026-12-10",
-    "title": "London and the Cotswolds: A 7-Night Luxury Itinerary | Suites With Keith",
+    "title": "London and the Cotswolds: A 7-Night Luxury Itinerary",
     "headline": "London and the Cotswolds in a week: a luxury itinerary from a travel advisor",
     "description": "How to plan a week in London and the Cotswolds: four nights in London, three in the countryside, the hotels to book for first-timers and return visitors, and how to get from Mayfair to Daylesford by train or driver.",
     "og_image": ID + "daylesford-drive.jpg",

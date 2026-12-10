@@ -4,7 +4,7 @@ H = "/hotels/"
 PAGE = {
     "slug": "best-luxury-hotels-knightsbridge-belgravia",
     "date": "2026-12-10",
-    "title": "Best Luxury Hotels in Knightsbridge, Belgravia &amp; Chelsea | Suites With Keith",
+    "title": "Best Luxury Hotels in Knightsbridge, Belgravia &amp; Chelsea",
     "headline": "The best luxury hotels in Knightsbridge, Belgravia and Chelsea",
     "description": "The best luxury hotels in Knightsbridge, Belgravia and Chelsea, from a travel advisor who stayed and toured in 2026: The Emory, The Lanesborough, The Goring, Mandarin Oriental Hyde Park, The Berkeley, The Peninsula and The Cadogan.",
     "og_image": I + "the-emory/suite-park-view.jpg",

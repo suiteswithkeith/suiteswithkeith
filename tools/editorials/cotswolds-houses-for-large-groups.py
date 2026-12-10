@@ -9,7 +9,7 @@ IE = "/images/hotels/estelle-manor-cotswolds/"
 PAGE = {
     "slug": "cotswolds-houses-for-large-groups",
     "date": "2026-12-10",
-    "title": "Luxury Cotswolds Houses for Large Groups (Up to 20) | Suites With Keith",
+    "title": "Luxury Cotswolds Houses for Large Groups (Up to 20)",
     "headline": "Luxury houses in the Cotswolds for large groups and family gatherings",
     "description": "The best luxury houses in the Cotswolds for big groups, from a travel advisor who toured them: Daylesford's Fowler's House (20 with Old House), Thyme's Farmhouse (16) and Lodge (14), and Estelle Manor's Bluebell House (12) with a butler.",
     "og_image": ID + "fowlers-house-porch.jpg",

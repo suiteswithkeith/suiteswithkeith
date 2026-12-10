@@ -8,7 +8,7 @@ IE = "/images/hotels/estelle-manor-cotswolds/"
 PAGE = {
     "slug": "daylesford-vs-estelle-manor",
     "date": "2026-12-10",
-    "title": "Daylesford vs Estelle Manor: Which Cotswolds Stay? | Suites With Keith",
+    "title": "Daylesford vs Estelle Manor: Which Cotswolds Stay?",
     "headline": "Daylesford vs Estelle Manor: which Cotswolds stay should you book?",
     "description": "Daylesford or Estelle Manor? A travel advisor who stayed at Daylesford and toured Estelle in December 2026 compares privacy, rooms, dining, spa, families and groups, and says who each suits.",
     "og_image": ID + "the-fox-fireplace.jpg",

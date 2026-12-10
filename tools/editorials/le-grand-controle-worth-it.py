@@ -6,7 +6,7 @@ VEN = "/hotels/airelles-palladio-venice.html"
 PAGE = {
     "slug": "is-le-grand-controle-versailles-worth-it",
     "date": "2026-12-07",
-    "title": "Is Le Grand Contrôle at Versailles Worth It? A Trip Report | Suites With Keith",
+    "title": "Is Le Grand Contrôle at Versailles Worth It? A Trip Report",
     "headline": "Is Le Grand Contrôle at Versailles worth it?",
     "description": "Is Airelles Le Grand Contrôle worth the price? A travel advisor's trip report from his December 2026 stay inside the Palace of Versailles: the after-hours Hall of Mirrors, the Royal Feast, what's included, and who should book something else.",
     "og_image": D + "palace-orangerie-sunset.jpg",
