@@ -118,6 +118,6 @@ import single as _single; _p=R+f'hotels/{SLUG}.html'; _t=_single.strip_old(open(
 _t=open(_p).read(); open(_p,'w').write(_t.replace(' Have Keith handle this for me"','"'))
 # Short looping clips Keith shot at Daylesford, after the estate map
 import sys as _sys; _sys.path.insert(0, R+'tools/hotel_page'); import motion
-motion.insert(_p, [('daylesford-lanes','The lanes on the drive in'),('daylesford-defender','A Daylesford Defender, ready to go'),
-       ('daylesford-cottage-door','Home for the night'),('the-fox-fire','The fire at The Fox'),('daylesford-fire-garlands','Garlands up for Christmas')],
-       'Daylesford, in motion', 'A few seconds of my stay: the lanes in, the Defender, the cottage and the fires.', 'the-estate')
+motion.insert(_p, [('daylesford-lanes','The lanes on the drive in'),('daylesford-sheep-wall','Sheep grazing behind a dry-stone wall'),('daylesford-defender','A Daylesford Defender, ready to go'),
+       ('daylesford-cottage-door','Home for the night'),('the-fox-fire','The fire at The Fox')],
+       'Daylesford, in motion', 'A few seconds of my stay: the lanes in, the sheep, the Defender, the cottage and the fire at The Fox.', 'the-estate')
