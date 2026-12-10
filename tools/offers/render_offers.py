@@ -34,7 +34,7 @@ TEMPLATE = ROOT / "collections.html"  # borrow head/nav/footer/form from a plain
 HOME_MAX = 6
 START, END = "<!-- offers:start -->", "<!-- offers:end -->"
 
-REGION_ORDER = ["Greece", "Italy", "France", "London", "California", "Mexico & Hawaii",
+REGION_ORDER = ["Greece", "Italy", "London", "France", "United States", "Mexico",
                 "Maldives", "Japan", "Africa", "Elsewhere"]
 
 CSS = """
@@ -131,8 +131,8 @@ def home_section(offers):
   <div class="container">
     <div class="sec-head reveal">
       <span class="eyebrow">Offers open now</span>
-      <h2 class="display-l">Hotels I&rsquo;ve stood in, <em>running offers right now</em></h2>
-      <p class="deck" style="margin-top:16px; max-width:48ch;">Free nights, credits and suite offers at hotels I&rsquo;ve toured or slept in. Book through me and you get the offer at the hotel&rsquo;s own rate.</p>
+      <h2 class="display-l">Hotels I know, <em>running offers right now</em></h2>
+      <p class="deck" style="margin-top:16px; max-width:48ch;">Free nights, credits and upgrades at hotels I&rsquo;ve written up on this site. Book through me and you get the offer at the hotel&rsquo;s own rate, and I&rsquo;ll tell you which of my partner perks stack on top.</p>
     </div>
     <div class="offer-grid">
 {cards}
@@ -152,7 +152,7 @@ def page(offers, today):
 
     head = t[:head_end]
     title = "Hotel Offers Open Now | Suites With Keith"
-    desc = ("Current offers at luxury hotels Keith has toured or stayed in: free nights, resort credits "
+    desc = ("Current offers at luxury hotels Keith has written up: free nights, resort credits "
             "and suite offers, booked at the hotel's own rate with his partner perks.")
     head = re.sub(r"<title>.*?</title>", f"<title>{title}</title>", head, count=1, flags=re.S)
     head = re.sub(r'(<meta name="description" content=")[^"]*', rf"\g<1>{desc}", head, count=1)
@@ -201,7 +201,7 @@ def page(offers, today):
   <div class="container" style="max-width:780px;">
     <span class="eyebrow">Updated {fmt_date(today)}</span>
     <h1 class="display-xl" style="margin:18px auto 14px;">Offers open now</h1>
-    <p class="body-2" style="margin:22px auto 0; max-width:46ch;">Free nights, credits and suite offers running right now at hotels I&rsquo;ve toured or slept in. Same rate as booking direct, and I&rsquo;ll tell you exactly what you get on top.</p>
+    <p class="body-2" style="margin:22px auto 0; max-width:46ch;">Free nights, credits and upgrades running right now at hotels I&rsquo;ve written up on this site. Same rate as booking direct, and I&rsquo;ll tell you exactly what you get on top.</p>
   </div>
 </section>
 <section class="section" id="offers" data-offers-section>
