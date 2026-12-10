@@ -1,0 +1,101 @@
+DY = "/hotels/daylesford-cotswolds.html"
+TH = "/hotels/thyme-cotswolds.html"
+ES = "/hotels/estelle-manor-cotswolds.html"
+G = "/cotswolds.html"
+ID = "/images/hotels/daylesford-cotswolds/"
+IE = "/images/hotels/estelle-manor-cotswolds/"
+
+PAGE = {
+    "slug": "daylesford-vs-estelle-manor",
+    "date": "2026-12-10",
+    "title": "Daylesford vs Estelle Manor: Which Cotswolds Stay?",
+    "headline": "Daylesford vs Estelle Manor: which Cotswolds stay should you book?",
+    "description": "Daylesford or Estelle Manor? A travel advisor who stayed at Daylesford and toured Estelle in December 2026 compares privacy, rooms, dining, spa, families and groups, and says who each suits.",
+    "og_image": ID + "the-fox-fireplace.jpg",
+    "hero_images": [
+        {"src": ID + "the-fox-fireplace.jpg", "alt": "The stone fireplace at The Fox, Daylesford's pub in Lower Oddington"},
+        {"src": IE + "hollyhock-living-room.jpg", "alt": "The pink vaulted living room of Hollyhock, a private house at Estelle Manor"},
+    ],
+    "eyebrow": "The Cotswolds &middot; Head to head",
+    "h1": "Daylesford <em style=\"font-style:italic; color:inherit;\">or</em> Estelle Manor?",
+    "sub": "The two Cotswolds names every client asks me about. I stayed at Daylesford and toured Estelle Manor in December 2026. They&rsquo;re very different trips.",
+    "stamp": "Stayed at Daylesford &middot; Toured Estelle Manor &middot; December 2026",
+    "deck": "Short version: Daylesford for privacy, a genuinely Cotswold setting and the best value. Estelle Manor for everything on site, especially with young kids.",
+    "intro": [
+        "Both are an easy run from London, and both are beautiful. But they answer different questions. Daylesford gives you a house of your own in real villages, with pubs and the farm a few minutes away. Estelle Manor gives you a private estate you never have to leave, with four restaurants, a big spa and a crowd to match.",
+        "Here&rsquo;s how I split them for clients, point by point.",
+    ],
+    "sections": [
+        {"kind": "short_answer", "eyebrow": "The short answer", "title": "Which one?", "rows": [
+            {"label": "Daylesford if", "name": "You want privacy and a house of your own",
+             "text": ". Every cottage stands alone. Nobody shares a wall."},
+            {"label": "Daylesford if", "name": "Pubs and villages are the point",
+             "text": ". The Wild Rabbit and The Fox are minutes away, and they&rsquo;re everything a Cotswold pub should be."},
+            {"label": "Estelle if", "name": "You have children under eight",
+             "text": ". The Nook kids&rsquo; club, a summer programme and the family-friendly Glasshouse."},
+            {"label": "Estelle if", "name": "You never want to get in the car",
+             "text": ". Four restaurants, Eynsham Baths and padel are all on the estate."},
+        ]},
+        {"kind": "table", "eyebrow": "Side by side", "title": "Daylesford against Estelle Manor",
+         "cols": ["<a href=\"" + DY + "\" style=\"color:inherit;\">Daylesford Stays</a>",
+                  "<a href=\"" + ES + "\" style=\"color:inherit;\">Estelle Manor</a>"],
+         "rows": [
+             ["Where", "Daylesford, Kingham and Lower Oddington, north Cotswolds", "Eynsham, just west of Oxford"],
+             ["Kind of stay", "34 cottages and four farmhouses, plus pub rooms", "108 keys: manor, walled garden, stables, cabins, houses"],
+             ["Privacy", "Every cottage stands alone", "Garden rooms share walls; cabins and houses don&rsquo;t"],
+             ["Dining", "The Wild Rabbit, The Fox and The Trough on the farm", "Four restaurants on site, members and guests only"],
+             ["Spa", "Bamford Wellness Spa and The Club", "Eynsham Baths, Roman-inspired"],
+             ["Children", "Families welcome in the cottages; kids&rsquo; workshops 3 to 8", "Manor over-13s; kids&rsquo; club 3 to 8"],
+             ["Big groups", "Fowler&rsquo;s House + Old House, up to 20", "Bluebell House, 12, with a butler"],
+             ["Feel", "British, quiet, deeply considered", "Lively members&rsquo; club, London crowd"],
+             ["My verdict", "My top pick in the Cotswolds", "The pick for everything on site"],
+         ]},
+        {"kind": "prose", "eyebrow": "Point by point", "title": "Where each one wins", "id_prefix": "wins", "items": [
+            ("h2", ("01", "Setting: Daylesford")),
+            ("p", "Daylesford feels the most genuinely Cotswolds of anywhere I stayed or toured: honey-colored stone, real villages, and the farm shop across the lane. Estelle sits in 85 acres of parkland on the eastern edge of the Cotswolds, closer to Oxford than to Burford. It&rsquo;s lovely, but it&rsquo;s an estate, not a village."),
+            ("fig", {"src": ID + "wisteria-bedroom-beams.jpg", "alt": "Wisteria cottage's bedroom under old beams", "cap": "Wisteria, the smallest Daylesford cottage, and my honeymoon pick."}),
+            ("h2", ("02", "Privacy: Daylesford")),
+            ("p", "At Daylesford every cottage stands on its own. At Estelle, the walled-garden rooms and suites, which are most of the inventory, sit side by side with no hedging between them. If privacy matters, Estelle&rsquo;s woodland cabins and three private houses are the answer, and they&rsquo;re excellent."),
+            ("h2", ("03", "Dining and spa: Estelle Manor")),
+            ("p", "Estelle has four restaurants on the estate: the Brasserie for French-leaning classics, the Billiards Room for traditional Chinese, the Armoury, an intimate Japanese bar, and the Glasshouse in the walled garden. Eynsham Baths is my pick for the best spa in the Cotswolds. At Daylesford you eat at the pubs and on the farm, which is half the fun, but you&rsquo;ll drive a few minutes for dinner."),
+            ("fig", {"src": IE + "glasshouse-exterior.jpg", "alt": "The Glasshouse restaurant in Estelle Manor's walled garden", "cap": "The Glasshouse, Estelle&rsquo;s family restaurant, open Friday to Monday."}),
+            ("h2", ("04", "Young children: Estelle Manor")),
+            ("p", "The Nook kids&rsquo; club takes ages three to eight for up to two hours a day, there&rsquo;s a fuller programme in the summer holidays, and the Glasshouse is built for families. Daylesford does kids&rsquo; workshops for ages 3 to 8 and the cottages give a family room to spread out, but Estelle is set up for it."),
+            ("h2", ("05", "Groups: a draw")),
+            ("p", "Daylesford&rsquo;s Fowler&rsquo;s House sleeps twelve, and with Old House next door, twenty. Estelle&rsquo;s Bluebell House sleeps twelve and comes with a butler who stocks the pantry and books your activities. For more on both, see <a href=\"/cotswolds-houses-for-large-groups.html\">Cotswolds houses for large groups</a>."),
+            ("h2", ("06", "Value: Daylesford")),
+            ("p", "For what you get, a whole house with hotel-level planning behind it, Daylesford is the best value of the big names in the area. Estelle&rsquo;s manor rooms are the smallest and the most expensive on the estate."),
+            ("pull", ("Daylesford is where you live like you own a cottage. Estelle is where you live like you joined a club.", "How I explain it to clients")),
+        ]},
+        {"kind": "prose", "tight": True, "eyebrow": "The third option", "title": "And Thyme?", "id_prefix": "thyme", "items": [
+            ("p", "If neither sounds quite right, look at <a href=\"" + TH + "\">Thyme</a> in Southrop: a small, family-owned hotel village with a cookery school, two restaurants, a spa and hand-drawn wallpapers. It sits between the two: more on site than Daylesford, much smaller and warmer than Estelle. It&rsquo;s for over-12s in the hotel, with a family cottage in the village."),
+        ]},
+        {"kind": "tiles", "eyebrow": "Still deciding?", "title": "Keep reading", "items": [
+            {"href": "/best-luxury-hotels-cotswolds.html", "names": "The best luxury hotels in the <em>Cotswolds</em>", "q": "My ranking, with the room to book at each."},
+            {"href": DY, "names": "My Daylesford <em>review</em>", "q": "The cottages, the pubs and which one to book.", "go": "Read it"},
+            {"href": ES, "names": "My Estelle Manor <em>review</em>", "q": "Rooms, houses and floor plans.", "go": "Read it"},
+        ]},
+    ],
+    "faq": [
+        ("Is Daylesford or Estelle Manor better?",
+         "Daylesford is my top pick in the Cotswolds for privacy, setting and value. Estelle Manor is better if you want four restaurants, a big spa and a kids&rsquo; club on site."),
+        ("Which is better for families, Daylesford or Estelle Manor?",
+         "Estelle Manor for children under eight, with the Nook kids&rsquo; club and the Glasshouse. Daylesford for families who want a whole cottage to themselves."),
+        ("Which is closer to London?",
+         "Both are under two hours by car. Daylesford is also easy by train: direct trains from Paddington reach Kingham in about 1 hour 20 minutes, and the team meets you there."),
+        ("Can anyone visit Estelle Manor?",
+         "No. It&rsquo;s a members&rsquo; club with no outside day guests. Hotel guests get the run of the estate during their stay."),
+        ("Is Daylesford a hotel?",
+         "Not exactly. It&rsquo;s 34 cottages and four farmhouses plus rooms above its pubs, with a guest team that books your dinners, spa and outings and is on WhatsApp while you&rsquo;re there."),
+        ("Have you stayed at both?",
+         "I stayed at Daylesford and toured Estelle Manor, including the private house Hollyhock, in December 2026."),
+    ],
+    "inquire": {
+        "title": "Still torn between the two?",
+        "deck": "Tell me your dates and who&rsquo;s coming. I&rsquo;ll tell you which one I&rsquo;d book for you, and the cottage, room or house.",
+        "subject": "Daylesford vs Estelle Inquiry", "hotel": "Daylesford or Estelle Manor",
+        "when": "June 2027 &middot; 3 nights", "details": "2 adults, 2 kids (6 and 9)",
+        "links": [("My Cotswolds guide", G), ("Daylesford review", DY), ("Estelle Manor review", ES)],
+    },
+    "sticky": "Help me choose",
+}

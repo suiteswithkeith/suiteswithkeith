@@ -5,7 +5,7 @@ def a(href, t):
 PAGE = {
     "slug": "what-makes-a-great-luxury-hotel",
     "date": "2026-11-22",
-    "title": "What Actually Distinguishes a Great Luxury Hotel? | Suites With Keith",
+    "title": "What Actually Distinguishes a Great Luxury Hotel?",
     "headline": "What actually distinguishes a great luxury hotel?",
     "description": "Marble lobbies stop impressing you fast. A travel advisor who has toured and stayed in more than 150 hotels on what really separates a great luxury hotel from an expensive one: service that remembers you, the right room, owners who are present, quiet, and a sense of place.",
     "og_image": "/images/hotels/santa-caterina/arched-terrace.jpg",

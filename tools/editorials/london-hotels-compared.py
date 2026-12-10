@@ -209,7 +209,7 @@ VS = ['45-park-lane-vs-the-dorchester', 'claridges-vs-the-connaught', 'claridges
 PAGE = {
     "slug": "london-hotels-compared",
     "date": "2026-12-06",
-    "title": "London Luxury Hotels Compared: Room Sizes, Prices and Picks (2026) | Suites With Keith",
+    "title": "London Luxury Hotels Compared: Room Sizes, Prices and Picks (2026)",
     "headline": "London luxury hotels compared: the room you actually get",
     "description": "Keith compares 22 London luxury hotels from his 2026 stays and site visits: the size of the first room you actually get through him, "
                    "from-about prices, guaranteed upgrades, and the best hotel for Hyde Park, Mayfair, service, dining, families, river views and more.",

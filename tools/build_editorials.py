@@ -5,12 +5,14 @@ venice-new-luxury-hotels-2026.html so the new pages match the live site.
 Article content lives in tools/editorials/*.py as a PAGE dict.
 
     python3 tools/build_editorials.py          # build every article
+    python3 tools/build_editorials.py a b      # build only tools/editorials/a.py and b.py
 """
 import html
 import importlib.util
 import json
 import pathlib
 import re
+import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TEMPLATE = (ROOT / "venice-new-luxury-hotels-2026.html").read_text()
@@ -209,6 +211,12 @@ def build(p):
               "author": {"@type": "Person", "name": "Keith Pence", "url": f"{SITE}/about.html"},
               "publisher": {"@type": "Organization", "name": "Suites With Keith", "url": f"{SITE}/"},
               "datePublished": p["date"], "dateModified": p["date"], "image": og_img, "url": url}
+    ld_list = ""
+    if p.get("itemlist"):
+        lst = {"@context": "https://schema.org", "@type": "ItemList", "name": text(p["headline"]),
+               "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": text(n), "url": SITE + u}
+                                   for i, (n, u) in enumerate(p["itemlist"])]}
+        ld_list = f'<script type="application/ld+json">{json.dumps(lst, ensure_ascii=False)}</script>'
     title = attr(p["title"])
     desc = attr(p["description"])
     head = f'''<!DOCTYPE html>
@@ -216,7 +224,7 @@ def build(p):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title}</title><script type="application/ld+json">{json.dumps(ld_faq, ensure_ascii=False)}</script><script type="application/ld+json">{json.dumps(ld_art, ensure_ascii=False)}</script><link rel="preload" as="image" href="{p["hero_images"][0]["src"]}" fetchpriority="high">
+<title>{title}</title><script type="application/ld+json">{json.dumps(ld_faq, ensure_ascii=False)}</script><script type="application/ld+json">{json.dumps(ld_art, ensure_ascii=False)}</script>{ld_list}<link rel="preload" as="image" href="{p["hero_images"][0]["src"]}" fetchpriority="high">
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{url}">
 <meta property="og:url" content="{url}">
@@ -253,7 +261,10 @@ def build(p):
 
 
 def main():
+    only = set(sys.argv[1:])
     for f in sorted((ROOT / "tools" / "editorials").glob("*.py")):
+        if only and f.stem not in only:
+            continue
         spec = importlib.util.spec_from_file_location(f.stem, f)
         mod = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(mod)
