@@ -7,8 +7,11 @@ box, much less to read.
 
     python3 tools/hotel_page/quiet_band.py hotels/canaves-epitome-santorini.html "One paragraph..."
 
-The headline, hotel name, perks and quote are taken from the page's existing box; the
-paragraph is passed in, written per hotel.
+The headline, hotel name, perks and quote are taken from the page's existing box. The paragraph
+is LEAD plus the page's own hotel-specific line, unless one is passed in. Long quotes are cut to
+an exact excerpt (SHORT_QUOTES).
+
+    python3 tools/hotel_page/quiet_band.py --all     # every page that still has the box
 """
 import re
 import sys
@@ -28,7 +31,26 @@ CSS = ('<style>body{overflow-x:clip}'
        '.swk-band .note{margin:12px 0 0;font-size:.9rem;color:var(--band-ash)}</style>')
 
 
-def apply(path, paragraph):
+LEAD = 'I tour these hotels in person, so I&rsquo;ll tell you honestly which one fits, then handle everything around the stay.'
+
+# Long client quotes, cut to an exact excerpt of the reviewer's own words for the band.
+SHORT_QUOTES = {
+    '&ldquo;Keith was wonderful! He was super helpful in giving suggestions':
+        '&ldquo;On our first night in Greece, there was a snafu with our hotel. We let Keith know the issue and he communicated '
+        'on our behalf to the hotel team and the hotel went above and beyond in addressing the issue, including giving us an upgrade. '
+        'Super grateful to have a travel advisor advocate on your behalf.&rdquo;',
+}
+
+
+def shorten(quote_html):
+    for start, short in SHORT_QUOTES.items():
+        if quote_html.startswith('<blockquote>' + start):
+            return re.sub(r'<blockquote>.*?<small>', '<blockquote>' + short + '<small>', quote_html, flags=re.S)
+    return quote_html
+
+
+def apply(path, paragraph=None):
+    """paragraph: the band's one paragraph (None = LEAD + the page's own hotel-specific pitch)."""
     s = open(path).read()
     i = s.find('<div class="cn-perks"><div class="swk-why">')
     assert i >= 0, 'no .swk-why box'
@@ -39,11 +61,13 @@ def apply(path, paragraph):
     plus = re.search(r'<div class="plus">(.*?)</div>', box, re.S)
     perks = re.findall(r'<li>(.*?)</li>', plus.group(1)) if plus else []
     q = re.search(r'<blockquote>.*?</blockquote>', box, re.S)
+    if paragraph is None:
+        paragraph = LEAD + ' ' + re.findall(r'<p class="pitch">(.*?)</p>', box, re.S)[-1]
     band = (CSS + '<div class="cn-perks"><div class="swk-band"><div>'
             '<img src="/images/personal/keith-headshot-square.jpg" alt="Keith Pence" width="320" height="320" loading="lazy" decoding="async">'
             f'<p class="eb">Book {hotel} through me</p><h3>{headline}</h3><p class="p">{paragraph}</p>'
             + (f'<p class="perks"><b>Plus, through Fora</b>{" &middot; ".join(perks)}</p>' if perks else '')
-            + (q.group(0) if q else '')
+            + (shorten(q.group(0)) if q else '')
             + '<a class="btn" href="#inquire" data-gtag-label="why_box" data-gtag-location="hotel_top">Plan my stay with Keith</a>'
             '<p class="note">Same rate as booking direct.</p></div></div></div>\n')
     # drop the old box's stylesheet (it sits right before the box)
@@ -58,4 +82,11 @@ def apply(path, paragraph):
 
 
 if __name__ == '__main__':
-    apply(sys.argv[1], sys.argv[2])
+    # quiet_band.py page.html ["paragraph"]   or   quiet_band.py --all
+    if sys.argv[1] == '--all':
+        import glob
+        for f in sorted(glob.glob('*.html') + glob.glob('hotels/*.html')):
+            if '<div class="swk-why">' in open(f).read():
+                apply(f); print(f)
+    else:
+        apply(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None)
