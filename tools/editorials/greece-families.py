@@ -89,6 +89,16 @@ PAGE = {
                        ("With teenagers: Cosme.", "Children of all ages are welcome, but rooms cap at three guests."),
                        ("Also on Paros: Andronis Minois.", "Children are welcome, with two-bedroom suites and babysitting.")],
              "verdict": "The Paros hotel I book most, and the easiest way to give a family a villa with a real hotel around it."},
+        ]},
+        {"kind": "why_book", "title": "The same rate as booking direct. A much easier family trip.",
+         "cards": [
+             ("The perks", "At Fora partner hotels, my clients typically get a space-available upgrade, daily breakfast and a hotel credit, at the same rate as booking direct. Hotel bookings through me are complimentary."),
+             ("The right villa, and the age rules", "Some of the best hotels in Greece are adults only, and I know which ones genuinely work for kids and teenagers, down to the villa. Connecting rooms, cribs, how many guests a room really takes: I check it before you book, not at check-in."),
+             ("Islands, without the stress", "Family trips have more moving parts: ferries, transfers and five people&rsquo;s luggage between islands. None of it is on you. I arrange <a href=\"/private-boat-transfers.html\">private boats</a> and, through my partnership with Hoper, <a href=\"/hoper.html\">helicopters</a> from Athens to Santorini in under an hour."),
+             ("A name the hotel knows", "When you book through me, the hotel hears from me before you arrive, and I&rsquo;m your direct line while you&rsquo;re there. Already booked? In many cases I can take over the reservation and add the perks."),
+         ],
+         "cta": "Tell me the kids&rsquo; ages and your dates"},
+        {"kind": "hotels", "items": [
             {"id": "four-seasons-astir-palace", "href": "/hotels/four-seasons-astir-palace-athens.html",
              "img": {"src": H + "astirpalace-1.jpg", "alt": "Four Seasons Astir Palace on its peninsula on the Athens Riviera"},
              "img2": {"src": H + "four-seasons-astir-palace-athens/fora-02.jpg", "alt": "Four Seasons Astir Palace, Athens Riviera"},

@@ -163,6 +163,49 @@ def tiles(t):
             f'<div class="container"> {section_head(t["eyebrow"], t["title"])} <div class="vsi-grid reveal">\n{items}\n</div> </div>\n</section>')
 
 
+WHY_CSS = (
+    "<style>.ed-why-grid{display:grid;gap:28px;grid-template-columns:1fr}@media(min-width:760px){.ed-why-grid{grid-template-columns:repeat(2,1fr);gap:36px 56px}}"
+    ".ed-why{border-top:1px solid var(--band-hairline);padding-top:20px}.ed-why h3{font-family:var(--display);font-weight:400;font-size:1.5rem;color:var(--band-ink)}"
+    ".ed-why p{margin-top:10px;color:var(--band-ash);line-height:1.65}.ed-why a{color:var(--band-ink);text-decoration-color:var(--brass)}"
+    ".ed-sig{display:flex;align-items:center;gap:18px;margin-top:clamp(32px,5vw,48px);padding-top:clamp(24px,4vw,32px);border-top:1px solid var(--band-hairline)}"
+    ".ed-sig img{width:76px;height:76px;border-radius:50%;object-fit:cover;flex:none}"
+    ".ed-sig-name{font-family:var(--display);font-size:1.5rem;line-height:1.1;color:var(--band-ink)}"
+    ".ed-sig-role{margin-top:4px;font-family:var(--stamp);font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--band-ash)}"
+    ".ed-sig-link{display:inline-block;margin-top:8px;font-family:var(--stamp);font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass-lit);text-decoration:none}"
+    ".ed-quotes{margin-top:clamp(40px,6vw,64px)}.ed-quote{margin:0;padding:24px 0;border-top:1px solid var(--band-hairline)}"
+    ".ed-quote blockquote{margin:0;max-width:60ch;font-family:var(--display);font-style:italic;font-size:clamp(1.12rem,1.8vw,1.4rem);line-height:1.45;color:var(--band-ink)}"
+    ".ed-quote figcaption{margin-top:12px;font-family:var(--stamp);font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--band-ash)}"
+    ".ed-rating{margin-top:20px;font-family:var(--stamp);font-size:13px;letter-spacing:.2em;text-transform:uppercase}.ed-rating a{color:var(--brass-lit);text-decoration:none}"
+    "</style>"
+)
+
+# Client quotes as they appear on italy.html and index.html.
+CLIENT_QUOTES = [
+    ("He listened to my needs and sent me great recommendations. He handled EVERYTHING. From booking, to communications and I didn&rsquo;t have to worry about a thing.",
+     "Nida T. &middot; La Monastica, Tuscany"),
+    ("Luxury hotels naturally have many guests competing for attention, but having Keith in our corner made us feel like a priority throughout the entire experience.",
+     "Tyler &amp; Spencer C. &middot; COMO Le Beauvallon, Saint-Tropez"),
+    ("I love booking hotels through you. I&rsquo;m going to spread the word to everyone: they need to book through you if they stay at a nice hotel!",
+     "Carla &middot; The Beverly Hills Hotel"),
+]
+
+
+def why_book(w):
+    """'Why book through me' band, same layout as the one on italy.html."""
+    cards = "".join(f'<div class="reveal ed-why"><h3>{h}</h3><p>{t}</p></div>' for h, t in w["cards"])
+    quotes = "".join(f'<figure class="reveal ed-quote"><blockquote>&ldquo;{q}&rdquo;</blockquote><figcaption>{c}</figcaption></figure>'
+                     for q, c in w.get("quotes", CLIENT_QUOTES))
+    return (WHY_CSS + f'<section class="section band on-shadow" id="book-with-me" style="scroll-margin-top:70px;">\n<div class="container">'
+            f'{section_head(w.get("eyebrow", "Booking through me"), w["title"], w.get("deck"))}'
+            f'<div class="ed-why-grid" style="margin-top:clamp(28px,4vw,44px);">{cards}</div>'
+            '<div class="reveal ed-sig"><img src="/images/personal/keith-headshot-square.jpg" alt="Keith Pence, luxury travel advisor" width="320" height="320" loading="lazy" decoding="async">'
+            '<div><p class="ed-sig-name">Keith Pence</p><p class="ed-sig-role">Luxury travel advisor &middot; Fora X</p>'
+            f'<a class="ed-sig-link" href="#inquire">{w.get("cta", "Tell me where you&rsquo;re going")}&nbsp;&rarr;</a></div></div>'
+            f'<div class="ed-quotes">{quotes}</div>'
+            '<p class="reveal ed-rating"><a href="https://www.foratravel.com/advisor/keith-pence" target="_blank" rel="noopener">&#9733; 5.00 from 9 verified reviews on Fora &rarr;</a></p>'
+            '</div>\n</section>')
+
+
 def faq(items):
     d = "\n".join(f'<details>\n<summary>{q}</summary>\n<p class="body-2">{a}</p>\n</details>' for q, a in items)
     return (f'<section class="section" style="padding-top:0;">\n<div class="container" style="max-width:820px;"> '
@@ -259,6 +302,8 @@ def build(p):
             parts.append(prose(s))
         elif kind == "tiles":
             parts.append(tiles(s))
+        elif kind == "why_book":
+            parts.append(why_book(s))
         elif kind == "raw":
             parts.append(s["html"])
     parts.append(faq(p["faq"]))
