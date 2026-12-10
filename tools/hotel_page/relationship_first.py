@@ -65,14 +65,10 @@ def apply(path, hotel, headline, pitch, between=(), compact_photos=True):
            '<p class="cta"><a class="btn" href="#inquire" data-gtag-label="why_box" data-gtag-location="hotel_top">Plan my stay with Keith</a></p>'
            '<p class="body-2" style="margin-top:12px;">Same rate as booking direct.</p></div></div>\n')
     s = s[:i] + s[j:]
-    # place the box after the story's first paragraph, so it reads as part of the review rather than
-    # an immediate sell (falls back to the end of the review)
-    b = s.find('<div class="cn-body">')
-    e = s.find('</p>', b)
-    if b > -1 and e > -1 and e < s.find('</article>'):
-        s = s[:e + 4] + '</div>\n' + box + '<div class="cn-body cn-cont">' + s[e + 4:]
-    else:
-        at = s.find('</article>'); s = s[:at] + box + s[at:]
+    # place the box after the whole review (the lead-in story), so readers get the hotel first,
+    # then why book through Keith, then the clip row
+    at = s.find('</article>')
+    s = s[:at] + box + s[at:]
     # move the in-motion row (with its style/script) to right after the review
     mm = re.search(r'<style>\.swk-motion.*?</script> ', s, re.S)
     if mm:
