@@ -27,6 +27,15 @@ PAGE = {
         "I&rsquo;m a travel advisor with Fora, and I visited more than 150 hotels this year. I only recommend places I&rsquo;ve stayed at or walked through, so this list is short on purpose. Every hotel on it is one I&rsquo;d book for my own clients.",
         "The Cotswolds aren&rsquo;t a city where one grand hotel does it all. The real question is what kind of country stay you want: a cottage of your own with the pub down the lane, a small family-run village built around food and gardens, or a full-service estate with four restaurants and a spa. Each of my three picks is the best at one of those.",
     ],
+    "motion": {"title": "The Cotswolds, in motion", "deck": "A few seconds from each stay, on my phone in December 2026.", "clips": [
+        ("daylesford-lanes", "The lanes into Daylesford"),
+        ("daylesford-defender", "A Daylesford Defender, ready to go"),
+        ("the-fox-fire", "The fire at The Fox"),
+        ("thyme-the-swan-lights", "The Swan at Thyme, lit up for Christmas"),
+        ("thyme-english-oak-canopy", "Thyme&rsquo;s English Oak suite"),
+        ("estelle-manor-dusk", "Estelle Manor at dusk"),
+        ("estelle-glasshouse", "The Glasshouse, full for lunch"),
+    ]},
     "sections": [
         {"kind": "short_answer", "eyebrow": "The short answer", "title": "My Cotswolds ranking", "rows": [
             {"label": "01", "name": "Daylesford Stays", "href": DY,

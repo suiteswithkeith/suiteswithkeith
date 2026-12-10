@@ -25,6 +25,14 @@ PAGE = {
         "Both are an easy run from London, and both are beautiful. But they answer different questions. Daylesford gives you a house of your own in real villages, with pubs and the farm a few minutes away. Estelle Manor gives you a private estate you never have to leave, with four restaurants, a big spa and a crowd to match.",
         "Here&rsquo;s how I split them for clients, point by point.",
     ],
+    "motion": {"title": "Both, in motion", "deck": "Daylesford on the left, Estelle Manor on the right. Filmed on my visits in December 2026.", "clips": [
+        ("daylesford-cottage-door", "A Daylesford cottage, home for the night"),
+        ("daylesford-sheep-wall", "Sheep behind a dry-stone wall at Daylesford"),
+        ("the-fox-fire", "The fire at The Fox"),
+        ("estelle-walled-garden-gate", "Into Estelle&rsquo;s walled garden"),
+        ("estelle-walled-garden-rooms", "The walled-garden rooms, lights coming on"),
+        ("estelle-glasshouse", "The Glasshouse, full for lunch"),
+    ]},
     "sections": [
         {"kind": "short_answer", "eyebrow": "The short answer", "title": "Which one?", "rows": [
             {"label": "Daylesford if", "name": "You want privacy and a house of your own",
