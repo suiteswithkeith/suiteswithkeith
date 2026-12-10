@@ -26,6 +26,12 @@ PAGE = {
         "The Eiffel Tower view is the request I get most for Paris, and the one most often disappointed. A hotel can truthfully say it has Eiffel views when only six suites do. Partial views often aren&rsquo;t on the booking systems at all, so the only way to get one is to ask the right person.",
         "Here&rsquo;s hotel by hotel which rooms see the tower, from the surest to the most special.",
     ],
+    "motion": {"title": "Paris, in motion", "deck": "A few seconds from my December 2026 visits.", "clips": [
+        ("mandarin-oriental-lutetia-balcony-view", "The Eiffel Tower from a balcony at the Lutetia"),
+        ("george-v-courtyard-table", "The George V courtyard, lit for Christmas"),
+        ("george-v-suite-living-room", "A George V suite living room"),
+        ("george-v-suite-bedroom", "A George V suite bedroom"),
+    ]},
     "sections": [
         {"kind": "short_answer", "eyebrow": "The short answer", "title": "Where the view is", "rows": [
             {"label": "The surest", "name": "Bulgari Hotel Paris", "href": H + "bulgari-hotel-paris.html",

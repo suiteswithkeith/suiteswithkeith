@@ -14,6 +14,9 @@ import pathlib
 import re
 import sys
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent / "hotel_page"))
+import motion  # noqa: E402  Keith's looping phone clips, same row as the hotel pages
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TEMPLATE = (ROOT / "venice-new-luxury-hotels-2026.html").read_text()
 SITE = "https://suiteswithkeith.com"
@@ -242,6 +245,9 @@ def build(p):
         kind = s["kind"]
         if kind == "short_answer":
             parts.append(short_answer(s))
+            if p.get("motion"):
+                m = p["motion"]
+                parts.append(motion.block(m["clips"], m["title"], m["deck"]))
         elif kind == "hotels":
             if s.get("title"):
                 parts.append(f'<section class="section" style="padding-bottom:0;">\n<div class="container"> '

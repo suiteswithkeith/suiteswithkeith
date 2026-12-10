@@ -24,6 +24,13 @@ PAGE = {
         "London and the Cotswolds are the easiest pairing in Europe. They&rsquo;re under two hours apart, both work year-round, and they balance each other perfectly: the city for the sights, the restaurants and the grand hotels, then the countryside for pub lunches, long walks and a fire in the evening.",
         "Here&rsquo;s the week I&rsquo;d plan for a client, with the hotels I&rsquo;d choose depending on whether it&rsquo;s your first trip to London or your fifth.",
     ],
+    "motion": {"title": "The country half, in motion", "deck": "Days five to seven, filmed at Daylesford in December 2026.", "clips": [
+        ("daylesford-lanes", "The lanes on the drive in"),
+        ("daylesford-defender", "The Defender that picks you up"),
+        ("daylesford-cottage-door", "Home for the night"),
+        ("daylesford-sheep-wall", "Sheep behind the wall"),
+        ("the-fox-fire", "Dinner by the fire at The Fox"),
+    ]},
     "sections": [
         {"kind": "short_answer", "eyebrow": "The short answer", "title": "The week at a glance", "rows": [
             {"label": "Nights 1&ndash;4", "name": "London", "href": "/london.html",

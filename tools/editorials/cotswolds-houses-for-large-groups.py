@@ -28,6 +28,14 @@ PAGE = {
         "The Cotswolds are one of the best places in Europe to gather a big group, because the best hotels here aren&rsquo;t one building. They&rsquo;re estates and villages with whole houses inside them. You get a long kitchen table and a fire of your own, and a hotel team that books the dinners, the spa and the activities.",
         "I walked through these in December 2026. Here&rsquo;s each one, how many it sleeps, and who it suits.",
     ],
+    "motion": {"title": "The estates, in motion", "deck": "What arriving feels like at each one, filmed in December 2026.", "clips": [
+        ("daylesford-lanes", "The lanes into Daylesford"),
+        ("daylesford-cottage-door", "A Daylesford cottage door"),
+        ("thyme-restaurant-wine-wall", "The wine wall at Thyme"),
+        ("thyme-the-swan-lights", "The Swan on Southrop&rsquo;s green"),
+        ("estelle-manor-dusk", "Estelle Manor at dusk"),
+        ("estelle-walled-garden-gate", "Into Estelle&rsquo;s walled garden"),
+    ]},
     "sections": [
         {"kind": "short_answer", "eyebrow": "The short answer", "title": "By group size", "rows": [
             {"label": "Up to 20", "name": "Fowler&rsquo;s House + Old House, Daylesford", "href": DY,

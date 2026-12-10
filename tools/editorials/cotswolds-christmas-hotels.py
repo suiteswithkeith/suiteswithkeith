@@ -25,6 +25,14 @@ PAGE = {
         "There&rsquo;s something I love about the UK in winter. In France, when it&rsquo;s gray, it&rsquo;s depressing. In the UK, it just works. Summer in the Cotswolds is peak happiness, but the coziness of the countryside around Christmas is hard to replicate anywhere else.",
         "Every pub I walked into had lanterns and greenery up and a fire going, and every team I met was warm and genuinely welcoming. Here are the three places I&rsquo;d book, and what to know before you do.",
     ],
+    "motion": {"title": "Christmas, in motion", "deck": "The Cotswolds in December 2026, on my phone.", "clips": [
+        ("daylesford-fire-garlands", "Garlands up by the fire at Daylesford"),
+        ("the-fox-fire", "The fire at The Fox"),
+        ("thyme-the-swan-lights", "The Swan, lit up for Christmas"),
+        ("daylesford-lanes", "Winter lanes into Daylesford"),
+        ("thyme-english-oak-canopy", "Thyme&rsquo;s English Oak suite, lamps on"),
+        ("estelle-walled-garden-rooms", "Estelle&rsquo;s walled garden at dusk"),
+    ]},
     "sections": [
         {"kind": "short_answer", "eyebrow": "The short answer", "title": "Where to spend Christmas", "rows": [
             {"label": "My pick", "name": "Daylesford Stays", "href": DY,
