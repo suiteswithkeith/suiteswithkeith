@@ -81,9 +81,9 @@ AWARDS = [
   # ---------------- experience ----------------
   dict(group="experience", slug="most-unique-stay", award="Most Unique Stay",
        hotel="Le Grand Contr&ocirc;le", loc="Airelles Ch&acirc;teau de Versailles",
-       img="/images/hotels/airelles-versailles-le-grand-controle/keith-hall-of-mirrors.jpg",
-       alt="Keith Pence alone in the Hall of Mirrors at Versailles after the palace closed",
-       cap="Me in the Hall of Mirrors, after closing",
+       img="/images/hotels/airelles-versailles-le-grand-controle/room-canopy-bed-tall.jpg",
+       alt="A canopied bed in one of the 18th-century rooms at Le Grand Contrôle",
+       cap="One of the 15 rooms inside the palace gates",
        review="/hotels/airelles-versailles-le-grand-controle.html",
        guide=("/is-le-grand-controle-versailles-worth-it.html", "Is it worth it?"),
        verdict=[
