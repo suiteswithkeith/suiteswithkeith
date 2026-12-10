@@ -99,7 +99,7 @@ add_photos(SLUG,"Thyme, Southrop",[
 # compare block (builder emits the Plaza one)
 BLOCK=('<section class="section" id="compare" style="scroll-margin-top:70px;"><div class="container"><div class="sec-head reveal"><span class="eyebrow">Also in the Cotswolds</span>'
        '<h2 class="display-l">Compare Thyme</h2><p class="deck" style="margin-top:14px; max-width:52ch;">Deciding where to stay in the Cotswolds? The hotels I&rsquo;ve stayed at and toured, side by side.</p></div>'
-       '<div class="swk-cmp"><a href="/hotels/estelle-manor-cotswolds.html">Estelle Manor, near Oxford<span>&rarr;</span></a></div>'
+       '<div class="swk-cmp"><a href="/hotels/estelle-manor-cotswolds.html">Estelle Manor, near Oxford<span>&rarr;</span></a><a href="/best-luxury-hotels-cotswolds.html">The Cotswolds, ranked<span>&rarr;</span></a><a href="/cotswolds-houses-for-large-groups.html">Houses for big groups<span>&rarr;</span></a><a href="/london-and-cotswolds-itinerary.html">London and the Cotswolds in a week<span>&rarr;</span></a></div>'
        '<p class="swk-cmp-all"><a href="/cotswolds.html">Every Cotswolds hotel I recommend &rarr;</a></p></div></section>')
 _f=R+f'hotels/{SLUG}.html'; _s=open(_f).read()
 open(_f,'w').write(_re.sub(r'<section class="section" id="compare".*?</section>',lambda m:BLOCK,_s,count=1,flags=_re.S))
