@@ -1,4 +1,5 @@
 H = "/images/hotels/"
+R = "/images/hotels/rosewood-blue-palace/"
 SUB = "<span class=\"body-2\" style=\"display:block; font-size:.9rem; margin-top:4px;\">"
 
 PAGE = {
@@ -6,7 +7,7 @@ PAGE = {
     "date": "2026-12-10",
     "title": "The Best Luxury Hotels in Greece for Families (2026)",
     "headline": "The best luxury hotels in Greece for families",
-    "description": "Where to stay in Greece with kids: the luxury hotels and villas with no age limits, kids clubs and room to spread out, on Santorini, Mykonos, Paros, the Athens Riviera, Crete and Kea, plus the adults-only hotels to skip.",
+    "description": "Where to stay in Greece with kids: the luxury hotels and villas with no age limits, kids clubs and room to spread out, on Santorini, Mykonos, Paros, the Athens Riviera, Crete and Kea, plus Rosewood Blue Palace and the adults-only hotels to skip.",
     "og_image": H + "epitome-villas/family-arch-sunset.jpg",
     "hero_images": [
         {"src": H + "epitome-villas/family-arch-sunset.jpg", "alt": "A family walking through a volcanic-stone arch toward their private villa terrace and pool at sunset, Canaves Epitome, Santorini"},
@@ -31,6 +32,7 @@ PAGE = {
         ("Minos Beach Art Hotel", "/hotels/minos-beach-art-hotel-crete.html"),
         ("Andronis Arcadia", "/hotels/andronis-arcadia-santorini.html"),
         ("One&Only Kea Island", "/hotels/one-and-only-kea.html"),
+        ("Rosewood Blue Palace", "/hotels/rosewood-blue-palace-crete.html"),
     ],
     "sections": [
         {"kind": "short_answer", "title": "My picks by island", "rows": [
@@ -40,6 +42,7 @@ PAGE = {
             {"label": "Paros", "name": "Parīlio", "href": "/hotels/parilio-paros.html", "text": ", a kids&rsquo; program and three-bedroom villas. My most-booked hotel on the island."},
             {"label": "Athens", "name": "Four Seasons Astir Palace", "href": "/hotels/four-seasons-astir-palace-athens.html", "text": ", a family pool and three beaches, with the city within reach."},
             {"label": "Crete", "name": "Minos Beach Art Hotel", "href": "/hotels/minos-beach-art-hotel-crete.html", "text": ", bungalows on the water, and it works for three generations at once."},
+            {"label": "New for 2027", "name": "Rosewood Blue Palace", "href": "/hotels/rosewood-blue-palace-crete.html", "text": ", Crete. Houses with their own pools for four to six, bookable now from July 2027."},
         ]},
         {"kind": "hotels", "eyebrow": "The list", "title": "Where I&rsquo;d send a family", "items": [
             {"id": "canaves-epitome", "href": "/canaves-epitome-villas-santorini.html", "btn": "See the villas",
@@ -124,6 +127,17 @@ PAGE = {
              "notes": [("The only one here with a teens&rsquo; club.", "If your kids are past the kids-club age, start here."),
                        ("It closes for winter.", "Plan it for the summer season.")],
              "verdict": "On paper, the most complete family offer on this list. I haven&rsquo;t inspected it yet, so book it knowing that."},
+            {"id": "rosewood-blue-palace", "href": "/hotels/rosewood-blue-palace-crete.html", "btn": "Read the opening guide",
+             "img": {"src": R + "rosewood-blue-palace-knossos-house-terrace-dining.jpg", "alt": "An outdoor dining table under a reed pergola, looking across the water to Spinalonga, at Knossos House, Rosewood Blue Palace"},
+             "img2": {"src": R + "rosewood-blue-palace-spinalonga-pool-view.jpg", "alt": "A private infinity pool looking across the bay to Spinalonga at Rosewood Blue Palace"},
+             "eyebrow": "09 &middot; Crete &middot; Elounda &middot; New for 2027", "name": "Rosewood Blue Palace", "tagline": "Greece&rsquo;s first Rosewood, with houses built for families",
+             "body": ["Greece&rsquo;s first Rosewood sits on a hillside between Plaka and Elounda, with a private beach below and views across to Spinalonga. It has 154 rooms and suites, 85 with private pools, three sea-view pools and a 1,440 m&sup2; Asaya spa with an indoor pool. For families, the draw is the four houses and two villas, each with its own pool and sleeping four to six, with butler service and twice-daily housekeeping. Reservations are open for stays from July 15, 2027, and the opening date will be announced after the New Year. I&rsquo;ve been working with Rosewood&rsquo;s team on the opening since October, and I&rsquo;ll be on Crete to see it in spring 2027."],
+             "kv": [("Right for", "Families who want a house of their own with a big resort around it"),
+                    ("House I&rsquo;d hold", "<b>Knossos House</b>" + SUB + "The largest home at the resort: three bedrooms, 298 m&sup2;, a private pool and an outdoor barbecue, for up to six. For four, the Two Bedroom Beach House, steps from the beach with direct beach access.</span>")],
+             "notes": [("Not open yet.", "I haven&rsquo;t seen it, and I&rsquo;ll update this once I have."),
+                       ("Hold a house early.", "There are only six, and earlier summer 2027 dates will be released closer to opening."),
+                       ("Crete with kids, today:", "Minos Beach Art Hotel, #06 above.")],
+             "verdict": "The houses are the ones I&rsquo;d hold first for a family or two couples traveling together."},
         ]},
         {"kind": "prose", "eyebrow": "The honest part", "title": "Beautiful hotels I wouldn&rsquo;t book with kids", "id_prefix": "skip", "items": [
             ("p", "Some of my favorite hotels in Greece, just not for this trip."),
@@ -138,7 +152,7 @@ PAGE = {
             ]),
             ("p", "One more thing: in July, expect kids at the pool even at the hotels that feel calm in shoulder season. If you&rsquo;re traveling as a couple in peak summer, that&rsquo;s worth knowing too."),
         ]},
-        {"kind": "table", "eyebrow": "Side by side", "title": "The eight at a glance",
+        {"kind": "table", "eyebrow": "Side by side", "title": "The nine at a glance",
          "cols": ["Island", "For kids", "Best for", "My visit"],
          "rows": [
              ["<a href=\"/canaves-epitome-villas-santorini.html\">Canaves Epitome</a>", "Santorini", "No age limits, 3&ndash;5 BR pool villas", "Young kids, multigenerational", "Stayed"],
@@ -149,6 +163,7 @@ PAGE = {
              ["<a href=\"/hotels/minos-beach-art-hotel-crete.html\">Minos Beach</a>", "Crete", "Villas, babysitting, free kids club nearby", "Three generations", "Not yet"],
              ["<a href=\"/hotels/andronis-arcadia-santorini.html\">Andronis Arcadia</a>", "Santorini", "ARCADemy kids club, villas up to 12", "Big groups, some scene", "Toured"],
              ["<a href=\"/hotels/one-and-only-kea.html\">One&amp;Only Kea</a>", "Kea", "Kids club 4&ndash;12, teens&rsquo; club, tennis, padel", "Teens, privacy", "Know the team"],
+             ["<a href=\"/hotels/rosewood-blue-palace-crete.html\">Rosewood Blue Palace</a>", "Crete", "Houses and villas with pools, 4&ndash;6 guests", "A house with a resort around it", "Opens 2027"],
          ]},
         {"kind": "tiles", "eyebrow": "Still choosing?", "title": "Related guides", "items": [
             {"href": "/canaves-epitome-villas-santorini.html", "names": "Canaves Epitome villas", "q": "The best family villa in Santorini.", "go": "See the villas"},
@@ -172,6 +187,8 @@ PAGE = {
          "Among my picks: Bill &amp; Coo Coast (17 and up), Canaves Oia Suites (13 and up), Mystique (no children under 14), NOS (no children 15 and under), and Minos Palace and Acro Suites on Crete."),
         ("Which Greek hotels have a kids club?",
          "Four Seasons Mykonos, Andronis Arcadia (ARCADemy), One&amp;Only Aesthesis (ages 4 to 11) and One&amp;Only Kea (ages 4 to 12, plus a teens&rsquo; club). Parīlio has a kids&rsquo; program, and at Minos Beach kids can use the club at sister property Candia Park Village."),
+        ("Is Rosewood Blue Palace on Crete good for families?",
+         "It looks very promising: four houses and two villas, each with its own pool and sleeping four to six, plus a private beach and three sea-view pools. It opens in 2027, with reservations open from July 15, 2027. I haven&rsquo;t seen it yet; <a href=\"/hotels/rosewood-blue-palace-crete.html\">my opening guide</a> has the details."),
     ],
     "inquire": {
         "title": "Planning Greece with kids?",
