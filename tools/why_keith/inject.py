@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Insert the 'Planning this trip with me' block above the inquiry form on live pages.
+"""Insert the 'Planning this trip with me' block above the inquiry form on live pages
+(or refresh it in place where a page already has it).
 
     python3 tools/why_keith/inject.py greece canaves-vs-andronis.html ...
 
@@ -21,6 +22,13 @@ NEW_DECK = ("The rate is the same as booking direct. The difference is a hotel t
 
 def inject(path, block):
     s = path.read_text()
+    existing = re.search(re.escape(START) + ".*?" + re.escape(END), s, flags=re.S)
+    if existing:  # keep the block wherever the page already places it
+        s = s[:existing.start()] + START + block.strip() + END + s[existing.end():]
+        s = s.replace(OLD_DECK, NEW_DECK)
+        path.write_text(s)
+        print("ok (in place):", path.relative_to(ROOT))
+        return True
     s = re.sub(re.escape(START) + ".*?" + re.escape(END) + r"\s*", "", s, flags=re.S)
     m = re.search(r'<section[^>]*id="inquire"[^>]*>', s) or re.search(r'<section class="section inquire"', s)
     i = m.start() if m else -1
