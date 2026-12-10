@@ -189,7 +189,7 @@ def page(offers, today):
                         "Want one of these for your dates?")
     tail = tail.replace("Tell me where and when, and I’ll take it from there.",
                         "Tell me the hotel and roughly when. I&rsquo;ll check the offer, my perks and the rate, and come back with what you&rsquo;d actually pay.")
-    tail = tail.replace('placeholder="The Cyclades in June"', 'placeholder="Il Sereno in May"')
+    tail = tail.replace('placeholder="The Cyclades in June"', 'placeholder="Jumeirah Lake Como in May"')
     tail = tail.replace('<input type="text" name="_gotcha"',
                         '<input type="hidden" name="offer" value=""> <input type="text" name="_gotcha"', 1)
     tail = tail.replace('<p class="col-h">Get first access to future issues</p> <p style="margin-top:0;"><a href="#subscribe">Subscribe to the Collections &rarr;</a></p>',
