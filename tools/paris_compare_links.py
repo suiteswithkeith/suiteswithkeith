@@ -44,7 +44,7 @@ def block(s):
             f'<div class="sec-head reveal"><span class="eyebrow">Head-to-head</span><h2 class="display-l">Compare {SHORT[s]}</h2>'
             f'<p class="deck" style="margin-top:14px; max-width:52ch;">Deciding between {SHORT[s]} and another Paris hotel? My side-by-sides, from my own visits.</p></div>'
             f'<div class="swk-cmp">{links}</div>'
-            f'<p class="swk-cmp-all"><a href="/paris-palace-hotels-compared.html">Every Paris palace, compared &rarr;</a></p></div></section>{END}\n')
+            f'<p class="swk-cmp-all"><a href="/paris-palace-hotels-compared.html">Every Paris palace, compared &rarr;</a></p><p class="swk-cmp-all" style="margin-top:10px;"><a href="/paris-hotels-eiffel-tower-view.html">Which rooms see the Eiffel Tower &rarr;</a></p></div></section>{END}\n')
 
 
 for s in g.ORDER:

@@ -3,7 +3,7 @@ H = "/images/hotels/"
 PAGE = {
     "slug": "best-beachfront-hotels-greece",
     "date": "2026-11-22",
-    "title": "The Best Luxury Beachfront Hotels in Greece (2026) | Suites With Keith",
+    "title": "The Best Luxury Beachfront Hotels in Greece (2026)",
     "headline": "The best luxury beachfront hotels in Greece",
     "description": "The luxury hotels in Greece where the sea is actually at your feet, from Mykonos and Paros to the Athens Riviera and Crete, picked by a travel advisor, with who each one is for and the room to book.",
     "og_image": H + "four-seasons-mykonos-private-beach.jpg",

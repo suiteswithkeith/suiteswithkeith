@@ -148,7 +148,7 @@ PICKS_HTML = ('<section class="section" id="picks" style="scroll-margin-top:70px
 PAGE = {
     "slug": "paris-palace-hotels-compared",
     "date": "2026-12-06",
-    "title": "Paris Palace Hotels Compared: Room Sizes, Prices and Picks (2026) | Suites With Keith",
+    "title": "Paris Palace Hotels Compared: Room Sizes, Prices and Picks (2026)",
     "headline": "Paris palace hotels compared: the room you actually get",
     "description": "Keith compares the Paris palaces and J.K. Place from his December 2026 visits: the size of the entry room you actually get through him, "
                    "from-about prices, guaranteed upgrades, and the best hotel for rooms, suites, Eiffel views, families, food, spa and more.",
