@@ -521,8 +521,10 @@ figure.reveal.on img{transform:none}
 /* Static film grain on dark bands and heroes (~4.5% opacity SVG noise) */
 .band{position:relative}
 .band::before,.hero::before{content:"";position:absolute;inset:0;z-index:5;pointer-events:none;opacity:.045;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-size:180px 180px}
-/* Pinned video hero: the page scrolls up over it like a title card */
-@media (prefers-reduced-motion:no-preference){
+/* Pinned video hero: the page scrolls up over it like a title card.
+   Desktop only: iOS Safari repaints the pinned hero over the page when
+   scrolling back up, so touch devices get a normal scrolling hero. */
+@media (prefers-reduced-motion:no-preference) and (hover:hover) and (pointer:fine){
 .hero--video{position:sticky;top:0}
 .hero--video~section,.hero--video~footer{position:relative;z-index:1}
 .hero--video~.section:not(.band){background:var(--plaster)}
