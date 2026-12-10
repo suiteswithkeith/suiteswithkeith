@@ -5,11 +5,20 @@ import re as _re
 LADDER=lambda intro, items, note: (f'<p>{intro}</p><ul class="hq-ladder">'+''.join(f'<li><b>{n}</b>'+(f' <span>{sz}</span>' if sz else '')+f' &middot; {t}</li>' for n,sz,t in items)+f'</ul><p class="hq-note">{note}</p>')
 SLUG='estelle-manor-cotswolds'
 FP='/images/hotels/estelle-manor-cotswolds/floorplans/'
+FLOORS={'the-farriers':[('ground','Ground floor'),('first','First floor')],'bluebell-house':[('ground','Ground floor'),('first','First floor')]}
+FP_CSS=('<style>.swk-plan{margin:0;background:#FBFAF6;border:1px solid rgba(131,98,41,.22);padding:clamp(12px,2.5vw,20px)}'
+        '.swk-plan img{display:block;width:100%;height:auto}.swk-plan p{margin:0 0 8px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass,#836229)}'
+        '.swk-plan img+p{margin-top:18px;padding-top:14px;border-top:1px solid rgba(131,98,41,.18)}</style>')
+def plan(name, slug):
+    fl=FLOORS.get(slug)
+    if not fl:
+        return f'<img src="{FP}plan-{slug}.jpg" alt="Floor plan of {name} at Estelle Manor" loading="lazy" decoding="async">'
+    return ''.join(f'<p>{lab}</p><img src="{FP}plan-{slug}-{k}.jpg" alt="{lab} plan of {name} at Estelle Manor" loading="lazy" decoding="async">' for k,lab in fl)
 def house(name, slug, facts, text):
     return (f'<div class="swk-house" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(18px,3vw,32px);align-items:start;padding:28px 0;border-top:1px solid var(--hairline,rgba(22,23,18,.15));">'
-            f'<figure style="margin:0;"><img src="{FP}floorplan-{slug}.jpg" alt="Floor plan of {name} at Estelle Manor" width="1245" height="1400" loading="lazy" decoding="async" style="width:100%;height:auto;background:#fff;"><figcaption style="font-size:.78rem;color:var(--ash);margin-top:8px;">Floor plan courtesy of Estelle Manor</figcaption></figure>'
+            f'<figure style="margin:0;"><div class="swk-plan">{plan(name, slug)}</div><figcaption style="font-size:.78rem;color:var(--ash);margin-top:8px;">Floor plan courtesy of Estelle Manor, in my colors</figcaption></figure>'
             f'<div><p class="stamp plain" style="font-weight:400;color:var(--brass);margin:0 0 8px;">{name}</p><p style="margin:0 0 12px;font-size:.92rem;color:var(--ash);">{facts}</p><p style="margin:0;">{text}</p></div></div>')
-HOUSES=('<div style="margin-top:44px;"><p class="stamp plain" style="font-weight:400;color:var(--brass);margin:0 0 6px;">The cabins and private houses</p>'
+HOUSES=(FP_CSS+'<div style="margin-top:44px;"><p class="stamp plain" style="font-weight:400;color:var(--brass);margin:0 0 6px;">The cabins and private houses</p>'
  '<p style="margin:0 0 6px;">Estelle&rsquo;s cabins and houses sit on the quieter west side of the estate, a short walk from Eynsham Baths and the padel courts. The three private houses come with a butler, who stocks the pantry and books your transfers and activities before you arrive.</p>'
  + house('Woodland Cabins','woodland-cabin','2 bedrooms &middot; sleeps 4, plus 2 in cots &middot; 91 m&sup2;','Ten cabins in the trees, with a vaulted living room, a wood-burning fireplace and two en suite bedrooms. The easiest way to bring a small family.')
  + house('Hollyhock','hollyhock','3 bedrooms &middot; sleeps 6 &middot; 292 m&sup2;','The house I walked through: a pink vaulted living room under a chandelier, a long dining table by the kitchen, and three en suite bedrooms, each with a four-poster or emperor bed and a tub. One bedroom opens onto its own courtyard.')

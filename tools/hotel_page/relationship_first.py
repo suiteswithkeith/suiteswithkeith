@@ -37,14 +37,16 @@ FIT = ('Most of my clients already know where they want to stay, or have it down
        'should do is put you in the wrong hotel because it costs more or they didn&rsquo;t do the research.')
 
 
-def apply(path, hotel, headline, pitch, between=(), compact_photos=True):
+def apply(path, hotel, headline, pitch, between=(), compact_photos=True, perks=None):
+    """perks: override the 'Plus, through Fora' list (None = take it from the page's existing perks box; [] = no list)."""
     s = open(path).read()
     # perks list from the existing box
     i = s.find('<div class="cn-perks">')
     assert i >= 0, 'no perks box'
     j = s.find('</article>', i)
     old = s[i:j]
-    perks = re.findall(r'<li[^>]*>.*?<span>(.*?)</span></li>', old)
+    found = re.findall(r'<li[^>]*>.*?<span>(.*?)</span></li>', old)
+    perks = found if perks is None else perks
     # quote from the dark band, then drop the band
     q = ''
     m = re.search(r'<section class="section band on-shadow">\s*<div class="container" style="max-width:820px; text-align:center;">\s*<img src="/images/personal/keith-headshot-square.jpg".*?</section>\n?', s, re.S)
