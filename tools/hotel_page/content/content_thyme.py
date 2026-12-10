@@ -94,7 +94,6 @@ add_photos(SLUG,"Thyme, Southrop",[
  ('restaurant-wine-wall','Dinner, by the wine wall',"A set dinner table with marble top beside a glass-fronted wall of wine bottles"),
  ('terrace-fire-pit','A fire pit on the terrace',"White wrought-iron chairs around a round fire pit on a gravel terrace beside a hedge"),
  ('cedar-tree','The cedar of Lebanon, more than 400 years old',"A huge spreading cedar of Lebanon on a lawn under a grey sky"),
- ('gate-at-dusk','The garden gate at dusk',"A wooden garden gate between tall hedges at dusk, the lit barn arch beyond"),
 ], ['english-oak-bedroom-wide','attic-suite','lounge-lamp-fireplace','terrace-fire-pit'])
 
 # compare block (builder emits the Plaza one)
