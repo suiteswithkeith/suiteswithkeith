@@ -65,7 +65,7 @@ Here is [how it ranks against the rest of the coast](/notes/amalfi-coast-luxury-
 
 FORESTIS = dict(
     slug='forestis-dolomites-review-trip-report',
-    seoTitle='Forestis Review: 2 Nights in the Dolomites, a Trip Report (Photos & Video)',
+    seoTitle="Forestis Review: 2 Nights in the Dolomites (Photos & Video)",
     title='Forestis review: two nights in the Dolomites, and the room request that matters.',
     description="My Forestis review after two nights in October 2026, with my own photos and video: which tower suite to request, the spa and sauna culture, half board dining, the Forestis Villa, getting there, and who it suits.",
     kicker='Trip report &middot; Forestis, Dolomites &middot; Stayed October 2026',
@@ -325,7 +325,7 @@ Anyway, fantastic stay, I love this property, and next time I want to return for
 
 CASTELFALFI = dict(
     slug='castelfalfi-tuscany-review-trip-report',
-    seoTitle='Castelfalfi Tuscany Review: Who This Resort Is Great For, and Who It Is Not',
+    seoTitle="Castelfalfi Tuscany Review: Who This Resort Is (and Isn't) For",
     title='Castelfalfi: a great resort, but is it Tuscany ?',
     description="An honest Castelfalfi review from a travel advisor: the modern design, rooms, dining, spa and service, why it lacks a sense of place, why families love it, and the Tuscan estates I would book instead for romance.",
     kicker='Stay report &middot; Tuscany &middot; October 2026',

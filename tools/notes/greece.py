@@ -3,7 +3,7 @@ LABEL = 'December 2026'
 
 TOP10 = dict(
     slug='best-luxury-hotels-greece-top-10',
-    seoTitle='My 10 Favorite Luxury Hotels in Greece, After Visiting 38 Across 7 Islands',
+    seoTitle="My 10 Favorite Luxury Hotels in Greece, After Visiting 38",
     title='I visited 38 hotels across 7 Greek islands. These are my top 10.',
     description="A travel advisor's top 10 luxury hotels in the Greek islands after staying at and touring 38 properties: Canaves Epitome, Gundari, Canaves Oia Suites, Parilio, Andronis Boutique, Bill & Coo Coast, Kalesma, Cali, Cosme and Stamna.",
     kicker='Trip report &middot; Greece &middot; 2026',
@@ -164,7 +164,7 @@ Since there was such great feedback to this list, I put everything into a magazi
 
 CYCLADES = dict(
     slug='greek-islands-trip-report-what-i-learned',
-    seoTitle='A Month Island Hopping in Greece: What I Learned Touring the Luxury Hotels',
+    seoTitle="A Month Island Hopping in Greece: Luxury Hotel Lessons",
     title='I spent a month island hopping in Greece. Here is what the advice online misses.',
     description="Honest notes from a month in the Cyclades touring luxury hotels: why Santorini is still worth it, why Paros was my favorite island, what I thought of Milos and Mykonos, and the hotels that surprised me.",
     kicker='Trip report &middot; The Cyclades &middot; 2026',

@@ -3,7 +3,7 @@ LABEL = 'December 2026'
 
 AMALFI = dict(
     slug='amalfi-coast-luxury-hotels-ranked-trip-report',
-    seoTitle='Amalfi Coast Luxury Hotels Ranked: Santa Caterina, Il San Pietro, Villa Treville and More',
+    seoTitle="Amalfi Coast Luxury Hotels Ranked: Santa Caterina, San Pietro & More",
     title='Six Amalfi Coast hotels, ranked, and who I would send to each.',
     description="A travel advisor's honest Amalfi Coast roundup from October 2026: Hotel Santa Caterina, Il San Pietro di Positano, Villa Treville, Borgo Santandrea, Miramalfi and Palazzo Avino, with the room to book at each.",
     kicker='Trip report &middot; Amalfi Coast &middot; October 2026',
@@ -111,7 +111,7 @@ You can find my full breakdown, with a map and every hotel side by side, in my [
 
 DOLOMITES = dict(
     slug='dolomites-luxury-hotels-ranked-trip-report',
-    seoTitle='Dolomites Luxury Hotels Ranked: Forestis, Gardena Grödnerhof, Aman Rosa Alpina, COMO Alpina',
+    seoTitle="Dolomites Luxury Hotels Ranked: Forestis, Aman, COMO & Gardena",
     title='Five Dolomites hotels, ranked by why you are going.',
     description="A travel advisor's honest Dolomites comparison after staying at Forestis, Gardena Grödnerhof and COMO Alpina Dolomites and touring Aman Rosa Alpina and Miramonti: which hotel for the spa, hiking, skiing and families.",
     kicker='Trip report &middot; The Dolomites &middot; October 2026',

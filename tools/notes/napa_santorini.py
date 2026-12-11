@@ -124,7 +124,7 @@ Booking through me costs the same as booking direct, and at most of these I can 
 
 SANTORINI = dict(
     slug='santorini-luxury-hotels-ranked-trip-report',
-    seoTitle='Santorini Luxury Hotels Ranked: Canaves vs Andronis vs Grace vs Mystique vs Katikies',
+    seoTitle="Santorini Luxury Hotels Ranked: Canaves, Andronis, Grace & More",
     title="I toured every luxury hotel on Santorini. Here's my ranking.",
     description="A travel advisor's honest Santorini roundup after touring every top hotel: Canaves Oia Suites, Andronis Boutique, Canaves Epitome, Andronis Luxury Suites, Canaves Ena, Andronis Concept, Grace, Andronis Arcadia, Mystique and Katikies.",
     kicker='Trip report &middot; Santorini &middot; 2026',
