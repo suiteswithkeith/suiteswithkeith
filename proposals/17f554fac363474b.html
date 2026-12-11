@@ -4,22 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Tuscany for Jacqueline & Andy</title>
+<title>Italy for Jacqueline & Andy</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
 <style>
 /* VOICE: warm, personal, quietly expert. A letter from Keith, not a brochure.
-   IDEA: a surveyor's field map of southern Tuscany, pencilled with five stays and the villages around each.
-   PICTURE: inline SVG map, hotels as numbered brass markers, villages as small dots, dashed drive lines.
+   IDEA: a route card: Lupaia is set, and the map shows where the second stop could be and how each one gets them to Biarritz.
+   PICTURE: Leaflet map of northern and central Italy, Lupaia pinned, five numbered options, Milan airports marked.
    COLOUR and TYPE: Plaster & Shadow. Plaster ground, shadow bands, brass ink, olive buttons. Instrument Serif + Newsreader.
-   LAYOUT: intro band, full-width map, five option cards, Lake Maggiore band, next steps. */
+   LAYOUT: intro, map, five option cards, getting-there band, next steps. */
 :root{color-scheme:light dark;
 --bg:light-dark(#F2EFE6,#161712);--deep:light-dark(#E9E5DA,#22231C);--card:light-dark(#FBFAF6,#22231C);
 --ink:light-dark(#1F201A,#F2EFE6);--ash:light-dark(#65665C,#9A9B90);--ash2:light-dark(#8C8D82,#9A9B90);
 --brass:light-dark(#836229,#BE975A);--olive:#4A5040;--olive-d:#3B4033;
 --line:light-dark(rgba(22,23,18,.15),rgba(242,239,230,.18));
---hill:light-dark(#EDE8DA,#2A2B23);--contour:light-dark(rgba(74,80,64,.28),rgba(159,168,144,.28));--river:light-dark(#B9C2C4,#4C5A5E);--region:light-dark(rgba(74,80,64,.55),rgba(159,168,144,.6));
 --shadow:#161712;--on:#F2EFE6;--onmuted:#9A9B90}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -31,7 +30,6 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Newsreader",G
 .dark .k{color:#BE975A}
 h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.05;text-wrap:balance;margin:0}
 h1{font-size:clamp(38px,6vw,56px)}h2{font-size:clamp(30px,4vw,44px)}h3{font-size:30px}
-em{font-style:italic}
 .k{font-family:"Instrument Serif",serif;text-transform:uppercase;letter-spacing:.08em;font-size:14px;color:var(--brass)}
 .muted{color:var(--ash)}
 p{margin:.6em 0;max-width:68ch}
@@ -39,48 +37,48 @@ p{margin:.6em 0;max-width:68ch}
 .facts{border-top:1px solid var(--line);margin:0;padding:0;list-style:none}
 .facts li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
 .facts b{font-weight:400;color:var(--ash)}
+.facts span{text-align:right}
+.dark .facts,.dark .facts li{border-color:rgba(242,239,230,.18)}.dark .facts b{color:#9A9B90}
 .mapband{background:var(--deep);padding:clamp(20px,3vw,40px) max(5vw,16px)}
-.fig{position:relative;aspect-ratio:1000/640;min-height:300px;background:var(--card)}
-.fig svg{position:absolute;inset:0;width:100%;height:100%}
-.tmap{height:clamp(420px,62vw,620px);border:1px solid var(--line);background:var(--deep)}
-.tmap .leaflet-tile-pane{filter:sepia(.22) saturate(.75) contrast(.96) brightness(1.02)}
+.tmap{height:clamp(440px,62vw,640px);border:1px solid var(--line);background:var(--deep)}
 .tmap .leaflet-control-attribution{font-size:10px!important;background:rgba(242,239,230,.85)!important}
 .tmap .leaflet-bar{border-radius:0!important;border:1px solid var(--line)!important;box-shadow:none!important}
 .tmap .leaflet-bar a{border-radius:0!important;color:#1F201A!important}
-.hp{display:flex;align-items:center;gap:8px;white-space:nowrap;pointer-events:auto}
+.hp{display:flex;align-items:center;gap:8px;white-space:nowrap}
 .hp b{width:34px;height:34px;flex:none;border-radius:50%;background:#836229;color:#FBFAF6;display:grid;place-items:center;font:400 22px/1 "Instrument Serif",serif;border:3px solid #FBFAF6;outline:1px solid #836229}
-.hp span{font:400 15px/1 "Instrument Serif",serif;letter-spacing:.08em;text-transform:uppercase;color:#1F201A;background:rgba(251,250,246,.94);padding:6px 9px;border:1px solid rgba(22,23,18,.15)}
+.hp.home b{background:#4A5040;outline-color:#4A5040;font-size:16px}
+.hp span{font:400 15px/1 "Instrument Serif",serif;letter-spacing:.08em;text-transform:uppercase;color:#1F201A;background:rgba(251,250,246,.95);padding:6px 9px;border:1px solid rgba(22,23,18,.15)}
 .hp.l{flex-direction:row-reverse}
-.leaflet-tooltip.vt{font:400 14px/1 "Newsreader",serif;color:#1F201A;background:none!important;border:0!important;box-shadow:none!important;padding:0 2px!important;text-shadow:0 0 3px #FBFAF6,0 0 3px #FBFAF6,0 0 4px #FBFAF6,0 0 6px #FBFAF6}
-.leaflet-tooltip.vt::before{display:none}
-.leaflet-tooltip.vt.sie{font-size:17px;font-weight:500}
+.ap{font:400 13px/1 "Instrument Serif",serif;letter-spacing:.08em;text-transform:uppercase;color:#FBFAF6;background:#1F201A;padding:5px 7px;white-space:nowrap}
+.leaflet-tooltip.dt{font:italic 400 14px/1 "Instrument Serif",serif;color:#836229;background:rgba(251,250,246,.92)!important;border:0!important;box-shadow:none!important;padding:3px 6px!important;border-radius:0}
+.leaflet-tooltip.dt::before{display:none}
 .leaflet-popup-content-wrapper{border-radius:0!important;box-shadow:none!important;border:1px solid rgba(22,23,18,.2)}
 .leaflet-popup-content{font:15px/1.45 "Newsreader",serif;color:#1F201A;margin:14px 16px}
 .leaflet-popup-content h4{font:400 22px/1.1 "Instrument Serif",serif;margin:0 0 4px}
 .leaflet-popup-content a{color:#4A5040}
 .legend{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:14px;font-size:15px;color:var(--ash)}
 .legend span{display:inline-flex;align-items:center;gap:8px}
-.dot{width:10px;height:10px;border:1.5px solid var(--ink);display:inline-block;border-radius:50%}
-.pin{width:18px;height:18px;background:var(--brass);display:inline-block;border-radius:50%}
+.pin{width:16px;height:16px;border-radius:50%;background:var(--brass);display:inline-block}
+.pin.o{background:var(--olive)}
+.sq{width:16px;height:10px;background:var(--ink);display:inline-block}
 .grid{display:grid;gap:clamp(16px,2vw,28px);grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));margin-top:28px}
 .opt{background:var(--card);border:1px solid var(--line);padding:26px;display:flex;flex-direction:column;gap:12px;scroll-margin-top:24px}
 .opt.on{outline:2px solid var(--brass);outline-offset:-2px}
 .num{font-family:"Instrument Serif",serif;font-size:44px;line-height:1;color:var(--brass)}
 .head{display:flex;gap:16px;align-items:flex-start}
-.price{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0}
-.price .big{font-family:"Instrument Serif",serif;font-size:32px;white-space:nowrap}
-.price small{color:var(--ash);font-size:14px}
-.near{list-style:none;margin:0;padding:0;font-size:16px}
-.near li{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px dotted var(--line)}
-.near li span:last-child{white-space:nowrap;color:var(--ash)}
 .tag{font-size:15px;color:var(--ash)}
+.badge{display:inline-block;font-family:"Instrument Serif",serif;text-transform:uppercase;letter-spacing:.08em;font-size:13px;color:#FBFAF6;background:var(--olive);padding:3px 8px;margin-left:6px;vertical-align:middle}
+.rows{list-style:none;margin:0;padding:0;font-size:16px;border-top:1px solid var(--line)}
+.rows li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px dotted var(--line)}
+.rows li span:last-child{white-space:nowrap;text-align:right}
+.rows li.p span:last-child{font-family:"Instrument Serif",serif;font-size:22px;line-height:1}
+.rows small{color:var(--ash);font-size:14px}
 .btn{display:inline-block;background:var(--olive);color:#F2EFE6;text-decoration:none;font-family:"Instrument Serif",serif;text-transform:uppercase;letter-spacing:.08em;font-size:16px;padding:14px 26px;min-height:44px}
 .btn:hover{background:var(--olive-d)}.btn:focus-visible{outline:2px solid #BE975A;outline-offset:3px}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
 .note{font-size:14px;color:var(--ash);margin-top:18px}
-.dark .facts li{border-color:rgba(242,239,230,.18)}.dark .facts{border-color:rgba(242,239,230,.18)}.dark .facts b{color:#9A9B90}
 @media(max-width:760px){.intro,.two{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.tmap{height:520px}.opt{padding:20px}.hp span{display:none}.hp b{width:30px;height:30px;font-size:19px}.leaflet-tooltip.vt{display:none}}
+@media(max-width:600px){.tmap{height:520px}.opt{padding:20px}.hp span{display:none}.hp b{width:30px;height:30px;font-size:19px}.leaflet-tooltip.dt{display:none}}
 @media(prefers-reduced-motion:no-preference){.opt{transition:outline-color .2s}}
 </style>
 </head>
@@ -90,25 +88,26 @@ p{margin:.6em 0;max-width:68ch}
   <div class="wrap intro">
     <div>
       <div class="k">Prepared by Keith Pence, Suites with Keith</div>
-      <h1>Tuscany, <em>before</em> the lake</h1>
-      <p>Jacqueline and Andy, here are my five favourite stays for your first stop. I steered clear of Florence and picked places in the quieter southern hills. Each one has a garden or pool with a view for Andy, walking or hiking for you, and serious food. Every one is also within easy reach of small villages you can wander.</p>
+      <h1>Lupaia, <em>then</em> the lakes or the sea</h1>
+      <p>Jacqueline and Andy, Lupaia is booked! Now for the second stop. Since your Biarritz trip starts on Sept 6, I mapped out the options with the travel day in mind. The only direct flights from Italy to Biarritz leave from Milan, so every option here gets you to a Milan airport easily, and a couple of them shorten the drive from Lupaia.</p>
     </div>
     <ul class="facts">
-      <li><b>Tuscany</b><span>Aug 29 to Sept 1, 2027 · 3 nights</span></li>
-      <li><b>Lake Maggiore</b><span>Sept 1 to 5 · Villa e Palazzo Aminta</span></li>
-      <li><b>Then</b><span>Biarritz, Sept 6</span></li>
-      <li><b>Rates</b><span>Live, all fully refundable</span></li>
+      <li><b>Tuscany</b><span>Lupaia · Aug 29 to Sept 2, 2027 · booked</span></li>
+      <li><b>Second stop</b><span>Sept 2 to 6 · 4 nights</span></li>
+      <li><b>Then</b><span>Fly Milan to Biarritz, Sept 6</span></li>
+      <li><b>Rates</b><span>Live as of Dec 11, 2026</span></li>
     </ul>
   </div>
 </section>
 
 <section class="mapband">
   <div class="wrap">
-    <div id="tmap" class="tmap" role="region" aria-label="Map of southern Tuscany with five hotel options and nearby villages"></div>
+    <div id="tmap" class="tmap" role="region" aria-label="Map of Italy showing Lupaia, five second stop options and the Milan airports with direct flights to Biarritz"></div>
     <div class="legend">
-      <span><i class="pin"></i>Hotel option (tap for details)</span>
-      <span><i class="dot"></i>Nearby village</span>
-      <span>Dotted lines link each hotel to its closest villages · drive times are approximate</span>
+      <span><i class="pin o"></i>Lupaia, booked</span>
+      <span><i class="pin"></i>Second stop option (tap for details)</span>
+      <span><i class="sq"></i>Milan airports with direct Biarritz flights</span>
+      <span>Drive times are approximate</span>
     </div>
   </div>
 </section>
@@ -116,25 +115,26 @@ p{margin:.6em 0;max-width:68ch}
 <section class="band">
   <div class="wrap">
     <div class="k">The options</div>
-    <h2>Five stays, <em>five</em> different moods</h2>
+    <h2>Two lakes, <em>one</em> coastline</h2>
     <div class="grid" id="cards"></div>
-    <p class="note">Prices are totals in euros for 2 adults, 3 nights, before local city tax. They're live rates as of Nov 28, 2026, and can change until booked. Daily breakfast and my partner amenities come with every option.</p>
+    <p class="note">Prices are totals in euros for 2 adults, Sept 2 to 6, 2027, before local city tax, and can change until booked. Villa Feltrinelli is from the villa's 2027 rate sheet and adds a 10% service charge, which is included in the totals shown.</p>
   </div>
 </section>
 
 <section class="band dark">
   <div class="wrap two">
     <div>
-      <div class="k">Second stop</div>
-      <h2>Lake Maggiore, <em>Villa e Palazzo Aminta</em></h2>
-      <p class="muted">Sept 1 to 5, 2027 · Junior Suite Lake View</p>
-      <p>You chose well. The Junior Suite Lake View is the room I'd pick too, with a private terrace looking straight out to the Borromean Islands. I'll be adding my details to your existing reservation. That way the team there knows you're my guests, and we can ask for one of the renovated suites on a higher floor, away from the lakeside road.</p>
+      <div class="k">Getting there</div>
+      <h2>The <em>easy</em> way north</h2>
+      <p>If you stay with Lake Maggiore, I'd skip the long drive. Chiusi station is about 25 minutes from Lupaia, and the fast train via Florence gets you to Milan in about 3 hours, where a driver can take you the last hour to the lake. Same timing, but you get to read the whole way.</p>
+      <p class="muted">For Lake Garda or the Riviera, a private driver straight from Lupaia is simplest, about 3.5 to 4 hours.</p>
     </div>
     <ul class="facts">
-      <li><b>From Chianti options</b><span>about 4 hrs</span></li>
-      <li><b>From Lupaia or Rosewood</b><span>about 5 hrs</span></li>
-      <li><b>From Castello di Casole</b><span>about 4 to 4.5 hrs</span></li>
-      <li><b>Aminta to Milan Malpensa</b><span>about 45 min</span></li>
+      <li><b>Biarritz flights</b><span>Milan Malpensa (easyJet) and Bergamo (Ryanair), about twice a week each</span></li>
+      <li><b>Before you book flights</b><span>Confirm Sept 6 is a flight day</span></li>
+      <li><b>Aminta to Malpensa</b><span>about 45 min</span></li>
+      <li><b>Garda to Bergamo</b><span>about 1 to 1.5 hrs</span></li>
+      <li><b>Riviera to Milan</b><span>about 2.5 hrs</span></li>
     </ul>
   </div>
 </section>
@@ -144,11 +144,11 @@ p{margin:.6em 0;max-width:68ch}
     <div>
       <div class="k">Next step</div>
       <h2>Pick your <em>favourite</em></h2>
-      <p>Everything is in your quote below, ready to reserve, and you can cancel any of them for free well into the summer. Happy to talk it through if that's easier!</p>
-      <p><a class="btn" href="https://trips.foratravel.com/quotes/suites-with-keith/3guXleSjTX">View your quote</a></p>
+      <p>Aminta, Fasano, Miramare and Splendido are all in your quote below, ready to reserve. I'll book Villa Feltrinelli directly with the villa if that's the one.</p>
+      <p><a class="btn" href="https://trips.foratravel.com/quotes/suites-with-keith/mT5NCJpBLw">View your quote</a></p>
     </div>
     <div>
-      <p class="muted">If I had to choose for the two of you, I'd go with Borgo San Felice or Lupaia. San Felice is a real hamlet you can stroll, 25 minutes from Siena, which is far calmer than Florence. Lupaia is tiny, food-obsessed and surrounded by the prettiest hill towns in Tuscany.</p>
+      <p class="muted">If I were choosing for the two of you, I'd go with Villa Feltrinelli. It's only 20 rooms, it's adults only, and it has gardens right on the water, so it's exactly the Old World, no-crowds feeling you asked for. Fasano is the easier price on the same lake, and Aminta is the easiest for your flight.</p>
       <p class="muted">Keith Pence · Suites with Keith · @suiteswithkeith</p>
     </div>
   </div>
@@ -156,80 +156,82 @@ p{margin:.6em 0;max-width:68ch}
 
 <script>
 {
-const H=[
- {n:1,id:"sanfelice",name:"Borgo San Felice",area:"Chianti Classico, near Siena",lat:43.392,lon:11.457,
-  tag:"A whole medieval hamlet, restored, with its own chapel, lanes and vineyards. Two Michelin Keys.",
-  why:"Big gardens and a calm pool for Andy, vineyard walks straight from the door, and two lovely restaurants. It looks isolated on a map, but it's a village in its own right.",
-  room:"Premium Deluxe Room",total:2172,up:[["Prestige Room, 45 sqm with living area",3028.80],["Suite, 70 sqm",3671.40]],until:"Aug 8, 2027",stresa:"about 4 hrs",
-  near:[["Castelnuovo Berardenga","10 min",43.346,11.503],["Gaiole in Chianti","20 min",43.467,11.434],["Siena","25 min",43.318,11.331],["Radda in Chianti","30 min",43.486,11.373]]},
- {n:2,id:"monastero",name:"Castel Monastero",area:"Chianti Classico, near Siena",lat:43.371,lon:11.488,
-  tag:"An 11th century monastery hamlet a few minutes from San Felice. One Michelin Key.",
-  why:"Same easy Siena and Chianti access at a gentler price, with stone lanes, a big pool and a spa included with your stay.",
-  room:"Deluxe Room, court or countryside view",total:1731,until:"Aug 22, 2027",stresa:"about 4 hrs",
-  near:[["Castelnuovo Berardenga","10 min",43.346,11.503],["Siena","25 min",43.318,11.331],["Gaiole in Chianti","25 min",43.467,11.434],["Asciano","25 min",43.234,11.561]]},
- {n:3,id:"lupaia",name:"Lupaia",area:"Near Montepulciano",lat:43.143,lon:11.765,
-  tag:"Twelve rooms in restored farmhouses. Very intimate and very food focused. One Michelin Key.",
-  why:"Organic kitchen garden, chef-led dinners and cooking classes, and an infinity pool over the hills. The most personal of the five.",
-  room:"Garden Room",total:2220,up:[["Junior Suite, countryside view and soaking tub",3600],["Suite with private garden or terrace",4470]],until:"Jul 30, 2027",stresa:"about 5 hrs",
-  near:[["Montefollonico","10 min",43.140,11.733],["Montepulciano","15 min",43.092,11.781],["Pienza","25 min",43.077,11.679],["Cortona","30 min",43.275,11.985]]},
- {n:4,id:"rosewood",name:"Rosewood Castiglion del Bosco",area:"Montalcino, Val d'Orcia",lat:43.099,lon:11.421,
-  tag:"A 5,000 acre Brunello estate around a medieval borgo. Three Michelin Keys.",
-  why:"Its own cooking school and winery, hiking across the estate, and lots of quiet corners. More polished than rustic, and the splurge of the group.",
-  room:"Junior Suite",total:7997,until:"Aug 22, 2027",stresa:"about 5 hrs",
-  near:[["Buonconvento","20 min",43.133,11.483],["Montalcino","20 min",43.058,11.489],["Sant'Antimo Abbey","30 min",43.002,11.518],["Pienza","40 min",43.077,11.679]]},
- {n:5,id:"casole",name:"Castello di Casole, A Belmond Hotel",area:"Near Casole d'Elsa",lat:43.369,lon:11.032,
-  tag:"A castle estate on 4,200 acres of hills, rustic bones with every comfort. Two Michelin Keys.",
-  why:"Cooking classes, truffle hunts and guided hikes, plus an infinity pool with sunset views. Quiet, with Volterra and San Gimignano close.",
-  room:"Superior Junior Suite",total:6069,until:"Aug 22, 2027",stresa:"about 4 to 4.5 hrs",
-  near:[["Casole d'Elsa","10 min",43.341,11.044],["San Gimignano","35 min",43.468,11.043],["Volterra","35 min",43.402,10.861],["Siena","40 min",43.318,11.331]]}
-];
-const extra=[["Siena",43.318,11.331,1],["San Quirico d'Orcia",43.058,11.605],["Bagno Vignoni",43.028,11.618]];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const fmt=n=>"€"+n.toLocaleString("en-US");
+const fmt=n=>"€"+Math.round(n).toLocaleString("en-US");
+const HOME={name:"Lupaia",lat:43.143,lon:11.765};
+const AP=[{code:"MXP",name:"Milan Malpensa",lat:45.630,lon:8.723},{code:"BGY",name:"Milan Bergamo",lat:45.669,lon:9.704}];
+const H=[
+ {n:1,id:"aminta",short:"Villa Aminta",name:"Villa e Palazzo Aminta",area:"Stresa, Lake Maggiore",lat:45.896,lon:8.527,side:"l",ap:"MXP",booked:true,
+  tag:"Your current plan. A grand lakefront villa looking straight out to the Borromean Islands.",
+  why:"The easiest exit to Biarritz of any option, and you already love it. The trade-off is the longest trip up from Lupaia, which is why I'd do it by train.",
+  rates:[["Junior Suite Lake View, with terrace",5265,"Refundable to Aug 30, 2027"]],
+  extra:"Includes a welcome massage for two, afternoon tea and a dinner for two at Le Isole.",
+  from:"about 4.75 hrs (or the train)",to:"about 45 min to Malpensa"},
+ {n:2,id:"feltrinelli",short:"Villa Feltrinelli",name:"Grand Hotel a Villa Feltrinelli",area:"Gargnano, Lake Garda",lat:45.676,lon:10.669,side:"r",off:[14,-16],ap:"BGY",
+  tag:"A 19th century family villa on the quiet west shore, with only 20 rooms. Adults only, with a two Michelin star restaurant.",
+  why:"The most Old World and the most peaceful of the five. Gardens and a pool right on the water for Andy, and lakeside villages and mountain trails for you.",
+  rates:[["Junior Suite",9680,"Rate sheet, plus 10% service"],["Deluxe Junior Suite",11880,"Rate sheet, plus 10% service"]],
+  extra:"Includes breakfast, a minibar stocked with house wines, laundry and valet.",
+  from:"about 4 hrs",to:"about 1.5 hrs to Bergamo"},
+ {n:3,id:"fasano",short:"Fasano",name:"Grand Hotel Fasano",area:"Gardone Riviera, Lake Garda",lat:45.624,lon:10.571,side:"l",off:[-6,22],ap:"BGY",
+  tag:"A former imperial hunting lodge right on the water, family run for generations.",
+  why:"Lovely lakefront gardens, a private dock and a great spa, with the villages of Salò and Gardone close by. The shortest drive from Lupaia of the lake options.",
+  rates:[["Superior Room, lake view",4769,"Refundable to Aug 26, 2027"],["Deluxe Room, lake view",5537,"Refundable to Aug 26, 2027"]],
+  extra:"",
+  from:"about 3.75 hrs",to:"about 1.25 hrs to Bergamo"},
+ {n:4,id:"miramare",short:"Miramare",name:"Grand Hotel Miramare",area:"Santa Margherita Ligure, Riviera",lat:44.334,lon:9.215,side:"l",off:[-14,-18],ap:"MXP",
+  tag:"A classic family-run grand hotel on the Riviera since 1945, with a sea view pool and beach club.",
+  why:"An easy walk into Santa Margherita, and a short boat ride or drive to Portofino and the coastal trails. Calmer and better value than staying in Portofino itself.",
+  rates:[["Deluxe Room, sea view balcony",6440,"Refundable to Aug 12, 2027"]],
+  extra:"",
+  from:"about 3.75 hrs",to:"about 2.25 hrs to Milan"},
+ {n:5,id:"splendido",short:"Splendido",name:"Splendido, A Belmond Hotel",area:"Portofino, Riviera",lat:44.302,lon:9.208,side:"r",off:[14,18],ap:"MXP",
+  tag:"A former monastery on the hill above Portofino harbor, and one of the most iconic hotels in Italy.",
+  why:"The Portofino park trails to San Fruttuoso start right outside, and the terrace views are unreal. Portofino itself gets busy in early September, but up at the hotel it feels like a world away.",
+  rates:[["Premium Room, sea view terrace",17420,"Prepaid, non-refundable"]],
+  extra:"",
+  from:"about 4 hrs",to:"about 2.5 hrs to Milan"}
+];
 
 document.getElementById("cards").innerHTML=H.map(h=>`
 <article class="opt" id="${h.id}">
-  <div class="head"><div class="num">${h.n}</div><div><h3>${esc(h.name)}</h3><div class="tag">${esc(h.area)}</div></div></div>
+  <div class="head"><div class="num">${h.n}</div><div><h3>${esc(h.name)}${h.booked?'<span class="badge">Current plan</span>':''}</h3><div class="tag">${esc(h.area)}</div></div></div>
   <p style="margin:0">${esc(h.tag)}</p>
   <p style="margin:0" class="muted">${esc(h.why)}</p>
-  <div class="price"><div><div class="big">${fmt(h.total)}</div><small>about ${fmt(Math.round(h.total/3))} a night · ${esc(h.room)}</small><br><small>Free cancellation to ${esc(h.until)}</small></div></div>
-  ${h.up?`<div class="k">Room upgrades</div><ul class="near">${h.up.map(u=>`<li><span>${esc(u[0])}</span><span>${fmt(Math.round(u[1]))}</span></li>`).join('')}</ul>`:''}
-  <div class="k">Closest villages</div>
-  <ul class="near">${h.near.map(t=>`<li><span>${esc(t[0])}</span><span>${esc(t[1])}</span></li>`).join('')}<li><span>Villa Aminta, Lake Maggiore</span><span>${esc(h.stresa)}</span></li></ul>
+  <ul class="rows">${h.rates.map(r=>`<li class="p"><span>${esc(r[0])}<br><small>${esc(r[2])} · about ${fmt(r[1]/4)} a night</small></span><span>${fmt(r[1])}</span></li>`).join('')}
+    <li><span>From Lupaia</span><span>${esc(h.from)}</span></li>
+    <li><span>To your Biarritz flight</span><span>${esc(h.to)}</span></li></ul>
+  ${h.extra?`<p class="tag" style="margin:0">${esc(h.extra)}</p>`:''}
 </article>`).join('');
 
 const mark=id=>{document.querySelectorAll('.opt').forEach(c=>c.classList.toggle('on',c.id===id))};
 const onHash=()=>{const id=location.hash.slice(1);if(H.some(h=>h.id===id))mark(id)};
 window.addEventListener('hashchange',onHash);onHash();
-const short={sanfelice:"Borgo San Felice",monastero:"Castel Monastero",lupaia:"Lupaia",rosewood:"Castiglion del Bosco",casole:"Castello di Casole"};
-const side={sanfelice:"l",monastero:"r",lupaia:"r",rosewood:"l",casole:"r"};
+
 const css=document.createElement('link');css.rel='stylesheet';css.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';css.integrity='sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H';css.crossOrigin='anonymous';document.head.appendChild(css);
 const ls=document.createElement('script');ls.src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';ls.integrity='sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH';ls.crossOrigin='anonymous';
 ls.onload=()=>{
   const map=L.map('tmap',{scrollWheelZoom:false,zoomSnap:0.25});
   L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}',{maxZoom:16,attribution:'Tiles &copy; Esri, HERE, Garmin, &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
-  const seen={};const pts=[];
-  const dir={"Montefollonico":'left',"Radda in Chianti":'left',"Castelnuovo Berardenga":'bottom',"Montalcino":'right',"Buonconvento":'right',"Pienza":'bottom',"Siena":'left',"Casole d'Elsa":'bottom',"Volterra":'left'};
-  const off=d=>d==='left'?[-6,0]:d==='bottom'?[0,6]:d==='top'?[0,-6]:[6,0];
-  H.forEach(h=>{
-    h.near.forEach(t=>{
-      L.polyline([[h.lat,h.lon],[t[2],t[3]]],{color:'#836229',weight:2,opacity:.75,dashArray:'2 7',lineCap:'round'}).addTo(map);
-      if(!seen[t[0]]){seen[t[0]]=1;
-        L.circleMarker([t[2],t[3]],{radius:5,color:'#1F201A',weight:1.5,fillColor:'#FBFAF6',fillOpacity:1}).addTo(map)
-         .bindTooltip(t[0],{permanent:true,direction:dir[t[0]]||'right',offset:off(dir[t[0]]||'right'),className:'vt'+(t[0]==='Siena'?' sie':'')});
-        pts.push([t[2],t[3]]);}
-    });
-  });
-  H.forEach(h=>{
-    const sd=side[h.id];const lab=esc(short[h.id]);
-    const w=34+8+lab.length*10+20;
-    const icon=L.divIcon({className:'',html:`<div class="hp ${sd}"><b>${h.n}</b><span>${lab}</span></div>`,iconSize:[w,34],iconAnchor:sd==='l'?[w-17,17]:[17,17]});
+  const pts=[[HOME.lat,HOME.lon]];
+  const apBy={};
+  AP.forEach(a=>{apBy[a.code]=a;
+    L.marker([a.lat,a.lon],{icon:L.divIcon({className:'',html:`<div class="ap">${a.code}</div>`,iconSize:[40,22],iconAnchor:[20,30]}),interactive:false}).addTo(map);
+    pts.push([a.lat,a.lon]);});
+    H.forEach(h=>{
+    const ln=L.polyline([[HOME.lat,HOME.lon],[h.lat,h.lon]],{color:'#836229',weight:2,opacity:.7,dashArray:'2 7',lineCap:'round'}).addTo(map);
+    const a=apBy[h.ap];
+    L.polyline([[h.lat,h.lon],[a.lat,a.lon]],{color:'#1F201A',weight:1.5,opacity:.45,dashArray:'1 5',lineCap:'round'}).addTo(map);
+    const w=34+8+h.short.length*10+20;
+    const icon=L.divIcon({className:'',html:`<div class="hp ${h.side}"><b>${h.n}</b><span>${esc(h.short)}</span></div>`,iconSize:[w,34],iconAnchor:(()=>{const o=h.off||[0,0];return h.side==='l'?[w-17-o[0],17-o[1]]:[17-o[0],17-o[1]]})()});
     L.marker([h.lat,h.lon],{icon,zIndexOffset:1000,riseOnHover:true}).addTo(map)
-     .bindPopup(`<h4>${esc(h.name)}</h4>${esc(h.area)}<br>${fmt(h.total)} for 3 nights · ${esc(h.room)}<br><a href="#${h.id}">See details</a>`)
+     .bindPopup(`<h4>${esc(h.name)}</h4>${esc(h.area)}<br>From ${fmt(h.rates[0][1])} for 4 nights<br>From Lupaia: ${esc(h.from)}<br><a href="#${h.id}">See details</a>`)
      .on('click',()=>mark(h.id));
     pts.push([h.lat,h.lon]);
   });
-  map.fitBounds(pts,{padding:[30,30]});
+  const hw=34+8+175;
+  L.marker([HOME.lat,HOME.lon],{icon:L.divIcon({className:'',html:`<div class="hp home"><b>✓</b><span>Lupaia · booked</span></div>`,iconSize:[hw,34],iconAnchor:[17,17]}),zIndexOffset:900}).addTo(map);
+  map.fitBounds(pts,{padding:[40,40]});
 };
 document.head.appendChild(ls);
 }
