@@ -65,11 +65,11 @@ Here is [how it ranks against the rest of the coast](/notes/amalfi-coast-luxury-
 
 FORESTIS = dict(
     slug='forestis-dolomites-review-trip-report',
-    seoTitle='Forestis Review: Two Nights in the Dolomites, and Which Tower Suite to Request',
-    title='Forestis review: two nights, and the room request that matters.',
-    description="An honest Forestis Dolomites review from a travel advisor: getting there, which tower and floor to request, half board dining, the spa and sauna culture, service, the five bedroom villa, and who it suits.",
-    kicker='Stay report &middot; The Dolomites &middot; October 2026',
-    date=DATE, dateLabel=LABEL,
+    seoTitle='Forestis Review: 2 Nights in the Dolomites, a Trip Report (Photos & Video)',
+    title='Forestis review: two nights in the Dolomites, and the room request that matters.',
+    description="My Forestis review after two nights in October 2026, with my own photos and video: which tower suite to request, the spa and sauna culture, half board dining, the Forestis Villa, getting there, and who it suits.",
+    kicker='Trip report &middot; Forestis, Dolomites &middot; Stayed October 2026',
+    date=DATE, dateLabel=LABEL, updated='2026-12-11',
     hero='/images/dolomites/forestis/tower-suite-view.jpg', heroAlt='The view of the Odle from a tower suite at Forestis',
     deck='Rooms, food, spa, service and the villa. I was blown away by just about everything.',
     formSubject='Forestis stay report inquiry', placeholder='September 2027 · 3 nights · couple',
@@ -77,22 +77,38 @@ FORESTIS = dict(
         dict(body="""
 I just wrapped up a 2 night stay at [Forestis](h:forestis-dolomites) and honestly, I was truly blown away by just about everything.
 """),
+        dict(h2='Forestis at a glance', id='at-a-glance', body="""
+- **Where:** South Tyrol, about 25 minutes above Bressanone (Brixen), looking straight at the Odle peaks
+- **Rooms:** 62, split between the historic lodge and three towers, plus 2 rooftop penthouses with private pools and the 5 bedroom Forestis Villa
+- **Ages:** 14+ in the hotel; children are welcome in the villa
+- **Dining:** half board covers breakfast and dinner in either restaurant
+- **Spa:** indoor and outdoor pools heated to about 90°F, a textile sauna, and a separate no textiles sauna area
+- **The room to request:** a tower suite in the tower closest to the lodge (or the middle tower), 4th or 5th floor and up
+- **Best for:** couples, solo travelers and wellness trips. Not the base for serious hiking or skiing
+- **How long:** 2 to 3 nights
+"""),
         dict(h2='Getting there', id='getting-there', body="""
 For starters, it's not necessarily "easy" to get to the Dolomites from other parts of Italy outside of Venice. The drive from Lake Como through Switzerland and back into Italy was beautiful, but there's no way around the fact that it was long (about 6.5 hours). I'd definitely recommend flying into or out of Innsbruck, Venice or Bolzano, and if you're tacking it onto a whole Italy itinerary, you have to be smart with the logistics to make it a practical stop. Of course you could always do a heli transfer, if that's your thing, and avoid long train or transfer days.
 
 From Venice, it's only a 3.5 hour train with a change in Verona, and then a 25 or so minute drive up to the hotel. You can also get here from Munich fairly easily (there's a direct train from Munich to Brixen / Bressanone), which is worth considering if Forestis is the first or last stop of your trip.
 """),
-        dict(h2='The location', id='location', img='/images/dolomites/forestis/keith-odle-sunset-fire-pit.jpg', alt='The Odle at sunset from the fire pits at Forestis', cap='Cocktails by the fire pits on the first night', body="""
+        dict(h2='The location', id='location', media=[
+            dict(img='/images/dolomites/forestis/keith-odle-sunset-fire-pit.jpg', alt='The Odle peaks at sunset from the fire pits at Forestis in the Dolomites', cap='Cocktails by the fire pits on the first night'),
+            dict(video='/video/forestis-meadow-loungers.mp4', poster='/video/forestis-meadow-loungers-poster.jpg', alt='Video: loungers on the meadow at Forestis with larches turning in October', cap='Loungers on the meadow, larches turning'),
+        ], body="""
 Forestis is unique in that it has the best view of any true luxury property in the Dolomites (assuming you want to see the Odle from your room, dinner, pool and spa), but I wouldn't say it's the best location for hiking, skiing or activities nearby. Aman, Gardena and COMO all have their own selling points on location, and I've [compared all of them here](/notes/dolomites-luxury-hotels-ranked-trip-report.html). What I will say is that Forestis is really about the disconnecting of it all, and after 2+ weeks in Tuscany, Portofino and Lake Como, it was such a nice way to spend 2 nights, just enjoying the spa, the scenery and the property. You can ski in / ski out, but it doesn't have the best skiing in the Dolomites, so if you want proper skiing, I'd suggest the others.
 
 One thing to note is that they have a calendar of inclusions, and if you're planning a guided hike, I'd reserve that in advance with your advisor, since good guides get booked up in peak summer, and it takes the headache out of figuring out where the good hiking is.
 """),
-        dict(h2='The arrival', id='arrival', body="""
-We arrived at 4pm on a Sunday, alongside 3 or 4 other arrivals, and the way the front desk handled everything was honestly impressive. No one seemed stressed, and check in was seamless and friendly. The GM, Gunther, chatted with us a bit too. He is a gem, and it's no wonder everyone working here seems incredibly happy. The view from reception is breathtaking, and at sunset on the first night we got some really incredible photos through the doors onto the small balcony at reception ... maybe everyone is so happy working here because they get to see this view every day.
+        dict(h2='The arrival', id='arrival', media=[
+            dict(img='/images/dolomites/forestis/sign.jpg', alt='The Forestis sign on the forest road up to the hotel above Bressanone', cap='Arriving through the forest'),
+            dict(video='/video/forestis-lounge-peaks.mp4', poster='/video/forestis-lounge-peaks-poster.jpg', alt='Video: the Forestis lounge with the Dolomites peaks through the glass', cap='The lounge, the peaks through the glass'),
+        ], body="""
+We arrived at 4pm on a Sunday, alongside 3 or 4 other arrivals, and the way the front desk handled everything was honestly impressive. No one seemed stressed, and check in was seamless and friendly. The GM, Günther, chatted with us a bit too. He is a gem, and it's no wonder everyone working here seems incredibly happy. The view from reception is breathtaking, and at sunset on the first night we got some really incredible photos through the doors onto the small balcony at reception ... maybe everyone is so happy working here because they get to see this view every day.
 """),
         dict(h2='Rooms', id='rooms', media=[
-            dict(img='/images/dolomites/forestis/tower-suite-view.jpg', alt='The view from a tower suite at Forestis', cap='A tower suite view'),
-            dict(img='/images/dolomites/forestis/bathroom.jpg', alt='A tower suite bathroom at Forestis', cap='Tubs, walk in showers and heated floors'),
+            dict(video='/video/forestis-balcony-sunset.mp4', poster='/video/forestis-balcony-sunset-poster.jpg', alt='Video: sunset over the Dolomites from a Forestis tower suite balcony', cap='Sunset from our tower suite balcony'),
+            dict(img='/images/dolomites/forestis/bathroom.jpg', alt='A Forestis tower suite bathroom with a tub and walk in shower', cap='Tubs, walk in showers and heated floors'),
         ], body="""
 There are 62 rooms here, split between the historic building and the tower suites in the 3 towers. There's also a 5 bedroom villa at the entry, which I'll touch on below, and 2 penthouses with private pools on the roof.
 
@@ -104,7 +120,9 @@ The room itself is very Scandinavian: lots of neutrals, light wood, and glass do
 
 Since they were at capacity, I didn't get to properly see inside the suites in the historic building, but they looked spacious in their own right (I was able to sneak a glance while one was being cleaned), and I actually think those rooms are a fantastic value. If I really wanted to stay at Forestis and couldn't stretch to the tower suite, I'd be very happy in the historic lodge. The beds and sheets were super comfy, and there's a pillow menu, but one small knock is that none of the pillows were down or down alternative, and I found some of them a bit frumpy, which was kind of surprising ... certainly not a reason not to book.
 """, signup=True),
-        dict(h2='Food', id='food', img='/images/dolomites/forestis/restaurant.jpg', alt='The restaurant at Forestis with its tiered booths', cap='The cathedral style seating in the main restaurant', body="""
+        dict(h2='Food', id='food', media=[
+            dict(img='/images/dolomites/forestis/restaurant.jpg', alt='The main restaurant at Forestis with its tiered, cathedral style booths', cap='The cathedral style seating in the main restaurant'),
+        ], body="""
 We had half board, which includes breakfast and dinner in either restaurant, and across the board, everything we ate was fantastic. Breakfast is a massive buffet spread plus a la carte, inside the main restaurant where the fine dining happens ... tbh, I've never quite experienced a breakfast view like this, and the cathedral style seating of the booths is one of the most unique restaurant layouts I've ever seen. Really extraordinary.
 
 The first night, we had really delicious cocktails from the bar (which is beautifully designed), sat out by the fire pits, and then had dinner at the more casual restaurant upstairs that also serves lunch. We ordered off its menu and had a delicious dumpling soup (the broth was stellar), a pumpkin risotto, and a ribeye with potatoes. The portions are large, so keep that in mind before ordering (they will let you know too).
@@ -114,8 +132,10 @@ On the 2nd night, we did the 7 course tasting menu downstairs, and it was a fant
 If you're staying for more than 3 nights, I think you could find different things to eat across both restaurants, but as there are no other dining options nearby, it's something to be aware of.
 """),
         dict(h2='Spa', id='spa', media=[
-            dict(img='/images/dolomites/forestis/pool-dusk.jpg', alt='The pool at Forestis at dusk', cap='Both pools are heated to about 90°F'),
-            dict(img='/images/dolomites/forestis/spa-corridor.jpg', alt='A corridor in the spa at Forestis', cap='Inside the spa'),
+            dict(video='/video/forestis-pool.mp4', poster='/video/forestis-pool-poster.jpg', alt='Video: the Forestis indoor pool with light dancing on the ceiling', cap='The indoor pool, light dancing on the ceiling'),
+            dict(img='/images/dolomites/forestis/keith-indoor-pool-dusk.jpg', alt='The Forestis indoor pool at dusk, looking through the glass to the outdoor pool and the peaks', cap='Indoor to outdoor, through the glass door'),
+            dict(img='/images/dolomites/forestis/pool-dusk.jpg', alt='The Forestis outdoor pool at dusk with the Dolomites beyond', cap='Both pools are heated to about 90°F'),
+            dict(img='/images/dolomites/forestis/spa-corridor.jpg', alt='A softly lit corridor leading into the Forestis spa', cap='Inside the spa'),
         ], body="""
 This is what most people come to Forestis for, and I now completely understand why ... from the setting to the facilities to the massages, everything was truly perfect, and I can't wait to come back for another massage from Greta. There are two pools, one indoors and one outdoors (connected by a glass door), both heated to about 90°F, with plenty of seating inside and out, and ample staff going around helping guests get set up with towels and water.
 
@@ -133,6 +153,14 @@ I got to tour the 5 bedroom villa at the entry of the property, and it was truly
 
 One really important thing to note: the hotel itself is 14+ only, but children are allowed in the villa, so if you have younger kids and your heart set on Forestis, this is the way to do it. More on the [Forestis Villa here](/forestis-villa-dolomites.html).
 """),
+        dict(h2='Forestis vs the other Dolomites hotels', id='forestis-vs', body="""
+If you're weighing Forestis against the other big names, I've done side by side breakdowns of each: [Forestis vs COMO Alpina](/forestis-vs-como-alpina.html), [Forestis vs Aman Rosa Alpina](/forestis-vs-aman-rosa-alpina.html), [Forestis vs Gardena Grödnerhof](/forestis-vs-gardena-grodnerhof.html) and [Forestis vs Miramonti](/forestis-vs-miramonti.html), plus my [full Dolomites ranking](/notes/dolomites-luxury-hotels-ranked-trip-report.html).
+
+The short version: Forestis is the one for the view, the spa, the food and switching off. If hiking or skiing out the front door is the priority, I'd look at Gardena Grödnerhof or COMO Alpina, or split your nights and do both.
+"""),
+        dict(h2='Booking Forestis', id='booking', body="""
+Since there's no room category for a higher floor or a specific tower, the request is everything here, and it's the first thing I ask for when I book clients in. I know the team personally, so I'll push for the left or middle tower on a high floor, line up a guided hike in advance if you want one, and sort out the logistics in between, whether that's the train from Venice or Munich, a private driver, or a heli transfer. It's the same rate as booking direct. [Tell me your dates](#inquire) and I'll take it from there.
+"""),
         dict(h2='In conclusion', id='conclusion', body="""
 Forestis is a fantastic property that I'd recommend without hesitation to my family, friends and clients, and it's perfect for those who want peace and quiet, wellness, great food, awe inspiring views, and to disconnect. I wouldn't come here if you're looking for the top Dolomites hikes outside your front door (granted, there are a couple of nice hikes, and you can get to great ones within 45 minutes or so with a private driver and guide).
 
@@ -144,9 +172,26 @@ Even with 1 or 2 older teens, keep in mind that each floor in the towers only ha
         ['Is Forestis adults only ?', "The hotel is for guests aged 14 and over. Children are welcome in the five bedroom Forestis Villa, which has its own pool, spa, gym and staff."],
         ['Is Forestis good for hiking or skiing ?', "It is about the spa, the view and disconnecting. There are a couple of nice hikes nearby and it is technically ski in / ski out, but for serious hiking or skiing I'd pair it with Gardena Grödnerhof or COMO Alpina."],
         ['How many nights should I stay at Forestis ?', "Two or three. There are two restaurants and nothing else nearby, so three nights is the sweet spot before moving on."],
+        ['Is Forestis worth it ?', "For the view, the spa, the food and a few days of switching off, yes. I was blown away by just about everything and would recommend it without hesitation to couples and solo travelers. If you want the top hikes or skiing out your front door, I'd look at Gardena Grödnerhof or COMO Alpina."],
+        ['Where is Forestis ?', "In South Tyrol, about 25 minutes by car above Bressanone (Brixen), facing the Odle peaks of the Dolomites."],
+        ['How do you get to Forestis ?', "Fly into Venice, Innsbruck or Bolzano. From Venice it's about a 3.5 hour train with a change in Verona, then roughly 25 minutes by car up to the hotel. There's also a direct train from Munich to Brixen (Bressanone), and a helicopter transfer is an option."],
+        ['What is included in half board at Forestis ?', "Breakfast and dinner in either restaurant. Breakfast is a big buffet plus a la carte in the main restaurant, and dinner can be the 7 course tasting menu or a la carte downstairs, or the more casual restaurant upstairs."],
+        ['How much is a massage at Forestis ?', "My 90 minute deep tissue massage was 260 euros in October 2026, which I thought was very reasonable."],
         ['Is the Forestis spa clothing optional ?', "There is a textile sauna where swimwear is required, and a larger no textiles area with saunas, steam and plunge pools, where guests are nude or wrapped in a towel, as is normal in this part of Italy."],
     ],
-    related=[['/hotels/forestis-dolomites.html', 'Full Forestis review'], ['/notes/dolomites-luxury-hotels-ranked-trip-report.html', 'My Dolomites ranking'], ['/forestis-villa-dolomites.html', 'The Forestis Villa'], ['/dolomites.html', 'My Dolomites guide']],
+    extraLd=[
+        {'@context': 'https://schema.org', '@type': 'Review', 'name': 'Forestis review: two nights in the Dolomites',
+         'author': {'@type': 'Person', 'name': 'Keith Pence', 'url': 'https://suiteswithkeith.com/about.html'}, 'datePublished': DATE,
+         'publisher': {'@type': 'Organization', 'name': 'Suites With Keith', 'url': 'https://suiteswithkeith.com/'},
+         'itemReviewed': {'@type': 'Hotel', 'name': 'Forestis', 'url': 'https://suiteswithkeith.com/hotels/forestis-dolomites.html', 'image': 'https://suiteswithkeith.com/images/dolomites/forestis/tower-suite-view.jpg',
+                          'address': {'@type': 'PostalAddress', 'addressLocality': 'Brixen (Bressanone)', 'addressRegion': 'South Tyrol', 'addressCountry': 'IT'}},
+         'reviewBody': "A fantastic property I'd recommend without hesitation for peace and quiet, wellness, great food, awe inspiring views of the Odle, and a chance to disconnect. Request a high floor in the tower closest to the historic lodge."},
+        {'@context': 'https://schema.org', '@type': 'VideoObject', 'name': 'Forestis review: Sunset over the Dolomites from a Forestis tower suite balcony', 'description': 'Sunset over the Dolomites from a Forestis tower suite balcony, filmed by Keith Pence during his October 2026 stay.', 'thumbnailUrl': 'https://suiteswithkeith.com/video/forestis-balcony-sunset-poster.jpg', 'contentUrl': 'https://suiteswithkeith.com/video/forestis-balcony-sunset.mp4', 'uploadDate': '2026-12-11T00:00:00-06:00', 'duration': 'PT4S'},
+        {'@context': 'https://schema.org', '@type': 'VideoObject', 'name': 'Forestis review: The Forestis lounge, with the Dolomites peaks through the glass', 'description': 'The Forestis lounge, with the Dolomites peaks through the glass, filmed by Keith Pence during his October 2026 stay.', 'thumbnailUrl': 'https://suiteswithkeith.com/video/forestis-lounge-peaks-poster.jpg', 'contentUrl': 'https://suiteswithkeith.com/video/forestis-lounge-peaks.mp4', 'uploadDate': '2026-12-11T00:00:00-06:00', 'duration': 'PT13S'},
+        {'@context': 'https://schema.org', '@type': 'VideoObject', 'name': 'Forestis review: The Forestis indoor pool, light dancing on the ceiling', 'description': 'The Forestis indoor pool, light dancing on the ceiling, filmed by Keith Pence during his October 2026 stay.', 'thumbnailUrl': 'https://suiteswithkeith.com/video/forestis-pool-poster.jpg', 'contentUrl': 'https://suiteswithkeith.com/video/forestis-pool.mp4', 'uploadDate': '2026-12-11T00:00:00-06:00', 'duration': 'PT8S'},
+        {'@context': 'https://schema.org', '@type': 'VideoObject', 'name': 'Forestis review: Loungers on the meadow at Forestis, larches turning in October', 'description': 'Loungers on the meadow at Forestis, larches turning in October, filmed by Keith Pence during his October 2026 stay.', 'thumbnailUrl': 'https://suiteswithkeith.com/video/forestis-meadow-loungers-poster.jpg', 'contentUrl': 'https://suiteswithkeith.com/video/forestis-meadow-loungers.mp4', 'uploadDate': '2026-12-11T00:00:00-06:00', 'duration': 'PT6S'},
+    ],
+    related=[['/hotels/forestis-dolomites.html', 'My Forestis hotel page'], ['/notes/dolomites-luxury-hotels-ranked-trip-report.html', 'My Dolomites ranking'], ['/forestis-villa-dolomites.html', 'The Forestis Villa'], ['/dolomites.html', 'My Dolomites guide']],
 )
 
 EDITION = dict(

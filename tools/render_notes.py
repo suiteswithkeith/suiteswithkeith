@@ -20,6 +20,8 @@ SITE = 'https://suiteswithkeith.com'
 # Own form posting to the swk-subscribe worker. The beehiiv loader only renders one form per page
 # and the footer already has one, so a second embed in the article stays empty.
 SIGNUP_FORM = '<form data-nt-sign novalidate style="display:flex; margin:18px 0 0; max-width:460px; border:1px solid var(--ink); background:none;"><input type="email" name="email" aria-label="Email address" autocomplete="email" placeholder="Your email" required style="flex:1 1 auto; width:auto; min-width:0; margin:0; border:0; border-radius:0; box-shadow:none; background:#fff; padding:12px 14px; font:400 16px Newsreader,Georgia,serif; color:var(--ink);"><button type="submit" style="flex:0 0 auto; width:auto; margin:0; border:0; border-radius:0; background:#4A5040; color:#F2EFE6; padding:0 18px; font-family:\'Instrument Serif\',Georgia,serif; text-transform:uppercase; letter-spacing:.12em; font-size:13px; cursor:pointer;">Subscribe</button><input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute; left:-9999px; width:1px; height:1px; opacity:0;"></form><p data-nt-sign-msg aria-live="polite" style="font-size:.95rem !important; margin:10px 0 0 !important; min-height:1em; color:var(--ash) !important;"></p><script>(function(){var f=document.querySelector("form[data-nt-sign]");if(!f)return;var m=f.parentNode.querySelector("[data-nt-sign-msg]");f.addEventListener("submit",function(e){e.preventDefault();var i=f.elements.email,b=f.querySelector("button"),v=(i.value||"").trim();if(!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(v)){m.textContent="Please enter a valid email.";i.focus();return}b.disabled=true;fetch("https://swk-subscribe.keith-pence.workers.dev",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:v,source:"notes",page:location.pathname,website:f.elements.website.value})}).then(function(r){if(!r.ok)throw new Error(r.status);f.style.display="none";m.textContent="You\\u2019re in. Thank you for reading.";try{var k="swk_nl_v1",s=JSON.parse(localStorage.getItem(k)||"{}");s.subscribed=true;localStorage.setItem(k,JSON.stringify(s))}catch(x){}}).catch(function(){b.disabled=false;m.textContent="Something went wrong. Please try again."})})})();</script>'
+# Lazy-load and autoplay note videos only while on screen (same pattern as the hotel pages' in-motion rows).
+VIDEO_JS = '<script>(function(){var r=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;var vs=document.querySelectorAll(".nt-duo video[data-src]");function go(v){if(!v.src){v.src=v.dataset.src}if(!r){var p=v.play();if(p&&p.catch)p.catch(function(){})}}if(!("IntersectionObserver" in window)){vs.forEach(go);return}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)go(e.target);else if(!e.target.paused)e.target.pause()})},{rootMargin:"200px"});vs.forEach(function(v){io.observe(v)})})();</script>'
 OWN = {'notes/%s.html' % p['slug'] for p in PAGES}
 
 
@@ -89,7 +91,9 @@ def build(p):
         if s.get('media'):
             o['media'] = []
             for m in s['media']:
-                check_path(m['img'])
+                check_path(m['video'] if m.get('video') else m['img'])
+                if m.get('poster'):
+                    check_path(m['poster'])
                 o['media'].append(dict(m, **({'cap': inline(m['cap'])} if m.get('cap') else {})))
         if s.get('body'):
             o['html'] = md(s['body'])
@@ -104,6 +108,10 @@ def build(p):
         related=[[h, inline(l)] for h, l in p.get('related', [])],
         formSubject=p['formSubject'], placeholder=p['placeholder'],
     )
+    if p.get('updated'):
+        props['updated'] = p['updated']
+    if p.get('extraLd'):
+        props['extraLd'] = p['extraLd']
     for h, _ in props['related']:
         check_path(h)
     return props
@@ -116,7 +124,7 @@ def render_html(p):
     title = html.escape(p['seoTitle'], quote=True)
     ld = {
         '@context': 'https://schema.org', '@type': 'BlogPosting', 'headline': plain(p['title']),
-        'description': p['description'], 'datePublished': p['date'], 'dateModified': p['date'],
+        'description': p['description'], 'datePublished': p['date'], 'dateModified': p.get('updated') or p['date'],
         'image': SITE + p['hero'],
         'author': {'@type': 'Person', 'name': 'Keith Pence', 'url': SITE + '/about.html'},
         'publisher': {'@type': 'Organization', 'name': 'Suites With Keith', 'url': SITE + '/'},
@@ -127,6 +135,8 @@ def render_html(p):
         faq_ld = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
             {'@type': 'Question', 'name': plain(q), 'acceptedAnswer': {'@type': 'Answer', 'text': plain(a)}} for q, a in p['faq']]}
         lds += '<script type="application/ld+json">%s</script>' % json.dumps(faq_ld, ensure_ascii=False, separators=(',', ':'))
+    for x in p.get('extraLd', []):
+        lds += '<script type="application/ld+json">%s</script>' % json.dumps(x, ensure_ascii=False, separators=(',', ':'))
 
     def sub1(pat, rep, s, count=1):
         s2, n = re.subn(pat, lambda m: rep, s, count=count, flags=re.S)
@@ -159,7 +169,10 @@ def render_html(p):
             b.append('<div class="nt-duo%s"%s>' % (' one' if len(s['media']) == 1 else '', CID))
             for m in s['media']:
                 cap = '<figcaption%s>%s</figcaption>' % (CID, m['cap']) if m.get('cap') else ''
-                b.append('<figure%s><img src="%s" alt="%s" loading="lazy" decoding="async"%s>%s</figure>' % (CID, m['img'], html.escape(m['alt'], quote=True), CID, cap))
+                if m.get('video'):
+                    b.append('<figure%s><video muted loop playsinline preload="none" poster="%s" data-src="%s" aria-label="%s"%s></video>%s</figure>' % (CID, m.get('poster', ''), m['video'], html.escape(m['alt'], quote=True), CID, cap))
+                else:
+                    b.append('<figure%s><img src="%s" alt="%s" loading="lazy" decoding="async"%s>%s</figure>' % (CID, m['img'], html.escape(m['alt'], quote=True), CID, cap))
             b.append('</div>')
         if s.get('html'):
             b.append(s['html'])
@@ -174,6 +187,8 @@ def render_html(p):
         links = ' · '.join('<a href="%s"%s>%s</a>' % (h, CID, l) for h, l in p['related'])
         b.append(' <p class="nt-rel"%s><b%s>Keep reading:</b> %s</p>' % (CID, CID, links))
     b.append(' </div> </article> ')
+    if any(m.get('video') for x in p['sections'] for m in x.get('media', [])):
+        b.append(VIDEO_JS)
 
     tail = sub1(r'name="_subject" value="[^"]*"', 'name="_subject" value="%s"' % html.escape(p['formSubject'], quote=True), tail)
     tail = sub1(r'name="page" value="[^"]*"', 'name="page" value="notes/%s"' % p['slug'], tail)

@@ -1,6 +1,6 @@
 ---
 import Layout from './Layout.astro';
-const { slug, title, seoTitle, description, kicker, date, dateLabel, hero, heroAlt, deck, sections, faq = [], related = [], formSubject, placeholder } = Astro.props;
+const { slug, title, seoTitle, description, kicker, date, dateLabel, hero, heroAlt, deck, sections, faq = [], related = [], formSubject, placeholder, updated, extraLd = [] } = Astro.props;
 const signupForm = "<form data-nt-sign novalidate style=\"display:flex; margin:18px 0 0; max-width:460px; border:1px solid var(--ink); background:none;\"><input type=\"email\" name=\"email\" aria-label=\"Email address\" autocomplete=\"email\" placeholder=\"Your email\" required style=\"flex:1 1 auto; width:auto; min-width:0; margin:0; border:0; border-radius:0; box-shadow:none; background:#fff; padding:12px 14px; font:400 16px Newsreader,Georgia,serif; color:var(--ink);\"><button type=\"submit\" style=\"flex:0 0 auto; width:auto; margin:0; border:0; border-radius:0; background:#4A5040; color:#F2EFE6; padding:0 18px; font-family:'Instrument Serif',Georgia,serif; text-transform:uppercase; letter-spacing:.12em; font-size:13px; cursor:pointer;\">Subscribe</button><input type=\"text\" name=\"website\" tabindex=\"-1\" autocomplete=\"off\" aria-hidden=\"true\" style=\"position:absolute; left:-9999px; width:1px; height:1px; opacity:0;\"></form><p data-nt-sign-msg aria-live=\"polite\" style=\"font-size:.95rem !important; margin:10px 0 0 !important; min-height:1em; color:var(--ash) !important;\"></p><script>(function(){var f=document.querySelector(\"form[data-nt-sign]\");if(!f)return;var m=f.parentNode.querySelector(\"[data-nt-sign-msg]\");f.addEventListener(\"submit\",function(e){e.preventDefault();var i=f.elements.email,b=f.querySelector(\"button\"),v=(i.value||\"\").trim();if(!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(v)){m.textContent=\"Please enter a valid email.\";i.focus();return}b.disabled=true;fetch(\"https://swk-subscribe.keith-pence.workers.dev\",{method:\"POST\",headers:{\"Content-Type\":\"application/json\"},body:JSON.stringify({email:v,source:\"notes\",page:location.pathname,website:f.elements.website.value})}).then(function(r){if(!r.ok)throw new Error(r.status);f.style.display=\"none\";m.textContent=\"You\\u2019re in. Thank you for reading.\";try{var k=\"swk_nl_v1\",s=JSON.parse(localStorage.getItem(k)||\"{}\");s.subscribed=true;localStorage.setItem(k,JSON.stringify(s))}catch(x){}}).catch(function(){b.disabled=false;m.textContent=\"Something went wrong. Please try again.\"})})})();</script>";
 const ld = {
   '@context': 'https://schema.org',
@@ -8,7 +8,7 @@ const ld = {
   headline: title.replace(/&rsquo;/g, '’').replace(/&amp;/g, '&'),
   description,
   datePublished: date,
-  dateModified: date,
+  dateModified: updated || date,
   image: 'https://suiteswithkeith.com' + hero,
   author: { '@type': 'Person', name: 'Keith Pence', url: 'https://suiteswithkeith.com/about.html' },
   publisher: { '@type': 'Organization', name: 'Suites With Keith', url: 'https://suiteswithkeith.com/' },
@@ -20,6 +20,7 @@ const faqLd = faq.length ? { '@context': 'https://schema.org', '@type': 'FAQPage
 <Layout canonical={'notes/' + slug + '.html'} title={seoTitle} description={description} preload={hero} ctaLabel="Plan this trip with me">
 <script type="application/ld+json" slot="head" set:html={JSON.stringify(ld)} />
 {faqLd && <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />}
+{extraLd.map((x) => <script type="application/ld+json" slot="head" set:html={JSON.stringify(x)} />)}
 
 <header class="hero" style="min-height:min(70svh,640px);">
   <img class="hero-img" src={hero} alt={heroAlt} fetchpriority="high" />
