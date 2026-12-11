@@ -174,7 +174,7 @@ def home_section(cards_on_home, offers):
     <div class="sec-head reveal">
       <span class="eyebrow">Offers open now</span>
       <h2 class="display-l">Hotels I know, <em>running offers right now</em></h2>
-      <p class="deck" style="margin-top:16px; max-width:48ch;">Free nights, credits and upgrades at hotels I&rsquo;ve written up on this site. Book through me and you get the offer at the hotel&rsquo;s own rate, and I&rsquo;ll tell you which of my partner perks stack on top.</p>
+      <p class="deck" style="margin-top:16px; max-width:48ch;">Free nights, credits and upgrades at hotels I&rsquo;ve written up on this site. Book through me and you pay the hotel directly, at its own rate, with the offer and whichever of my partner perks stack on top.</p>
     </div>
     <div class="offer-grid">
 {cards}
