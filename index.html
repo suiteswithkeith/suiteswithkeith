@@ -38,6 +38,15 @@
 .fn-card p { margin: 0; font-size: 1.125rem; line-height: 1.6; color: var(--ash); }
 @media (hover: hover) { .fn-card:hover img { filter: brightness(1.07); } .fn-card:hover h3 { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; } }
 @media (max-width: 900px) { .fn-grid { grid-template-columns: 1fr; gap: 44px; } .fn-card img { aspect-ratio: 4 / 3; } }
+
+/* Dark bands: client reviews and the closing ask */
+#clients .proof-grid, #clients .proof + .proof, #clients .proof:nth-child(n+4) { border-color: var(--hairline-on-dark); }
+#clients .proof blockquote { color: var(--text-on-dark); }
+#clients .proof figcaption { color: var(--band-ash); }
+#clients a[href*="foratravel.com"] { color: var(--brass-light) !important; }
+#inquire .proof-line, #inquire .inquire-form label, #inquire .inquire-form .note { color: var(--band-ash); }
+#inquire .inquire-form .status { color: var(--text-on-dark); }
+#inquire .inquire-form input { background: var(--text-on-dark); color: var(--ink); border-color: transparent; }
 </style><script type="application/ld+json" data-geo>{"@context": "https://schema.org", "@type": "WebSite", "name": "Suites With Keith", "url": "https://suiteswithkeith.com/", "publisher": {"@type": "Organization", "name": "Suites With Keith", "url": "https://suiteswithkeith.com/"}, "author": {"@type": "Person", "name": "Keith Pence", "url": "https://suiteswithkeith.com/about.html"}, "inLanguage": "en"}</script>
 </head> <body> <nav class="nav nav--overlay" id="nav"> <div class="container"> <a class="wordmark" href="/index.html"><svg class="logo-mark" viewBox="0 0 200 200" width="28" height="28" aria-hidden="true"><circle cx="100" cy="100" r="94" fill="none" stroke="var(--text-on-dark)" stroke-width="2.5"></circle><text x="100" y="118" text-anchor="middle" font-size="52" letter-spacing="4" fill="var(--text-on-dark)">SWK</text></svg>Suites With Keith</a> <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button> <div class="nav-links" id="nav-links"> <a href="/services.html">Services</a> <a href="/collections.html" data-gtag-label="collections" data-gtag-location="nav">The Collections</a> <a href="/destination-guides.html" data-gtag-label="destination_guides" data-gtag-location="nav">Destination Guides</a> <a href="/rankings.html" data-gtag-label="keiths_rankings" data-gtag-location="nav">Keith's Rankings</a> <a href="/about.html">About</a> <a class="btn btn-sm nav-cta" href="#inquire" data-gtag-label="start_planning" data-gtag-location="nav">Let&rsquo;s plan your trip</a> </div> </div> </nav>
 <!-- 1 · The claim -->
@@ -255,7 +264,7 @@
 <!-- offers:end -->
 
 <!-- 4b · The clients: the panel band -->
-<section class="section section--panel" id="clients">
+<section class="section band on-shadow" id="clients">
   <div class="container">
     <div class="sec-head reveal">
       <span class="eyebrow">What clients say</span>
@@ -388,7 +397,7 @@
 </section>
 
 <!-- 7 · The ask -->
-<section class="section section--panel inquire" id="inquire">
+<section class="section band on-shadow inquire" id="inquire">
   <div class="container">
     <img class="reveal" src="/images/personal/keith-headshot-square.jpg" alt="Keith Pence, luxury travel advisor" width="320" height="320" loading="lazy" decoding="async" style="display:block; width:112px; height:112px; border-radius:50%; object-fit:cover; margin:0 auto 20px;"> <span class="eyebrow reveal" style="display:block; margin-bottom:16px;">One question</span>
     <h2 class="display-l reveal">Where and when?</h2>
