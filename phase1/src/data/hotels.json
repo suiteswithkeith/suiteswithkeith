@@ -5523,7 +5523,7 @@
    },
    {
     "b": "The Junior Suite Al Lago is the one.",
-    "t": "It opens right toward the water. It's the room I show in my <a href=\"../sample-proposal-lake-como.html\">Lake Como proposal</a> for milestone trips. Rooms in the Palazzo and the lakeside rooms are generously sized; rooms elsewhere can be small, and because this is a terraced garden property, most rooms see the lake in the distance rather than up close."
+    "t": "It opens right toward the water. It's the room I show in my <a href=\"../sample-proposal-lake-como.html\">Lake Como proposal</a> for milestone trips. The 24 rooms sit in three buildings: the grand Villa, the cozier and more private Palazz, and four rooms at Casa al Lago by the water. Because this is a terraced garden property, only Casa al Lago and the Villa&rsquo;s lake-view rooms have the water up close; the rest see the lake in the distance. <a href=\"#rooms\">See the rooms by building</a>."
    },
    {
     "b": "Only guests get in.",
@@ -5599,6 +5599,7 @@
   "perks_list": [
    "Upgrade on arrival, subject to availability",
    "Daily breakfast for up to two guests per bedroom, served in the restaurant",
+   "$100 resort or hotel credit to use during the stay",
    "Early Check-In / Late Check-Out, subject to availability"
   ],
   "signature_suite": {
@@ -10048,8 +10049,8 @@
   "rank_href": "lake-como-hotels-ranked.html",
   "stat1_num": "5",
   "stat1_label": "Restaurants In A Fun Hotel With Lots To Explore",
-  "stat2_num": "80",
-  "stat2_label": "Rooms, Reworked For More Suites",
+  "stat2_num": "77",
+  "stat2_label": "Rooms And Suites",
   "know_heading": "The Fine Print, From Your Advisor",
   "cta_line": "Grand Hotel Tremezzo is a fun hotel in the best spot on the lake. Let me find you the right lake-view room, time it to the right season, and arrange the boat from Como.",
   "intro": [
