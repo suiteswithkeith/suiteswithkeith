@@ -1,17 +1,18 @@
 [
   {
-    "kind": "collection",
-    "id": "dorchester-collection",
-    "hotel": "Dorchester Collection",
-    "place": "London · Paris · Rome",
+    "slug": "the-dorchester-london",
+    "hotel": "The Dorchester",
+    "place": "London",
+    "region": "London",
     "benefit": "Guaranteed 8am check-in and 8pm check-out, or the fourth night free",
-    "conditions": "At 45 Park Lane, Le Meurice, Hôtel Plaza Athénée and Hotel Eden. One or the other, not both; which applies depends on the hotel",
+    "conditions": "Most US overnight flights land in London before noon. Here your room is guaranteed from 8am. Or take the fourth night free instead; one or the other, not both",
     "book_by": "2027-03-31",
     "travel_end": null,
-    "image": "/images/hotels/hotel-plaza-athenee-paris/eiffel-balcony.jpg",
+    "image": "/images/hotels/the-dorchester/exterior-night.jpg",
     "collection": "Dorchester Collection",
-    "order": 1,
-    "home_only": true
+    "lat": 51.5073,
+    "lng": -0.1522,
+    "order": 1
   },
   {
     "slug": "one-and-only-kea",
@@ -195,7 +196,6 @@
     "travel_end": null,
     "fora_deal_id": "019e987e-5d1f-7433-8220-3671dec4eacd",
     "image": "/images/hotels/claridges/exterior-christmas.jpg",
-    "order": 4,
     "lat": 51.5125,
     "lng": -0.1478
   },
@@ -267,7 +267,8 @@
     "fora_deal_id": "01a1f99d-0891-74d2-a1d6-9555b0608182",
     "image": "/images/hotels/le-bristol-paris/facade.jpg",
     "lat": 48.8717,
-    "lng": 2.3147
+    "lng": 2.3147,
+    "order": 4
   },
   {
     "slug": "the-peninsula-paris",
