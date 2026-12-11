@@ -126,8 +126,8 @@
 
 <!-- offers:start -->
 <style>.offer-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 32px; }
-.offer { display: flex; flex-direction: column; gap: 10px; margin: 0; }
-.offer[hidden] { display: none; }
+.offer { display: flex; flex-direction: column; gap: 10px; margin: 0; scroll-margin-top: 90px; }
+.offer[hidden], [data-offer-group][hidden] { display: none; }
 .offer-img { display: block; }
 .offer-img img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; margin-bottom: 8px; transition: filter var(--dur-2) var(--ease); }
 .offer-meta { font-family: var(--stamp); font-size: 13px; letter-spacing: .2em; text-transform: uppercase; color: var(--ash); }
@@ -141,10 +141,22 @@
 .offer-actions a:hover { color: var(--ink); }
 .offer-fine { margin: 34px 0 0; max-width: 70ch; font-size: .95rem; line-height: 1.6; color: var(--ash); }
 .offer-region { margin: clamp(48px, 6vw, 72px) 0 26px; padding-top: 22px; border-top: 1px solid var(--hairline-firm); font-family: var(--stamp); font-size: 13px; letter-spacing: .2em; text-transform: uppercase; color: var(--brass); font-weight: 400; }
-.offer-region:first-of-type { margin-top: 0; }
+[data-offer-group]:first-of-type .offer-region, .offer-filtered .offer-region { margin-top: 0; }
+.offer-browse { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 22px; margin-top: 38px; padding-top: 22px; border-top: 1px solid var(--hairline); }
+.offer-browse > span { font-family: var(--stamp); font-size: 13px; letter-spacing: .2em; text-transform: uppercase; color: var(--ash); }
+.offer-browse a { font-family: var(--stamp); font-size: 13px; letter-spacing: .2em; text-transform: uppercase; color: var(--brass); text-decoration: none; white-space: nowrap; }
+.offer-browse a:hover { color: var(--ink); }
+.offer-browse a small { font-size: 11px; opacity: .65; margin-left: 4px; letter-spacing: .1em; }
+.offer-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 clamp(36px, 5vw, 56px); }
+.offer-chips button { font-family: var(--stamp); font-size: 12px; letter-spacing: .18em; text-transform: uppercase; border: 1px solid var(--brass); background: transparent; color: var(--brass); padding: 10px 16px; cursor: pointer; white-space: nowrap; transition: background .2s, color .2s; }
+.offer-chips button small { font-size: 11px; opacity: .65; margin-left: 6px; letter-spacing: .1em; }
+.offer-chips button:hover { background: rgba(190,151,90,.08); }
+.offer-chips button[aria-pressed="true"] { background: #4A5040; border-color: #4A5040; color: #F2EFE6; }
+.offer-chips button:focus-visible { outline: 2px solid var(--brass); outline-offset: 2px; }
+.offer-views { margin: 0 0 22px; }
 @media (hover: hover) { .offer-img:hover img { filter: brightness(1.07); } .offer h3 a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; } }
 @media (max-width: 1000px) { .offer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 640px) { .offer-grid { grid-template-columns: 1fr; gap: 48px; } }</style>
+@media (max-width: 640px) { .offer-grid { grid-template-columns: 1fr; gap: 48px; } .offer-chips button { padding: 9px 12px; font-size: 11px; } }</style>
 <section class="section" id="offers" data-offers-section>
   <div class="container">
     <div class="sec-head reveal">
@@ -153,7 +165,19 @@
       <p class="deck" style="margin-top:16px; max-width:48ch;">Free nights, credits and upgrades at hotels I&rsquo;ve written up on this site. Book through me and you get the offer at the hotel&rsquo;s own rate, and I&rsquo;ll tell you which of my partner perks stack on top.</p>
     </div>
     <div class="offer-grid">
-      <article class="offer reveal" data-expires="2027-10-31">
+      <article class="offer reveal" data-expires="2027-03-31">
+        <a class="offer-img" href="/offers.html?d=dorchester-collection" tabindex="-1" aria-hidden="true"><img src="/images/hotels/hotel-plaza-athenee-paris/eiffel-balcony.jpg" alt="" width="1200" height="900" loading="lazy" decoding="async"></a>
+        <span class="offer-meta">London · Paris · Rome</span>
+        <h3><a href="/offers.html?d=dorchester-collection">Dorchester Collection</a></h3>
+        <p class="offer-benefit">Guaranteed 8am check-in and 8pm check-out, or the fourth night free</p>
+        <p class="offer-terms">At 45 Park Lane, Le Meurice, Hôtel Plaza Athénée and Hotel Eden. One or the other, not both; which applies depends on the hotel</p>
+        <p class="offer-deadline">Book by Mar 31, 2027</p>
+        <div class="offer-actions">
+          <a href="#inquire" data-offer="Dorchester Collection: Guaranteed 8am check-in and 8pm check-out, or the fourth night free" data-gtag-label="offer_ask" data-gtag-location="home_offers">Ask me about it &rarr;</a>
+          <a href="/offers.html?d=dorchester-collection" data-gtag-label="offer_collection" data-gtag-location="home_offers">See the hotels &rarr;</a>
+        </div>
+      </article>
+      <article class="offer reveal" id="offer-one-and-only-kea" data-region="greece" data-expires="2027-10-31">
         <a class="offer-img" href="/hotels/one-and-only-kea.html" tabindex="-1" aria-hidden="true"><img src="/images/hotels/one-and-only-kea-1.jpg" alt="" width="1200" height="900" loading="lazy" decoding="async"></a>
         <span class="offer-meta">Kea</span>
         <h3><a href="/hotels/one-and-only-kea.html">One&amp;Only Kea Island</a></h3>
@@ -165,7 +189,7 @@
           <a href="/hotels/one-and-only-kea.html" data-gtag-label="offer_review" data-gtag-location="home_offers">My write-up &rarr;</a>
         </div>
       </article>
-      <article class="offer reveal" data-expires="2027-01-07">
+      <article class="offer reveal" id="offer-rosewood-castiglion-del-bosco-tuscany" data-region="italy" data-expires="2027-01-07">
         <a class="offer-img" href="/hotels/rosewood-castiglion-del-bosco-tuscany.html" tabindex="-1" aria-hidden="true"><img src="/images/destinations/rosewood-castiglion.jpg" alt="" width="1200" height="900" loading="lazy" decoding="async"></a>
         <span class="offer-meta">Tuscany</span>
         <h3><a href="/hotels/rosewood-castiglion-del-bosco-tuscany.html">Rosewood Castiglion del Bosco</a></h3>
@@ -177,7 +201,7 @@
           <a href="/hotels/rosewood-castiglion-del-bosco-tuscany.html" data-gtag-label="offer_review" data-gtag-location="home_offers">My write-up &rarr;</a>
         </div>
       </article>
-      <article class="offer reveal" data-expires="2027-04-30">
+      <article class="offer reveal" id="offer-claridges-london" data-region="london" data-expires="2027-04-30">
         <a class="offer-img" href="/hotels/claridges-london.html" tabindex="-1" aria-hidden="true"><img src="/images/hotels/claridges/exterior-christmas.jpg" alt="" width="1200" height="900" loading="lazy" decoding="async"></a>
         <span class="offer-meta">London</span>
         <h3><a href="/hotels/claridges-london.html">Claridge’s</a></h3>
@@ -189,19 +213,7 @@
           <a href="/hotels/claridges-london.html" data-gtag-label="offer_review" data-gtag-location="home_offers">My write-up &rarr;</a>
         </div>
       </article>
-      <article class="offer reveal" data-expires="2027-03-31">
-        <a class="offer-img" href="/hotels/le-bristol-paris.html" tabindex="-1" aria-hidden="true"><img src="/images/hotels/le-bristol-paris/facade.jpg" alt="" width="1200" height="900" loading="lazy" decoding="async"></a>
-        <span class="offer-meta">Paris</span>
-        <h3><a href="/hotels/le-bristol-paris.html">Le Bristol</a></h3>
-        <p class="offer-benefit">Fourth night free</p>
-        <p class="offer-terms">Minimum 4 nights, once per stay, breakfast not included; blackouts Dec 28 and Jan 23–27, 2027</p>
-        <p class="offer-deadline">Book by Mar 31, 2027</p>
-        <div class="offer-actions">
-          <a href="#inquire" data-offer="Le Bristol: Fourth night free" data-gtag-label="offer_ask" data-gtag-location="home_offers">Ask me about it &rarr;</a>
-          <a href="/hotels/le-bristol-paris.html" data-gtag-label="offer_review" data-gtag-location="home_offers">My write-up &rarr;</a>
-        </div>
-      </article>
-      <article class="offer reveal" data-expires="2027-03-31">
+      <article class="offer reveal" id="offer-meadowood-napa-valley" data-region="united-states" data-expires="2027-03-31">
         <a class="offer-img" href="/hotels/meadowood-napa-valley.html" tabindex="-1" aria-hidden="true"><img src="/images/napa/meadowood-1.jpg" alt="" width="1200" height="900" loading="lazy" decoding="async"></a>
         <span class="offer-meta">Napa Valley</span>
         <h3><a href="/hotels/meadowood-napa-valley.html">Meadowood</a></h3>
@@ -213,7 +225,7 @@
           <a href="/hotels/meadowood-napa-valley.html" data-gtag-label="offer_review" data-gtag-location="home_offers">My write-up &rarr;</a>
         </div>
       </article>
-      <article class="offer reveal" data-expires="2027-12-31">
+      <article class="offer reveal" id="offer-capella-kyoto" data-region="japan" data-expires="2027-12-31">
         <a class="offer-img" href="/hotels/capella-kyoto.html" tabindex="-1" aria-hidden="true"><img src="/images/destinations/capella-kyoto.jpg" alt="" width="1200" height="900" loading="lazy" decoding="async"></a>
         <span class="offer-meta">Kyoto</span>
         <h3><a href="/hotels/capella-kyoto.html">Capella Kyoto</a></h3>
@@ -226,7 +238,18 @@
         </div>
       </article>
     </div>
-    <p class="reveal" style="margin-top:34px;"><a class="link-stamp" href="/offers.html" data-gtag-label="all_offers" data-gtag-location="home_offers">All 28 current offers &rarr;</a></p>
+    <nav class="offer-browse reveal" aria-label="Browse offers by destination">
+      <span>All 31 offers by destination</span>
+      <a href="/offers.html?d=greece" data-gtag-label="offers_destination" data-gtag-location="home_offers">Greece<small>4</small></a>
+      <a href="/offers.html?d=italy" data-gtag-label="offers_destination" data-gtag-location="home_offers">Italy<small>8</small></a>
+      <a href="/offers.html?d=london" data-gtag-label="offers_destination" data-gtag-location="home_offers">London<small>6</small></a>
+      <a href="/offers.html?d=paris" data-gtag-label="offers_destination" data-gtag-location="home_offers">Paris<small>6</small></a>
+      <a href="/offers.html?d=united-states" data-gtag-label="offers_destination" data-gtag-location="home_offers">United States<small>4</small></a>
+      <a href="/offers.html?d=maldives" data-gtag-label="offers_destination" data-gtag-location="home_offers">Maldives<small>1</small></a>
+      <a href="/offers.html?d=japan" data-gtag-label="offers_destination" data-gtag-location="home_offers">Japan<small>1</small></a>
+      <a href="/offers.html?d=south-africa" data-gtag-label="offers_destination" data-gtag-location="home_offers">South Africa<small>1</small></a>
+      <a href="/offers.html#map" data-gtag-label="offers_map" data-gtag-location="home_offers">On a map &rarr;</a>
+    </nav>
   </div>
 </section>
 <!-- offers:end -->

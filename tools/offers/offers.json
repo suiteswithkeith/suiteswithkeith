@@ -1,5 +1,19 @@
 [
   {
+    "kind": "collection",
+    "id": "dorchester-collection",
+    "hotel": "Dorchester Collection",
+    "place": "London · Paris · Rome",
+    "benefit": "Guaranteed 8am check-in and 8pm check-out, or the fourth night free",
+    "conditions": "At 45 Park Lane, Le Meurice, Hôtel Plaza Athénée and Hotel Eden. One or the other, not both; which applies depends on the hotel",
+    "book_by": "2027-03-31",
+    "travel_end": null,
+    "image": "/images/hotels/hotel-plaza-athenee-paris/eiffel-balcony.jpg",
+    "collection": "Dorchester Collection",
+    "order": 1,
+    "home_only": true
+  },
+  {
     "slug": "one-and-only-kea",
     "hotel": "One&Only Kea Island",
     "place": "Kea",
@@ -9,8 +23,10 @@
     "book_by": "2027-10-31",
     "travel_end": null,
     "fora_deal_id": "01a21456-07bb-7033-9d5a-8790ca780b8a",
-    "order": 1,
-    "image": "/images/hotels/one-and-only-kea-1.jpg"
+    "image": "/images/hotels/one-and-only-kea-1.jpg",
+    "order": 2,
+    "lat": 37.597,
+    "lng": 24.304
   },
   {
     "slug": "canaves-epitome-santorini",
@@ -22,7 +38,9 @@
     "book_by": "2027-10-31",
     "travel_end": null,
     "fora_deal_id": "01a1894e-7b3f-73f0-99ec-e0d4dd0d13db",
-    "image": "/images/hotels/canaves-epitome/pool-terrace-sunset.jpg"
+    "image": "/images/hotels/canaves-epitome/pool-terrace-sunset.jpg",
+    "lat": 36.4639,
+    "lng": 25.373
   },
   {
     "slug": "one-and-only-aesthesis-athens",
@@ -34,7 +52,9 @@
     "book_by": "2027-10-27",
     "travel_end": "2027-10-31",
     "fora_deal_id": "01a18892-cea7-79a2-92a9-5eea1a80e125",
-    "image": "/images/hotels/one-and-only-aesthesis-athens/fora-01.jpg"
+    "image": "/images/hotels/one-and-only-aesthesis-athens/fora-01.jpg",
+    "lat": 37.8662,
+    "lng": 23.7455
   },
   {
     "slug": "four-seasons-astir-palace-athens",
@@ -46,7 +66,9 @@
     "book_by": "2028-03-31",
     "travel_end": null,
     "fora_deal_id": "01a1f47c-1f57-7a93-87a2-35eccafdbfb4",
-    "image": "/images/hotels/astirpalace-1.jpg"
+    "image": "/images/hotels/astirpalace-1.jpg",
+    "lat": 37.8015,
+    "lng": 23.779
   },
   {
     "slug": "rosewood-castiglion-del-bosco-tuscany",
@@ -58,8 +80,10 @@
     "book_by": "2027-01-07",
     "travel_end": "2027-12-31",
     "fora_deal_id": "01a2140a-a725-7632-b4ea-f41a9f691afc",
-    "order": 2,
-    "image": "/images/destinations/rosewood-castiglion.jpg"
+    "image": "/images/destinations/rosewood-castiglion.jpg",
+    "order": 3,
+    "lat": 43.105,
+    "lng": 11.433
   },
   {
     "slug": "villa-d-este-lake-como",
@@ -71,7 +95,9 @@
     "book_by": "2027-03-30",
     "travel_end": "2027-03-31",
     "fora_deal_id": "01a1cbc5-e174-77f1-b747-4dbde8aebee4",
-    "image": "/images/hotels/villa-d-este/gardens-lake.jpg"
+    "image": "/images/hotels/villa-d-este/gardens-lake.jpg",
+    "lat": 45.8436,
+    "lng": 9.076
   },
   {
     "slug": "six-senses-rome",
@@ -83,7 +109,9 @@
     "book_by": "2027-01-31",
     "travel_end": "2027-03-31",
     "fora_deal_id": "01a1ea75-5a13-7e01-846f-b45046ec2b19",
-    "image": "/images/hotels/six-senses-rome/rooftop-notos.jpg"
+    "image": "/images/hotels/six-senses-rome/rooftop-notos.jpg",
+    "lat": 41.8986,
+    "lng": 12.4826
   },
   {
     "slug": "bulgari-hotel-rome",
@@ -95,7 +123,9 @@
     "book_by": "2027-03-26",
     "travel_end": "2027-03-31",
     "fora_deal_id": "01a19c94-950d-7f31-8985-39defa663bd2",
-    "image": "/images/hotels/bulgari-rome/rooftop-arches.jpg"
+    "image": "/images/hotels/bulgari-rome/rooftop-arches.jpg",
+    "lat": 41.906,
+    "lng": 12.476
   },
   {
     "slug": "hotel-de-russie-rome",
@@ -107,7 +137,9 @@
     "book_by": "2027-03-19",
     "travel_end": null,
     "fora_deal_id": "01a1d742-a065-7b60-aa26-1e772d99449f",
-    "image": "/images/hotels/de-russie/bedroom.jpg"
+    "image": "/images/hotels/de-russie/bedroom.jpg",
+    "lat": 41.91,
+    "lng": 12.4765
   },
   {
     "slug": "hotel-eden-rome",
@@ -119,7 +151,10 @@
     "book_by": "2027-03-31",
     "travel_end": null,
     "fora_deal_id": "01a0a71e-869a-7f20-b129-260783de007c",
-    "image": "/images/destinations/hotel-eden.jpg"
+    "image": "/images/destinations/hotel-eden.jpg",
+    "collection": "Dorchester Collection",
+    "lat": 41.907,
+    "lng": 12.4875
   },
   {
     "slug": "four-seasons-hotel-firenze",
@@ -131,7 +166,9 @@
     "book_by": "2029-12-31",
     "travel_end": null,
     "fora_deal_id": "01a1f47b-de4a-7870-8bb2-8e04713d2e03",
-    "image": "/images/hotels/fs-firenze-courtyard.jpg"
+    "image": "/images/hotels/fs-firenze-courtyard.jpg",
+    "lat": 43.779,
+    "lng": 11.265
   },
   {
     "slug": "airelles-palladio-venice",
@@ -143,7 +180,9 @@
     "book_by": "2026-12-31",
     "travel_end": null,
     "fora_deal_id": "019a9954-75d1-7e31-9a34-13c4bb697396",
-    "image": "/images/hotels/airelles-palladio-venice/garden-pool.jpg"
+    "image": "/images/hotels/airelles-palladio-venice/garden-pool.jpg",
+    "lat": 45.427,
+    "lng": 12.341
   },
   {
     "slug": "claridges-london",
@@ -155,8 +194,10 @@
     "book_by": "2027-04-30",
     "travel_end": null,
     "fora_deal_id": "019e987e-5d1f-7433-8220-3671dec4eacd",
-    "order": 3,
-    "image": "/images/hotels/claridges/exterior-christmas.jpg"
+    "image": "/images/hotels/claridges/exterior-christmas.jpg",
+    "order": 4,
+    "lat": 51.5125,
+    "lng": -0.1478
   },
   {
     "slug": "connaught-london",
@@ -168,7 +209,9 @@
     "book_by": "2027-04-30",
     "travel_end": null,
     "fora_deal_id": "01a1f99d-0895-7f23-9b03-fc95e3170fb8",
-    "image": "/images/hotels/the-connaught/exterior-christmas.jpg"
+    "image": "/images/hotels/the-connaught/exterior-christmas.jpg",
+    "lat": 51.5101,
+    "lng": -0.1497
   },
   {
     "slug": "rosewood-london",
@@ -180,7 +223,9 @@
     "book_by": "2027-03-31",
     "travel_end": null,
     "fora_deal_id": "01a2140a-a725-7632-b4ea-f47161b7cc12",
-    "image": "/images/hotels/rosewood-london/exterior-christmas.jpg"
+    "image": "/images/hotels/rosewood-london/exterior-christmas.jpg",
+    "lat": 51.5176,
+    "lng": -0.1175
   },
   {
     "slug": "the-emory-london",
@@ -192,7 +237,9 @@
     "book_by": "2027-04-30",
     "travel_end": null,
     "fora_deal_id": "019e987e-4800-7a91-98a7-c8e82fcb09af",
-    "image": "/images/hotels/the-emory/suite-park-view.jpg"
+    "image": "/images/hotels/the-emory/suite-park-view.jpg",
+    "lat": 51.5016,
+    "lng": -0.1559
   },
   {
     "slug": "mandarin-oriental-mayfair-london",
@@ -204,56 +251,65 @@
     "book_by": "2027-03-31",
     "travel_end": null,
     "fora_deal_id": "01a1f548-ac78-7103-bef6-084038f94b31",
-    "image": "/images/hotels/mandarin-oriental-mayfair/hanover-bar-lounge.jpg"
+    "image": "/images/hotels/mandarin-oriental-mayfair/hanover-bar-lounge.jpg",
+    "lat": 51.5137,
+    "lng": -0.1432
   },
   {
     "slug": "le-bristol-paris",
     "hotel": "Le Bristol",
     "place": "Paris",
-    "region": "France",
+    "region": "Paris",
     "benefit": "Fourth night free",
     "conditions": "Minimum 4 nights, once per stay, breakfast not included; blackouts Dec 28 and Jan 23–27, 2027",
     "book_by": "2027-03-31",
     "travel_end": null,
     "fora_deal_id": "01a1f99d-0891-74d2-a1d6-9555b0608182",
-    "order": 4,
-    "image": "/images/hotels/le-bristol-paris/facade.jpg"
+    "image": "/images/hotels/le-bristol-paris/facade.jpg",
+    "lat": 48.8717,
+    "lng": 2.3147
   },
   {
     "slug": "the-peninsula-paris",
     "hotel": "The Peninsula Paris",
     "place": "Paris",
-    "region": "France",
+    "region": "Paris",
     "benefit": "Fourth night free",
     "conditions": "Minimum 4 consecutive nights; Deluxe Room to Rooftop Garden Suite",
     "book_by": "2027-12-31",
     "travel_end": null,
     "fora_deal_id": "01a1f99d-0896-7c31-9121-264967b6b21b",
-    "image": "/images/proposals/paris/peninsula/eiffel-terrace.jpg"
+    "image": "/images/proposals/paris/peninsula/eiffel-terrace.jpg",
+    "lat": 48.8707,
+    "lng": 2.2933
   },
   {
     "slug": "four-seasons-george-v-paris",
     "hotel": "Four Seasons George V",
     "place": "Paris",
-    "region": "France",
+    "region": "Paris",
     "benefit": "Upgrade guaranteed at booking, plus 9am check-in",
     "conditions": "Superior to Deluxe Room; 9am check-in in all rooms and suites; blackouts may apply",
     "book_by": "2027-04-30",
     "travel_end": null,
     "fora_deal_id": "01a13b03-beec-76f3-b83e-413e62ee62e2",
-    "image": "/images/hotels/four-seasons-george-v-paris/courtyard-table.jpg"
+    "image": "/images/hotels/four-seasons-george-v-paris/courtyard-table.jpg",
+    "lat": 48.8689,
+    "lng": 2.3007
   },
   {
     "slug": "cheval-blanc-paris",
     "hotel": "Cheval Blanc Paris",
     "place": "Paris",
-    "region": "France",
+    "region": "Paris",
     "benefit": "Upgrade guaranteed, or Louis Vuitton teatime in suites",
     "conditions": "Minimum 2 nights; Deluxe to Deluxe Pont Neuf; Junior Suite Seine and up get teatime and a gallery tour",
     "book_by": "2027-03-31",
     "travel_end": null,
     "fora_deal_id": "01a1f99d-088e-71f2-aa84-2f31d5100612",
-    "image": "/images/hotels/cheval-blanc-paris/pont-neuf-view.jpg"
+    "image": "/images/hotels/cheval-blanc-paris/pont-neuf-view.jpg",
+    "lat": 48.859,
+    "lng": 2.3424
   },
   {
     "slug": "meadowood-napa-valley",
@@ -265,8 +321,10 @@
     "book_by": "2027-03-31",
     "travel_end": null,
     "fora_deal_id": "01a164de-6a37-7a41-8ee3-6cc873f52b2c",
+    "image": "/images/napa/meadowood-1.jpg",
     "order": 5,
-    "image": "/images/napa/meadowood-1.jpg"
+    "lat": 38.5205,
+    "lng": -122.463
   },
   {
     "slug": "four-seasons-napa-valley",
@@ -278,7 +336,9 @@
     "book_by": "2027-12-28",
     "travel_end": "2027-12-31",
     "fora_deal_id": "01a0cf79-9555-7f52-bf3b-a645cfd3b633",
-    "image": "/images/napa/four-seasons-1.jpg"
+    "image": "/images/napa/four-seasons-1.jpg",
+    "lat": 38.5785,
+    "lng": -122.5645
   },
   {
     "slug": "stanly-ranch-napa",
@@ -290,7 +350,9 @@
     "book_by": "2027-03-31",
     "travel_end": null,
     "fora_deal_id": "01a2613d-e397-72d3-a4be-3086b11cb7e0",
-    "image": "/images/napa/stanly-ranch.jpg"
+    "image": "/images/napa/stanly-ranch.jpg",
+    "lat": 38.2505,
+    "lng": -122.307
   },
   {
     "slug": "amangiri-utah",
@@ -302,7 +364,9 @@
     "book_by": "2027-07-31",
     "travel_end": null,
     "fora_deal_id": "01a164de-1b50-7870-bb5c-67d0992a6831",
-    "image": "/images/pools/amangiri.jpg"
+    "image": "/images/pools/amangiri.jpg",
+    "lat": 37.0157,
+    "lng": -111.6099
   },
   {
     "slug": "capella-kyoto",
@@ -315,7 +379,9 @@
     "travel_end": null,
     "fora_deal_id": "01a1f99d-088d-7093-a444-b227dfcc40bf",
     "image": "/images/destinations/capella-kyoto.jpg",
-    "order": 6
+    "order": 6,
+    "lat": 34.9988,
+    "lng": 135.7722
   },
   {
     "slug": "cheval-blanc-randheli-maldives",
@@ -327,18 +393,67 @@
     "book_by": "2027-12-19",
     "travel_end": null,
     "fora_deal_id": "01a1f99d-088e-71f2-aa84-2f4db93026f6",
-    "image": "/images/tennis/cheval-blanc-randheli.avif"
+    "image": "/images/tennis/cheval-blanc-randheli.avif",
+    "lat": 5.6766,
+    "lng": 73.3793
   },
   {
     "slug": "royal-malewane-south-africa",
     "hotel": "Royal Malewane",
     "place": "Greater Kruger",
-    "region": "Africa",
+    "region": "South Africa",
     "benefit": "Fifth night free across two lodges",
     "conditions": "5 nights over two or more Royal Malewane lodges; blackout Dec 20, 2026–Jan 5, 2027",
     "book_by": "2027-02-28",
     "travel_end": null,
     "fora_deal_id": "01a1f99d-0894-7ed1-9cd4-58cde4a589fe",
-    "image": "/images/destinations/royal-malewane.jpg"
+    "image": "/images/destinations/royal-malewane.jpg",
+    "lat": -24.43,
+    "lng": 31.15
+  },
+  {
+    "slug": "45-park-lane-london",
+    "hotel": "45 Park Lane",
+    "place": "London",
+    "region": "London",
+    "benefit": "Fourth night free",
+    "conditions": "Minimum 4 nights, up to 28; every room except the Penthouse Terrace Suite; new bookings only",
+    "book_by": "2027-06-12",
+    "travel_end": null,
+    "image": "/images/hotels/45-park-lane/exterior-night.jpg",
+    "collection": "Dorchester Collection",
+    "fora_deal_id": "01a2140a-a724-7883-82ce-8c46b0a52d39",
+    "lat": 51.5062,
+    "lng": -0.1519
+  },
+  {
+    "slug": "le-meurice-paris",
+    "hotel": "Le Meurice",
+    "place": "Paris",
+    "region": "Paris",
+    "benefit": "Fourth night free, or guaranteed 8am check-in and 8pm check-out",
+    "conditions": "One or the other, not both. 8am/8pm runs through Mar 31, 2027 and excludes Signature Suites; blackouts apply",
+    "book_by": "2027-12-31",
+    "travel_end": null,
+    "image": "/images/hotels/le-meurice-paris/belle-etoile-terrace.jpg",
+    "collection": "Dorchester Collection",
+    "fora_deal_id": "01a2140a-a724-7883-82ce-8ce396e8b207",
+    "lat": 48.8651,
+    "lng": 2.3283
+  },
+  {
+    "slug": "hotel-plaza-athenee-paris",
+    "hotel": "Hôtel Plaza Athénée",
+    "place": "Paris",
+    "region": "Paris",
+    "benefit": "Fourth night free, or guaranteed 8am check-in and 8pm check-out",
+    "conditions": "One or the other, not both. 8am/8pm runs through Mar 31, 2027 and excludes Signature Suites; blackouts apply",
+    "book_by": "2027-12-31",
+    "travel_end": null,
+    "image": "/images/hotels/hotel-plaza-athenee-paris/eiffel-balcony.jpg",
+    "collection": "Dorchester Collection",
+    "fora_deal_id": "01a2140a-a724-7883-82ce-8cade871acc3",
+    "lat": 48.8662,
+    "lng": 2.3044
   }
 ]
