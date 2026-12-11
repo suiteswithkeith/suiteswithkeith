@@ -252,7 +252,7 @@ def page(offers, today):
     tail = tail.replace("If one of these started an idea, I&#39;d love to build the itinerary around you",
                         "Want one of these for your dates?")
     tail = tail.replace("Tell me where and when, and I’ll take it from there.",
-                        "Tell me the hotel and roughly when. I&rsquo;ll check the offer, my perks and the rate, and come back with what you&rsquo;d actually pay.")
+                        "Know where you want to stay and roughly when? Send me the hotel and your dates. Booking through me is complimentary, and the rate is the same as booking direct, sometimes better, with my perks on top.")
     tail = tail.replace('placeholder="The Cyclades in June"', 'placeholder="Le Meurice in May"')
     tail = tail.replace('<input type="text" name="_gotcha"',
                         '<input type="hidden" name="offer" value=""> <input type="text" name="_gotcha"', 1)
