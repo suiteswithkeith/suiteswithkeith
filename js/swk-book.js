@@ -273,6 +273,17 @@
           '<p>' + quotes[pick][0] + '</p>' +
           '<figcaption>' + quotes[pick][1] + '</figcaption>' +
         '</figure>';
+      /* Pages with their own "Book either through me" perks section already make
+         this case, hotel by hotel: skip the band there and hang the client quote
+         under those perks instead, so it isn't said twice. */
+      var perks = document.querySelector('#perks .vs-perks');
+      if (perks) {
+        var holder = document.createElement('div');
+        holder.style.marginTop = '40px';
+        holder.innerHTML = quote;
+        perks.parentNode.appendChild(holder);
+        return finishVersus();
+      }
       var section = document.createElement('section');
       section.className = 'section swkv' + (afterQuestion ? '' : ' swkv-tight');
       section.innerHTML =
@@ -301,7 +312,11 @@
       host.parentNode.insertBefore(section, host.nextSibling);
     }
 
-    /* 3 · the phone sticky button */
+    finishVersus();
+  }
+
+  /* 3 · the phone sticky button */
+  function finishVersus() {
     var sticky = document.querySelector('.sticky-cta');
     if (sticky) {
       sticky.textContent = 'Booking one of these? Ask me';
