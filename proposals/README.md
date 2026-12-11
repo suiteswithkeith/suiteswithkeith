@@ -23,8 +23,8 @@ tell Keith — that's a different setup (client-side encryption or Cloudflare Ac
 
 ## Adding a new client proposal
 
-1. Start from `sample-proposal.html` in the site root — it's the master template
-   (cover → overview → itinerary spreads → comparison → closing).
+1. Start from a recent proposal in this folder. The public samples in the site root
+   (`sample-proposal-*.html`, linked from services.html) are anonymized copies of real ones.
 2. Fill in the real content, resort photos (drop them in `images/proposals/` or a
    per-client subfolder), dates and pricing.
 3. Remove the `.pr-sample-note` bar at the top, and set the cover's "Prepared For" name
@@ -33,7 +33,7 @@ tell Keith — that's a different setup (client-side encryption or Cloudflare Ac
    ```html
    <meta name="robots" content="noindex, nofollow">
    ```
-   (The public sample does **not** have this — private ones **must**.)
+   (The public samples carry it too.)
 5. Save it here with a random filename, e.g.:
    ```
    proposals/8f3a9c2e7b1d4a6f.html
