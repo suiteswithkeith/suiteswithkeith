@@ -313,7 +313,7 @@ h1,h2,h3{font-optical-sizing:none;font-variation-settings:'opsz' 24}
 
 <script type="module">
 const a=document.getElementById("nav-toggle"),l=document.getElementById("nav");a?.addEventListener("click",()=>{const e=l.classList.toggle("open");a.setAttribute("aria-expanded",String(e))});
-const i=new IntersectionObserver(e=>{e.forEach(n=>{n.isIntersecting&&(n.target.classList.add("on"),i.unobserve(n.target))})},{threshold:.15});
+const i=new IntersectionObserver(e=>{e.forEach(n=>{n.isIntersecting&&(n.target.classList.add("on"),i.unobserve(n.target))})},{threshold:0});
 document.querySelectorAll(".reveal").forEach((e,n)=>{e.style.transitionDelay=Math.min(n%5,4)*90+"ms",i.observe(e)});
 const t=document.querySelector(".gj-form");
 if(t){

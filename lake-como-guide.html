@@ -291,7 +291,7 @@ textarea.lc-field{padding:14px 16px;min-height:96px;resize:vertical}
 
 <script type="module">
 const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const i=new IntersectionObserver(e=>{e.forEach(n=>{n.isIntersecting&&(n.target.classList.add("on"),i.unobserve(n.target))})},{threshold:.15});
+const i=new IntersectionObserver(e=>{e.forEach(n=>{n.isIntersecting&&(n.target.classList.add("on"),i.unobserve(n.target))})},{threshold:0});
 document.querySelectorAll(".reveal").forEach((e,n)=>{if(rm){e.classList.add("on");return}e.style.transitionDelay=Math.min(n%5,4)*90+"ms",i.observe(e)});
 const ev=(name,p)=>window.gtag&&gtag('event',name,Object.assign({page_path:location.pathname},p||{}));
 
