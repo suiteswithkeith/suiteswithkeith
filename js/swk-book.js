@@ -185,7 +185,14 @@
       em.textContent = 'This hotel';
     }
 
-    inquire.parentNode.insertBefore(section, inquire);
+    /* pages mark where the card belongs (right after the head-to-heads);
+       otherwise it sits just above the inquiry form */
+    var slot = document.getElementById('swk-portal-slot');
+    if (slot && slot.parentNode) {
+      slot.parentNode.replaceChild(section, slot);
+    } else {
+      inquire.parentNode.insertBefore(section, inquire);
+    }
   }
 
   /* Head-to-head pages (/x-vs-y.html): readers get their answer from the
