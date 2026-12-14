@@ -1,0 +1,297 @@
+{
+ "45 Park Lane": {
+  "src": "/images/hotels/45-park-lane/exterior-night.jpg",
+  "w": 1066,
+  "h": 1600,
+  "pos": "50% 45%",
+  "alt": "The curved facade of 45 Park Lane lit up at night in Mayfair",
+  "own": true,
+  "left": {
+   "src": "/images/hotels/45-park-lane/suite-park-view.jpg",
+   "w": 1600,
+   "h": 1066,
+   "pos": "40% 50%",
+   "alt": "A 45 Park Lane suite living room with windows over Hyde Park",
+   "own": true
+  },
+  "confidence": "solid",
+  "note": "Keith's night exterior, sharp, same as review hero; lower-left is dark street."
+ },
+ "Dorchester": {
+  "src": "/images/hotels/the-dorchester/exterior-night.jpg",
+  "w": 1400,
+  "h": 933,
+  "pos": "50% 50%",
+  "alt": "The Dorchester facade at night with its name sign and Christmas trees above the entrance",
+  "own": true,
+  "left": {
+   "src": "/images/hotels/the-dorchester/exterior-entrance.jpg",
+   "w": 1400,
+   "h": 933,
+   "pos": "45% 50%",
+   "alt": "The Dorchester entrance canopy on Park Lane lined with Christmas trees",
+   "own": true
+  },
+  "confidence": "solid",
+  "note": "Keith's night exterior, review hero, name sign survives crop; lower half is busy lights."
+ },
+ "Emory": {
+  "src": "/images/hotels/the-emory/suite-park-view.jpg",
+  "w": 1600,
+  "h": 1066,
+  "pos": "60% 50%",
+  "alt": "A suite sitting area at The Emory with a window over Hyde Park",
+  "own": true,
+  "confidence": "ok",
+  "note": "Review hero; no exterior in repo, interior is a little dark and soft at full size but clean."
+ },
+ "Broadwick Soho": {
+  "src": "/images/hotels/broadwick-soho/exterior.jpg",
+  "w": 1600,
+  "h": 1066,
+  "pos": "40% 50%",
+  "alt": "The Broadwick Soho facade on Broadwick Street with autumn trees in front",
+  "own": true,
+  "confidence": "ok",
+  "note": "Only photo in repo; sharp but trees hide most of the sign, overcast sky."
+ },
+ "Soho Hotel": {
+  "src": "/images/hotels/the-soho-hotel/exterior.jpg",
+  "w": 934,
+  "h": 1400,
+  "pos": "50% 60%",
+  "alt": "The Soho Hotel brick facade with its name sign and a Union flag",
+  "own": true,
+  "left": {
+   "src": "/images/hotels/the-soho-hotel/living-room-windows.jpg",
+   "w": 1400,
+   "h": 934,
+   "pos": "40% 50%",
+   "alt": "A Soho Hotel suite living room with tall factory windows",
+   "own": true
+  },
+  "confidence": "ok",
+  "note": "Review hero, crisp, says the hotel; native width only 934px (fine at 720 display, below the 1000 rule)."
+ },
+ "Cambridge House": {
+  "src": "/images/hotels/cambridge-house/exterior-piccadilly.jpg",
+  "w": 1280,
+  "h": 854,
+  "pos": "50% 50%",
+  "alt": "A rendering of the Cambridge House facade on Piccadilly",
+  "own": false,
+  "confidence": "ok",
+  "note": "Hotel rendering (not yet open); crisp and identifying, calm trees lower-left. Keith's own shots are hard-hat/construction with him in frame."
+ },
+ "Claridge\u2019s": {
+  "src": "/images/hotels/claridges/exterior-christmas.jpg",
+  "w": 1400,
+  "h": 933,
+  "pos": "50% 50%",
+  "alt": "Claridge's red brick facade on Brook Street decorated for Christmas",
+  "own": true,
+  "confidence": "solid",
+  "note": "Review hero, sharp, name over the door survives crop; lower half is busy with decorations."
+ },
+ "Raffles at The OWO": {
+  "src": "/images/hotels/raffles-london-owo/grand-staircase.jpg",
+  "w": 1400,
+  "h": 933,
+  "pos": "50% 50%",
+  "alt": "The grand staircase at Raffles London at The OWO with a Christmas tree hanging above",
+  "own": true,
+  "left": {
+   "src": "/images/hotels/raffles-london-owo/pool.jpg",
+   "w": 1400,
+   "h": 934,
+   "pos": "50% 50%",
+   "alt": "The indoor pool at Raffles London at The OWO",
+   "own": true
+  },
+  "confidence": "solid",
+  "note": "Review hero, sharp, signature interior."
+ },
+ "Connaught": {
+  "src": "/images/hotels/the-connaught/exterior-christmas.jpg",
+  "w": 1400,
+  "h": 934,
+  "pos": "50% 50%",
+  "alt": "The Connaught red brick facade in Mayfair at dusk with a Christmas tree over the entrance",
+  "own": true,
+  "left": {
+   "src": "/images/hotels/the-connaught/suite-living-room.jpg",
+   "w": 1400,
+   "h": 934,
+   "pos": "50% 50%",
+   "alt": "A Connaught suite living room with a chandelier and fireplace",
+   "own": true
+  },
+  "confidence": "solid",
+  "note": "Review hero, sharp; vintage car in lower-left."
+ },
+ "Chancery Rosewood": {
+  "src": "/images/hotels/the-chancery-rosewood/exterior.jpg",
+  "w": 1600,
+  "h": 1049,
+  "pos": "50% 50%",
+  "alt": "The Chancery Rosewood name above the entrance canopy on Grosvenor Square",
+  "own": true,
+  "confidence": "solid",
+  "note": "Review hero, crisp, name sign centered; lower band is dark canopy."
+ },
+ "Savoy": {
+  "src": "/images/hotels/the-savoy/christmas-entrance.jpg",
+  "w": 1600,
+  "h": 1067,
+  "pos": "50% 50%",
+  "alt": "The Savoy entrance arch decorated for Christmas, looking into the lobby",
+  "own": true,
+  "left": {
+   "src": "/images/hotels/the-savoy/suite-river-view.jpg",
+   "w": 1600,
+   "h": 1067,
+   "pos": "50% 50%",
+   "alt": "A Savoy suite sitting area with a window over the Thames at night",
+   "own": true
+  },
+  "confidence": "ok",
+  "note": "Review hero, sharp but dark at the sides; Savoy Court shot has a taxi ad in frame."
+ },
+ "Corinthia London": {
+  "src": "/images/hotels/corinthia-london/bar-chandelier.jpg",
+  "w": 1245,
+  "h": 830,
+  "pos": "30% 50%",
+  "alt": "The large candle chandelier in the bar at Corinthia London",
+  "own": true,
+  "confidence": "solid",
+  "note": "Sharper and more identifying than the dark Kerridge's hero; 1245px wide so crop is ~790px."
+ },
+ "Mandarin Oriental Hyde Park": {
+  "src": "/images/hotels/mandarin-oriental-hyde-park/exterior-christmas-night.jpg",
+  "w": 1400,
+  "h": 933,
+  "pos": "50% 60%",
+  "alt": "The Mandarin Oriental Hyde Park facade lit up at night with Christmas lights",
+  "own": true,
+  "confidence": "solid",
+  "note": "Review hero, sharp facade; lower-left dark."
+ },
+ "Mandarin Oriental Mayfair": {
+  "src": "/images/hotels/mandarin-oriental-mayfair/hanover-bar-lounge.jpg",
+  "w": 1400,
+  "h": 934,
+  "pos": "50% 50%",
+  "alt": "The rooftop lounge at Mandarin Oriental Mayfair with views over London",
+  "own": true,
+  "confidence": "ok",
+  "note": "Review hero, clean but slightly hazy window glare; atrium shot is only 934px wide."
+ },
+ "Rosewood London": {
+  "src": "/images/hotels/rosewood-london/exterior-christmas.jpg",
+  "w": 1066,
+  "h": 1600,
+  "pos": "50% 50%",
+  "alt": "The Rosewood London Edwardian facade on High Holborn with a Christmas tree at the archway",
+  "own": true,
+  "confidence": "ok",
+  "note": "Only photo in repo, sharp; a taxi roof intrudes lower-left."
+ },
+ "St. Clement": {
+  "src": "/images/hotels/st-clement/lounge-fireplace.jpg",
+  "w": 1400,
+  "h": 934,
+  "pos": "30% 50%",
+  "alt": "A lit fireplace in a lounge at St. Clement",
+  "own": true,
+  "confidence": "ok",
+  "note": "Review hero, clean; every St. Clement photo is dark/night, none shows the exterior."
+ },
+ "Ham Yard Hotel": {
+  "src": "/images/hotels/ham-yard/library.jpg",
+  "w": 1400,
+  "h": 934,
+  "pos": "50% 50%",
+  "alt": "The library at Ham Yard Hotel with bookshelves, a ladder and a Christmas mantel",
+  "own": true,
+  "left": {
+   "src": "/images/hotels/ham-yard/suite-sitting-room.jpg",
+   "w": 1400,
+   "h": 934,
+   "pos": "50% 50%",
+   "alt": "A Ham Yard Hotel suite sitting room with tall windows",
+   "own": true
+  },
+  "confidence": "solid",
+  "note": "Review hero, sharp; busy lower-left."
+ },
+ "Berkeley": {
+  "src": "/images/hotels/the-berkeley/bar-mural.jpg",
+  "w": 1400,
+  "h": 933,
+  "pos": "50% 50%",
+  "alt": "The mural-lined banquette in the bar at The Berkeley",
+  "own": true,
+  "confidence": "solid",
+  "note": "Sharper and more distinctive than the review hero living room; painted faces are art, not people."
+ },
+ "Goring": {
+  "src": "/images/hotels/the-goring/veranda.jpg",
+  "w": 1400,
+  "h": 934,
+  "pos": "50% 50%",
+  "alt": "The Goring veranda dining room looking out to the garden",
+  "own": true,
+  "confidence": "solid",
+  "note": "Review hero, sharp, signature garden view."
+ },
+ "Lanesborough": {
+  "src": "/images/hotels/the-lanesborough/canopy-bed.jpg",
+  "w": 1066,
+  "h": 1600,
+  "pos": "50% 60%",
+  "alt": "A Lanesborough bedroom with a canopy bed and Regency details",
+  "own": true,
+  "confidence": "ok",
+  "note": "Same room as review hero but the portrait frame crops better; warm and clean, no exterior in repo."
+ },
+ "Peninsula London": {
+  "src": "/images/london/christmas/bus-22-lights.jpg",
+  "w": 1066,
+  "h": 1600,
+  "pos": "50% 50%",
+  "alt": "A red London bus to Hyde Park Corner under Christmas lights",
+  "own": true,
+  "confidence": "weak",
+  "note": "No Peninsula London photo exists in the repo; this is a generic Hyde Park Corner area street shot. Needs a real Peninsula photo.",
+  "skip": true
+ },
+ "Ham Yard": {
+  "src": "/images/hotels/ham-yard/library.jpg",
+  "w": 1400,
+  "h": 934,
+  "pos": "50% 50%",
+  "alt": "The library at Ham Yard Hotel with bookshelves, a ladder and a Christmas mantel",
+  "own": true,
+  "left": {
+   "src": "/images/hotels/ham-yard/suite-sitting-room.jpg",
+   "w": 1400,
+   "h": 934,
+   "pos": "50% 50%",
+   "alt": "A Ham Yard Hotel suite sitting room with tall windows",
+   "own": true
+  },
+  "confidence": "solid",
+  "note": "Review hero, sharp; busy lower-left."
+ },
+ "Waldorf Astoria Admiralty Arch": {
+  "src": "/images/hotels/waldorf-astoria-admiralty-arch/arch-at-dusk.jpg",
+  "w": 1600,
+  "h": 1066,
+  "pos": "40% 50%",
+  "alt": "Admiralty Arch at dusk on a wet evening, future home of the Waldorf Astoria London",
+  "own": true,
+  "confidence": "ok",
+  "note": "Keith's own shot, sharp, calm dark lower-left; grey light and site barriers. Crisp alternative is the press rendering exterior-rendering.jpg (review hero)."
+ }
+}

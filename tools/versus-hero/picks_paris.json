@@ -1,0 +1,159 @@
+{
+ "Le Grand Contr\u00f4le": {
+  "src": "/images/hotels/airelles-versailles-le-grand-controle/palace-orangerie-sunset.jpg",
+  "w": 1600,
+  "h": 1066,
+  "pos": "45% 60%",
+  "alt": "The Palace of Versailles above the Orangerie at sunset, beside Le Grand Contr\u00f4le",
+  "own": true,
+  "confidence": "solid",
+  "note": "Keith film shot, site og image and already used on this comparison; clean blue sky and lawn, calm lower-left"
+ },
+ "Trianon Palace": {
+  "src": "/images/hotels/airelles-versailles-le-grand-controle/orangerie-parterre-tall.jpg",
+  "w": 1066,
+  "h": 1600,
+  "pos": "50% 65%",
+  "alt": "The Orangerie gardens at Versailles with the town beyond",
+  "own": true,
+  "confidence": "weak",
+  "note": "No Trianon Palace / Waldorf Astoria photo exists in the repo; this is a generic Versailles gardens shot (sharp but hazy sky). Needs a hotel photo",
+  "skip": true
+ },
+ "Bulgari": {
+  "src": "/images/hotels/bulgari-hotel-paris/facade.jpg",
+  "w": 1600,
+  "h": 1066,
+  "pos": "0% 50%",
+  "alt": "The pale stone facade of the Bulgari Hotel Paris on Avenue George V",
+  "own": true,
+  "confidence": "ok",
+  "note": "Sharp own facade with both BVLGARI signs; pos 0% crops out the motion-blurred car at lower right. Modern building, not a showstopper; garden.jpg is the festive alternative"
+ },
+ "Fouquet\u2019s": {
+  "src": "/images/hotels/hotel-barriere-fouquets-paris/facade.jpg",
+  "w": 1600,
+  "h": 1066,
+  "pos": "50% 55%",
+  "alt": "The arched stone entrance of Fouquet's Paris with its red awnings",
+  "own": true,
+  "confidence": "solid",
+  "note": "Sharp own facade, red awnings say Fouquet\u2019s, matches og image; lower-left is a calm topiary"
+ },
+ "J.K. Place": {
+  "src": "/images/hotels/jk-place-paris/salon.jpg",
+  "w": 1400,
+  "h": 934,
+  "pos": "40% 50%",
+  "alt": "The bright salon at J.K. Place Paris with framed prints and armchairs",
+  "own": true,
+  "confidence": "ok",
+  "note": "Own, sharp and bright, matches og image; 1400px native; interior reads as townhouse rather than iconic. Other JK shots are dark"
+ },
+ "La R\u00e9serve": {
+  "src": "/images/hotels/la-reserve-paris/facade.jpg",
+  "w": 1600,
+  "h": 1066,
+  "pos": "50% 55%",
+  "alt": "The Haussmann facade of La R\u00e9serve Paris with its garlanded doorway",
+  "own": true,
+  "confidence": "solid",
+  "note": "Sharp own facade (s3526), holiday arch over the door; calm lawn/hedge at lower-left. salon.jpg (og) is the interior alternative"
+ },
+ "Le Bristol": {
+  "src": "/images/hotels/le-bristol-paris/facade.jpg",
+  "w": 1600,
+  "h": 1066,
+  "pos": "50% 50%",
+  "alt": "The Le Bristol Paris facade lit with holiday garlands on Rue du Faubourg Saint-Honor\u00e9",
+  "own": true,
+  "left": {
+   "src": "/images/hotels/le-bristol-paris/imperial-living.jpg",
+   "w": 1600,
+   "h": 1066,
+   "pos": "45% 50%",
+   "alt": "The sunlit living room of the Imperial Suite at Le Bristol Paris",
+   "own": true
+  },
+  "confidence": "solid",
+  "note": "Sharp own facade with lights, matches og; busy all over, so a calmer left alternate is given"
+ },
+ "Lutetia": {
+  "src": "/images/hotels/mandarin-oriental-lutetia/signature-suite-balcony.jpg",
+  "w": 1600,
+  "h": 1067,
+  "pos": "35% 50%",
+  "alt": "The Eiffel Tower and Les Invalides framed by a suite balcony at Mandarin Oriental Lutetia",
+  "own": true,
+  "confidence": "solid",
+  "note": "Sharp own view used on existing comparisons; Eiffel and dome stay in at 35%; dark calm lower-left"
+ },
+ "Cheval Blanc": {
+  "src": "/images/hotels/cheval-blanc-paris/pont-neuf-view.jpg",
+  "w": 1400,
+  "h": 934,
+  "pos": "45% 50%",
+  "alt": "The Pont Neuf and the Seine through the windows of a Cheval Blanc Paris suite",
+  "own": true,
+  "confidence": "ok",
+  "note": "Own, matches og and existing comparisons; 1400px native, slight window reflections. Best of a set that is mostly through glass"
+ },
+ "Crillon": {
+  "src": "/images/hotels/hotel-de-crillon/bar-salon.jpg",
+  "w": 1400,
+  "h": 934,
+  "pos": "50% 50%",
+  "alt": "The gilded salon at Hotel de Crillon, with chandeliers and painted ceilings",
+  "own": true,
+  "confidence": "solid",
+  "note": "swapped from grey courtyard by reviewer"
+ },
+ "George V": {
+  "src": "/images/hotels/four-seasons-george-v-paris/courtyard-table.jpg",
+  "w": 1600,
+  "h": 1066,
+  "pos": "45% 50%",
+  "alt": "A set table in the Marble Courtyard at Four Seasons George V with holiday trees",
+  "own": true,
+  "confidence": "ok",
+  "note": "Own, sharp, matches og; seasonal look. facade.jpg is dark and tilted; eiffel-view.jpg is grey sky"
+ },
+ "Le Meurice": {
+  "src": "/images/hotels/le-meurice-paris/breakfast-room.jpg",
+  "w": 1600,
+  "h": 1066,
+  "pos": "50% 50%",
+  "alt": "The gilded Le Meurice restaurant with its painted ceiling and chandeliers",
+  "own": true,
+  "confidence": "solid",
+  "note": "Own, sharp, matches og; the room is the hotel signature; a few guests small in frame"
+ },
+ "Plaza Ath\u00e9n\u00e9e": {
+  "src": "/images/hotels/hotel-plaza-athenee-paris/facade.jpg",
+  "w": 1600,
+  "h": 1066,
+  "pos": "55% 45%",
+  "alt": "The Plaza Ath\u00e9n\u00e9e entrance on Avenue Montaigne with ivy and red awnings",
+  "own": true,
+  "confidence": "solid",
+  "note": "Sharp own facade, red awnings unmistakable, matches og; courtyard-ice-rink is a strong alternative"
+ },
+ "Ritz": {
+  "src": "/images/hotels/ritz-paris/facade.jpg",
+  "w": 1600,
+  "h": 1066,
+  "pos": "50% 50%",
+  "alt": "The Ritz Paris facade on Place Vend\u00f4me",
+  "own": true,
+  "left": {
+   "src": "/images/hotels/ritz-paris/garden.jpg",
+   "w": 1600,
+   "h": 1066,
+   "pos": "50% 55%",
+   "alt": "The formal garden courtyard of the Ritz Paris",
+   "own": true
+  },
+  "confidence": "solid",
+  "note": "Sharp own facade (s3148), Place Vend\u00f4me arcade and flags; garden.jpg is a calmer alternative"
+ }
+}

@@ -1,0 +1,1010 @@
+{
+"45-park-lane-vs-the-dorchester.html": {
+"group": "london",
+"names": [
+"45 Park Lane",
+"Dorchester"
+]
+},
+"45-park-lane-vs-the-emory.html": {
+"group": "london",
+"names": [
+"45 Park Lane",
+"Emory"
+]
+},
+"acro-suites-vs-minos-palace-crete.html": {
+"group": "greece",
+"names": [
+"Acro Suites",
+"Minos Palace"
+]
+},
+"airelles-le-grand-controle-vs-waldorf-astoria-versailles.html": {
+"group": "paris",
+"names": [
+"Le Grand Contr\u00f4le",
+"Trianon Palace"
+]
+},
+"andronis-arcadia-vs-canaves-epitome.html": {
+"group": "greece",
+"names": [
+"Andronis Arcadia",
+"Canaves Epitome"
+]
+},
+"andronis-boutique-vs-andronis-luxury-suites.html": {
+"group": "greece",
+"names": [
+"Andronis Boutique",
+"Luxury Suites"
+]
+},
+"andronis-boutique-vs-canaves-oia-suites.html": {
+"group": "greece",
+"names": [
+"Andronis Boutique",
+"Canaves Oia Suites"
+]
+},
+"andronis-luxury-suites-vs-canaves-ena.html": {
+"group": "greece",
+"names": [
+"Andronis Luxury Suites",
+"Canaves Ena"
+]
+},
+"auberge-du-soleil-vs-meadowood.html": {
+"group": "wine",
+"names": [
+"Auberge du Soleil",
+"Meadowood"
+]
+},
+"auberge-du-soleil-vs-montage-healdsburg.html": {
+"group": "wine",
+"names": [
+"Auberge du Soleil",
+"Montage Healdsburg"
+]
+},
+"bill-and-coo-suites-vs-coast-mykonos.html": {
+"group": "greece",
+"names": [
+"Bill & Coo Suites",
+"Bill & Coo Coast"
+]
+},
+"borgo-pignano-vs-il-borro.html": {
+"group": "tuscany",
+"names": [
+"Borgo Pignano",
+"Il Borro"
+]
+},
+"borgo-san-felice-vs-borgo-pignano.html": {
+"group": "tuscany",
+"names": [
+"Borgo San Felice",
+"Borgo Pignano"
+]
+},
+"borgo-san-felice-vs-il-borro.html": {
+"group": "tuscany",
+"names": [
+"Borgo San Felice",
+"Il Borro"
+]
+},
+"broadwick-soho-vs-the-soho-hotel.html": {
+"group": "london",
+"names": [
+"Broadwick Soho",
+"Soho Hotel"
+]
+},
+"bulgari-vs-fouquets-paris.html": {
+"group": "paris",
+"names": [
+"Bulgari",
+"Fouquet\u2019s"
+]
+},
+"bulgari-vs-jk-place-paris.html": {
+"group": "paris",
+"names": [
+"Bulgari",
+"J.K. Place"
+]
+},
+"bulgari-vs-la-reserve-paris.html": {
+"group": "paris",
+"names": [
+"Bulgari",
+"La R\u00e9serve"
+]
+},
+"bulgari-vs-le-bristol-paris.html": {
+"group": "paris",
+"names": [
+"Bulgari",
+"Le Bristol"
+]
+},
+"bulgari-vs-lutetia-paris.html": {
+"group": "paris",
+"names": [
+"Bulgari",
+"Lutetia"
+]
+},
+"cambridge-house-vs-claridges.html": {
+"group": "london",
+"names": [
+"Cambridge House",
+"Claridge\u2019s"
+]
+},
+"cambridge-house-vs-raffles-london-owo.html": {
+"group": "london",
+"names": [
+"Cambridge House",
+"Raffles at The OWO"
+]
+},
+"cambridge-house-vs-the-connaught.html": {
+"group": "london",
+"names": [
+"Cambridge House",
+"Connaught"
+]
+},
+"canaves-ena-vs-canaves-oia-suites.html": {
+"group": "greece",
+"names": [
+"Canaves Ena",
+"Oia Suites"
+]
+},
+"canaves-oia-suites-vs-canaves-epitome.html": {
+"group": "greece",
+"names": [
+"Canaves Oia Suites",
+"Epitome"
+]
+},
+"canaves-vs-andronis.html": {
+"group": "greece",
+"names": [
+"Canaves",
+"Andronis"
+]
+},
+"carneros-resort-vs-stanly-ranch.html": {
+"group": "wine",
+"names": [
+"Carneros Resort",
+"Stanly Ranch"
+]
+},
+"cheval-blanc-vs-bulgari-paris.html": {
+"group": "paris",
+"names": [
+"Cheval Blanc",
+"Bulgari"
+]
+},
+"cheval-blanc-vs-fouquets-paris.html": {
+"group": "paris",
+"names": [
+"Cheval Blanc",
+"Fouquet\u2019s"
+]
+},
+"cheval-blanc-vs-jk-place-paris.html": {
+"group": "paris",
+"names": [
+"Cheval Blanc",
+"J.K. Place"
+]
+},
+"cheval-blanc-vs-la-reserve-paris.html": {
+"group": "paris",
+"names": [
+"Cheval Blanc",
+"La R\u00e9serve"
+]
+},
+"cheval-blanc-vs-le-bristol-paris.html": {
+"group": "paris",
+"names": [
+"Cheval Blanc",
+"Le Bristol"
+]
+},
+"claridges-vs-the-chancery-rosewood.html": {
+"group": "london",
+"names": [
+"Claridge\u2019s",
+"Chancery Rosewood"
+]
+},
+"claridges-vs-the-connaught.html": {
+"group": "london",
+"names": [
+"Claridge\u2019s",
+"Connaught"
+]
+},
+"claridges-vs-the-dorchester.html": {
+"group": "london",
+"names": [
+"Claridge\u2019s",
+"Dorchester"
+]
+},
+"claridges-vs-the-savoy.html": {
+"group": "london",
+"names": [
+"Claridge\u2019s",
+"Savoy"
+]
+},
+"corinthia-london-vs-raffles-london-owo.html": {
+"group": "london",
+"names": [
+"Corinthia London",
+"Raffles at The OWO"
+]
+},
+"corinthia-london-vs-the-savoy.html": {
+"group": "london",
+"names": [
+"Corinthia London",
+"Savoy"
+]
+},
+"cosme-vs-parilio-paros.html": {
+"group": "greece",
+"names": [
+"Cosme or",
+"Par\u012blio"
+]
+},
+"crillon-vs-bulgari-paris.html": {
+"group": "paris",
+"names": [
+"Crillon",
+"Bulgari"
+]
+},
+"crillon-vs-fouquets-paris.html": {
+"group": "paris",
+"names": [
+"Crillon",
+"Fouquet\u2019s"
+]
+},
+"crillon-vs-jk-place-paris.html": {
+"group": "paris",
+"names": [
+"Crillon",
+"J.K. Place"
+]
+},
+"crillon-vs-la-reserve-paris.html": {
+"group": "paris",
+"names": [
+"Crillon",
+"La R\u00e9serve"
+]
+},
+"crillon-vs-le-bristol-paris.html": {
+"group": "paris",
+"names": [
+"Crillon",
+"Le Bristol"
+]
+},
+"fouquets-vs-bill-and-coo-coast-mykonos.html": {
+"group": "greece",
+"names": [
+"Fouquet\u2019s",
+"Bill & Coo Coast"
+]
+},
+"four-seasons-astir-palace-vs-one-and-only-aesthesis.html": {
+"group": "greece",
+"names": [
+"Astir Palace",
+"Aesthesis"
+]
+},
+"four-seasons-george-v-vs-bulgari-paris.html": {
+"group": "paris",
+"names": [
+"George V",
+"Bulgari"
+]
+},
+"four-seasons-george-v-vs-cheval-blanc-paris.html": {
+"group": "paris",
+"names": [
+"George V",
+"Cheval Blanc"
+]
+},
+"four-seasons-george-v-vs-crillon-paris.html": {
+"group": "paris",
+"names": [
+"George V",
+"Crillon"
+]
+},
+"four-seasons-george-v-vs-fouquets-paris.html": {
+"group": "paris",
+"names": [
+"George V",
+"Fouquet\u2019s"
+]
+},
+"four-seasons-george-v-vs-jk-place-paris.html": {
+"group": "paris",
+"names": [
+"George V",
+"J.K. Place"
+]
+},
+"four-seasons-george-v-vs-la-reserve-paris.html": {
+"group": "paris",
+"names": [
+"George V",
+"La R\u00e9serve"
+]
+},
+"four-seasons-george-v-vs-le-bristol-paris.html": {
+"group": "paris",
+"names": [
+"George V",
+"Le Bristol"
+]
+},
+"four-seasons-george-v-vs-le-meurice-paris.html": {
+"group": "paris",
+"names": [
+"George V",
+"Le Meurice"
+]
+},
+"four-seasons-george-v-vs-lutetia-paris.html": {
+"group": "paris",
+"names": [
+"George V",
+"Lutetia"
+]
+},
+"four-seasons-george-v-vs-plaza-athenee-paris.html": {
+"group": "paris",
+"names": [
+"George V",
+"Plaza Ath\u00e9n\u00e9e"
+]
+},
+"four-seasons-george-v-vs-ritz-paris.html": {
+"group": "paris",
+"names": [
+"George V",
+"Ritz"
+]
+},
+"four-seasons-napa-valley-vs-montage-healdsburg.html": {
+"group": "wine",
+"names": [
+"Four Seasons Napa Valley",
+"Montage Healdsburg"
+]
+},
+"grace-vs-katikies-santorini.html": {
+"group": "greece",
+"names": [
+"Grace Hotel",
+"Katikies"
+]
+},
+"hotel-de-crillon-vs-cheval-blanc-paris.html": {
+"group": "paris",
+"names": [
+"Crillon",
+"Cheval Blanc"
+]
+},
+"jk-place-vs-fouquets-paris.html": {
+"group": "paris",
+"names": [
+"J.K. Place",
+"Fouquet\u2019s"
+]
+},
+"jk-place-vs-mandarin-oriental-lutetia.html": {
+"group": "paris",
+"names": [
+"J.K. Place",
+"Lutetia"
+]
+},
+"kalesma-vs-cali-mykonos.html": {
+"group": "greece",
+"names": [
+"Kalesma",
+"Cali"
+]
+},
+"katikies-vs-canaves-oia-suites.html": {
+"group": "greece",
+"names": [
+"Katikies",
+"Canaves Oia Suites"
+]
+},
+"katikies-vs-mystique-santorini.html": {
+"group": "greece",
+"names": [
+"Katikies",
+"Mystique"
+]
+},
+"la-reserve-vs-fouquets-paris.html": {
+"group": "paris",
+"names": [
+"La R\u00e9serve",
+"Fouquet\u2019s"
+]
+},
+"la-reserve-vs-jk-place-paris.html": {
+"group": "paris",
+"names": [
+"La R\u00e9serve",
+"J.K. Place"
+]
+},
+"la-reserve-vs-lutetia-paris.html": {
+"group": "paris",
+"names": [
+"La R\u00e9serve",
+"Lutetia"
+]
+},
+"le-bristol-vs-fouquets-paris.html": {
+"group": "paris",
+"names": [
+"Le Bristol",
+"Fouquet\u2019s"
+]
+},
+"le-bristol-vs-jk-place-paris.html": {
+"group": "paris",
+"names": [
+"Le Bristol",
+"J.K. Place"
+]
+},
+"le-bristol-vs-la-reserve-paris.html": {
+"group": "paris",
+"names": [
+"Le Bristol",
+"La R\u00e9serve"
+]
+},
+"le-bristol-vs-lutetia-paris.html": {
+"group": "paris",
+"names": [
+"Le Bristol",
+"Lutetia"
+]
+},
+"le-meurice-vs-bulgari-paris.html": {
+"group": "paris",
+"names": [
+"Le Meurice",
+"Bulgari"
+]
+},
+"le-meurice-vs-cheval-blanc-paris.html": {
+"group": "paris",
+"names": [
+"Le Meurice",
+"Cheval Blanc"
+]
+},
+"le-meurice-vs-crillon-paris.html": {
+"group": "paris",
+"names": [
+"Le Meurice",
+"Crillon"
+]
+},
+"le-meurice-vs-fouquets-paris.html": {
+"group": "paris",
+"names": [
+"Le Meurice",
+"Fouquet\u2019s"
+]
+},
+"le-meurice-vs-jk-place-paris.html": {
+"group": "paris",
+"names": [
+"Le Meurice",
+"J.K. Place"
+]
+},
+"le-meurice-vs-la-reserve-paris.html": {
+"group": "paris",
+"names": [
+"Le Meurice",
+"La R\u00e9serve"
+]
+},
+"le-meurice-vs-le-bristol-paris.html": {
+"group": "paris",
+"names": [
+"Le Meurice",
+"Le Bristol"
+]
+},
+"le-meurice-vs-lutetia-paris.html": {
+"group": "paris",
+"names": [
+"Le Meurice",
+"Lutetia"
+]
+},
+"le-meurice-vs-plaza-athenee-paris.html": {
+"group": "paris",
+"names": [
+"Le Meurice",
+"Plaza Ath\u00e9n\u00e9e"
+]
+},
+"lutetia-vs-fouquets-paris.html": {
+"group": "paris",
+"names": [
+"Lutetia",
+"Fouquet\u2019s"
+]
+},
+"mandarin-oriental-hyde-park-vs-mandarin-oriental-mayfair.html": {
+"group": "london",
+"names": [
+"Mandarin Oriental Hyde Park",
+"Mandarin Oriental Mayfair"
+]
+},
+"mandarin-oriental-hyde-park-vs-the-emory.html": {
+"group": "london",
+"names": [
+"Mandarin Oriental Hyde Park",
+"Emory"
+]
+},
+"mandarin-oriental-lutetia-vs-cheval-blanc-paris.html": {
+"group": "paris",
+"names": [
+"Lutetia",
+"Cheval Blanc"
+]
+},
+"mandarin-oriental-lutetia-vs-hotel-de-crillon.html": {
+"group": "paris",
+"names": [
+"Lutetia",
+"Crillon"
+]
+},
+"mandarin-oriental-mayfair-vs-45-park-lane.html": {
+"group": "london",
+"names": [
+"Mandarin Oriental Mayfair",
+"45 Park Lane"
+]
+},
+"meadowood-vs-four-seasons-napa-valley.html": {
+"group": "wine",
+"names": [
+"Meadowood",
+"Four Seasons"
+]
+},
+"meadowood-vs-stanly-ranch.html": {
+"group": "wine",
+"names": [
+"Meadowood",
+"Stanly Ranch"
+]
+},
+"milos-vs-sifnos.html": {
+"group": "greece",
+"names": [
+"Milos",
+"Sifnos"
+]
+},
+"minos-beach-vs-minos-palace-crete.html": {
+"group": "greece",
+"names": [
+"Minos Beach",
+"Minos Palace"
+]
+},
+"napa-vs-sonoma.html": {
+"group": "wine",
+"names": [
+"Napa",
+"Sonoma"
+]
+},
+"one-and-only-kea-vs-aesthesis.html": {
+"group": "greece",
+"names": [
+"Kea Island",
+"Aesthesis"
+]
+},
+"paros-vs-milos.html": {
+"group": "greece",
+"names": [
+"Paros",
+"Milos"
+]
+},
+"paros-vs-mykonos.html": {
+"group": "greece",
+"names": [
+"Paros",
+"Mykonos"
+]
+},
+"plaza-athenee-vs-bulgari-paris.html": {
+"group": "paris",
+"names": [
+"Plaza Ath\u00e9n\u00e9e",
+"Bulgari"
+]
+},
+"plaza-athenee-vs-cheval-blanc-paris.html": {
+"group": "paris",
+"names": [
+"Plaza Ath\u00e9n\u00e9e",
+"Cheval Blanc"
+]
+},
+"plaza-athenee-vs-crillon-paris.html": {
+"group": "paris",
+"names": [
+"Plaza Ath\u00e9n\u00e9e",
+"Crillon"
+]
+},
+"plaza-athenee-vs-fouquets-paris.html": {
+"group": "paris",
+"names": [
+"Plaza Ath\u00e9n\u00e9e",
+"Fouquet\u2019s"
+]
+},
+"plaza-athenee-vs-jk-place-paris.html": {
+"group": "paris",
+"names": [
+"Plaza Ath\u00e9n\u00e9e",
+"J.K. Place"
+]
+},
+"plaza-athenee-vs-la-reserve-paris.html": {
+"group": "paris",
+"names": [
+"Plaza Ath\u00e9n\u00e9e",
+"La R\u00e9serve"
+]
+},
+"plaza-athenee-vs-le-bristol-paris.html": {
+"group": "paris",
+"names": [
+"Plaza Ath\u00e9n\u00e9e",
+"Le Bristol"
+]
+},
+"plaza-athenee-vs-lutetia-paris.html": {
+"group": "paris",
+"names": [
+"Plaza Ath\u00e9n\u00e9e",
+"Lutetia"
+]
+},
+"ritz-vs-bulgari-paris.html": {
+"group": "paris",
+"names": [
+"Ritz",
+"Bulgari"
+]
+},
+"ritz-vs-cheval-blanc-paris.html": {
+"group": "paris",
+"names": [
+"Ritz",
+"Cheval Blanc"
+]
+},
+"ritz-vs-crillon-paris.html": {
+"group": "paris",
+"names": [
+"Ritz",
+"Crillon"
+]
+},
+"ritz-vs-fouquets-paris.html": {
+"group": "paris",
+"names": [
+"Ritz",
+"Fouquet\u2019s"
+]
+},
+"ritz-vs-jk-place-paris.html": {
+"group": "paris",
+"names": [
+"Ritz",
+"J.K. Place"
+]
+},
+"ritz-vs-la-reserve-paris.html": {
+"group": "paris",
+"names": [
+"Ritz",
+"La R\u00e9serve"
+]
+},
+"ritz-vs-le-bristol-paris.html": {
+"group": "paris",
+"names": [
+"Ritz",
+"Le Bristol"
+]
+},
+"ritz-vs-le-meurice-paris.html": {
+"group": "paris",
+"names": [
+"Ritz",
+"Le Meurice"
+]
+},
+"ritz-vs-lutetia-paris.html": {
+"group": "paris",
+"names": [
+"Ritz",
+"Lutetia"
+]
+},
+"ritz-vs-plaza-athenee-paris.html": {
+"group": "paris",
+"names": [
+"Ritz",
+"Plaza Ath\u00e9n\u00e9e"
+]
+},
+"rosewood-blue-palace-vs-fouquets-mykonos.html": {
+"group": "greece",
+"names": [
+"Rosewood Blue Palace",
+"Fouquet\u2019s Mykonos"
+]
+},
+"rosewood-blue-palace-vs-four-seasons-astir-palace.html": {
+"group": "greece",
+"names": [
+"Rosewood Blue Palace",
+"Astir Palace"
+]
+},
+"rosewood-blue-palace-vs-four-seasons-mykonos.html": {
+"group": "greece",
+"names": [
+"Rosewood Blue Palace",
+"Four Seasons Mykonos"
+]
+},
+"rosewood-blue-palace-vs-one-and-only-aesthesis.html": {
+"group": "greece",
+"names": [
+"Rosewood Blue Palace",
+"Aesthesis"
+]
+},
+"rosewood-blue-palace-vs-one-and-only-kea.html": {
+"group": "greece",
+"names": [
+"Rosewood Blue Palace",
+"One&Only Kea"
+]
+},
+"rosewood-london-vs-the-chancery-rosewood.html": {
+"group": "london",
+"names": [
+"Rosewood London",
+"Chancery Rosewood"
+]
+},
+"rosewood-london-vs-the-savoy.html": {
+"group": "london",
+"names": [
+"Rosewood London",
+"Savoy"
+]
+},
+"santorini-vs-mykonos.html": {
+"group": "greece",
+"names": [
+"Santorini",
+"Mykonos"
+]
+},
+"solage-vs-four-seasons-napa-valley.html": {
+"group": "wine",
+"names": [
+"Solage",
+"Four Seasons"
+]
+},
+"st-clement-vs-corinthia-london.html": {
+"group": "london",
+"names": [
+"St. Clement",
+"Corinthia London"
+]
+},
+"st-clement-vs-ham-yard-hotel.html": {
+"group": "london",
+"names": [
+"St. Clement",
+"Ham Yard Hotel"
+]
+},
+"st-clement-vs-raffles-london-owo.html": {
+"group": "london",
+"names": [
+"St. Clement",
+"Raffles at The OWO"
+]
+},
+"st-clement-vs-rosewood-london.html": {
+"group": "london",
+"names": [
+"St. Clement",
+"Rosewood London"
+]
+},
+"st-clement-vs-the-savoy.html": {
+"group": "london",
+"names": [
+"St. Clement",
+"Savoy"
+]
+},
+"the-berkeley-vs-mandarin-oriental-hyde-park.html": {
+"group": "london",
+"names": [
+"Berkeley",
+"Mandarin Oriental Hyde Park"
+]
+},
+"the-connaught-vs-45-park-lane.html": {
+"group": "london",
+"names": [
+"Connaught",
+"45 Park Lane"
+]
+},
+"the-connaught-vs-the-dorchester.html": {
+"group": "london",
+"names": [
+"Connaught",
+"Dorchester"
+]
+},
+"the-emory-vs-the-berkeley.html": {
+"group": "london",
+"names": [
+"Emory",
+"Berkeley"
+]
+},
+"the-emory-vs-the-chancery-rosewood.html": {
+"group": "london",
+"names": [
+"Emory",
+"Chancery Rosewood"
+]
+},
+"the-goring-vs-the-connaught.html": {
+"group": "london",
+"names": [
+"Goring",
+"Connaught"
+]
+},
+"the-goring-vs-the-lanesborough.html": {
+"group": "london",
+"names": [
+"Goring",
+"Lanesborough"
+]
+},
+"the-lanesborough-vs-the-dorchester.html": {
+"group": "london",
+"names": [
+"Lanesborough",
+"Dorchester"
+]
+},
+"the-lanesborough-vs-the-peninsula-london.html": {
+"group": "london",
+"names": [
+"Lanesborough",
+"Peninsula London"
+]
+},
+"the-peninsula-london-vs-the-emory.html": {
+"group": "london",
+"names": [
+"Peninsula London",
+"Emory"
+]
+},
+"the-savoy-vs-the-dorchester.html": {
+"group": "london",
+"names": [
+"Savoy",
+"Dorchester"
+]
+},
+"the-soho-hotel-vs-ham-yard-hotel.html": {
+"group": "london",
+"names": [
+"Soho Hotel",
+"Ham Yard"
+]
+},
+"waldorf-astoria-admiralty-arch-vs-cambridge-house.html": {
+"group": "london",
+"names": [
+"Waldorf Astoria Admiralty Arch",
+"Cambridge House"
+]
+},
+"waldorf-astoria-admiralty-arch-vs-corinthia-london.html": {
+"group": "london",
+"names": [
+"Waldorf Astoria Admiralty Arch",
+"Corinthia London"
+]
+},
+"waldorf-astoria-admiralty-arch-vs-raffles-london-owo.html": {
+"group": "london",
+"names": [
+"Waldorf Astoria Admiralty Arch",
+"Raffles at The OWO"
+]
+},
+"waldorf-astoria-admiralty-arch-vs-the-connaught.html": {
+"group": "london",
+"names": [
+"Waldorf Astoria Admiralty Arch",
+"Connaught"
+]
+},
+"waldorf-astoria-admiralty-arch-vs-the-goring.html": {
+"group": "london",
+"names": [
+"Waldorf Astoria Admiralty Arch",
+"Goring"
+]
+}
+}

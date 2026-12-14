@@ -1,0 +1,419 @@
+{
+ "Acro Suites": {
+  "src": "/images/hotels/acro-suites-1.jpg",
+  "w": 1600,
+  "h": 890,
+  "pos": "45% 50%",
+  "alt": "A suite terrace at Acro Suites in Crete opening onto a private pool and the sea",
+  "own": false,
+  "confidence": "ok",
+  "note": "Only photo in the repo for Acro Suites; clean press shot of the terrace, pool and sea, but slightly low detail at 1600x890."
+ },
+ "Minos Palace": {
+  "src": "/images/hotels/minos-palace-1.jpg",
+  "w": 1600,
+  "h": 793,
+  "pos": "55% 50%",
+  "alt": "A private pool and daybed in the gardens at Minos Palace in Crete, with mountains beyond",
+  "own": false,
+  "confidence": "ok",
+  "note": "Only photo in the repo; sharp and clean, but it is a pool-and-garden shot rather than a signature view of the resort."
+ },
+ "Andronis Arcadia": {
+  "src": "/images/hotels/andronis-arcadia-santorini/fora-01.jpg",
+  "w": 1800,
+  "h": 1199,
+  "pos": "50% 50%",
+  "alt": "Terraced white suites and a private pool at Andronis Arcadia in Santorini",
+  "own": false,
+  "confidence": "solid",
+  "note": "Crisp press shot of the stepped white suites and pool, the look that defines Arcadia; Keith's poster is a generic pool."
+ },
+ "Canaves Epitome": {
+  "src": "/video/canaves-epitome-hero-poster.jpg",
+  "w": 1440,
+  "h": 2560,
+  "pos": "50% 62%",
+  "alt": "A private pool beside volcanic stone walls at Canaves Epitome in Santorini, with the sea beyond",
+  "own": true,
+  "confidence": "solid",
+  "note": "Keith's own frame, sharp, the stone walls and pool read as Epitome; lower half is calm water for text."
+ },
+ "Andronis Boutique": {
+  "src": "/images/hotels/andronis-boutique-1.jpg",
+  "w": 1800,
+  "h": 1350,
+  "pos": "45% 50%",
+  "alt": "A bougainvillea-framed terrace at Andronis Boutique in Oia looking across the caldera",
+  "own": false,
+  "left": {
+   "src": "/images/hotels/andronis-boutique-santorini/fora-04.jpg",
+   "w": 1800,
+   "h": 1350,
+   "pos": "50% 50%",
+   "alt": "A round plunge pool and loungers on a terrace at Andronis Boutique overlooking the caldera",
+   "own": false
+  },
+  "confidence": "solid",
+  "note": "Sharp press shot with caldera, bougainvillea and plunge pool; Keith's poster is a rock close-up."
+ },
+ "Luxury Suites": {
+  "src": "/images/hotels/andronis-luxury-suites-santorini/fora-01.jpg",
+  "w": 1800,
+  "h": 1208,
+  "pos": "60% 50%",
+  "alt": "An infinity pool with lanterns at Andronis Luxury Suites looking toward Oia at sunset",
+  "own": false,
+  "confidence": "solid",
+  "note": "Crisp sunset over Oia from the pool, calm water lower-left. Note: /images/hotels/andronis-luxury-1.jpg (used on the comparison pages) is a different caldera view and appears swapped with grace-1.jpg."
+ },
+ "Canaves Oia Suites": {
+  "src": "/video/canaves-oia-suites-hero-poster.jpg",
+  "w": 1440,
+  "h": 2560,
+  "pos": "50% 45%",
+  "alt": "A terrace table beside an infinity pool at Canaves Oia Suites looking across the Santorini caldera",
+  "own": true,
+  "confidence": "solid",
+  "note": "Keith's own frame, sharp; caldera, pool and terrace all survive the crop. Chair in lower-left is a little busy but under the gradient."
+ },
+ "Andronis Luxury Suites": {
+  "src": "/images/hotels/andronis-luxury-suites-santorini/fora-01.jpg",
+  "w": 1800,
+  "h": 1208,
+  "pos": "60% 50%",
+  "alt": "An infinity pool with lanterns at Andronis Luxury Suites looking toward Oia at sunset",
+  "own": false,
+  "confidence": "solid",
+  "note": "Crisp sunset over Oia from the pool, calm water lower-left. Note: /images/hotels/andronis-luxury-1.jpg (used on the comparison pages) is a different caldera view and appears swapped with grace-1.jpg."
+ },
+ "Canaves Ena": {
+  "src": "/video/canaves-ena-hero-poster.jpg",
+  "w": 1440,
+  "h": 2560,
+  "pos": "50% 50%",
+  "alt": "A stone doorframe with bougainvillea framing the caldera view at Canaves Ena in Oia",
+  "own": true,
+  "confidence": "solid",
+  "note": "Keith's own frame, sharp and instantly Santorini; framed caldera view with bougainvillea."
+ },
+ "Bill & Coo Suites": {
+  "src": "/images/hotels/bill-and-coo-suites-mykonos/fora-01.jpg",
+  "w": 1800,
+  "h": 1200,
+  "pos": "55% 50%",
+  "alt": "The lit infinity pool at Bill & Coo Suites in Mykonos at dusk, looking out to sea",
+  "own": false,
+  "confidence": "solid",
+  "note": "The hotel's signature starlit pool, crisp; low edge score is just smooth sky and water. Keith's sunset poster is softer and less specific."
+ },
+ "Bill & Coo Coast": {
+  "src": "/video/bill-and-coo-coast-hero-poster.jpg",
+  "w": 1440,
+  "h": 2560,
+  "pos": "50% 55%",
+  "alt": "A shaded pergola with a hammock and private pool leading to the beach at Bill & Coo Coast in Mykonos",
+  "own": true,
+  "left": {
+   "src": "/images/hotels/billandcoo-coast-1.jpg",
+   "w": 1152,
+   "h": 1536,
+   "pos": "50% 60%",
+   "alt": "A private pool with a daybed and timber screen at Bill & Coo Coast in Mykonos",
+   "own": false
+  },
+  "confidence": "solid",
+  "note": "Keith's own frame, sharp; pergola, pool and beach say Coast. Hammock netting makes the lower-left busy, so a calmer alternate is given."
+ },
+ "Oia Suites": {
+  "src": "/video/canaves-oia-suites-hero-poster.jpg",
+  "w": 1440,
+  "h": 2560,
+  "pos": "50% 45%",
+  "alt": "A terrace table beside an infinity pool at Canaves Oia Suites looking across the Santorini caldera",
+  "own": true,
+  "confidence": "solid",
+  "note": "Keith's own frame, sharp; caldera, pool and terrace all survive the crop. Chair in lower-left is a little busy but under the gradient."
+ },
+ "Epitome": {
+  "src": "/video/canaves-epitome-hero-poster.jpg",
+  "w": 1440,
+  "h": 2560,
+  "pos": "50% 62%",
+  "alt": "A private pool beside volcanic stone walls at Canaves Epitome in Santorini, with the sea beyond",
+  "own": true,
+  "confidence": "solid",
+  "note": "Keith's own frame, sharp, the stone walls and pool read as Epitome; lower half is calm water for text."
+ },
+ "Canaves": {
+  "src": "/video/canaves-oia-suites-hero-poster.jpg",
+  "w": 1440,
+  "h": 2560,
+  "pos": "50% 45%",
+  "alt": "A terrace table beside an infinity pool at Canaves Oia Suites looking across the Santorini caldera",
+  "own": true,
+  "confidence": "solid",
+  "note": "Keith's own frame, sharp; caldera, pool and terrace all survive the crop. Chair in lower-left is a little busy but under the gradient."
+ },
+ "Andronis": {
+  "src": "/images/hotels/andronis-boutique-1.jpg",
+  "w": 1800,
+  "h": 1350,
+  "pos": "45% 50%",
+  "alt": "A bougainvillea-framed terrace at Andronis Boutique in Oia looking across the caldera",
+  "own": false,
+  "left": {
+   "src": "/images/hotels/andronis-boutique-santorini/fora-04.jpg",
+   "w": 1800,
+   "h": 1350,
+   "pos": "50% 50%",
+   "alt": "A round plunge pool and loungers on a terrace at Andronis Boutique overlooking the caldera",
+   "own": false
+  },
+  "confidence": "solid",
+  "note": "Sharp press shot with caldera, bougainvillea and plunge pool; Keith's poster is a rock close-up."
+ },
+ "Cosme or": {
+  "src": "/images/hotels/cosme-1.jpg",
+  "w": 1200,
+  "h": 1800,
+  "pos": "50% 40%",
+  "alt": "A suite at Cosme in Paros opening onto a terrace, palm and the sea at Naoussa",
+  "own": false,
+  "confidence": "ok",
+  "note": "Sharp press shot with sea and terrace through the doors, but partly an interior; no own photos or strong exterior in the repo."
+ },
+ "Par\u012blio": {
+  "src": "/video/parilio-paros-hero-poster.jpg",
+  "w": 1440,
+  "h": 2560,
+  "pos": "50% 45%",
+  "alt": "The arched entrance and pool at Parilio in Paros framed by pine trees",
+  "own": true,
+  "confidence": "solid",
+  "note": "Keith's own frame, sharp and symmetrical; arch and pool are the hotel's signature, calm water in the lower-left."
+ },
+ "Fouquet\u2019s": {
+  "src": "/video/fouquets-mykonos-hero-poster.jpg",
+  "w": 1080,
+  "h": 1920,
+  "pos": "50% 55%",
+  "alt": "Stone steps up to an infinity pool at Fouquet's Mykonos overlooking Paraga beach",
+  "own": true,
+  "confidence": "solid",
+  "note": "Keith's own frame, 1080x1920, sharp; bay and pool read clearly and the steps keep the lower-left calm. The press aerial fouquets-2.jpg is only 962px wide."
+ },
+ "Astir Palace": {
+  "src": "/images/hotels/four-seasons-astir-palace-athens/fora-01.jpg",
+  "w": 1800,
+  "h": 1492,
+  "pos": "50% 50%",
+  "alt": "An aerial view of Four Seasons Astir Palace on its pine-covered peninsula at Vouliagmeni, Athens",
+  "own": false,
+  "confidence": "solid",
+  "note": "Crisp aerial showing both hotel buildings on the peninsula; open water keeps the lower-left calm."
+ },
+ "Aesthesis": {
+  "src": "/images/hotels/one-and-only-aesthesis-athens/fora-02.jpg",
+  "w": 1800,
+  "h": 1180,
+  "pos": "45% 50%",
+  "alt": "A stone bungalow with a private pool at One&Only Aesthesis on the Athens Riviera",
+  "own": false,
+  "confidence": "solid",
+  "note": "Sharp press shot of the restored bungalows that define Aesthesis; pool water in the lower-left. No own photos in the repo."
+ },
+ "Grace Hotel": {
+  "src": "/images/hotels/grace-santorini/fora-02.jpg",
+  "w": 1800,
+  "h": 1199,
+  "pos": "70% 50%",
+  "alt": "The infinity pool and terrace tables at Grace Hotel in Imerovigli above the Santorini caldera",
+  "own": false,
+  "left": {
+   "src": "/video/grace-santorini-hero-poster.jpg",
+   "w": 1440,
+   "h": 2560,
+   "pos": "50% 70%",
+   "alt": "A plunge pool at Grace Hotel looking out over the Santorini caldera and Thirasia",
+   "own": true
+  },
+  "confidence": "solid",
+  "note": "The iconic Grace pool, crisp. Tables make the lower-left a bit busy, so Keith's calm pool frame is the left alternate."
+ },
+ "Katikies": {
+  "src": "/images/hotels/katikies-santorini/fora-04.jpg",
+  "w": 1800,
+  "h": 1201,
+  "pos": "60% 50%",
+  "alt": "The infinity pool at Katikies in Oia reflecting the white cave walls and the caldera",
+  "own": false,
+  "confidence": "solid",
+  "note": "The famous Katikies pool, sharp, with a very calm lower-left; Keith's poster is generic loungers."
+ },
+ "Kalesma": {
+  "src": "/images/hotels/kalesma-1.jpg",
+  "w": 1800,
+  "h": 1350,
+  "pos": "45% 50%",
+  "alt": "A suite terrace with stone walls, pergola and private pool at Kalesma in Mykonos",
+  "own": false,
+  "confidence": "solid",
+  "note": "Sharp press shot of the stone-and-white suites that define Kalesma; Keith's poster is plain pool water and slightly soft."
+ },
+ "Cali": {
+  "src": "/images/hotels/cali-mykonos/fora-01.jpg",
+  "w": 1800,
+  "h": 1348,
+  "pos": "55% 50%",
+  "alt": "An aerial view of Cali Mykonos on the headland above the turquoise water at Kalafatis",
+  "own": false,
+  "confidence": "solid",
+  "note": "Crisp aerial of the hotel and bay; open water in the lower-left. Keith's poster is a cluttered table shot."
+ },
+ "Mystique": {
+  "src": "/images/hotels/mystique-santorini/fora-01.jpg",
+  "w": 1800,
+  "h": 1202,
+  "pos": "45% 55%",
+  "alt": "A plunge pool on a curved cave terrace at Mystique in Oia overlooking the caldera",
+  "own": false,
+  "confidence": "solid",
+  "note": "Crisp, cave-style architecture plus caldera. Keith's poster is shot through glass with a rainbow reflection strip, so rejected. Note: /images/hotels/katikies-1.jpg is actually the Mystique aerial (names swapped)."
+ },
+ "Milos": {
+  "src": "/video/milos-island-hero-poster.jpg",
+  "w": 1440,
+  "h": 2560,
+  "pos": "50% 45%",
+  "alt": "The white volcanic cliffs and sea caves of Sarakiniko on Milos, seen from the water",
+  "own": true,
+  "confidence": "solid",
+  "note": "Keith's own frame, sharp; Sarakiniko is the island's signature."
+ },
+ "Sifnos": {
+  "src": "/video/sifnos-island-hero-poster.jpg",
+  "w": 1440,
+  "h": 2560,
+  "pos": "50% 35%",
+  "alt": "The whitewashed Chrysopigi monastery on its rocky point above the sea on Sifnos",
+  "own": true,
+  "confidence": "solid",
+  "note": "Keith's own frame, sharp; Chrysopigi is the Sifnos postcard and the water below keeps the lower half calm."
+ },
+ "Minos Beach": {
+  "src": "/images/hotels/minos-beach-1.jpg",
+  "w": 1600,
+  "h": 954,
+  "pos": "50% 55%",
+  "alt": "A whitewashed guest room at Minos Beach Art Hotel in Crete",
+  "own": false,
+  "confidence": "weak",
+  "note": "Only photo in the repo is a generic bedroom; needs a seafront or bungalow shot.",
+  "skip": true
+ },
+ "Kea Island": {
+  "src": "/images/hotels/one-and-only-kea/fora-01.jpg",
+  "w": 1800,
+  "h": 1199,
+  "pos": "65% 50%",
+  "alt": "Terraced pools and suites stepping down to the sea at One&Only Kea Island",
+  "own": false,
+  "confidence": "solid",
+  "note": "Crisp aerial of the terraced pools and buildings over the sea; the signature view. No own photos in the repo."
+ },
+ "Paros": {
+  "src": "/video/paros-island-hero-poster.jpg",
+  "w": 1440,
+  "h": 2560,
+  "pos": "50% 45%",
+  "alt": "A traditional wooden caique anchored in a turquoise bay off Paros",
+  "own": true,
+  "confidence": "ok",
+  "note": "Keith's own frame, sharp, calm water lower-left; a pleasant Paros bay rather than a landmark like Naoussa harbour, which the repo lacks."
+ },
+ "Mykonos": {
+  "src": "/images/islands/mykonos-hero.jpg",
+  "w": 1350,
+  "h": 1800,
+  "pos": "50% 30%",
+  "alt": "A white chapel on the Mykonos waterfront above a beach lined with red umbrellas",
+  "own": false,
+  "confidence": "ok",
+  "note": "Sharp and recognisably Mykonos (chapel, blue water), but the red umbrellas fill the lower half; no calmer Mykonos place shot in the repo."
+ },
+ "Rosewood Blue Palace": {
+  "src": "/images/hotels/rosewood-blue-palace/rosewood-blue-palace-crete-pool-terrace.jpg",
+  "w": 1600,
+  "h": 1066,
+  "pos": "50% 50%",
+  "alt": "A stone-walled terrace with an infinity pool at Rosewood Blue Palace in Crete looking toward Spinalonga",
+  "own": false,
+  "left": {
+   "src": "/images/hotels/rosewood-blue-palace/rosewood-blue-palace-spinalonga-pool-view.jpg",
+   "w": 1600,
+   "h": 1067,
+   "pos": "50% 55%",
+   "alt": "A private pool at Rosewood Blue Palace overlooking Spinalonga island and the bay",
+   "own": false
+  },
+  "confidence": "solid",
+  "note": "Already used on four Rosewood comparison pages; crisp. Daybed in the lower-left, so a calmer pool view is the alternate."
+ },
+ "Fouquet\u2019s Mykonos": {
+  "src": "/video/fouquets-mykonos-hero-poster.jpg",
+  "w": 1080,
+  "h": 1920,
+  "pos": "50% 55%",
+  "alt": "Stone steps up to an infinity pool at Fouquet's Mykonos overlooking Paraga beach",
+  "own": true,
+  "confidence": "solid",
+  "note": "Keith's own frame, 1080x1920, sharp; bay and pool read clearly and the steps keep the lower-left calm. The press aerial fouquets-2.jpg is only 962px wide."
+ },
+ "Four Seasons Mykonos": {
+  "src": "/images/hotels/four-seasons-mykonos-private-beach.jpg",
+  "w": 1800,
+  "h": 1015,
+  "pos": "40% 50%",
+  "alt": "Loungers and umbrellas on the rocky private beach at Four Seasons Mykonos",
+  "own": false,
+  "left": {
+   "src": "/images/hotels/four-seasons-mykonos-syros-infinity-pool.jpg",
+   "w": 1800,
+   "h": 1013,
+   "pos": "50% 50%",
+   "alt": "An infinity pool above a turquoise cove at Four Seasons Mykonos",
+   "own": false
+  },
+  "confidence": "ok",
+  "note": "Sharp, already used on the comparison page; loungers make the lower-left busy, so the cove-side pool is the alternate."
+ },
+ "One&Only Kea": {
+  "src": "/images/hotels/one-and-only-kea/fora-01.jpg",
+  "w": 1800,
+  "h": 1199,
+  "pos": "65% 50%",
+  "alt": "Terraced pools and suites stepping down to the sea at One&Only Kea Island",
+  "own": false,
+  "confidence": "solid",
+  "note": "Crisp aerial of the terraced pools and buildings over the sea; the signature view. No own photos in the repo."
+ },
+ "Santorini": {
+  "src": "/images/hotels/canaves-ena-santorini/fora-02.jpg",
+  "w": 1800,
+  "h": 1200,
+  "pos": "55% 50%",
+  "alt": "White cave houses of Oia stepping down the Santorini caldera above the deep blue sea",
+  "own": false,
+  "left": {
+   "src": "/video/santorini-island-hero-poster.jpg",
+   "w": 1440,
+   "h": 2560,
+   "pos": "50% 45%",
+   "alt": "Whitewashed walls framing a catamaran in the Santorini caldera",
+   "own": true
+  },
+  "confidence": "solid",
+  "note": "Crisp classic Oia caldera view. It is a Canaves Oia property shot (a small sign sits at the far right, cropped out at this position). Keith's own caldera frame is the calmer alternate."
+ }
+}

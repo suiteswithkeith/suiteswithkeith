@@ -1,0 +1,157 @@
+{
+ "Auberge du Soleil": {
+  "src": "/images/napa/montage-3-firepit.jpg",
+  "w": 1200,
+  "h": 784,
+  "pos": "50% 55%",
+  "alt": "A fire pit on a hotel terrace at sunset with oak trees beyond",
+  "own": false,
+  "confidence": "weak",
+  "note": "NO Auberge du Soleil photo exists in the repo. This fire pit shot is Montage Healdsburg (the Auberge review page and trips/img reuse it mislabeled). Needs a real Auberge photo before shipping.",
+  "skip": true
+ },
+ "Meadowood": {
+  "src": "/images/napa/meadowood/keith-cottage-oaks-sunset-2.jpg",
+  "w": 1200,
+  "h": 1600,
+  "pos": "50% 62%",
+  "alt": "Sunset through the oaks over a hillside cottage at Meadowood Napa Valley",
+  "own": true,
+  "confidence": "ok",
+  "note": "Keith's own iPhone shot, sharp, cottage among oaks reads as Meadowood (same photo as best-of-2026). Small lens flare on the cottage roof; press meadowood-2 is a generic balcony breakfast."
+ },
+ "Montage Healdsburg": {
+  "src": "/images/napa/montage-1.jpg",
+  "w": 1800,
+  "h": 1013,
+  "pos": "50% 50%",
+  "alt": "Rows of vines in front of Montage Healdsburg's low glass and stone buildings among oak trees",
+  "own": false,
+  "confidence": "solid",
+  "note": "Sharp press shot, vineyard rows leading to the main building; same image as the review page. Lower half is busy vines; no calmer own photo exists."
+ },
+ "Carneros Resort": {
+  "src": "/images/napa/carneros.jpg",
+  "w": 1800,
+  "h": 1264,
+  "pos": "50% 62%",
+  "alt": "The long pool at Carneros Resort and Spa with loungers and umbrellas, vineyards and hills beyond at sunset",
+  "own": false,
+  "confidence": "solid",
+  "note": "Only Carneros image but it is crisp press and signature (pool facing the vineyards); centre crop drops most of the sun flare at right."
+ },
+ "Stanly Ranch": {
+  "src": "/images/napa/stanly-ranch.jpg",
+  "w": 1800,
+  "h": 1013,
+  "pos": "38% 50%",
+  "alt": "A Stanly Ranch cottage with a king bed and sitting area, sliding doors open to the terrace and vineyard",
+  "own": false,
+  "confidence": "ok",
+  "note": "Only Stanly Ranch image in the repo; crisp press interior, shows the cottage opening to the vines but no exterior or pool. An exterior shot would be better."
+ },
+ "Four Seasons Napa Valley": {
+  "src": "/images/napa/four-seasons-1.jpg",
+  "w": 1800,
+  "h": 1013,
+  "pos": "42% 55%",
+  "alt": "Aerial view of Four Seasons Napa Valley, its pool and guest buildings set among vineyards below the hills at sunset",
+  "own": false,
+  "left": {
+   "src": "/images/personal/napa-sunset-path.jpg",
+   "w": 1350,
+   "h": 1800,
+   "pos": "50% 60%",
+   "alt": "Sunset over a garden path and guest buildings at Four Seasons Napa Valley",
+   "own": true
+  },
+  "confidence": "solid",
+  "note": "Crisp press aerial: pool, villas, own vineyard and Mayacamas in one frame; sun flare top right is mostly cropped. Left alt is Keith's own sunset path, calm lower-left but less instantly 'this hotel'."
+ },
+ "Four Seasons": {
+  "src": "/images/napa/four-seasons-1.jpg",
+  "w": 1800,
+  "h": 1013,
+  "pos": "42% 55%",
+  "alt": "Aerial view of Four Seasons Napa Valley, its pool and guest buildings set among vineyards below the hills at sunset",
+  "own": false,
+  "left": {
+   "src": "/images/personal/napa-sunset-path.jpg",
+   "w": 1350,
+   "h": 1800,
+   "pos": "50% 60%",
+   "alt": "Sunset over a garden path and guest buildings at Four Seasons Napa Valley",
+   "own": true
+  },
+  "confidence": "solid",
+  "note": "Crisp press aerial: pool, villas, own vineyard and Mayacamas in one frame; sun flare top right is mostly cropped. Left alt is Keith's own sunset path, calm lower-left but less instantly 'this hotel'."
+ },
+ "Napa": {
+  "src": "/images/napa/alila.jpg",
+  "w": 1800,
+  "h": 844,
+  "pos": "80% 50%",
+  "alt": "Vineyards, lavender and cypress trees below the Mayacamas hills in Napa Valley",
+  "own": false,
+  "confidence": "ok",
+  "note": "Pure Napa Valley vineyard view (from Alila Napa Valley, press); pos crops off the fire pit at left. Avoids reusing a hotel already on the Napa hotel pages; current page uses meadowood-2 balcony which says nothing about Napa."
+ },
+ "Sonoma": {
+  "src": "/images/napa/montage-1.jpg",
+  "w": 1800,
+  "h": 1013,
+  "pos": "50% 50%",
+  "alt": "Vineyard rows in front of Montage Healdsburg in Sonoma County",
+  "own": false,
+  "confidence": "solid",
+  "note": "Same image napa-vs-sonoma already uses for Sonoma; sharp, vines plus Healdsburg resort. Alternative: images/napa/madrona.jpg (Healdsburg mansion, sharp)."
+ },
+ "Solage": {
+  "src": "/images/napa/solage-2.jpg",
+  "w": 1800,
+  "h": 1013,
+  "pos": "40% 50%",
+  "alt": "The pool at Solage Calistoga with loungers, umbrellas and the Picobar under the Calistoga hills",
+  "own": false,
+  "confidence": "solid",
+  "note": "Crisp press, pool plus palms and hills says Calistoga resort better than solage-1 patio; lower-left is calm pool water."
+ },
+ "Borgo Pignano": {
+  "src": "/images/tuscany/borgo-pignano-terrace.jpg",
+  "w": 1280,
+  "h": 1707,
+  "pos": "50% 58%",
+  "alt": "Dinner tables under a reed pergola on the terrace at Borgo Pignano, looking over the Volterra hills",
+  "own": true,
+  "left": {
+   "src": "/images/tuscany/borgo-pignano-film/villa-golden-hour.jpg",
+   "w": 1600,
+   "h": 1124,
+   "pos": "35% 50%",
+   "alt": "An ivy covered stone villa at Borgo Pignano in golden hour light, with green hills beyond",
+   "own": true
+  },
+  "confidence": "solid",
+  "note": "Keith's own iPhone shot, very sharp, signature terrace view over the hills. Lower-left has chair shadows; left alt is the film villa (current comparison image) with plain gravel lower-left but softer film grain."
+ },
+ "Il Borro": {
+  "src": "/video/il-borro-tuscany-hero-poster.jpg",
+  "w": 1080,
+  "h": 1920,
+  "pos": "50% 78%",
+  "alt": "The formal garden and fountain at Il Borro looking over the medieval village and wooded hills",
+  "own": true,
+  "confidence": "solid",
+  "note": "Frame from Keith's own hero clip (1080x1920), sharp; at 50% 78% the crop holds village, hedge and fountain garden. Beats the film garden-view (light leak in sky, softer). Calm lawn lower-left."
+ },
+ "Borgo San Felice": {
+  "src": "/images/tuscany/borgo-san-felice-film/villa-loggia.jpg",
+  "w": 1600,
+  "h": 1211,
+  "pos": "50% 55%",
+  "alt": "The stone villa and arched loggia at the entrance of Borgo San Felice in late afternoon sun",
+  "own": true,
+  "confidence": "solid",
+  "note": "Keith's film shot, already used on both comparison pages; clean facade with Relais and Chateaux plaque, calm shaded gravel lower-left. Crisp press alt: images/tuscany/borgo-san-felice-courtyard.jpg (1229x768)."
+ }
+}
