@@ -1,0 +1,39 @@
+/* Hotel review layout (Dec 2026): boxed Details + Fine Print side by side,
+   "The right hotel" band with a check-mark perks box, and the
+   "Not with Amex or Chase" tag. Built by tools/hotel_page/layout_v2.py. */
+
+/* Details + Fine Print */
+.hr-cols{display:grid;gap:24px;grid-template-columns:1fr}
+@media(min-width:900px){.hr-cols{grid-template-columns:1fr 1fr;gap:32px;align-items:stretch}}
+.hr-box{border:1px solid var(--brass);padding:clamp(24px,4vw,44px)}
+.hr-box .eyebrow{display:block;margin-bottom:8px}
+.hr-box .hr-h{font-family:var(--display);font-weight:400;font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.15;margin:0 0 18px}
+.hr-row{display:grid;grid-template-columns:30px 1fr;gap:8px;padding:14px 0;border-top:1px solid var(--hairline)}
+.hr-row .hr-n{font-size:12px;letter-spacing:.15em;color:var(--brass);padding-top:4px}
+.hr-row .hr-t{font-size:.97rem;line-height:1.6;color:var(--ash)}
+.hr-row .hr-t b{color:var(--ink);font-weight:600}
+.hr-row .hr-t a{color:inherit}
+.hr-take{margin:22px 0 0;padding:4px 0 4px 18px;border-left:2px solid var(--brass);font-family:var(--display);font-style:italic;font-size:clamp(1.15rem,1.9vw,1.35rem);line-height:1.4;color:var(--ink)}
+
+/* "The right hotel" band, perks version */
+.swk-band.v2>div{max-width:1080px;display:flex;flex-direction:column;align-items:center}
+.swk-band.v2 .l{display:contents}
+.swk-band.v2 .pbox{order:5;margin:30px 0 0;width:100%;max-width:560px;border:1px solid var(--brass-lit);padding:28px clamp(22px,4vw,32px);text-align:left}
+.swk-band.v2 blockquote{order:6;width:100%}
+.swk-band.v2 .btn{order:7}
+.swk-band.v2 .note{order:8}
+.swk-band.v2 .pbox .lab{margin:0 0 16px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--brass-lit)}
+.swk-band.v2 .pk{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px}
+.swk-band.v2 .pk li{position:relative;padding-left:24px;line-height:1.5;font-size:1rem;color:var(--band-ink)}
+.swk-band.v2 .pk .ck{position:absolute;left:0;top:0;color:var(--brass-lit)}
+.swk-band.v2 .pk b{font-weight:600;color:var(--band-ink)}
+@media(min-width:900px){
+  .swk-band.v2>div{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;text-align:left}
+  .swk-band.v2 .l{display:block}
+  .swk-band.v2 img{margin:0 0 20px}
+  .swk-band.v2 .pbox{margin:0;max-width:none}
+}
+
+/* Perks you can't get through Amex Fine Hotels + Resorts or Chase's The Edit */
+.xtag{display:inline-block;margin-left:8px;padding:1px 8px;border:1px solid currentColor;border-radius:2px;font-family:var(--stamp,inherit);font-style:normal;font-weight:400;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;line-height:1.7;vertical-align:2px;white-space:nowrap;color:var(--brass)}
+.swk-band .xtag{color:var(--brass-lit)}

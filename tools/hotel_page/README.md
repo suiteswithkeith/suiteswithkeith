@@ -58,3 +58,12 @@ This is how the Paris and Versailles hotel reviews were built in December 2026. 
 
 ## Video clips ("in motion" rows)
 Keith's own short phone clips go in a row of silent looping videos via `tools/hotel_page/motion.py` (see its docstring for the ffmpeg encode). Call `motion.insert(page, clips, title, deck, after_id=... or before_id=...)`; re-running replaces the row.
+
+## Layout v2 (December 2026): boxed details, perks box, Amex/Chase FAQ
+`python3 tools/hotel_page/layout_v2.py` (safe to re-run) puts every hotel page with "The right hotel" band on one layout, styled by `/hotel-layout.css`:
+- **Details + Fine Print** side by side in gold-bordered boxes (`.hr-dfp`), with the pull quote under Fine Print. Pages with an "in motion" row keep it near the top; the order is otherwise the same.
+- **"The right hotel" band** (`.swk-band.v2`): pitch on the left, "Your perks at X" check-mark box on the right (stacks on phones).
+- Perks that Amex Fine Hotels + Resorts / Chase The Edit don't give (guaranteed upgrades or arrival times, VIP greeters, transfers, free nights, Keith-only extras) are bolded and tagged "Not with Amex or Chase", here and in the comparison-page boxes.
+- **FAQ**: "Why book X through Suites With Keith instead of Amex or Chase?" goes first in "Before you ask" and in the FAQ schema.
+- Per-hotel perk changes (Dorchester Collection 8am/8pm, Canaves €50 spa credit, George V) live in `PERK_OVERRIDES` at the top of the script.
+- New hotel pages: build as before, then run the script.
