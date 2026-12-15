@@ -267,8 +267,7 @@
     "fora_deal_id": "01a1f99d-0891-74d2-a1d6-9555b0608182",
     "image": "/images/hotels/le-bristol-paris/facade.jpg",
     "lat": 48.8717,
-    "lng": 2.3147,
-    "order": 4
+    "lng": 2.3147
   },
   {
     "slug": "the-peninsula-paris",
@@ -296,7 +295,8 @@
     "fora_deal_id": "01a13b03-beec-76f3-b83e-413e62ee62e2",
     "image": "/images/hotels/four-seasons-george-v-paris/courtyard-table.jpg",
     "lat": 48.8689,
-    "lng": 2.3007
+    "lng": 2.3007,
+    "order": 4
   },
   {
     "slug": "cheval-blanc-paris",
