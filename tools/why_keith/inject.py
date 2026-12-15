@@ -48,4 +48,7 @@ def inject(path, block):
 if __name__ == "__main__":
     block = (Path(__file__).with_name(sys.argv[1] + ".html")).read_text()
     for p in sys.argv[2:]:
+        if p != "greece-collection.html":  # block lives on one page only (see README)
+            print("skip (one page only):", p)
+            continue
         inject(ROOT / p, block)
