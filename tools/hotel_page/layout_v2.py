@@ -23,7 +23,13 @@ already converted only get their perks box, tags and FAQ refreshed.
 import glob, html, json, re
 
 CSS_LINK = '<link rel="stylesheet" href="/hotel-layout.css">'
-TAG = '<span class="xtag">Not with Amex or Chase</span>'
+# How advisor-only perks are marked: 'tag' (boxed label) or 'asterisk' (* plus a footnote)
+MARK_STYLE = 'asterisk'
+TAG = ('<sup class="xast">*</sup>' if MARK_STYLE == 'asterisk'
+       else '<span class="xtag">Not with Amex or Chase</span>')
+MARK_RE = r'\s*(?:<span class="xtag">.*?</span>|<sup class="xast">\*</sup>)'
+FOOTNOTE = '<p class="xnote">* Not available through Amex Fine Hotels + Resorts or Chase&rsquo;s The Edit</p>'
+SEP = '' if MARK_STYLE == 'asterisk' else ' '
 
 DC_CHECKIN = '8am check-in and 8pm check-out, guaranteed'
 CANAVES_SPA = 'A &euro;50 spa credit, only when you book through me'
@@ -102,7 +108,7 @@ def render_perk(item):
     if item.count('</b>') > item.count('<b>'):  # stray closing tag
         i = item.rfind('</b>'); item = item[:i] + item[i + 4:]
     if exclusive(item):
-        return bold_lead(re.sub(r'</?b>', '', item)) + ' ' + TAG, True
+        return bold_lead(re.sub(r'</?b>', '', item)) + SEP + TAG, True
     return re.sub(r'</?b>', '', item), False
 
 
@@ -185,7 +191,7 @@ def band_parts(s):
 def convert_band(s):
     """Returns (s, name, perks_items_rendered) ."""
     old = re.search(r'<div class="swk-band"><div>(.*?)</div></div>', s, re.S)
-    v2 = re.search(r'<div class="swk-band v2"><div><div class="l">(.*?)</div>(<div class="pbox">.*?</ul></div>)</div></div>', s, re.S)
+    v2 = re.search(r'<div class="swk-band v2"><div><div class="l">(.*?)</div>(<div class="pbox">.*?</ul>(?:<p class="xnote">.*?</p>)?</div>)</div></div>', s, re.S)
     if old:
         inner = old.group(1)
         pm = re.search(r'<p class="perks"><b>[^<]*</b>(.*?)</p>', inner, re.S)
@@ -198,7 +204,7 @@ def convert_band(s):
     elif v2:
         left = v2.group(1)
         items = re.findall(r'<li><span class="ck">&#10003;</span><span>(.*?)</span></li>', v2.group(2), re.S)
-        items = [re.sub(r'\s*<span class="xtag">.*?</span>', '', i) for i in items]
+        items = [re.sub(MARK_RE, '', i) for i in items]
         span = v2.span()
     else:
         return s, None, []
@@ -211,7 +217,8 @@ def convert_band(s):
         new = f'<div class="swk-band v2"><div><div class="l">{left}</div></div></div>'
     else:
         li = ''.join(f'<li><span class="ck">&#10003;</span><span>{r}</span></li>' for r, _ in rendered)
-        pbox = f'<div class="pbox"><p class="lab">Your perks at {name}</p><ul class="pk">{li}</ul></div>'
+        fn = FOOTNOTE if MARK_STYLE == 'asterisk' and any(x for _, x in rendered) else ''
+        pbox = f'<div class="pbox"><p class="lab">Your perks at {name}</p><ul class="pk">{li}</ul>{fn}</div>'
         new = f'<div class="swk-band v2"><div><div class="l">{left}</div>{pbox}</div></div>'
     return s[:span[0]] + new + s[span[1]:], name, rendered
 
@@ -232,7 +239,7 @@ FAQ_ID = 'faq-amex-chase'
 def faq(s, name, rendered):
     q = f'Why book {name} through Suites With Keith instead of Amex or Chase?'
     excl = [r for r, x in rendered if x]
-    strip_tag = lambda r: r.replace(' ' + TAG, '')
+    strip_tag = lambda r: re.sub(MARK_RE, '', r)
     std = ('Amex Fine Hotels + Resorts and Chase&rsquo;s The Edit typically include breakfast for two, '
            'a property credit, and an upgrade or early check-in only if one is available when you arrive.')
     if excl:
@@ -315,7 +322,7 @@ def comparison_pages(report):
             lis = re.findall(r'<li[^>]*>(.*?)</li>', body, re.S)
             li_open = re.search(r'<li[^>]*>', body).group(0) if lis else '<li>'
             items = [re.sub(r'^<span style="position:absolute[^>]*>&#10003;</span>', '', x) for x in lis]
-            items = [re.sub(r'\s*<span class="xtag">.*?</span>', '', x) for x in items]
+            items = [re.sub(MARK_RE, '', x) for x in items]
             items = apply_overrides(name, items)
             out = []
             for it in items:
@@ -325,12 +332,13 @@ def comparison_pages(report):
                     lead = re.match(r'^(?:<span>)*', core).group(0)
                     tail = re.search(r'(?:</span>)*$', core).group(0)
                     core = core[len(lead):len(core) - len(tail)]
-                    inner = lead + bold_lead(core) + tail + ' ' + TAG
+                    inner = lead + bold_lead(core) + tail + SEP + TAG
                 out.append(f'{li_open}<span style="position:absolute; left:0; color:var(--brass);">&#10003;</span>{inner}</li>')
-            return f'{bm.group(0)[:bm.start(2) - bm.start(0)]}{ul_open}{"".join(out)}</ul>'
-        s = re.sub(r'<p class="stamp plain"[^>]*>(Book [^<]*through me)</p>(<ul[^>]*>)(.*?)</ul>', fix_box, s, flags=re.S)
+            fn = FOOTNOTE if MARK_STYLE == 'asterisk' and any('xast' in o for o in out) else ''
+            return f'{bm.group(0)[:bm.start(2) - bm.start(0)]}{ul_open}{"".join(out)}</ul>{fn}'
+        s = re.sub(r'<p class="stamp plain"[^>]*>(Book [^<]*through me)</p>(<ul[^>]*>)(.*?)</ul>(?:<p class="xnote">.*?</p>)?', fix_box, s, flags=re.S)
         if s != o:
-            if 'class="xtag"' in s:
+            if 'class="xtag"' in s or 'class="xast"' in s:
                 s = add_css(s)
             open(f, 'w').write(s)
             report['comparison_changed'].append(f)
