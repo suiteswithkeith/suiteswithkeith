@@ -36,6 +36,10 @@ PERK_OVERRIDES = [
      [('ensure', DC_CHECKIN, 1, r'8pm check-out|8 ?p\.?m\.? check-out')]),
     (r'Canaves',
      [('ensure', CANAVES_SPA, 99, r'50 spa credit')]),
+    (r'Onero',
+     [('ensure', 'A &euro;100 hotel credit', 0, r'100 hotel credit'),
+      ('ensure', 'Breakfast included', 1, r'breakfast'),
+      ('ensure', 'Room upgrade, subject to availability', 2, r'upgrade')]),
     (r'George V',
      [('replace', r'^Early check-in from 9 a\.m\. in any room or suite$',
        'Guaranteed early check-in from 9 a.m. in any room or suite'),
@@ -188,6 +192,9 @@ def convert_band(s):
         items = [x.strip() for x in pm.group(1).split('&middot;')] if pm else []
         left = inner.replace(pm.group(0), '') if pm else inner
         span = old.span()
+    elif re.search(r'<div class="swk-band v2"><div><div class="l">(.*?)</div></div></div>', s, re.S) and not v2:
+        m2 = re.search(r'<div class="swk-band v2"><div><div class="l">(.*?)</div></div></div>', s, re.S)
+        left, items, span = m2.group(1), [], m2.span()
     elif v2:
         left = v2.group(1)
         items = re.findall(r'<li><span class="ck">&#10003;</span><span>(.*?)</span></li>', v2.group(2), re.S)
