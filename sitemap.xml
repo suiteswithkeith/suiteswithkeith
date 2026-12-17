@@ -413,7 +413,7 @@
     <priority>0.85</priority>
   </url>  <url>
     <loc>https://suiteswithkeith.com/best-hotels-italy.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -765,7 +765,7 @@
   </url>
   <url>
     <loc>https://suiteswithkeith.com/hotels/grand-hotel-miramare-santa-margherita.html</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://suiteswithkeith.com/hotels/borgo-san-felice-tuscany.html</loc>
@@ -1233,7 +1233,7 @@
   </url>
   <url>
     <loc>https://suiteswithkeith.com/hotels/splendido-portofino.html</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://suiteswithkeith.com/hotels/the-dolli-athens.html</loc>
@@ -2409,5 +2409,9 @@
     <loc>https://suiteswithkeith.com/offers.html</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://suiteswithkeith.com/belmond-splendido-vs-grand-hotel-miramare.html</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
 </urlset>
