@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tokyo, Hakone, Kyoto &amp; Osaka · Site Visits, Feb 15 to Mar 2, 2027</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #161712; --paper: #F2EFE6; --card: #FBF9F3; --line: #DAD5C7; --muted: #6E6A5E;
+    --ok: #2F6B3F; --ok-bg: #E2EEDF; --wait: #8A5A00; --wait-bg: #F6EAD0;
+    --draft: #3D4F8A; --draft-bg: #E2E7F4; --tbd: #8A2E2E; --tbd-bg: #F4E0DD; --idea: #5E5A50; --idea-bg: #E8E5DC;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--paper); color: var(--ink); font-family: 'Newsreader', Georgia, serif; font-size: 17px; line-height: 1.5; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 16px 80px; }
+  header.cover { background: var(--ink); color: var(--paper); padding: 56px 16px 44px; }
+  header.cover .wrap { padding-bottom: 0; }
+  .eyebrow { font-size: 12px; letter-spacing: .18em; text-transform: uppercase; opacity: .7; }
+  h1 { font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(38px, 7vw, 64px); line-height: 1.05; margin: 10px 0 14px; }
+  h1 em { font-style: italic; }
+  .sub { opacity: .85; max-width: 640px; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-top: 28px; }
+  .stat { border: 1px solid rgba(242,239,230,.25); border-radius: 10px; padding: 12px 14px; }
+  .stat b { display: block; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1; }
+  .stat span { font-size: 13px; opacity: .75; }
+  nav.toc { position: sticky; top: 0; z-index: 1000; background: var(--paper); border-bottom: 1px solid var(--line); }
+  nav.toc .wrap { display: flex; gap: 18px; overflow-x: auto; padding: 12px 16px; white-space: nowrap; }
+  nav.toc a { color: var(--ink); text-decoration: none; font-size: 14px; letter-spacing: .04em; }
+  nav.toc a:hover { text-decoration: underline; }
+  section { padding-top: 44px; }
+  h2 { font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 34px; margin-bottom: 6px; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+  h3 { font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 24px; }
+  .pill { display: inline-block; font-family: -apple-system, BlinkMacSystemFont, sans-serif; font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; padding: 3px 8px; border-radius: 999px; white-space: nowrap; vertical-align: middle; }
+  .ok { color: var(--ok); background: var(--ok-bg); }
+  .wait { color: var(--wait); background: var(--wait-bg); }
+  .draft { color: var(--draft); background: var(--draft-bg); }
+  .tbd { color: var(--tbd); background: var(--tbd-bg); }
+  .idea { color: var(--idea); background: var(--idea-bg); }
+
+  /* stays timeline */
+  .stays { display: grid; gap: 10px; }
+  .stay { display: grid; grid-template-columns: 130px 1fr auto; gap: 14px; align-items: start; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+  .stay .when { font-size: 14px; color: var(--muted); }
+  .stay .when b { display: block; color: var(--ink); font-size: 16px; }
+  .stay .name { font-family: 'Instrument Serif', Georgia, serif; font-size: 22px; line-height: 1.2; }
+  .stay .note { font-size: 15px; color: var(--muted); margin-top: 2px; }
+  .city-tag { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 18px 0 6px; }
+
+  /* days */
+  .day { background: var(--card); border: 1px solid var(--line); border-radius: 12px; margin-bottom: 12px; overflow: hidden; }
+  .day-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 12px 16px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+  .day-head .d { font-family: 'Instrument Serif', Georgia, serif; font-size: 24px; }
+  .day-head .bed { font-size: 14px; color: var(--muted); }
+  .slots { list-style: none; }
+  .slots li { display: grid; grid-template-columns: 70px 1fr auto; gap: 12px; padding: 10px 16px; border-top: 1px solid #EEEADF; align-items: start; }
+  .slots li:first-child { border-top: 0; }
+  .slots .t { font-family: -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13px; font-weight: 600; color: var(--muted); padding-top: 3px; }
+  .slots .w b { font-weight: 600; }
+  .slots .w small { display: block; color: var(--muted); font-size: 14px; }
+  .slots .ct { display: block; color: var(--ink); font-size: 13px; margin-top: 2px; }
+  .slots .ct a { color: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+  .slots .ct i { color: var(--muted); font-style: normal; }
+  .flag { margin: 0 16px 12px; padding: 8px 12px; border-left: 3px solid var(--wait); background: var(--wait-bg); font-size: 15px; border-radius: 0 8px 8px 0; }
+
+  /* actions */
+  .actions { list-style: none; counter-reset: a; }
+  .actions li { counter-increment: a; position: relative; padding: 12px 16px 12px 52px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; margin-bottom: 8px; }
+  .actions li::before { content: counter(a); position: absolute; left: 16px; top: 12px; width: 24px; height: 24px; border-radius: 50%; background: var(--ink); color: var(--paper); font: 600 12px/24px -apple-system, BlinkMacSystemFont, sans-serif; text-align: center; }
+  .actions li small { display: block; color: var(--muted); font-size: 14px; }
+  .group-label { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 18px 0 8px; }
+
+  /* tables */
+  .tbl { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; font-size: 15px; }
+  .tbl th, .tbl td { text-align: left; padding: 9px 12px; border-top: 1px solid #EEEADF; vertical-align: top; }
+  .tbl th { font-family: -apple-system, BlinkMacSystemFont, sans-serif; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); border-top: 0; background: #F5F2EA; }
+  .tbl a { color: var(--ink); }
+  .scroll { overflow-x: auto; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .box { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+  .box ul { padding-left: 18px; }
+  .box li { margin: 4px 0; }
+  footer { margin-top: 56px; font-size: 13px; color: var(--muted); text-align: center; }
+
+
+  /* maps */
+  .mapbox { isolation: isolate; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  .map { height: 420px; width: 100%; background: #E9E5DA; }
+  .chips { display: flex; gap: 6px; overflow-x: auto; padding: 10px 12px; border-bottom: 1px solid var(--line); scrollbar-width: thin; }
+  .chip { flex: 0 0 auto; font: 600 12px/1 -apple-system, BlinkMacSystemFont, sans-serif; letter-spacing: .04em; padding: 8px 11px; border-radius: 999px; border: 1px solid var(--line); background: var(--paper); color: var(--ink); cursor: pointer; }
+  .chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  .route { list-style: none; padding: 6px 0; }
+  .route li { display: grid; grid-template-columns: 30px 64px 1fr; gap: 10px; padding: 7px 16px; align-items: baseline; font-size: 15px; }
+  .route .n { width: 24px; height: 24px; border-radius: 50%; font: 600 12px/24px -apple-system, BlinkMacSystemFont, sans-serif; text-align: center; color: #fff; }
+  .route .tm { font: 600 13px -apple-system, BlinkMacSystemFont, sans-serif; color: var(--muted); }
+  .route small { color: var(--muted); font-size: 13px; }
+  .mapfoot { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 16px 14px; border-top: 1px solid #EEEADF; font-size: 14px; }
+  .mapfoot a { color: var(--ink); }
+  .legend { display: flex; gap: 14px; flex-wrap: wrap; color: var(--muted); font-size: 13px; }
+  .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; vertical-align: middle; }
+  .pin { width: 26px; height: 26px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,.35); color: #fff; font: 700 12px/22px -apple-system, BlinkMacSystemFont, sans-serif; text-align: center; }
+  .day { scroll-margin-top: 56px; }
+  .day .mapbox { border: 0; border-bottom: 1px solid var(--line); border-radius: 0; }
+  .maplink { font: 600 11px/1 -apple-system, BlinkMacSystemFont, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: 999px; padding: 6px 10px; cursor: pointer; }
+  .today-tag { font: 600 11px/1 -apple-system, BlinkMacSystemFont, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: var(--paper); background: var(--ok); border-radius: 999px; padding: 5px 9px; margin-left: 8px; vertical-align: middle; }
+  .leaflet-container { font-family: 'Newsreader', Georgia, serif; }
+  @media (max-width: 680px) { .map { height: 340px; } .route li { grid-template-columns: 30px 56px 1fr; padding: 7px 12px; } }
+
+  @media (max-width: 680px) {
+    .stay { grid-template-columns: 1fr; gap: 4px; }
+    .stay .when b { display: inline; margin-right: 6px; }
+    .slots li { grid-template-columns: 56px 1fr; }
+    .slots li .pill { grid-column: 2; justify-self: start; }
+    .grid2 { grid-template-columns: 1fr; }
+    .tbl.stack thead { display: none; }
+    .tbl.stack tr { display: block; border-top: 1px solid var(--line); padding: 6px 0; }
+    .tbl.stack td { display: block; border: 0; padding: 3px 12px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="cover">
+  <div class="wrap">
+    <div class="eyebrow">Suites With Keith · Internal site-visit plan</div>
+    <h1>Tokyo, Hakone, <em>Kyoto</em> &amp; Osaka</h1>
+    <p class="sub">Monday, Feb 15 to Tuesday, Mar 2, 2027. Fifteen nights of hosted stays and site visits to build out Japan for clients. Pace: 2 visits a day, 3 absolute max. Flights not booked yet.</p>
+    <div class="stats">
+      <div class="stat"><b>15</b><span>nights, 8 beds</span></div>
+      <div class="stat"><b>~25</b><span>hotels to see</span></div>
+      <div class="stat"><b>0 of 8</b><span>stays confirmed</span></div>
+      <div class="stat"><b>~$22.8K</b><span>in stays asked for</span></div>
+    </div>
+  </div>
+</header>
+
+<nav class="toc"><div class="wrap">
+  <a href="#" id="todayLink" hidden>Today</a><a href="#stays">Stays</a><a href="#maps">Maps</a><a href="#tokyo">Tokyo days</a><a href="#hakone">Hakone</a><a href="#kyoto">Kyoto days</a><a href="#osaka">Osaka</a><a href="#actions">To do</a><a href="#flags">Watch-outs</a><a href="#content">Content plan</a>
+</div></nav>
+
+<main class="wrap">
+
+<!-- ================= STAYS ================= -->
+<section id="stays">
+  <h2>Where Keith sleeps</h2>
+  <p class="lede">Eight beds across fifteen nights, all asked for 2 nights (ask for a 3rd later). Every ask went out Dec 17; Capella and Patina are already offered. Rates are Fora's lowest for 2 adults, taxes in, so you know what each host is giving.</p>
+
+  <div class="city-tag">Tokyo</div>
+  <div class="stays">
+    <div class="stay">
+      <div class="when"><b>Feb 15 to 17</b>Mon, Tue · 2 nts</div>
+      <div><div class="name">Aman Tokyo</div><div class="note">Asked Karime Buraye (Aman, met at Fora Live) for Aman Tokyo, Janu or Aman Kyoto. ~$2,450/nt. If Aman Tokyo is a no, take Janu (~$1,470/nt) in the same thread. Mention Kaya Onaran (Aman Montenegro).<span class="ct">Karime Buraye: <a href="mailto:kburaye@aman.com">kburaye@aman.com</a></span></div></div>
+      <span class="pill wait">Asked</span>
+    </div>
+    <div class="stay">
+      <div class="when"><b>Feb 17 to 19</b>Wed, Thu · 2 nts</div>
+      <div><div class="name">Bvlgari Hotel Tokyo</div><div class="note">Asked Lilian Koh (Director of Sales &amp; Marketing), with the Bulgari Paris review linked. ~$1,380/nt. Floors 40 to 45 of Tokyo Midtown Yaesu, by Tokyo Station.<span class="ct">Lilian Koh: <a href="mailto:lilian.koh@bulgarihotels.com">lilian.koh@bulgarihotels.com</a></span></div></div>
+      <span class="pill wait">Asked</span>
+    </div>
+    <div class="stay">
+      <div class="when"><b>Feb 19 to 21</b>Fri, Sat · 2 nts</div>
+      <div><div class="name">Open: Palace Hotel Tokyo or Four Seasons Otemachi</div><div class="note">Nothing asked for these nights yet. Best move: once Koichi (Palace) confirms the site visit, ask to turn it into a stay. Palace ~$1,050/nt; Four Seasons Otemachi ~$980/nt.</div></div>
+      <span class="pill tbd">Open</span>
+    </div>
+  </div>
+
+  <div class="city-tag">Hakone</div>
+  <div class="stays">
+    <div class="stay">
+      <div class="when"><b>Feb 21 to 23</b>Sun, Mon · 2 nts</div>
+      <div><div class="name">ESPACIO The Hakone Geihinkan, or Gora Kadan</div><div class="note">Two asks out for the same nights. ESPACIO (~$2,110/nt, 9 rooms, LHW) asked direct at rsv@houoh.jp with your LAN. Gora Kadan (~$985/nt) asked through Diana Kowalski at Relais &amp; Ch&acirc;teaux. If both say yes, stay at ESPACIO and turn Gora Kadan into a site visit. No ESPACIO reply in a week: try LHW VIP.<span class="ct">ESPACIO: <a href="mailto:rsv@houoh.jp">rsv@houoh.jp</a> · <a href="tel:+81460879200">+81 460 87 9200</a></span><span class="ct">Diana Kowalski: <a href="mailto:d.kowalski@relaischateaux.com">d.kowalski@relaischateaux.com</a></span></div></div>
+      <span class="pill wait">Asked</span>
+    </div>
+  </div>
+
+  <div class="city-tag">Kyoto</div>
+  <div class="stays">
+    <div class="stay">
+      <div class="when"><b>Feb 23 to 25</b>Tue, Wed · 2 nts</div>
+      <div><div class="name">Capella Kyoto</div><div class="note">Offered by John Ladd (Vitae Collection, Founder &amp; CEO) on Dec 17; reply with these dates. Jade Woon (Capella VP Sales) also emailed Dec 17, so tell John so they don't double up. ~$1,970/nt. Miyagawa-cho, by Kennin-ji.<span class="ct">John Ladd: <a href="mailto:john.ladd@vitaecollection.com">john.ladd@vitaecollection.com</a></span><span class="ct">Jade Woon: <a href="mailto:jade.woon@capellahotelgroup.com">jade.woon@capellahotelgroup.com</a></span></div></div>
+      <span class="pill draft">Offered</span>
+    </div>
+    <div class="stay">
+      <div class="when"><b>Feb 25 to 27</b>Thu, Fri · 2 nts</div>
+      <div><div class="name">Aman Kyoto</div><div class="note">Same ask to Karime. ~$2,650/nt, the priciest stay of the trip. Backups if Aman passes: The Shinmonzen (~$1,205/nt, 2 Michelin Keys), then Park Hyatt Kyoto (~$1,120/nt, Sydney already emailed).</div></div>
+      <span class="pill wait">Asked</span>
+    </div>
+    <div class="stay">
+      <div class="when"><b>Feb 27 to 28</b>Sat · 1 nt</div>
+      <div><div class="name">Songtei Kyoto, Shangri-La Signatures</div><div class="note">Asked Inthira, cc Anita Yang (Songtei sales). ~$1,490/nt. Former Kyoto Shoshidai residence facing Nij&#333; Castle's north gate. Opening in phases ahead of a full unveiling in early 2027, so confirm it's open.<span class="ct">Inthira Srisethnil: <a href="mailto:inthira.srisethnil@shangri-la.com">inthira.srisethnil@shangri-la.com</a></span><span class="ct">Anita Yang: <a href="mailto:anita.y@shangri-la.com">anita.y@shangri-la.com</a></span></div></div>
+      <span class="pill wait">Asked</span>
+    </div>
+  </div>
+
+  <div class="city-tag">Osaka</div>
+  <div class="stays">
+    <div class="stay">
+      <div class="when"><b>Feb 28 to Mar 2</b>Sun, Mon · 2 nts</div>
+      <div><div class="name">Patina Osaka</div><div class="note">Offered by John Ladd with Capella; reply with these dates. ~$470/nt. Ask for an Osaka Castle view.</div></div>
+      <span class="pill draft">Offered</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MAPS ================= -->
+<section id="maps">
+  <h2>Maps</h2>
+  <p class="lede">Every bed, then each day in order. Pins are numbered in the order you visit; tap one for the time. &ldquo;Open in Google Maps&rdquo; loads the day as a route on your phone.</p>
+
+  <h3 style="margin-bottom:8px">Where you&rsquo;re sleeping</h3>
+  <div class="mapbox">
+    <div class="chips" id="stayChips" role="group" aria-label="Region"></div>
+    <div class="map" id="stayMap" role="img" aria-label="Map of all hotel stays"></div>
+    <ol class="route" id="stayList"></ol>
+  </div>
+
+  <h3 style="margin:26px 0 8px">Day by day</h3>
+  <p class="lede" id="dayMapNote" hidden>The day map is sitting above that day&rsquo;s schedule. Tap &ldquo;Map&rdquo; on any day to move it there.</p>
+  <div class="mapbox">
+    <div class="chips" id="dayChips" role="group" aria-label="Day"></div>
+    <div class="map" id="dayMap" role="img" aria-label="Map of the selected day"></div>
+    <ol class="route" id="dayList"></ol>
+    <div class="mapfoot">
+      <div class="legend"><span><i style="background:#161712"></i>Bed</span><span><i style="background:#2F6B3F"></i>Visit, confirmed</span><span><i style="background:#8A5A00"></i>Visit, waiting or to send</span><span><i style="background:#8C877A"></i>Getting there</span></div>
+      <a id="gmaps" href="#" target="_blank" rel="noopener">Open this day in Google Maps</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TOKYO ================= -->
+<section id="tokyo">
+  <h2>Tokyo days</h2>
+  <p class="lede">Feb 15 to 21. No meetings before 10:30, ideally 11:00. Two visits a day, grouped by neighborhood so you're never crossing the city twice.</p>
+
+  <div class="day">
+    <div class="day-head"><span class="d">Mon, Feb 15</span><span class="bed">Bed: Aman Tokyo (asked)</span></div>
+    <ul class="slots">
+      <li><span class="t">TBD</span><span class="w"><b>Land in Tokyo</b><small>Flight not booked. Haneda is far easier than Narita for Otemachi (about 30 minutes by car). Business on Atmos points (~185K) beats $4,500 cash if award space opens; the buy-points sale ends Dec 19.</small></span><span class="pill tbd">Book</span></li>
+      <li><span class="t">pm</span><span class="w"><b>Check in at Aman Tokyo</b><small>Otemachi Tower, 33rd-floor lobby. Nothing else today.</small></span><span class="pill wait">Asked</span></li>
+    </ul>
+  </div>
+
+  <div class="day">
+    <div class="day-head"><span class="d">Tue, Feb 16</span><span class="bed">Bed: Aman Tokyo (asked)</span></div>
+    <ul class="slots">
+      <li><span class="t">11:00</span><span class="w"><b>Palace Hotel Tokyo</b>, site visit<small>A 5-minute walk from Aman Tokyo, on the Imperial Palace moat. 3 Michelin Keys. Ask about a stay for Feb 19 to 21 while you're there.<span class="ct">Koichi Okizaki (Director, Global Sales &amp; Marketing): <a href="mailto:okizakik@palacehotel.jp">okizakik@palacehotel.jp</a></span></small></span><span class="pill wait">Asked</span></li>
+      <li><span class="t">14:30</span><span class="w"><b>Four Seasons Otemachi</b>, site visit<small>Next door in Otemachi. Noel Lee (Four Seasons Kyoto) was asked to connect you with the Tokyo team.<span class="ct">Noel Lee: <a href="mailto:noel.lee@fourseasons.com">noel.lee@fourseasons.com</a></span></small></span><span class="pill wait">Asked</span></li>
+    </ul>
+  </div>
+
+  <div class="day">
+    <div class="day-head"><span class="d">Wed, Feb 17</span><span class="bed">Bed: Bvlgari Hotel Tokyo (asked)</span></div>
+    <ul class="slots">
+      <li><span class="t">am</span><span class="w"><b>Check out of Aman, car to Bvlgari</b><small>About 10 minutes. Drop bags.</small></span><span class="pill idea">Plan</span></li>
+      <li><span class="t">11:00</span><span class="w"><b>Mandarin Oriental Tokyo</b>, site visit<small>Nihonbashi, 10 minutes from Bvlgari. Linked her your Hyde Park, Mayfair and Lutetia reviews.<span class="ct">Jennifer Freire (met at Fora Live): <a href="mailto:jfreire@mohg.com">jfreire@mohg.com</a></span></small></span><span class="pill wait">Asked</span></li>
+      <li><span class="t">15:00</span><span class="w"><b>Check in at Bvlgari Hotel Tokyo</b><small>Shoot the Mt Fuji view before sunset if it's clear.</small></span><span class="pill wait">Asked</span></li>
+    </ul>
+  </div>
+
+  <div class="day">
+    <div class="day-head"><span class="d">Thu, Feb 18</span><span class="bed">Bed: Bvlgari Hotel Tokyo (asked)</span></div>
+    <ul class="slots">
+      <li><span class="t">11:00</span><span class="w"><b>The Peninsula Tokyo</b>, site visit<small>Marunouchi, opposite Hibiya Park. Linked your Peninsula London review.<span class="ct">Miyuki Teraji (Asst. Director of Sales): <a href="mailto:miyukiteraji@peninsula.com">miyukiteraji@peninsula.com</a></span><span class="ct">Taryn Wolt (Fora Live, cc'd): <a href="mailto:tarynwolt@peninsula.com">tarynwolt@peninsula.com</a></span></small></span><span class="pill wait">Asked</span></li>
+      <li><span class="t">14:30</span><span class="w"><b>The Ritz-Carlton Tokyo</b>, site visit<small>Tokyo Midtown, Roppongi. About 20 minutes by car.<span class="ct">Pouya Jalali (Area Director of Sales, International): <a href="mailto:pouya.jalali@ritzcarlton.com">pouya.jalali@ritzcarlton.com</a></span></small></span><span class="pill wait">Asked</span></li>
+    </ul>
+  </div>
+
+  <div class="day">
+    <div class="day-head"><span class="d">Fri, Feb 19</span><span class="bed">Bed: open (Palace or Four Seasons)</span></div>
+    <ul class="slots">
+      <li><span class="t">am</span><span class="w"><b>Check out of Bvlgari</b><small>Move to whichever Tokyo bed lands for the last 2 nights.</small></span><span class="pill tbd">Open</span></li>
+      <li><span class="t">11:00</span><span class="w"><b>Janu Tokyo</b>, site visit<small>Azabudai Hills. Only needed if you didn't stay there. Ask Karime in the Aman thread.</small></span><span class="pill tbd">To ask</span></li>
+      <li><span class="t">15:00</span><span class="w"><b>Park Hyatt Tokyo</b>, site visit<small>Shinjuku Park Tower. About 25 minutes from Azabudai.<span class="ct">Sydney Asensio (Hyatt Luxury &amp; Lifestyle, Fora Live): <a href="mailto:sydney.asensio@hyatt.com">sydney.asensio@hyatt.com</a></span></small></span><span class="pill wait">Asked</span></li>
+    </ul>
+  </div>
+
+  <div class="day">
+    <div class="day-head"><span class="d">Sat, Feb 20</span><span class="bed">Bed: open (Palace or Four Seasons)</span></div>
+    <ul class="slots">
+      <li><span class="t">11:00</span><span class="w"><b>Shangri-La Tokyo</b>, site visit<small>Marunouchi Trust Tower, by Tokyo Station. Asked in the Songtei email.<span class="ct">Inthira Srisethnil: <a href="mailto:inthira.srisethnil@shangri-la.com">inthira.srisethnil@shangri-la.com</a></span></small></span><span class="pill wait">Asked</span></li>
+      <li><span class="t">pm</span><span class="w"><b>Buffer</b><small>Catch-up visits, reshoots, or nothing. Send your big bag ahead to Capella Kyoto (takkyubin, arrives in 1 to 2 days) and take an overnight bag to Hakone.</small></span><span class="pill idea">Plan</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= HAKONE ================= -->
+<section id="hakone">
+  <h2>Hakone</h2>
+  <p class="lede">Feb 21 to 23. One visit, the rest is onsen and content. Expect cold, and snow is possible.</p>
+
+  <div class="day">
+    <div class="day-head"><span class="d">Sun, Feb 21</span><span class="bed">Bed: ESPACIO or Gora Kadan (asked)</span></div>
+    <ul class="slots">
+      <li><span class="t">am</span><span class="w"><b>Tokyo to Hakone</b><small>Romancecar from Shinjuku to Hakone-Yumoto (about 85 minutes), or the Shinkansen to Odawara (about 35 minutes) and a car up. A car door to door is about 2 hours.</small></span><span class="pill tbd">Book</span></li>
+      <li><span class="t">15:00</span><span class="w"><b>Check in</b><small>ESPACIO is in Miyanoshita; arrival is by the private cable car down to the valley villas. Film it.</small></span><span class="pill wait">Asked</span></li>
+    </ul>
+  </div>
+
+  <div class="day">
+    <div class="day-head"><span class="d">Mon, Feb 22</span><span class="bed">Bed: ESPACIO or Gora Kadan (asked)</span></div>
+    <ul class="slots">
+      <li><span class="t">11:00</span><span class="w"><b>Gora Kadan</b> (or ESPACIO), site visit<small>Whichever one you aren't sleeping at. Gen Hakone Gora is a fallback (general inbox only: info@gen-hakone.com).</small></span><span class="pill tbd">To ask</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= KYOTO ================= -->
+<section id="kyoto">
+  <h2>Kyoto days</h2>
+  <p class="lede">Feb 23 to 28. Three beds, six or seven visits over four full days. ROKU and a ryokan are optional extras if a day opens up.</p>
+
+  <div class="day">
+    <div class="day-head"><span class="d">Tue, Feb 23</span><span class="bed">Bed: Capella Kyoto (offered)</span></div>
+    <ul class="slots">
+      <li><span class="t">am</span><span class="w"><b>Hakone to Kyoto</b><small>Car to Odawara, then the Shinkansen to Kyoto (about 2 hours). Big bag should already be at Capella.</small></span><span class="pill tbd">Book</span></li>
+      <li><span class="t">15:00</span><span class="w"><b>Check in at Capella Kyoto</b><small>Miyagawa-cho, next to Kennin-ji. Easy evening in Gion.</small></span><span class="pill draft">Offered</span></li>
+    </ul>
+  </div>
+
+  <div class="day">
+    <div class="day-head"><span class="d">Wed, Feb 24</span><span class="bed">Bed: Capella Kyoto (offered)</span></div>
+    <ul class="slots">
+      <li><span class="t">11:00</span><span class="w"><b>Hotel The Mitsui Kyoto</b>, site visit<small>Must-see: 3 Michelin Keys, Forbes 5 stars, the most-booked luxury hotel in Kyoto on Fora. By Nij&#333; Castle. Ask Cheryl (Bennett + Mercado, who already has your intro) for a visit, or a night.<span class="ct">Cheryl: <a href="mailto:Cheryl@bennettmercado.com">Cheryl@bennettmercado.com</a></span></small></span><span class="pill tbd">To ask</span></li>
+      <li><span class="t">15:00</span><span class="w"><b>The Shinmonzen</b>, site visit<small>Gion, a few minutes' walk from Capella. Tadao Ando design, run by Axel Vervoordt, about 9 rooms, 2 Michelin Keys. Your first backup if Aman Kyoto says no.</small></span><span class="pill tbd">To ask</span></li>
+    </ul>
+  </div>
+
+  <div class="day">
+    <div class="day-head"><span class="d">Thu, Feb 25</span><span class="bed">Bed: Aman Kyoto (asked)</span></div>
+    <ul class="slots">
+      <li><span class="t">11:00</span><span class="w"><b>Imperial Hotel Kyoto</b>, site visit<small>New in 2026 in a historic Gion building; LHW. Ask through LHW VIP before checking out of Capella.<span class="ct">LHW VIP: <a href="mailto:vip@lhw.com">vip@lhw.com</a> <i>LAN-0047596</i></span></small></span><span class="pill tbd">To ask</span></li>
+      <li><span class="t">15:00</span><span class="w"><b>Check in at Aman Kyoto</b><small>Takagamine, in the northern hills by Kinkaku-ji, about 30 minutes from Gion. ROKU Kyoto is next door if you want a bonus visit.</small></span><span class="pill wait">Asked</span></li>
+    </ul>
+  </div>
+
+  <div class="day">
+    <div class="day-head"><span class="d">Fri, Feb 26</span><span class="bed">Bed: Aman Kyoto (asked)</span></div>
+    <ul class="slots">
+      <li><span class="t">11:00</span><span class="w"><b>The Ritz-Carlton Kyoto</b>, site visit<small>On the Kamo River by Pontocho.<span class="ct">Pouya Jalali: <a href="mailto:pouya.jalali@ritzcarlton.com">pouya.jalali@ritzcarlton.com</a></span></small></span><span class="pill wait">Asked</span></li>
+      <li><span class="t">14:30</span><span class="w"><b>Park Hyatt Kyoto</b>, site visit<small>Higashiyama, by Ninenzaka; pagoda views. Second backup for Aman Kyoto.<span class="ct">Sydney Asensio: <a href="mailto:sydney.asensio@hyatt.com">sydney.asensio@hyatt.com</a></span></small></span><span class="pill wait">Asked</span></li>
+    </ul>
+  </div>
+
+  <div class="day">
+    <div class="day-head"><span class="d">Sat, Feb 27</span><span class="bed">Bed: Songtei Kyoto (asked)</span></div>
+    <ul class="slots">
+      <li><span class="t">11:00</span><span class="w"><b>Four Seasons Kyoto</b>, site visit<small>Higashiyama, built around an 800-year-old pond garden.<span class="ct">Noel Lee: <a href="mailto:noel.lee@fourseasons.com">noel.lee@fourseasons.com</a></span></small></span><span class="pill wait">Asked</span></li>
+      <li><span class="t">13:00</span><span class="w"><b>Six Senses Kyoto</b>, site visit<small>Right by Four Seasons, so the two make one half day.</small></span><span class="pill tbd">To ask</span></li>
+      <li><span class="t">16:00</span><span class="w"><b>Check in at Songtei Kyoto</b><small>Facing Nij&#333; Castle's north gate.</small></span><span class="pill wait">Asked</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= OSAKA ================= -->
+<section id="osaka">
+  <h2>Osaka</h2>
+  <p class="lede">Feb 28 to Mar 2. Kyoto to Osaka is about 15 minutes on the Shinkansen or 30 by car.</p>
+
+  <div class="day">
+    <div class="day-head"><span class="d">Sun, Feb 28</span><span class="bed">Bed: Patina Osaka (offered)</span></div>
+    <ul class="slots">
+      <li><span class="t">am</span><span class="w"><b>Kyoto to Osaka</b><small>Car is easiest with bags.</small></span><span class="pill tbd">Book</span></li>
+      <li><span class="t">15:00</span><span class="w"><b>Check in at Patina Osaka</b><small>Shoot the castle-view wellness floor at golden hour.</small></span><span class="pill draft">Offered</span></li>
+    </ul>
+  </div>
+
+  <div class="day">
+    <div class="day-head"><span class="d">Mon, Mar 1</span><span class="bed">Bed: Patina Osaka (offered)</span></div>
+    <ul class="slots">
+      <li><span class="t">11:00</span><span class="w"><b>Four Seasons Osaka</b>, site visit<small>Dojima.<span class="ct">Noel Lee: <a href="mailto:noel.lee@fourseasons.com">noel.lee@fourseasons.com</a></span></small></span><span class="pill wait">Asked</span></li>
+      <li><span class="t">14:30</span><span class="w"><b>Waldorf Astoria Osaka</b>, site visit<small>Umeda, 10 minutes from Four Seasons.</small></span><span class="pill tbd">To ask</span></li>
+    </ul>
+  </div>
+
+  <div class="day">
+    <div class="day-head"><span class="d">Tue, Mar 2</span><span class="bed">Flying home</span></div>
+    <ul class="slots">
+      <li><span class="t">TBD</span><span class="w"><b>Fly home from Kansai (KIX)</b><small>Or stop on the Big Island Mar 2 to 5 on the way back (via Honolulu, likely two separate awards).</small></span><span class="pill tbd">Book</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= ACTIONS ================= -->
+<section id="actions">
+  <h2>To do</h2>
+  <p class="lede">As of Thu, Dec 17. Email style: no em dashes; ask for 2 nights, not 3; sign off "Best, Keith".</p>
+
+  <div class="group-label">Send now</div>
+  <ol class="actions">
+    <li><b>John Ladd (Vitae):</b> reply with Capella Kyoto Feb 23 to 25 and Patina Osaka Feb 28 to Mar 2, and mention you also emailed Jade.</li>
+    <li><b>Cheryl (Bennett + Mercado):</b> Hotel The Mitsui Kyoto, site visit (or a night) Feb 24.</li>
+    <li><b>LHW VIP:</b> Imperial Hotel Kyoto site visit, Feb 25 morning.</li>
+    <li><b>The Shinmonzen:</b> site visit Feb 24 (and the backup stay if Aman Kyoto passes).</li>
+    <li><b>Six Senses Kyoto and Waldorf Astoria Osaka:</b> short site-visit asks.</li>
+    <li><b>Flights:</b> check Atmos award space for business to Tokyo; the buy-points sale ends Dec 19. Decide on the Big Island stop.</li>
+  </ol>
+
+  <div class="group-label">Waiting on replies (all sent Dec 17)</div>
+  <ol class="actions" start="7">
+    <li>Karime Buraye (Aman): Aman Tokyo Feb 15 to 17, Aman Kyoto Feb 25 to 27. Give it a week before moving to backups.</li>
+    <li>Jade Woon (Capella): apology for ILTM plus Capella and Patina. John has already offered both.</li>
+    <li>Lilian Koh (Bvlgari Tokyo): Feb 17 to 19.</li>
+    <li>Inthira and Anita (Shangri-La): Songtei Feb 27, Shangri-La Tokyo visit.</li>
+    <li>ESPACIO (rsv@houoh.jp) and Diana Kowalski (Relais &amp; Ch&acirc;teaux, Gora Kadan): Hakone Feb 21 to 23.</li>
+    <li>Site visits: Jennifer Freire (MO), Miyuki Teraji and Taryn Wolt (Peninsula), Koichi Okizaki (Palace), Pouya Jalali (Ritz-Carlton Tokyo and Kyoto), Sydney Asensio (Park Hyatt Tokyo and Kyoto), Noel Lee (Four Seasons Kyoto, Osaka, Tokyo intro).</li>
+    <li>Rep intros (Dec): Bennett + Mercado (Mitsui Kyoto, Hakone), TL Portfolio, Vitae. Follow up early January if quiet.</li>
+  </ol>
+
+  <div class="group-label">Bookings to make</div>
+  <ol class="actions" start="14">
+    <li>Flights to Tokyo (Feb 15) and home from Osaka (Mar 2).</li>
+    <li>Transfers: Tokyo to Hakone (Feb 21), Hakone to Kyoto via Odawara (Feb 23), Kyoto to Osaka (Feb 28). Oshinobi (Hiroshi) can quote cars.</li>
+    <li>Luggage forwarding from Tokyo to Capella Kyoto on Feb 20.</li>
+  </ol>
+</section>
+
+<!-- ================= FLAGS ================= -->
+<section id="flags">
+  <h2>Watch-outs</h2>
+  <div class="grid2">
+    <div class="box">
+      <h3>Stays</h3>
+      <ul>
+        <li><b>Hakone double ask.</b> ESPACIO and Gora Kadan were both asked for Feb 21 to 23. If both say yes, stay at ESPACIO, tour Gora Kadan.</li>
+        <li><b>Capella double contact.</b> John (Vitae) and Jade (Capella) both have the ask; confirm dates with one and copy the other.</li>
+        <li><b>Songtei is still opening.</b> It opens in phases ahead of a full unveiling in early 2027; confirm it's taking guests Feb 27.</li>
+        <li><b>Feb 19 to 21 Tokyo beds are open.</b> Palace is the natural ask once Koichi replies.</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>Pace and logistics</h3>
+      <ul>
+        <li><b>Max 2 visits a day, 3 absolute max.</b> Hold every extra offer for a buffer slot instead of adding a third.</li>
+        <li><b>Arrival day stays empty.</b> Nothing booked on Feb 15 beyond check-in.</li>
+        <li><b>Late-February weather:</b> cold in Tokyo and Kyoto, possible snow in Hakone. Clear winter mornings are the best Mt Fuji views.</li>
+        <li><b>Bags:</b> travel light to Hakone and forward the big bag to Kyoto.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTENT ================= -->
+<section id="content">
+  <h2>Content plan</h2>
+  <p class="lede">What each visit feeds on the site. Japan is new, so every page is new. Head-to-heads are where the bookings come from.</p>
+
+  <div class="scroll">
+  <table class="tbl stack">
+    <thead><tr><th>Hotel</th><th>City</th><th>When</th><th>On the site</th></tr></thead>
+    <tbody>
+      <tr><td>Aman Tokyo · Janu Tokyo</td><td>Tokyo</td><td>Stay Feb 15</td><td>New review; Aman Tokyo vs Janu</td></tr>
+      <tr><td>Bvlgari Hotel Tokyo</td><td>Tokyo</td><td>Stay Feb 17</td><td>New review; Bvlgari vs Aman Tokyo</td></tr>
+      <tr><td>Palace Hotel Tokyo</td><td>Tokyo</td><td>Tue 16</td><td>New review; Palace vs Aman Tokyo</td></tr>
+      <tr><td>Four Seasons Otemachi</td><td>Tokyo</td><td>Tue 16</td><td>New</td></tr>
+      <tr><td>Mandarin Oriental Tokyo</td><td>Tokyo</td><td>Wed 17</td><td>New</td></tr>
+      <tr><td>The Peninsula Tokyo</td><td>Tokyo</td><td>Thu 18</td><td>New; Peninsula vs Palace</td></tr>
+      <tr><td>The Ritz-Carlton Tokyo</td><td>Tokyo</td><td>Thu 18</td><td>New</td></tr>
+      <tr><td>Park Hyatt Tokyo</td><td>Tokyo</td><td>Fri 19</td><td>New</td></tr>
+      <tr><td>Shangri-La Tokyo</td><td>Tokyo</td><td>Sat 20</td><td>New</td></tr>
+      <tr><td>ESPACIO · Gora Kadan</td><td>Hakone</td><td>Feb 21 to 22</td><td>New reviews; ESPACIO vs Gora Kadan</td></tr>
+      <tr><td>Capella Kyoto</td><td>Kyoto</td><td>Stay Feb 23</td><td>New review</td></tr>
+      <tr><td>Hotel The Mitsui Kyoto · The Shinmonzen</td><td>Kyoto</td><td>Wed 24</td><td>New</td></tr>
+      <tr><td>Imperial Hotel Kyoto</td><td>Kyoto</td><td>Thu 25</td><td>New</td></tr>
+      <tr><td>Aman Kyoto</td><td>Kyoto</td><td>Stay Feb 25</td><td>New review; Aman Kyoto vs Capella Kyoto</td></tr>
+      <tr><td>The Ritz-Carlton Kyoto · Park Hyatt Kyoto</td><td>Kyoto</td><td>Fri 26</td><td>New</td></tr>
+      <tr><td>Four Seasons Kyoto · Six Senses Kyoto</td><td>Kyoto</td><td>Sat 27</td><td>New</td></tr>
+      <tr><td>Songtei Kyoto</td><td>Kyoto</td><td>Stay Feb 27</td><td>New review</td></tr>
+      <tr><td>Patina Osaka</td><td>Osaka</td><td>Stay Feb 28</td><td>New review; Patina vs Four Seasons Osaka</td></tr>
+      <tr><td>Four Seasons Osaka · Waldorf Astoria Osaka</td><td>Osaka</td><td>Mon Mar 1</td><td>New</td></tr>
+      <tr><td>Japan guide pages</td><td>All</td><td>After the trip</td><td>Tokyo, Kyoto and Japan guides, best hotels in Japan</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<footer>Suites With Keith · Internal plan, not for clients · Updated Dec 17, 2026</footer>
+</main>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+(function () {
+  if (!window.L) return;
+  var P = {
+    hnd: ['Haneda Airport', 35.5494, 139.7798, 'Tokyo'],
+    amt: ['Aman Tokyo', 35.6866, 139.7650, 'Tokyo'],
+    pal: ['Palace Hotel Tokyo', 35.6847, 139.7612, 'Tokyo'],
+    fso: ['Four Seasons Hotel Tokyo at Otemachi', 35.6879, 139.7637, 'Tokyo'],
+    bvl: ['Bvlgari Hotel Tokyo', 35.6795, 139.7690, 'Tokyo'],
+    mot: ['Mandarin Oriental Tokyo', 35.6866, 139.7735, 'Tokyo'],
+    pen: ['The Peninsula Tokyo', 35.6750, 139.7605, 'Tokyo'],
+    rct: ['The Ritz-Carlton Tokyo', 35.6657, 139.7310, 'Tokyo'],
+    janu: ['Janu Tokyo', 35.6605, 139.7400, 'Tokyo'],
+    pht: ['Park Hyatt Tokyo', 35.6856, 139.6907, 'Tokyo'],
+    slt: ['Shangri-La Tokyo', 35.6810, 139.7690, 'Tokyo'],
+    sjk: ['Shinjuku Station', 35.6896, 139.7006, 'Tokyo'],
+    esp: ['ESPACIO The Hakone Geihinkan', 35.2357, 139.0995, 'Hakone'],
+    gor: ['Gora Kadan', 35.2493, 139.0489, 'Hakone'],
+    oda: ['Odawara Station', 35.2562, 139.1553, 'Hakone'],
+    kys: ['Kyoto Station', 34.9858, 135.7588, 'Kyoto'],
+    cap: ['Capella Kyoto', 34.9970, 135.7735, 'Kyoto'],
+    mit: ['Hotel The Mitsui Kyoto', 35.0115, 135.7540, 'Kyoto'],
+    shm: ['The Shinmonzen', 35.0055, 135.7745, 'Kyoto'],
+    imp: ['Imperial Hotel Kyoto', 35.0031, 135.7752, 'Kyoto'],
+    amk: ['Aman Kyoto', 35.0490, 135.7230, 'Kyoto'],
+    rck: ['The Ritz-Carlton Kyoto', 35.0145, 135.7715, 'Kyoto'],
+    phk: ['Park Hyatt Kyoto', 34.9975, 135.7800, 'Kyoto'],
+    fsk: ['Four Seasons Hotel Kyoto', 34.9893, 135.7748, 'Kyoto'],
+    ssk: ['Six Senses Kyoto', 34.9905, 135.7735, 'Kyoto'],
+    son: ['Songtei Kyoto, Shangri-La Signatures', 35.0160, 135.7480, 'Kyoto'],
+    pat: ['Patina Osaka', 34.6810, 135.5200, 'Osaka'],
+    fsos: ['Four Seasons Hotel Osaka', 34.6975, 135.4945, 'Osaka'],
+    wao: ['Waldorf Astoria Osaka', 34.7065, 135.4930, 'Osaka'],
+    kix: ['Kansai International Airport', 34.4347, 135.2440, 'Osaka']
+  };
+  var C = { bed: '#161712', ok: '#2F6B3F', wait: '#8A5A00', move: '#8C877A' };
+
+  // [time, place key, kind, note, skipBounds]
+  var DAYS = [
+    ['Mon 15', 'Mon, Feb 15', [['TBD','hnd','move','Land; flight not booked',1],['pm','amt','bed','Check in']]],
+    ['Tue 16', 'Tue, Feb 16', [['11:00','pal','wait','Koichi Okizaki'],['14:30','fso','wait','Via Noel Lee'],['Night','amt','bed','']]],
+    ['Wed 17', 'Wed, Feb 17', [['am','amt','move','Check out'],['11:00','mot','wait','Jennifer Freire'],['15:00','bvl','bed','Check in']]],
+    ['Thu 18', 'Thu, Feb 18', [['11:00','pen','wait','Miyuki Teraji'],['14:30','rct','wait','Pouya Jalali'],['Night','bvl','bed','']]],
+    ['Fri 19', 'Fri, Feb 19', [['am','bvl','move','Check out'],['11:00','janu','wait','If not staying'],['15:00','pht','wait','Sydney Asensio'],['Night','pal','bed','Open: Palace or Four Seasons']]],
+    ['Sat 20', 'Sat, Feb 20', [['11:00','slt','wait','Inthira'],['Night','pal','bed','Open: Palace or Four Seasons']]],
+    ['Sun 21', 'Sun, Feb 21', [['am','sjk','move','Romancecar to Hakone',1],['15:00','esp','bed','Check in (or Gora Kadan)']]],
+    ['Mon 22', 'Mon, Feb 22', [['11:00','gor','wait','Whichever you are not sleeping at'],['Night','esp','bed','']]],
+    ['Tue 23', 'Tue, Feb 23', [['am','oda','move','Shinkansen to Kyoto',1],['~12:30','kys','move','Arrive Kyoto',1],['15:00','cap','bed','Check in']]],
+    ['Wed 24', 'Wed, Feb 24', [['11:00','mit','wait','Ask Cheryl'],['15:00','shm','wait','To ask'],['Night','cap','bed','']]],
+    ['Thu 25', 'Thu, Feb 25', [['11:00','imp','wait','Via LHW VIP'],['15:00','amk','bed','Check in']]],
+    ['Fri 26', 'Fri, Feb 26', [['11:00','rck','wait','Pouya Jalali'],['14:30','phk','wait','Sydney Asensio'],['Night','amk','bed','']]],
+    ['Sat 27', 'Sat, Feb 27', [['11:00','fsk','wait','Noel Lee'],['13:00','ssk','wait','To ask'],['16:00','son','bed','Check in']]],
+    ['Sun 28', 'Sun, Feb 28', [['am','son','move','Car to Osaka'],['15:00','pat','bed','Check in']]],
+    ['Mon 1', 'Mon, Mar 1', [['11:00','fsos','wait','Noel Lee'],['14:30','wao','wait','To ask'],['Night','pat','bed','']]],
+    ['Tue 2', 'Tue, Mar 2', [['am','pat','move','Check out'],['TBD','kix','move','Fly home or Big Island']]]
+  ];
+
+  var STAYS = [
+    ['Feb 15–16','amt'],['Feb 17–18','bvl'],['Feb 19–20','pal'],['Feb 21–22','esp'],
+    ['Feb 23–24','cap'],['Feb 25–26','amk'],['Feb 27','son'],['Feb 28–Mar 1','pat']
+  ];
+  var REGIONS = [['All',null],['Tokyo',['Tokyo']],['Hakone',['Hakone']],['Kyoto',['Kyoto']],['Osaka',['Osaka']]];
+
+  function tiles(m) {
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+    }).addTo(m);
+  }
+  function pin(n, color) {
+    return L.divIcon({ className: '', html: '<div class="pin" style="background:' + color + '">' + n + '</div>', iconSize: [26, 26], iconAnchor: [13, 13], popupAnchor: [0, -12] });
+  }
+  function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function chips(el, labels, onPick) {
+    var btns = labels.map(function (lab, i) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'chip'; b.textContent = lab;
+      b.addEventListener('click', function () { pick(i); });
+      el.appendChild(b); return b;
+    });
+    function pick(i) {
+      btns.forEach(function (b, j) { b.setAttribute('aria-pressed', i === j ? 'true' : 'false'); });
+      onPick(i);
+    }
+    return pick;
+  }
+  function fit(m, pts) {
+    if (!pts.length) return;
+    if (pts.length === 1) { m.setView(pts[0], 15); return; }
+    m.fitBounds(L.latLngBounds(pts), { padding: [34, 34], maxZoom: 16 });
+  }
+
+  // Stays map
+  var sm = L.map('stayMap', { scrollWheelZoom: false }); tiles(sm);
+  var sLayer = L.layerGroup().addTo(sm);
+  var sList = document.getElementById('stayList');
+  var pickRegion = chips(document.getElementById('stayChips'), REGIONS.map(function (r) { return r[0]; }), function (ri) {
+    sLayer.clearLayers(); sList.innerHTML = '';
+    var want = REGIONS[ri][1], pts = [];
+    STAYS.forEach(function (st, i) {
+      var pl = P[st[1]];
+      if (want && want.indexOf(pl[3]) < 0) return;
+      var ll = [pl[1], pl[2]]; pts.push(ll);
+      L.marker(ll, { icon: pin(i + 1, C.bed) }).bindPopup('<b>' + esc(pl[0]) + '</b><br>' + esc(st[0])).addTo(sLayer);
+      var li = document.createElement('li');
+      li.innerHTML = '<span class="n" style="background:' + C.bed + '">' + (i + 1) + '</span><span class="tm">' + esc(st[0]) + '</span><span>' + esc(pl[0]) + '</span>';
+      sList.appendChild(li);
+    });
+    fit(sm, pts);
+  });
+
+  // Day map
+  var dm = L.map('dayMap', { scrollWheelZoom: false }); tiles(dm);
+  var dLayer = L.layerGroup().addTo(dm);
+  var dList = document.getElementById('dayList'), g = document.getElementById('gmaps');
+  var dayBox = document.getElementById('dayMap').closest('.mapbox'), cards = {};
+  document.querySelectorAll('.day').forEach(function (c) {
+    var d = c.querySelector('.day-head .d'); if (!d) return;
+    var label = d.textContent.trim(); cards[label] = c;
+    var di = -1; DAYS.forEach(function (x, j) { if (x[1] === label) di = j; });
+    if (di < 0) return;
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'maplink'; b.textContent = 'Map';
+    b.addEventListener('click', function () { pickDay(di); });
+    c.querySelector('.day-head').appendChild(b);
+  });
+  function moveBox(di) {
+    var card = cards[DAYS[di][1]];
+    if (!card) return null;
+    card.querySelector('.day-head').after(dayBox);
+    document.getElementById('dayMapNote').hidden = false;
+    dm.invalidateSize();
+    return card;
+  }
+  var pickDay = chips(document.getElementById('dayChips'), DAYS.map(function (d) { return d[0]; }), function (di) {
+    moveBox(di);
+    dLayer.clearLayers(); dList.innerHTML = '';
+    var stops = DAYS[di][2], line = [], fitPts = [], seen = {}, names = [], n = 0, rank = { bed: 3, ok: 2, wait: 1, move: 0 }, best = {};
+    stops.forEach(function (st) { if (best[st[1]] === undefined || rank[st[2]] > rank[best[st[1]]]) best[st[1]] = st[2]; });
+    stops.forEach(function (st) {
+      var pl = P[st[1]], ll = [pl[1], pl[2]], key = st[1], col = C[best[key]];
+      line.push(ll); if (!st[4]) fitPts.push(ll);
+      if (!names.length || names[names.length - 1] !== key) names.push(key);
+      var label;
+      if (seen[key]) { label = seen[key]; }
+      else { n += 1; label = n; seen[key] = n;
+        L.marker(ll, { icon: pin(label, col) }).bindPopup('<b>' + esc(pl[0]) + '</b><br>' + esc(st[0]) + (st[3] ? ' · ' + esc(st[3]) : '')).addTo(dLayer); }
+      var li = document.createElement('li');
+      li.innerHTML = '<span class="n" style="background:' + col + '">' + label + '</span><span class="tm">' + esc(st[0]) + '</span><span>' + esc(pl[0]) + (st[3] ? ' <small>' + esc(st[3]) + '</small>' : '') + '</span>';
+      dList.appendChild(li);
+    });
+    if (line.length > 1) L.polyline(line, { color: '#161712', weight: 2, opacity: .55, dashArray: '5 6' }).addTo(dLayer);
+    fit(dm, fitPts.length ? fitPts : line);
+    var q = names.map(function (k) { return encodeURIComponent(P[k][0] + ', ' + P[k][3]); });
+    g.href = q.length === 1
+      ? 'https://www.google.com/maps/search/?api=1&query=' + q[0]
+      : 'https://www.google.com/maps/dir/?api=1&origin=' + q[0] + '&destination=' + q[q.length - 1] + (q.length > 2 ? '&waypoints=' + q.slice(1, -1).join('%7C') : '');
+  });
+
+  pickRegion(0);
+  var now = new Date(), today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  var idx = Math.round((today - new Date(2027, 1, 15)) / 864e5);
+  var onTrip = idx >= 0 && idx < DAYS.length;
+  pickDay(onTrip ? idx : 0);
+  if (onTrip) {
+    var card = cards[DAYS[idx][1]], tl = document.getElementById('todayLink');
+    var tag = document.createElement('span'); tag.className = 'today-tag'; tag.textContent = 'Today';
+    card.querySelector('.day-head .d').appendChild(tag);
+    tl.hidden = false;
+    tl.addEventListener('click', function (e) { e.preventDefault(); pickDay(idx); card.scrollIntoView({ behavior: 'smooth' }); });
+    if (!location.hash) setTimeout(function () { card.scrollIntoView(); }, 50);
+  }
+})();
+</script>
+</body>
+</html>
