@@ -1,4 +1,4 @@
-/* Conde Nast-style review front: photo carousel. Vanilla JS, no library. */
+/* Suites With Keith hotel review header: photo carousel. Vanilla JS, no library. */
 (function () {
   function pad(n) { return String(n).padStart(2, '0'); }
 

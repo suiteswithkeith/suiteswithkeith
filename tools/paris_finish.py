@@ -4,7 +4,7 @@
 The live HTML in the repo root has had post-build passes that are not in the Astro
 layout (no Google Fonts links, shared CSS bundle, no nav logo or nav button, sticky
 bar script, Quick answers below the inquiry form). This script copies pages from
-phase1/dist, applies those passes, and runs the Conde Nast front on hotel pages.
+phase1/dist, applies those passes, and runs the review header on hotel pages.
 
     python3 tools/paris_finish.py hotels/lutetia-paris.html jk-place-vs-lutetia.html ...
 

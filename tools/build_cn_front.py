@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Give hotel pages the Conde Nast-style "front".
+"""Give hotel pages the Suites With Keith review header.
 
 Replaces everything from the hero through the review intro with the title block,
 photo carousel, byline, standfirst, facts strip and drop-cap intro, and leaves the

@@ -1,4 +1,4 @@
-/* Conde Nast-style review front. Loaded only by hotel pages converted with tools/build_cn_front.py.
+/* Suites With Keith hotel review header. Loaded only by hotel pages converted with tools/build_cn_front.py.
    Everything is scoped to body.cn-front so no other page can pick it up. */
 
 body.cn-front .cn-title { padding-top: 72px; }
@@ -127,3 +127,29 @@ body.cn-front .cn-perks > div { margin-top: 0 !important; }
 
 /* Space between the perks box and a dark band that follows the article directly */
 body.cn-front article.cn-col + .section.band { margin-top: clamp(48px, 7vw, 88px); }
+
+/* Header v2: opt-in with body.cn-front.rv2. City on its own line, verdict under the
+   headline, slideshow controls in the caption row instead of on the photo. */
+body.cn-front.rv2 .rv-city {
+  display: block; margin-top: 14px; font-size: .36em; line-height: 1.1;
+  letter-spacing: 0; color: var(--ash);
+}
+body.cn-front.rv2 .rv-verdict {
+  font-family: var(--display); font-size: clamp(24px, 2.6vw, 32px); line-height: 1.25;
+  margin: 32px 0 0; max-width: 780px; text-wrap: balance;
+}
+body.cn-front.rv2 .cn-capbar { align-items: center; padding-top: 8px; }
+body.cn-front.rv2 .rv-nav { display: flex; align-items: center; gap: 8px; flex: none; margin-right: -8px; }
+body.cn-front.rv2 .cn-arw {
+  position: static; width: 48px; height: 44px; background: none; color: var(--brass);
+}
+body.cn-front.rv2 .cn-arw svg { width: 32px; height: 14px; }
+body.cn-front.rv2 .cn-arw:focus-visible { outline-offset: -2px; }
+@media (hover: hover) { body.cn-front.rv2 .cn-arw:hover { background: none; color: var(--ink); } }
+body.cn-front.rv2 .cn-counter { min-width: 4.6em; text-align: center; }
+body.cn-front.rv2 .cn-facts { margin-top: 0; }
+@media (max-width: 700px) {
+  body.cn-front.rv2 .rv-city { margin-top: 10px; font-size: .46em; }
+  body.cn-front.rv2 .rv-verdict { margin-top: 22px; }
+  body.cn-front.rv2 .rv-nav { gap: 0; }
+}
