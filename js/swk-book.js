@@ -158,7 +158,7 @@
     if (!inquire || !inquire.parentNode) return;
 
     /* every hotel page carries the property name in the inquiry form */
-    var field = document.querySelector('.inquire-form input[name="hotel"]');
+    var field = document.querySelector('.inquire-form input[name="hotel"], .inquire-form input[name="hotel_name"]');
     var name = field && field.value ? field.value.split(',')[0].trim() : '';
 
     var section = document.createElement('section');
@@ -168,12 +168,12 @@
         '<div class="swkx-card">' +
           '<p class="swkx-eyebrow">The Client Portal &middot; By Invitation</p>' +
           '<h2 class="swkx-h"><em></em> is in my private booking&nbsp;portal.</h2>' +
-          '<p class="swkx-p">Clients of mine can book this hotel directly, any night of the year &mdash; the same rate you&rsquo;d pay the hotel, my Fora perks attached, and the reservation looked after from my desk. The portal is password-protected; access is something I grant personally.</p>' +
+          '<p class="swkx-p">Clients of mine can book this hotel directly, any night of the year: the same rate you&rsquo;d pay the hotel, my Fora perks attached, and the reservation looked after from my desk. The portal is password-protected; access is something I grant personally.</p>' +
           '<div class="swkx-actions">' +
             '<a class="swkx-go" href="' + PORTAL + '" data-swk-book data-gtag-label="booking_desk" data-gtag-location="hotel_exclusive">Enter the client portal</a>' +
-            '<a class="swkx-alt" href="#inquire" data-gtag-label="request_portal_access" data-gtag-location="hotel_exclusive">Request access</a>' +
+            '<a class="swkx-alt" href="/index.html#inquire" data-gtag-label="request_portal_access" data-gtag-location="hotel_exclusive">Request access</a>' +
           '</div>' +
-          '<p class="swkx-note">Password protected. Already a client? Your login works above. If not &mdash; reach out to Keith below, and the door opens with your first trip.</p>' +
+          '<p class="swkx-note">Password protected. Already a client? Your login works above. If not, request access and tell me about your trip. The door opens with your first one.</p>' +
         '</div>' +
       '</div>';
 

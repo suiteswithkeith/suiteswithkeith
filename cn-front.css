@@ -147,7 +147,11 @@ body.cn-front.rv2 .cn-arw svg { width: 32px; height: 14px; }
 body.cn-front.rv2 .cn-arw:focus-visible { outline-offset: -2px; }
 @media (hover: hover) { body.cn-front.rv2 .cn-arw:hover { background: none; color: var(--ink); } }
 body.cn-front.rv2 .cn-counter { min-width: 4.6em; text-align: center; }
-body.cn-front.rv2 .cn-facts { margin-top: 0; }
+body.cn-front.rv2 .rv-deck { font-size: 18px; line-height: 1.6; color: var(--ash); margin: 14px 0 0; max-width: 680px; }
+body.cn-front.rv2 .cn-disclosure { margin-top: 20px; max-width: 680px; }
+body.cn-front.rv2 .cn-col > .cn-facts:first-child { margin-top: 0; }
+.rb-trip { margin: 22px 0 0; text-align: center; font-size: .95rem; line-height: 1.6; color: var(--ash); }
+.rb-trip a { color: var(--brass); }
 @media (max-width: 700px) {
   body.cn-front.rv2 .rv-city { margin-top: 10px; font-size: .46em; }
   body.cn-front.rv2 .rv-verdict { margin-top: 22px; }

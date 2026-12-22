@@ -68,3 +68,6 @@ Keith's own short phone clips go in a row of silent looping videos via `tools/ho
 - **FAQ**: "Why book X through Suites With Keith instead of Amex or Chase?" goes first in "Before you ask" and in the FAQ schema.
 - Per-hotel perk changes (Dorchester Collection 8am/8pm, Canaves €50 spa credit, George V) live in `PERK_OVERRIDES` at the top of the script.
 - New hotel pages: build as before, then run the script.
+
+## Header v2 + "Ready to book?" (December 22, 2026)
+`python3 tools/hotel_page/header_v2.py` (safe to re-run) puts every hotel page on the current header ("Keith's review" label, city on its own line, verdict under the headline, slideshow arrows in the caption row) and makes the booking form the page's main form instead of "When are you thinking?". Run it LAST, after `build_cn_front.py --live`, `layout_v2.py` and `request_to_book.py`. Comparison pages are not touched.
