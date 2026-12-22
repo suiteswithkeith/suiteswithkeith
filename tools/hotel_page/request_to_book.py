@@ -23,8 +23,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent.parent
 ENDPOINT = 'https://formspree.io/f/mjgnadov'
 PROMISE = ('<b>Always complimentary.</b> This is a request to book, not a booking, and nothing is charged. '
-           'I&rsquo;ll follow up personally to confirm within 24 hours, usually sooner.')
-THANKS = 'Got it. I\\u2019ll follow up personally to confirm within 24 hours, usually sooner.'
+           'I&rsquo;ll follow up personally to confirm within 24 hours, sometimes faster.')
+THANKS = 'Got it. I\\u2019ll follow up personally to confirm within 24 hours, sometimes faster.'
 FAILED = 'That didn\\u2019t send. Please try again in a moment.'
 
 # Stay rules, worded from each hotel's own review page.
