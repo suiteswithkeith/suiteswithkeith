@@ -10,7 +10,6 @@ import re, sys
 from pathlib import Path
 
 HOTELS = Path(__file__).resolve().parent.parent.parent / "hotels"
-SKIP = {"rosewood-blue-palace-crete"}  # opening news, not a hotel review page
 CSS = '<link rel="stylesheet" href="/rb-dark.css">'
 
 
@@ -33,7 +32,7 @@ if __name__ == "__main__":
     pick = set(sys.argv[1:])
     done = 0
     for f in sorted(HOTELS.glob("*.html")):
-        if (pick and f.stem not in pick) or f.stem in SKIP:
+        if pick and f.stem not in pick:
             continue
         s = f.read_text(encoding="utf-8")
         if 'class="rb-panel"' in s:
