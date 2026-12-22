@@ -71,3 +71,5 @@ Keith's own short phone clips go in a row of silent looping videos via `tools/ho
 
 ## Header v2 + "Ready to book?" (December 22, 2026)
 `python3 tools/hotel_page/header_v2.py` (safe to re-run) puts every hotel page on the current header ("Keith's review" label, city on its own line, verdict under the headline, slideshow arrows in the caption row) and makes the booking form the page's main form instead of "When are you thinking?". Run it LAST, after `build_cn_front.py --live`, `layout_v2.py` and `request_to_book.py`. Comparison pages are not touched.
+
+`python3 tools/hotel_page/dark_booking.py` (safe to re-run) then puts that form on the black panel (`/rb-dark.css`). Run it after `header_v2.py`. The client portal card was taken off hotel pages in Dec 2026; the portal link stays in the footer.
