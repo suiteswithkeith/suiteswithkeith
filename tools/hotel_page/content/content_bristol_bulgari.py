@@ -21,7 +21,7 @@ BULGARI=dict(
  ],
  extra=('<div style="margin-top:40px; border-left:2px solid var(--brass); padding:4px 0 4px clamp(16px,3vw,24px);"><p class="stamp plain" style="font-weight:400; color:var(--brass); margin:0 0 8px;">The Eiffel Tower, through me</p>'
         '<p style="margin:0;">Guaranteed in the Signature Suites and the Penthouse. In any other room, I contact the right person at the hotel the day before you arrive and ask for the best high floor with the view.</p></div>'),
- perks=['A personalized welcome amenity','Complimentary breakfast daily for two guests per room','A hotel credit, once per stay','Early check-in and late check-out (when available)','Complimentary upgrade (if available at check-in)',
+ perks=['A double upgrade, confirmed when you book if the rooms are open (up to the Deluxe Suite Terrace)','For families: 50% off the connecting room when you book a suite (children 16 and under)','Round-trip airport transfers with two nights or more in a Junior Suite and up, plus meet and greet from the Deluxe Suite up','Unlimited access to the Bulgari Spa','A personalized welcome amenity','Complimentary breakfast daily for two guests per room','A hotel credit, once per stay','Early check-in and late check-out (when available)',
         '<b>The Eiffel Tower request, handled.</b> I ask the right person for your high-floor view the day before you arrive'],
  stood=[
   ("It feels like a home.","Seventy-six rooms, a discreet reception and check-in in the lounge for suite guests. Nothing about it feels like a big hotel."),
