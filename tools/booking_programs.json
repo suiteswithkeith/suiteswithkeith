@@ -1,0 +1,1016 @@
+{
+ "45-park-lane-london": {
+  "brand": "the Dorchester Diamond Club",
+  "fora": false,
+  "pp": false,
+  "v": false
+ },
+ "airelles-palladio-venice": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "airelles-versailles-le-grand-controle": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "alila-napa-valley": {
+  "brand": "Hyatt Priv\u00e9",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "aman-kyoto": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "aman-rosa-alpina-dolomites": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "aman-tokyo": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "aman-venice": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "amangiri-utah": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "andronis-arcadia-santorini": {
+  "brand": null,
+  "fora": true,
+  "pp": true,
+  "v": false
+ },
+ "andronis-boutique-santorini": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": false
+ },
+ "andronis-concept-santorini": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": false
+ },
+ "andronis-luxury-suites-santorini": {
+  "brand": null,
+  "fora": true,
+  "pp": true,
+  "v": false
+ },
+ "andronis-minois-paros": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "auberge-du-soleil-napa": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": false
+ },
+ "banyan-tree-vabbinfaru-maldives": {
+  "brand": "Accor HERA",
+  "fora": false,
+  "pp": false,
+  "v": false
+ },
+ "belmond-castello-di-casole-tuscany": {
+  "brand": "the Belmond Bellini Club",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "belmond-hotel-caruso-ravello": {
+  "brand": "the Belmond Bellini Club",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "belmond-villa-san-michele-florence": {
+  "brand": "the Belmond Bellini Club",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "bill-and-coo-suites-mykonos": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "borgo-egnazia-puglia": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "borgo-pignano-florence": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "borgo-pignano-volterra-tuscany": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "borgo-san-felice-tuscany": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "borgo-santandrea-amalfi": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "broadwick-soho-london": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": false
+ },
+ "bulgari-hotel-paris": {
+  "brand": "Marriott STARS",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "bulgari-hotel-rome": {
+  "brand": "Marriott STARS",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "burgenstock-resort-lake-lucerne": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "cali-mykonos": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "cambridge-house-london": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "canaves-ena-santorini": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "canaves-epitome-santorini": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "canaves-oia-suites-santorini": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "canaves-sunday-santorini": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "capella-kyoto": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "capella-sydney": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "carneros-resort-napa": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "casa-monti-rome": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "castelfalfi-tuscany": {
+  "brand": null,
+  "fora": true,
+  "pp": true,
+  "v": true
+ },
+ "cheval-blanc-paris": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "cheval-blanc-randheli-maldives": {
+  "brand": null,
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "chileno-bay-los-cabos": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "claridges-london": {
+  "brand": "Maybourne Illustrated",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "collegio-alla-querce-florence": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "como-alpina-dolomites": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "como-castello-del-nero-tuscany": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "connaught-london": {
+  "brand": "Maybourne Illustrated",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "corinthia-london": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "corinthia-rome": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "cosme-paros": {
+  "brand": "Marriott STARS",
+  "fora": false,
+  "pp": false,
+  "v": false
+ },
+ "danieli-four-seasons-venice": {
+  "brand": "the Four Seasons Preferred Partner program",
+  "fora": false,
+  "pp": false,
+  "v": false
+ },
+ "ellerman-house-cape-town": {
+  "brand": null,
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "estelle-manor-cotswolds": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "forestis-dolomites": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "four-seasons-astir-palace-athens": {
+  "brand": "the Four Seasons Preferred Partner program",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "four-seasons-george-v-paris": {
+  "brand": "the Four Seasons Preferred Partner program",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "four-seasons-hotel-firenze": {
+  "brand": "the Four Seasons Preferred Partner program",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "four-seasons-hualalai-hawaii": {
+  "brand": "the Four Seasons Preferred Partner program",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "four-seasons-kuda-huraa-maldives": {
+  "brand": "the Four Seasons Preferred Partner program",
+  "fora": false,
+  "pp": false,
+  "v": false
+ },
+ "four-seasons-lanai-hawaii": {
+  "brand": "the Four Seasons Preferred Partner program",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "four-seasons-landaa-giraavaru-maldives": {
+  "brand": "the Four Seasons Preferred Partner program",
+  "fora": false,
+  "pp": false,
+  "v": false
+ },
+ "four-seasons-mykonos": {
+  "brand": "the Four Seasons Preferred Partner program",
+  "fora": false,
+  "pp": false,
+  "v": false
+ },
+ "four-seasons-napa-valley": {
+  "brand": "the Four Seasons Preferred Partner program",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "four-seasons-punta-mita": {
+  "brand": "the Four Seasons Preferred Partner program",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "four-seasons-safari-lodge-serengeti": {
+  "brand": "the Four Seasons Preferred Partner program",
+  "fora": false,
+  "pp": false,
+  "v": false
+ },
+ "four-seasons-tamarindo": {
+  "brand": "the Four Seasons Preferred Partner program",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "gardena-grodnerhof-ortisei": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "grace-santorini": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "grand-hotel-miramare-santa-margherita": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "grand-hotel-timeo-taormina": {
+  "brand": "the Belmond Bellini Club",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "grand-hotel-tremezzo-lake-como": {
+  "brand": null,
+  "fora": true,
+  "pp": true,
+  "v": true
+ },
+ "gstaad-palace": {
+  "brand": null,
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "gundari-folegandros": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "ham-yard-hotel-london": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": false
+ },
+ "hassler-roma": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "hotel-barriere-fouquets-paris": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "hotel-cap-estel-eze": {
+  "brand": null,
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "hotel-cipriani-venice": {
+  "brand": "the Belmond Bellini Club",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "hotel-de-crillon-paris": {
+  "brand": "Rosewood Elite",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "hotel-de-la-ville-rome": {
+  "brand": "Rocco Forte Knights",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "hotel-de-russie-rome": {
+  "brand": "Rocco Forte Knights",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "hotel-du-cap-eden-roc-antibes": {
+  "brand": "the Oetker Collection Pearl Partner program",
+  "fora": false,
+  "pp": false,
+  "v": false
+ },
+ "hotel-eden-rome": {
+  "brand": "the Dorchester Diamond Club",
+  "fora": false,
+  "pp": false,
+  "v": false
+ },
+ "hotel-lungarno-florence": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "hotel-plaza-athenee-paris": {
+  "brand": "the Dorchester Diamond Club",
+  "fora": false,
+  "pp": false,
+  "v": false
+ },
+ "hotel-santa-caterina-amalfi": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "il-borro-tuscany": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "il-san-pietro-di-positano": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "il-sereno-lake-como": {
+  "brand": "Jumeirah Passport to Luxury",
+  "fora": false,
+  "pp": false,
+  "v": false
+ },
+ "jk-place-paris": {
+  "brand": null,
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "joali-being-maldives": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "kalesma-mykonos": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "katikies-santorini": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": false
+ },
+ "la-reserve-paris": {
+  "brand": null,
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "lake-como-edition": {
+  "brand": "Marriott STARS",
+  "fora": false,
+  "pp": false,
+  "v": false
+ },
+ "lanesborough-london": {
+  "brand": "the Oetker Collection Pearl Partner program",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "las-ventanas-los-cabos": {
+  "brand": "Rosewood Elite",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "le-bristol-paris": {
+  "brand": "the Oetker Collection Pearl Partner program",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "le-meurice-paris": {
+  "brand": "the Dorchester Diamond Club",
+  "fora": false,
+  "pp": false,
+  "v": false
+ },
+ "le-sirenuse-positano": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "londolozi-south-africa": {
+  "brand": null,
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "luura-paros": {
+  "brand": "Accor HERA",
+  "fora": false,
+  "pp": false,
+  "v": false
+ },
+ "macarthur-place-sonoma": {
+  "brand": null,
+  "fora": false,
+  "pp": true,
+  "v": true
+ },
+ "mamula-island-montenegro": {
+  "brand": "Accor HERA",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "mandarin-oriental-hyde-park-london": {
+  "brand": "the Mandarin Oriental Fan Club",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "mandarin-oriental-lago-di-como": {
+  "brand": "the Mandarin Oriental Fan Club",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "mandarin-oriental-lutetia-paris": {
+  "brand": "the Mandarin Oriental Fan Club",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "mandarin-oriental-mayfair-london": {
+  "brand": "the Mandarin Oriental Fan Club",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "mandarin-oriental-tokyo": {
+  "brand": "the Mandarin Oriental Fan Club",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "mauna-kea-beach-hotel-hawaii": {
+  "brand": "Marriott Luminous",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "meadowood-napa-valley": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "minos-beach-art-hotel-crete": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "minos-palace-crete": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": false
+ },
+ "miramalfi-amalfi": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "montage-healdsburg": {
+  "brand": null,
+  "fora": true,
+  "pp": true,
+  "v": true
+ },
+ "montage-los-cabos": {
+  "brand": null,
+  "fora": true,
+  "pp": true,
+  "v": true
+ },
+ "mystique-santorini": {
+  "brand": "Marriott STARS",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "naviva-punta-mita": {
+  "brand": "the Four Seasons Preferred Partner program",
+  "fora": false,
+  "pp": false,
+  "v": false
+ },
+ "odera-tinos": {
+  "brand": "Marriott Luminous",
+  "fora": false,
+  "pp": false,
+  "v": false
+ },
+ "one-and-only-aesthesis-athens": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "one-and-only-kea": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "one-and-only-portonovi-montenegro": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "oneandonly-mandarina": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "oneandonly-palmilla-los-cabos": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "orient-express-la-minerva-rome": {
+  "brand": "Accor Preferred",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "orient-express-venice": {
+  "brand": "Accor Preferred",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "palazzo-avino-ravello": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "parilio-paros": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "passalacqua-lake-como": {
+  "brand": null,
+  "fora": true,
+  "pp": true,
+  "v": true
+ },
+ "patina-maldives": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "peninsula-tokyo": {
+  "brand": "Peninsula PenClub",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "portrait-firenze": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "raffles-london-owo": {
+  "brand": "Accor HERA",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "ritz-carlton-kyoto": {
+  "brand": "Marriott STARS",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "ritz-paris": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "rosewood-blue-palace-crete": {
+  "brand": "Rosewood Elite",
+  "fora": false,
+  "pp": false,
+  "v": false
+ },
+ "rosewood-castiglion-del-bosco-tuscany": {
+  "brand": "Rosewood Elite",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "rosewood-london": {
+  "brand": "Rosewood Elite",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "royal-malewane-south-africa": {
+  "brand": null,
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "six-senses-ibiza": {
+  "brand": "IHG Destined",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "six-senses-kanuhura-maldives": {
+  "brand": "IHG Destined",
+  "fora": false,
+  "pp": false,
+  "v": false
+ },
+ "six-senses-rome": {
+  "brand": "IHG Destined",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "solage-calistoga": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "soneva-jani-maldives": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "splendido-portofino": {
+  "brand": "the Belmond Bellini Club",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "st-clement-london": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "st-regis-punta-mita": {
+  "brand": "Marriott STARS",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "stanly-ranch-napa": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "the-berkeley-london": {
+  "brand": "Maybourne Illustrated",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "the-cadogan-london": {
+  "brand": "the Belmond Bellini Club",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "the-chancery-rosewood-london": {
+  "brand": "Rosewood Elite",
+  "fora": false,
+  "pp": false,
+  "v": false
+ },
+ "the-dolli-athens": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "the-dorchester-london": {
+  "brand": "the Dorchester Diamond Club",
+  "fora": false,
+  "pp": false,
+  "v": false
+ },
+ "the-emory-london": {
+  "brand": "Maybourne Illustrated",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "the-goring-london": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "the-peninsula-london": {
+  "brand": "Peninsula PenClub",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "the-peninsula-paris": {
+  "brand": "Peninsula PenClub",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "the-savoy-london": {
+  "brand": "Accor HERA",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "the-soho-hotel-london": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": false
+ },
+ "the-st-regis-rome": {
+  "brand": "Marriott STARS",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "thyme-cotswolds": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": false
+ },
+ "villa-d-este-lake-como": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "villa-serbelloni-bellagio": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "villa-treville-positano": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ },
+ "vione-paros": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": false
+ },
+ "waldorf-astoria-london-admiralty-arch": {
+  "brand": "Hilton for Luxury",
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "white-pebble-suites-milos": {
+  "brand": null,
+  "fora": false,
+  "pp": false,
+  "v": true
+ },
+ "zannier-ile-de-bendor-france": {
+  "brand": null,
+  "fora": true,
+  "pp": false,
+  "v": true
+ }
+}
