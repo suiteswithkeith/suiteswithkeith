@@ -223,9 +223,18 @@ def convert_band(s):
     return s[:span[0]] + new + s[span[1]:], name, rendered
 
 
+# Hotels where Keith wants his standing with the group spelled out (his wording, Dec 2026).
+VIP_PHRASE = {
+    'Airelles Palladio Venice': ('I&rsquo;ve been inside Airelles Palladio Venice myself, and I book a lot of guests '
+                                 'into Airelles, so the team looks after my clients as VIPs. '),
+}
+
+
 def visit_phrase(s, name):
     m = re.search(r'By Keith Pence\s*&middot;\s*([A-Za-z-]+)', s)
     w = (m.group(1).lower() if m else '')
+    if name in VIP_PHRASE:
+        return VIP_PHRASE[name]
     if w.startswith('stayed'):
         return f'I&rsquo;ve stayed at {name} myself. '
     if w in ('toured', 'visited', 'hard-hat'):
