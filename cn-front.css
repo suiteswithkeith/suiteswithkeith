@@ -157,3 +157,5 @@ body.cn-front.rv2 .cn-col > .cn-facts:first-child { margin-top: 0; }
   body.cn-front.rv2 .rv-verdict { margin-top: 22px; }
   body.cn-front.rv2 .rv-nav { gap: 0; }
 }
+body.cn-front .cn-facts dd a { color: var(--brass); text-decoration: none; }
+body.cn-front .cn-facts dd a:hover { text-decoration: underline; text-underline-offset: 4px; }
